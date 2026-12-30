@@ -1,0 +1,6 @@
+nombre: { es: "Recuperación", en: "Recoverability" }
+tipo: definicion
+definicion:
+  es: "Volver a funcionar después de caerse, rápido y perdiendo pocos datos."
+  en: "Working again after going down, quickly and losing little data."
+relacionados: [disponibilidad, tolerancia-a-fallos]

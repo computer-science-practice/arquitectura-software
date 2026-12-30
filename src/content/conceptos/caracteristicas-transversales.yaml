@@ -1,0 +1,6 @@
+nombre: { es: "Características transversales", en: "Cross-cutting characteristics" }
+tipo: definicion
+definicion:
+  es: "Afectan a todo el sistema: seguridad, privacidad, leyes, accesibilidad."
+  en: "They affect the whole system: security, privacy, laws, accessibility."
+relacionados: [caracteristica-de-arquitectura]

@@ -1,0 +1,7 @@
+nombre: { es: "Facilidad de publicar", en: "Deployability" }
+tipo: definicion
+definicion:
+  es: "Lo a menudo, rápido y sin riesgo que se puede poner en marcha una versión nueva."
+  en: "How often, how quickly and with how little risk a new version can be put into service."
+alias: { es: ["Facilidad de despliegue", "desplegabilidad"], en: ["Ease of deployment"] }
+relacionados: [facilidad-de-cambio, facilidad-de-probar]

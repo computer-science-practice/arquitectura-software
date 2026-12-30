@@ -1,0 +1,193 @@
+---
+title: 'Tema 3. Qué características necesita un sistema'
+description: 'Aguantar muchos usuarios, no caerse, ser fácil de cambiar: qué características puede tener un sistema, cómo se descubren y por qué hay que elegir pocas.'
+sidebar:
+  label: '3. Qué características necesita un sistema'
+  order: 3
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Es 22 de diciembre. A las seis de la tarde, tres mil personas entran a la vez en la web de Vencejo para volver a casa por Navidad. La web hace todo lo que tiene que hacer: buscar viajes, elegir asiento y pagar. Pero tarda cuarenta segundos en cada paso, y a las seis y diez se cae.
+
+No falta ninguna **función**. Falla **cómo** las hace. De eso trata este tema.
+
+## Qué hace y cómo lo hace
+
+<Explica concepto="caracteristica-de-arquitectura">
+
+Una **característica de arquitectura** es una cualidad que el sistema tiene que tener y que:
+
+1. no es una función del negocio: no dice qué hace, sino **cómo** lo hace;
+2. **influye en la estructura**: obliga a dividir o a comunicar las partes de cierta forma;
+3. es **importante** para que el sistema tenga éxito.
+
+</Explica>
+
+También se llaman **atributos de calidad** o requisitos no funcionales.
+
+| Frase | ¿Función o característica? |
+|---|---|
+| "El viajero puede elegir asiento" | Función |
+| "La búsqueda contesta en un segundo aunque haya tres mil personas" | Característica |
+| "Se puede anular hasta una hora antes" | Función |
+| "La venta sigue aunque se rompa un servidor" | Característica |
+
+La segunda condición importa. Guardar bien las contraseñas es seguridad, pero se resuelve dentro de una clase. Si la ley exige que los datos de pago estén en una máquina aparte, eso ya cambia la estructura.
+
+## Las que nadie dice
+
+<Explica concepto="explicita-o-implicita">
+
+Una característica es **explícita** si está en los requisitos. Es **implícita** si nadie la pide pero todos la dan por hecha, como que el sistema sea seguro o que no se caiga cada tarde.
+
+</Explica>
+
+Las implícitas son las peligrosas. Vencejo no pidió por escrito que la web aguantara la Navidad. Pareció tan evidente que nadie lo dijo. Descubrirlas es trabajo de quien hace la arquitectura, y para eso tiene que conocer el negocio.
+
+## Cuando está en marcha
+
+El primer grupo se nota **mientras el sistema funciona**.
+
+<Explica concepto="rendimiento">
+
+**Rendimiento**: lo rápido que responde y cuánto trabajo hace por segundo.
+
+</Explica>
+
+<Explica concepto="escalabilidad">
+
+**Escalabilidad**: seguir respondiendo bien cuando hay **más usuarios**, añadiendo más máquinas si hace falta.
+
+</Explica>
+
+<Explica concepto="elasticidad-del-sistema">
+
+**Elasticidad**: aguantar **subidas bruscas**. Crece rápido cuando llega el golpe y encoge cuando pasa.
+
+</Explica>
+
+Las dos últimas se confunden mucho. Si Vencejo pasa de cien a mil viajeros al día a lo largo de tres años, necesita escalabilidad. Si pasa de cien a tres mil en diez minutos y luego vuelve a cien, necesita elasticidad. Un sistema puede ser escalable y no elástico: aguanta mil usuarios si le das una semana para preparar las máquinas, pero no si llegan de golpe.
+
+<Explica concepto="disponibilidad">
+
+**Disponibilidad**: qué parte del tiempo se puede usar.
+
+</Explica>
+
+<Explica concepto="tolerancia-a-fallos">
+
+**Tolerancia a fallos**: **seguir funcionando** aunque se rompa una parte, quizá con menos funciones.
+
+</Explica>
+
+<Explica concepto="recuperacion">
+
+**Recuperación**: volver a funcionar **después** de caerse, rápido y perdiendo pocos datos.
+
+</Explica>
+
+Si se rompe el servidor de los avisos y la venta sigue, hay tolerancia a fallos. Si se cae todo y en dos minutos vuelve con todos los billetes, hay buena recuperación. Las dos ayudan a la disponibilidad.
+
+## Cuando hay que cambiarlo
+
+El segundo grupo lo nota **el equipo**, no el usuario.
+
+<Explica concepto="facilidad-de-cambio">
+
+**Facilidad de cambio** (mantenibilidad): lo rápido y seguro que es modificar el sistema. Depende mucho de los módulos y los lazos del tema 2.
+
+</Explica>
+
+<Explica concepto="facilidad-de-probar">
+
+**Facilidad de probar**: lo sencillo y completo que es comprobar que funciona.
+
+</Explica>
+
+<Explica concepto="facilidad-de-publicar">
+
+**Facilidad de publicar** (desplegar): lo a menudo, rápido y sin riesgo que se puede poner una versión nueva en marcha.
+
+</Explica>
+
+<Explica concepto="sencillez-y-coste">
+
+**Sencillez** y **coste**: lo fácil que es entender el sistema entero, y lo que cuesta construirlo y mantenerlo. Casi todas las demás características se pagan con estas dos.
+
+</Explica>
+
+Las tres primeras juntas dan **agilidad**: la empresa pide algo el lunes y el jueves está en la calle.
+
+## Las que lo cruzan todo
+
+<Explica concepto="caracteristicas-transversales">
+
+Las **transversales** no encajan en los otros grupos porque afectan a todo:
+
+- **seguridad**: que solo entre quien debe y que los datos estén protegidos;
+- **privacidad**: que los datos personales solo los vea quien tiene que verlos, aunque trabaje en la empresa;
+- **leyes**: cumplir las que toquen, como borrar los datos de quien lo pide;
+- **accesibilidad**: que lo puedan usar personas con discapacidad.
+
+</Explica>
+
+No hay una lista oficial con todas. Cada empresa usa sus palabras, y a veces la misma palabra con otro sentido. Lo que importa es que en tu equipo quede escrito qué quiere decir cada una.
+
+## Escuchar al negocio
+
+Casi nadie dice "necesito elasticidad". Lo dicen con otras palabras, y hay que traducir:
+
+<Explica concepto="traducir-a-caracteristicas">
+
+| Dice la empresa | Suele querer decir |
+|---|---|
+| "Vamos a comprar otras dos compañías" | Escalabilidad, facilidad de cambio, entenderse con otros sistemas |
+| "Hay que sacar novedades antes que la competencia" | Agilidad: cambiar, probar y publicar con facilidad |
+| "Los clientes se quejan mucho" | Rendimiento, disponibilidad, tolerancia a fallos y también facilidad para arreglar errores |
+| "El plazo no se mueve y hay poco dinero" | Sencillez y coste |
+| "Todo el mundo compra la misma tarde" | Elasticidad |
+
+</Explica>
+
+Una sola frase puede esconder varias. "Hay que cumplir la ley y cerrar el día a las doce **sin falta**" pide rendimiento, pero también que no se caiga, que se recupere rápido y que las cuentas salgan. Si solo se oye "rendimiento", se hará un sistema rápidísimo que un día no acabe a tiempo.
+
+## Elegir pocas
+
+Al preguntar a la dirección de Vencejo qué quiere, contesta: todo. Rápido, barato, seguro, elástico y que no se caiga nunca.
+
+<Explica concepto="pocas-caracteristicas">
+
+Hay que elegir **pocas características**: las que de verdad deciden el éxito, tres si se puede. Cada una que se añade hace el diseño más complicado, y muchas tiran en sentido contrario.
+
+</Explica>
+
+Se estorban unas a otras:
+
+- Más **seguridad**, más comprobaciones, y menos **rendimiento**.
+- Más **tolerancia a fallos**, más copias de todo, y más **coste**.
+- Más **elasticidad**, más piezas separadas, y menos **sencillez**.
+
+Un truco para elegir: en vez de pedir que ordenen veinte, pide que se queden con **tres**. Discutir el orden de las demás no sirve de mucho.
+
+Las que no se eligen no se abandonan. La web tiene que ser segura en cualquier caso. Lo que no harán es mandar sobre la estructura.
+
+Tampoco se decide para siempre. Es lo que ahora se cree, y se revisa. Por eso conviene una arquitectura que se pueda cambiar.
+
+## Las tres de Vencejo
+
+Después de la Navidad, Nora se reúne con la dirección. Esto sale:
+
+| Lo que pasa | Característica | ¿Entre las tres? |
+|---|---|---|
+| El 22 de diciembre entra todo el mundo a la vez | Elasticidad | Sí |
+| Si la venta se para, se pierde el año | Disponibilidad | Sí |
+| Las ofertas cambian cada semana | Facilidad de cambio | Sí |
+| La posición de los autobuses tiene que verse al momento | Rendimiento | No: un retraso de medio minuto no importa |
+| Dos viajeros no pueden tener el mismo asiento | Es una **función**, con una regla que se cumple siempre | – |
+
+La última fila es importante. No vender dos veces un asiento es imprescindible, pero es una **regla del negocio**. Lo que hará es poner límites a cómo se consiguen las otras tres: no vale ser elástico a base de vender sin mirar.
+
+## Para practicar
+
+En los ejercicios distinguirás funciones de características, elasticidad de escalabilidad y tolerancia de recuperación, y traducirás frases de empresas para quedarte con las pocas que mandan.

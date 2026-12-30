@@ -1,0 +1,9 @@
+nombre: { es: "Tolerancia a fallos", en: "Fault tolerance" }
+tipo: definicion
+definicion:
+  es: "Seguir funcionando aunque se rompa una parte, quizá con menos funciones."
+  en: "Carrying on working even if a part breaks, perhaps with fewer functions."
+relacionados: [disponibilidad, recuperacion]
+errores:
+  - es: "Confundirla con recuperarse: aquí no llega a pararse."
+    en: "Confusing it with recovering: here it never stops."

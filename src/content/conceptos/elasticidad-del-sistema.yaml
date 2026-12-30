@@ -1,0 +1,9 @@
+nombre: { es: "Elasticidad", en: "Elasticity" }
+tipo: definicion
+definicion:
+  es: "Aguantar subidas bruscas: crecer rápido y encoger después."
+  en: "Coping with sudden rises: growing quickly and shrinking afterwards."
+ejemplo:
+  es: "Una web de entradas el minuto en que salen a la venta."
+  en: "A ticket website the minute sales open."
+relacionados: [escalabilidad, { id: redes-computadores/elasticidad, nombre: { es: "Elasticidad en la nube", en: "Elasticity in the cloud" } }]

@@ -1,0 +1,9 @@
+nombre: { es: "Escalabilidad", en: "Scalability" }
+tipo: definicion
+definicion:
+  es: "Seguir respondiendo bien con más usuarios, añadiendo máquinas si hace falta."
+  en: "Still answering well with more users, adding machines if needed."
+relacionados: [elasticidad-del-sistema, rendimiento]
+errores:
+  - es: "Confundirla con la elasticidad: la escalabilidad no dice lo rápido que hay que crecer."
+    en: "Confusing it with elasticity: scalability does not say how fast it has to grow."

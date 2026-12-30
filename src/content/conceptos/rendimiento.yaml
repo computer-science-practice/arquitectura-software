@@ -1,0 +1,6 @@
+nombre: { es: "Rendimiento", en: "Performance" }
+tipo: definicion
+definicion:
+  es: "Lo rápido que responde el sistema y el trabajo que hace por segundo."
+  en: "How fast the system answers and how much work it does per second."
+relacionados: [escalabilidad, elasticidad-del-sistema]

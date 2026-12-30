@@ -1,0 +1,6 @@
+nombre: { es: "Facilidad de probar", en: "Testability" }
+tipo: definicion
+definicion:
+  es: "Lo sencillo y completo que es comprobar que el sistema funciona."
+  en: "How simple and thorough it is to check that the system works."
+relacionados: [facilidad-de-cambio, facilidad-de-publicar]

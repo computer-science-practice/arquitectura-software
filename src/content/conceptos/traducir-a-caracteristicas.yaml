@@ -1,0 +1,9 @@
+nombre: { es: "Traducir el negocio a características", en: "Translating the business into characteristics" }
+tipo: metodo
+definicion:
+  es: "Pasar lo que dice la empresa a cualidades del sistema; una frase puede esconder varias."
+  en: "Turning what the company says into qualities of the system; one sentence can hide several."
+ejemplo:
+  es: "\"Todo el mundo compra la misma tarde\" es elasticidad."
+  en: "\"Everyone buys on the same afternoon\" is elasticity."
+relacionados: [motivos-del-negocio, explicita-o-implicita]

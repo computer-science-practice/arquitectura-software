@@ -1,0 +1,6 @@
+nombre: { es: "Sencillez y coste", en: "Simplicity and cost" }
+tipo: definicion
+definicion:
+  es: "Lo fácil que es entender el sistema y lo que cuesta construirlo y mantenerlo. Con ellas se pagan casi todas las demás."
+  en: "How easy it is to understand the system and what it costs to build and maintain. Almost all the others are paid for with them."
+relacionados: [compromiso, pocas-caracteristicas]

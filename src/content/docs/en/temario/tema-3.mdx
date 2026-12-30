@@ -1,0 +1,193 @@
+---
+title: 'Topic 3. Which characteristics a system needs'
+description: 'Coping with many users, not going down, being easy to change: which characteristics a system can have, how to find them and why you must choose only a few.'
+sidebar:
+  label: '3. Which characteristics a system needs'
+  order: 3
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+It is 22 December. At six in the evening, three thousand people open Vencejo's website at once to get home for Christmas. The website does everything it has to do: search for trips, choose a seat and pay. But each step takes forty seconds, and at ten past six it goes down.
+
+No **function** is missing. What fails is **how** it does them. That is what this topic is about.
+
+## What it does and how it does it
+
+<Explica concepto="caracteristica-de-arquitectura">
+
+An **architecture characteristic** is a quality the system must have and that:
+
+1. is not a business function: it does not say what it does, but **how** it does it;
+2. **influences the structure**: it forces you to divide the parts or connect them in a certain way;
+3. is **important** for the system to succeed.
+
+</Explica>
+
+They are also called **quality attributes** or non-functional requirements.
+
+| Sentence | Function or characteristic? |
+|---|---|
+| "The traveller can choose a seat" | Function |
+| "The search answers in one second even with three thousand people" | Characteristic |
+| "You can cancel up to one hour before" | Function |
+| "Sales carry on even if a server breaks" | Characteristic |
+
+The second condition matters. Storing passwords properly is security, but it is solved inside one class. If the law requires payment data to be on a separate machine, that does change the structure.
+
+## The ones nobody mentions
+
+<Explica concepto="explicita-o-implicita">
+
+A characteristic is **explicit** if it is in the requirements. It is **implicit** if nobody asks for it but everyone takes it for granted, such as the system being secure or not going down every afternoon.
+
+</Explica>
+
+The implicit ones are the dangerous ones. Vencejo did not ask in writing for the website to survive Christmas. It seemed so obvious that nobody said it. Finding them is the job of whoever does the architecture, and that requires knowing the business.
+
+## When it is running
+
+The first group is noticed **while the system is working**.
+
+<Explica concepto="rendimiento">
+
+**Performance**: how fast it answers and how much work it does per second.
+
+</Explica>
+
+<Explica concepto="escalabilidad">
+
+**Scalability**: still answering well when there are **more users**, adding more machines if needed.
+
+</Explica>
+
+<Explica concepto="elasticidad-del-sistema">
+
+**Elasticity**: coping with **sudden rises**. It grows quickly when the wave arrives and shrinks when it has passed.
+
+</Explica>
+
+The last two are often confused. If Vencejo goes from a hundred to a thousand travellers a day over three years, it needs scalability. If it goes from a hundred to three thousand in ten minutes and then back to a hundred, it needs elasticity. A system can be scalable and not elastic: it copes with a thousand users if you give it a week to prepare the machines, but not if they arrive all at once.
+
+<Explica concepto="disponibilidad">
+
+**Availability**: what share of the time it can be used.
+
+</Explica>
+
+<Explica concepto="tolerancia-a-fallos">
+
+**Fault tolerance**: **carrying on working** even if a part breaks, perhaps with fewer functions.
+
+</Explica>
+
+<Explica concepto="recuperacion">
+
+**Recoverability**: working again **after** going down, quickly and losing little data.
+
+</Explica>
+
+If the notices server breaks and sales carry on, there is fault tolerance. If everything goes down and two minutes later it is back with every ticket, there is good recoverability. Both help availability.
+
+## When it has to be changed
+
+The second group is noticed by **the team**, not by the user.
+
+<Explica concepto="facilidad-de-cambio">
+
+**Maintainability** (ease of change): how quick and safe it is to modify the system. It depends a lot on the modules and ties of topic 2.
+
+</Explica>
+
+<Explica concepto="facilidad-de-probar">
+
+**Testability**: how simple and thorough it is to check that it works.
+
+</Explica>
+
+<Explica concepto="facilidad-de-publicar">
+
+**Deployability**: how often, how quickly and with how little risk a new version can be put into service.
+
+</Explica>
+
+<Explica concepto="sencillez-y-coste">
+
+**Simplicity** and **cost**: how easy it is to understand the whole system, and what it costs to build and maintain. Almost every other characteristic is paid for with these two.
+
+</Explica>
+
+The first three together give **agility**: the company asks for something on Monday and it is out on Thursday.
+
+## The ones that cut across everything
+
+<Explica concepto="caracteristicas-transversales">
+
+**Cross-cutting** characteristics do not fit in the other groups because they affect everything:
+
+- **security**: only those who should get in do, and data is protected;
+- **privacy**: personal data is only seen by those who need to see it, even inside the company;
+- **laws**: complying with the ones that apply, such as deleting the data of anyone who asks;
+- **accessibility**: people with disabilities can use it.
+
+</Explica>
+
+There is no official list with all of them. Each company uses its own words, and sometimes the same word with another meaning. What matters is that your team writes down what each one means.
+
+## Listening to the business
+
+Hardly anyone says "I need elasticity". They say it in other words, and you have to translate:
+
+<Explica concepto="traducir-a-caracteristicas">
+
+| The company says | It usually means |
+|---|---|
+| "We are going to buy two other companies" | Scalability, ease of change, working with other systems |
+| "We must release new things before our competitors" | Agility: changing, testing and releasing easily |
+| "Customers complain a lot" | Performance, availability, fault tolerance and also ease of fixing errors |
+| "The deadline will not move and there is little money" | Simplicity and cost |
+| "Everyone buys on the same afternoon" | Elasticity |
+
+</Explica>
+
+A single sentence can hide several. "We must comply with the law and close the day at midnight **without fail**" asks for performance, but also for not going down, recovering quickly and the accounts adding up. If you only hear "performance", you will build a very fast system that one day does not finish on time.
+
+## Choosing a few
+
+When Vencejo's management is asked what it wants, it answers: everything. Fast, cheap, secure, elastic and never going down.
+
+<Explica concepto="pocas-caracteristicas">
+
+You have to choose **few characteristics**: the ones that really decide success, three if possible. Each one added makes the design more complicated, and many pull in opposite directions.
+
+</Explica>
+
+They get in each other's way:
+
+- More **security**, more checks, and less **performance**.
+- More **fault tolerance**, more copies of everything, and more **cost**.
+- More **elasticity**, more separate pieces, and less **simplicity**.
+
+A trick for choosing: instead of asking people to rank twenty, ask them to keep **three**. Arguing about the order of the rest is not very useful.
+
+The ones not chosen are not abandoned. The website has to be secure in any case. What they will not do is rule the structure.
+
+Nor is it decided for ever. It is what we believe now, and it is reviewed. That is why an architecture that can be changed is a good idea.
+
+## Vencejo's three
+
+After Christmas, Nora meets with management. This is the result:
+
+| What happens | Characteristic | Among the three? |
+|---|---|---|
+| On 22 December everyone comes in at once | Elasticity | Yes |
+| If sales stop, the year is lost | Availability | Yes |
+| Offers change every week | Ease of change | Yes |
+| The coaches' position has to be seen at once | Performance | No: a delay of half a minute does not matter |
+| Two travellers cannot have the same seat | It is a **function**, with a rule that always holds | – |
+
+The last row is important. Not selling a seat twice is essential, but it is a **business rule**. What it will do is set limits on how the other three are achieved: being elastic by selling without checking will not do.
+
+## Practice
+
+In the exercises you will tell functions from characteristics, elasticity from scalability and tolerance from recoverability, and translate what companies say to keep the few that rule.

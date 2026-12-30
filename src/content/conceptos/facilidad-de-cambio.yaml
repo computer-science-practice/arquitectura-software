@@ -1,0 +1,7 @@
+nombre: { es: "Facilidad de cambio", en: "Maintainability" }
+tipo: definicion
+definicion:
+  es: "Lo rápido y seguro que es modificar el sistema."
+  en: "How quick and safe it is to modify the system."
+alias: { es: ["Mantenibilidad"], en: ["Ease of change"] }
+relacionados: [modularidad, facilidad-de-probar, facilidad-de-publicar]

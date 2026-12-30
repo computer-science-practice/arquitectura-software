@@ -1,0 +1,6 @@
+nombre: { es: "Explícita o implícita", en: "Explicit or implicit" }
+tipo: definicion
+definicion:
+  es: "Explícita: está en los requisitos. Implícita: nadie la pide y todos la dan por hecha."
+  en: "Explicit: it is in the requirements. Implicit: nobody asks for it and everyone takes it for granted."
+relacionados: [caracteristica-de-arquitectura, traducir-a-caracteristicas]

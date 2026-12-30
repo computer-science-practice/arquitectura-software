@@ -1,0 +1,10 @@
+nombre: { es: "Característica de arquitectura", en: "Architecture characteristic" }
+tipo: definicion
+definicion:
+  es: "Cualidad que dice cómo tiene que funcionar el sistema, influye en su estructura y es importante para su éxito."
+  en: "A quality that says how the system must work, influences its structure and is important for its success."
+alias: { es: ["Atributo de calidad", "requisito no funcional"], en: ["Quality attribute", "non-functional requirement"] }
+relacionados: [explicita-o-implicita, pocas-caracteristicas, motivos-del-negocio]
+errores:
+  - es: "Llamar característica a una función: \"elegir asiento\" dice qué hace, no cómo."
+    en: "Calling a function a characteristic: \"choosing a seat\" says what it does, not how."

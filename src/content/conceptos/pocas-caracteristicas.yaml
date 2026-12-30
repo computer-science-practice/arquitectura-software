@@ -1,0 +1,9 @@
+nombre: { es: "Pocas características", en: "Few characteristics" }
+tipo: regla
+definicion:
+  es: "Elegir solo las que deciden el éxito, tres si se puede: cada una complica el diseño."
+  en: "Choose only the ones that decide success, three if possible: each one complicates the design."
+relacionados: [compromiso, sencillez-y-coste]
+errores:
+  - es: "Pedirlas todas: sale un sistema caro que no destaca en nada."
+    en: "Asking for all of them: you get an expensive system that excels at nothing."
