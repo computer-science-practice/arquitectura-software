@@ -1,0 +1,6 @@
+nombre: { es: "Mezclar estilos", en: "Mixing styles" }
+tipo: regla
+definicion:
+  es: "Un estilo para el conjunto y otros dentro de cada parte."
+  en: "One style for the whole and others inside each part."
+relacionados: [estilos-comparados, micronucleo, tuberia-y-filtros]

@@ -1,0 +1,6 @@
+nombre: { es: "Comparar estilos", en: "Comparing styles" }
+tipo: regla
+definicion:
+  es: "Cada estilo es bueno en algo y paga por ello."
+  en: "Each style is good at something and pays for it."
+relacionados: [estilo-de-arquitectura, compromiso]

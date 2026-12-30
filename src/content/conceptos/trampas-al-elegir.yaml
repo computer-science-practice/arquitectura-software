@@ -1,0 +1,6 @@
+nombre: { es: "Trampas al elegir", en: "Traps when choosing" }
+tipo: definicion
+definicion:
+  es: "La moda, el currículo, el martillo y el por si acaso: motivos que no son del sistema."
+  en: "Fashion, the CV, the hammer and just in case: reasons that are not the system's."
+relacionados: [el-porque, empezar-por-lo-sencillo]

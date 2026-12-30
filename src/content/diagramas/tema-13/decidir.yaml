@@ -1,0 +1,62 @@
+tipo: actividades
+nodos:
+  q1:
+    texto: '¿Necesitan lo mismo
+
+      todas las partes?|Do all the parts
+
+      need the same?'
+    en:
+    - 0
+    - 0
+  d1:
+    tipo: decision
+    en:
+    - 0
+    - 1
+  mon:
+    texto: Monolito modular|Modular monolith
+    en:
+    - 0
+    - 2
+  q2:
+    texto: '¿Bastan unos pocos
+
+      servicios grandes?|Are a few large
+
+      services enough?'
+    en:
+    - 1
+    - 1
+  d2:
+    tipo: decision
+    en:
+    - 1
+    - 2
+  ser:
+    texto: Basado en servicios|Service-based
+    en:
+    - 1
+    - 3
+  mic:
+    texto: Microservicios|Microservices
+    en:
+    - 2
+    - 2
+flujos:
+- - q1
+  - d1
+- de: d1
+  a: mon
+  guarda: sí|yes
+- de: d1
+  a: q2
+  guarda: no|no
+- - q2
+  - d2
+- de: d2
+  a: ser
+  guarda: sí|yes
+- de: d2
+  a: mic
+  guarda: no|no

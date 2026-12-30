@@ -1,0 +1,6 @@
+nombre: { es: "Con quién y con cuánto", en: "With whom and with how much" }
+tipo: regla
+definicion:
+  es: "El mejor estilo es el que tu gente puede llevar."
+  en: "The best style is the one your people can handle."
+relacionados: [antes-de-empezar, sencillez-y-coste]

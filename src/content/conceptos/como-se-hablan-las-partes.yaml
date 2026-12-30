@@ -1,0 +1,6 @@
+nombre: { es: "Cómo se hablan las partes", en: "How the parts talk" }
+tipo: metodo
+definicion:
+  es: "Llamadas por defecto; mensajes o eventos donde ayuden."
+  en: "Calls by default; messages or events where they help."
+relacionados: [llamada-que-espera, eventos-donde-hacen-falta]

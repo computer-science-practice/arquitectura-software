@@ -1,0 +1,6 @@
+nombre: { es: "¿Todas las partes necesitan lo mismo?", en: "Do all the parts need the same?" }
+tipo: metodo
+definicion:
+  es: "Si sí, un quantum y un monolito. Si no, hay que repartir."
+  en: "If so, one quantum and a monolith. If not, spread out."
+relacionados: [quantum-de-arquitectura, caracteristicas-por-quantum]

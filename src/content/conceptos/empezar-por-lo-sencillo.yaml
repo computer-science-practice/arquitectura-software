@@ -1,0 +1,6 @@
+nombre: { es: "Empezar por lo sencillo", en: "Start with the simple one" }
+tipo: regla
+definicion:
+  es: "Entre dos estilos que sirven, gana el más sencillo."
+  en: "Between two styles that will do, the simplest wins."
+relacionados: [trampas-al-elegir, microservicios-no]

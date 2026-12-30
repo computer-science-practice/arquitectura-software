@@ -1,0 +1,6 @@
+nombre: { es: "Elegir por lo que necesita", en: "Choosing by what it needs" }
+tipo: metodo
+definicion:
+  es: "Con las tres o cuatro características que más importan se descartan estilos."
+  en: "The three or four characteristics that matter most are used to rule out styles."
+relacionados: [pocas-caracteristicas, motivos-del-negocio]

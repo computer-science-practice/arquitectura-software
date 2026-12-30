@@ -1,0 +1,144 @@
+---
+title: 'Topic 13. Choosing a style'
+description: 'Eight styles on the table and a system to build. A short method for choosing: what it needs, how many different parts there are, where the data lives and who is available.'
+sidebar:
+  label: '13. Choosing a style'
+  order: 13
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Three places call Nora in the same week: a neighbourhood library, a website selling concert tickets and a hospital. All three ask her the same thing: "which architecture is the best?".
+
+There is no answer, because the question is badly put. The good one is: **best for what?**
+
+## The styles, face to face
+
+| Style | Shines at | Limps at |
+|---|---|---|
+| Layered monolith | Simplicity and cost | Growing; changing one part without touching another |
+| Modular monolith | Simplicity with order | Enlarging a single part |
+| Pipes and filters | Transforming data in steps | Talking to people |
+| Microkernel | Adding variants | If everything changes, not only the add-ons |
+| Service-based | Releasing by areas at modest cost | Sudden crowds |
+| Space-based | Huge crowds | Cost and difficulty |
+| Event-driven | Reacting and adding interested parties | Seeing what happens |
+| Microservices | Independent teams and parts | Cost, network and spread-out data |
+
+SOA is not in the table: nobody starts a system that way today.
+
+<Explica concepto="estilos-comparados">
+
+Each style **is good at something and pays for it**. Whoever tells you only the advantages of one is selling it, not comparing it.
+
+</Explica>
+
+## The method
+
+Five questions, in this order.
+
+### 1. What does it need?
+
+<Explica concepto="elegir-por-lo-que-necesita">
+
+You choose by the **three or four characteristics** that matter most, not by all of them. They are used to **rule out** styles; two or three are almost always left.
+
+</Explica>
+
+The library needs simplicity and low cost. That already leaves out every style that spreads the system.
+
+### 2. Does the whole system need the same?
+
+<Explica concepto="pregunta-de-los-quanta">
+
+If **all** the parts need the same, it fits in **one quantum** and a monolith will do. If some need different things from others, there are several, and it is time to **spread out**.
+
+</Explica>
+
+On the concert website, buying tickets gets waves of a hundred thousand people. Publishing the posters does not. They are two different needs.
+
+### 3. Where does the data live?
+
+<Explica concepto="donde-viven-los-datos">
+
+What has to change in **one transaction** lives together. Whose each piece of data is must be decided **before** spreading out programs.
+
+</Explica>
+
+### 4. How do the parts talk?
+
+<Explica concepto="como-se-hablan-las-partes">
+
+By default, **calls**, which are easier to understand. **Messages or events** where they help: when nobody needs the answer, several are interested or a wave must be withstood.
+
+</Explica>
+
+### 5. With whom and with how much?
+
+<Explica concepto="gente-y-dinero">
+
+The best style is the one **your people can handle**. What counts is the size of the team, what it already knows how to do, the deadline, the money and whether releases are automatic.
+
+</Explica>
+
+A perfect style in the hands of a team that does not understand it works worse than a simple one.
+
+<Diagrama nombre="tema-13/decidir" />
+
+The drawing is only the beginning. Whatever comes out gets the special parts added: a microkernel if there are variants, a pipeline if there are steps, in-memory data if there are waves.
+
+<Explica concepto="empezar-por-lo-sencillo">
+
+Between two styles that will do, **the simplest** wins. The complicated one has to prove it is needed; the simple one does not.
+
+</Explica>
+
+## You do not have to choose just one
+
+<Explica concepto="mezclar-estilos">
+
+A system can **mix styles**: one for the whole and others inside each part.
+
+</Explica>
+
+Vencejo has eight services, events between them, a microkernel inside Discounts and a pipeline that closes the night. Nobody chose it on day one. Each piece arrived with its problem.
+
+## The traps
+
+<Explica concepto="trampas-al-elegir">
+
+The **traps when choosing** are reasons that have nothing to do with the system:
+
+- **fashion**: "the big ones use it";
+- **the CV**: "I want to learn it";
+- **the hammer**: "it is what we always do";
+- **just in case**: "one day we will have a million customers".
+
+</Explica>
+
+"Just in case" is the most expensive. You pay from today for something that may never come. It is better to leave the door open: with well-separated modules, growing will be possible.
+
+## When to choose again
+
+<Explica concepto="senales-de-cambio">
+
+There are **signs that the style is falling short**: teams wait for each other to release, one part chokes the others, small changes touch everything or the cost grows faster than the people.
+
+</Explica>
+
+A single sign is fixed on the spot. Several, for months, call for reviewing the style. And the change is made little by little.
+
+## The three requests
+
+**The library**: a modular monolith. Two people, little load and everything needs the same.
+
+**The concerts**: service-based, with ticket sales apart and working in memory on the big days. The rest, simple.
+
+**The hospital**: services by areas and events for the results, which interest many. The records, apart, because they need other protection.
+
+She also leaves each place a decision record: what she chose, what she ruled out and **what would have to happen for her to change her mind**.
+
+## Practice
+
+In the exercises you will rule out styles, look for the fact that decides, spot traps and mix styles. The ones asking you to justify are the closest to the real job.

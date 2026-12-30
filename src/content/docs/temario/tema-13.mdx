@@ -1,0 +1,144 @@
+---
+title: 'Tema 13. Elegir un estilo'
+description: 'Ocho estilos sobre la mesa y un sistema por hacer. Un método corto para elegir: qué necesita, cuántas partes distintas hay, dónde viven los datos y con quién se cuenta.'
+sidebar:
+  label: '13. Elegir un estilo'
+  order: 13
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+A Nora la llaman de tres sitios en la misma semana: una biblioteca de barrio, una web que vende entradas de conciertos y un hospital. En los tres le preguntan lo mismo: "¿qué arquitectura es la mejor?".
+
+No hay respuesta, porque la pregunta está mal hecha. La buena es: **¿mejor para qué?**
+
+## Los estilos, cara a cara
+
+| Estilo | Brilla en | Cojea en |
+|---|---|---|
+| Monolito en capas | Sencillez y coste | Crecer; cambiar una parte sin tocar otra |
+| Monolito modular | Sencillez con orden | Ampliar una sola parte |
+| Tuberías y filtros | Transformar datos por pasos | Hablar con personas |
+| Micronúcleo | Añadir variantes | Si todo cambia, y no solo los añadidos |
+| Basado en servicios | Publicar por áreas sin gran coste | Golpes de gente |
+| Basado en espacio | Golpes enormes | Coste y dificultad |
+| Dirigido por eventos | Reaccionar y sumar interesados | Ver qué pasa |
+| Microservicios | Equipos y partes independientes | Coste, red y datos repartidos |
+
+SOA no está en la tabla: hoy no se empieza un sistema así.
+
+<Explica concepto="estilos-comparados">
+
+Cada estilo **es bueno en algo y paga por ello**. Quien solo cuenta las ventajas de uno lo está vendiendo, no comparando.
+
+</Explica>
+
+## El método
+
+Cinco preguntas, en este orden.
+
+### 1. ¿Qué necesita?
+
+<Explica concepto="elegir-por-lo-que-necesita">
+
+Se elige por las **tres o cuatro características** que más importan, no por todas. Con ellas se **descartan** estilos; casi siempre quedan dos o tres.
+
+</Explica>
+
+La biblioteca necesita sencillez y coste. Con eso ya sobran todos los que reparten el sistema.
+
+### 2. ¿Todo el sistema necesita lo mismo?
+
+<Explica concepto="pregunta-de-los-quanta">
+
+Si **todas** las partes necesitan lo mismo, cabe en **un quantum** y vale un monolito. Si unas necesitan cosas distintas de otras, hay varios, y toca **repartir**.
+
+</Explica>
+
+En la web de conciertos, comprar entradas tiene golpes de cien mil personas. Publicar los carteles, no. Son dos necesidades distintas.
+
+### 3. ¿Dónde viven los datos?
+
+<Explica concepto="donde-viven-los-datos">
+
+Lo que tiene que cambiar en **una transacción** vive junto. Hay que decidir de quién es cada dato **antes** de repartir programas.
+
+</Explica>
+
+### 4. ¿Cómo se hablan las partes?
+
+<Explica concepto="como-se-hablan-las-partes">
+
+Por defecto, **llamadas**, que son más fáciles de entender. **Mensajes o eventos** donde ayuden: cuando nadie necesita la respuesta, interesa a varios o hay que aguantar un golpe.
+
+</Explica>
+
+### 5. ¿Con quién y con cuánto?
+
+<Explica concepto="gente-y-dinero">
+
+El mejor estilo es el que **tu gente puede llevar**. Cuentan el tamaño del equipo, lo que ya sabe hacer, el plazo, el dinero y si se publica de forma automática.
+
+</Explica>
+
+Un estilo perfecto en manos de un equipo que no lo entiende funciona peor que uno sencillo.
+
+<Diagrama nombre="tema-13/decidir" />
+
+El dibujo es solo el principio. A lo que salga se le añade lo especial: un micronúcleo si hay variantes, una tubería si hay pasos, datos en memoria si hay golpes.
+
+<Explica concepto="empezar-por-lo-sencillo">
+
+Entre dos estilos que sirven, gana **el más sencillo**. Lo complicado tiene que demostrar que hace falta; lo sencillo, no.
+
+</Explica>
+
+## No hay que elegir uno solo
+
+<Explica concepto="mezclar-estilos">
+
+Un sistema puede **mezclar estilos**: uno para el conjunto y otros dentro de cada parte.
+
+</Explica>
+
+Vencejo tiene ocho servicios, eventos entre ellos, un micronúcleo dentro de Descuentos y una tubería que cierra la noche. Nadie lo eligió el primer día. Cada pieza llegó con su problema.
+
+## Las trampas
+
+<Explica concepto="trampas-al-elegir">
+
+Las **trampas al elegir** son motivos que no tienen que ver con el sistema:
+
+- **la moda**: "lo usan los grandes";
+- **el currículo**: "quiero aprenderlo";
+- **el martillo**: "es lo que hacemos siempre";
+- **el por si acaso**: "algún día tendremos un millón de clientes".
+
+</Explica>
+
+El "por si acaso" es la más cara. Se paga desde hoy por algo que quizá no llegue. Es mejor dejar la puerta abierta: con módulos bien separados, crecer será posible.
+
+## Cuándo volver a elegir
+
+<Explica concepto="senales-de-cambio">
+
+Hay **señales de que el estilo se queda corto**: los equipos se esperan para publicar, una parte ahoga a las demás, los cambios pequeños tocan todo o el coste crece más deprisa que la gente.
+
+</Explica>
+
+Una señal suelta se arregla en su sitio. Varias, durante meses, piden revisar el estilo. Y el cambio se hace poco a poco.
+
+## Los tres encargos
+
+**La biblioteca**: un monolito modular. Dos personas, poca carga y todo necesita lo mismo.
+
+**Los conciertos**: basado en servicios, con la venta de entradas aparte y trabajando en memoria los días grandes. El resto, sencillo.
+
+**El hospital**: servicios por áreas y eventos para los resultados, que interesan a muchos. El historial, aparte, porque pide otra protección.
+
+A cada sitio le deja también un registro de decisión: qué eligió, qué descartó y **qué tendría que pasar para cambiar de idea**.
+
+## Para practicar
+
+En los ejercicios descartarás estilos, buscarás el dato que decide, detectarás trampas y mezclarás estilos. Los de justificar son los más parecidos al trabajo de verdad.

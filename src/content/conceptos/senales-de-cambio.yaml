@@ -1,0 +1,6 @@
+nombre: { es: "Señales de que el estilo se queda corto", en: "Signs that the style is falling short" }
+tipo: definicion
+definicion:
+  es: "Equipos que se esperan, una parte que ahoga a las demás, cambios que lo tocan todo, coste que se dispara."
+  en: "Teams waiting for each other, a part choking the others, changes that touch everything, soaring cost."
+relacionados: [arquitectura-que-evoluciona, sustituir-poco-a-poco]

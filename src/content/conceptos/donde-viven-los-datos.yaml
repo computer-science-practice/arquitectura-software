@@ -1,0 +1,6 @@
+nombre: { es: "Dónde viven los datos", en: "Where the data lives" }
+tipo: metodo
+definicion:
+  es: "Lo que cambia en una transacción vive junto; primero se decide el dueño y después se reparte."
+  en: "What changes in one transaction lives together; first you decide the owner, then you spread out."
+relacionados: [motivos-para-juntar, datos-de-cada-servicio]
