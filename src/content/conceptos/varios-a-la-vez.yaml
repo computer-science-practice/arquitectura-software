@@ -1,0 +1,7 @@
+nombre: { es: "Varios contenedores a la vez", en: "Several containers at once" }
+tipo: metodo
+definicion:
+  es: "Docker Compose los describe en un archivo y los arranca juntos en una sola máquina."
+  en: "Docker Compose describes them in one file and starts them together on a single machine."
+alias: { es: ["Docker Compose"], en: ["Docker Compose"] }
+relacionados: [orquestador]

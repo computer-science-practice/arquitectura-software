@@ -1,0 +1,6 @@
+nombre: { es: "Imagen", en: "Image" }
+tipo: definicion
+definicion:
+  es: "El paquete guardado, que no cambia, del que salen los contenedores."
+  en: "The stored package, which does not change, that containers come from."
+relacionados: [contenedor, dockerfile, construir-una-vez]

@@ -1,0 +1,46 @@
+tipo: arquitectura
+piezas:
+  o:
+    tipo: puerta
+    nombre: Orquestador|Orchestrator
+    en:
+    - 1.1
+    - 0.0
+    nota: quiere 3 copias|wants 3 copies
+  b1:
+    nombre: Billetes|Tickets
+    en:
+    - 0.0
+    - 1.3
+  b2:
+    nombre: Billetes|Tickets
+    en:
+    - 1.1
+    - 1.3
+    falla: true
+  b3:
+    nombre: Billetes|Tickets
+    en:
+    - 2.2
+    - 1.3
+  b4:
+    nombre: Billetes|Tickets
+    en:
+    - 2.2
+    - 2.1
+    nota: nueva|new
+    resalta: true
+areas:
+- nombre: Servidor 1|Server 1
+  piezas:
+  - b1
+- nombre: Servidor 2|Server 2
+  piezas:
+  - b2
+- nombre: Servidor 3|Server 3
+  piezas:
+  - b3
+  - b4
+descripcion: Se quieren tres copias de Billetes, una en cada servidor. El servidor 2 falla y el orquestador
+  arranca otra copia en el 3.|Three copies of Tickets are wanted, one on each server. Server 2 fails and
+  the orchestrator starts another copy on server 3.

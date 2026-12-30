@@ -1,0 +1,7 @@
+nombre: { es: "Versión fijada", en: "Pinned version" }
+tipo: regla
+definicion:
+  es: "Se nombra la imagen con su versión, no con `latest`."
+  en: "The image is named with its version, not `latest`."
+alias: { es: ["Etiqueta", "Tag"], en: ["Tag"] }
+relacionados: [imagen]

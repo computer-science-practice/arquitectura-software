@@ -1,0 +1,211 @@
+---
+title: 'Tema 25. Contenedores y orquestación'
+description: 'Meter un programa con todo lo que necesita en una caja que arranca igual en todas partes, y dejar que una plataforma mantenga en marcha las cajas que hagan falta.'
+sidebar:
+  label: '25. Contenedores y orquestación'
+  order: 25
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Búsqueda arranca en el ordenador de Iván y en el servidor no: allí hay una versión de Java más antigua. La arreglan, y entonces deja de arrancar Informes, que quería la vieja.
+
+Son dos problemas. El primero, **que cada programa lleve lo suyo**. El segundo llega después: con ocho servicios y varias copias de cada uno, **quién las cuida a las cinco de la mañana**.
+
+## Una caja con todo dentro
+
+<Explica concepto="contenedor">
+
+Un **contenedor** es un programa en marcha **con todo lo que necesita** (su Java, sus bibliotecas, sus archivos) y **aislado** de los demás. *Docker* es la herramienta más conocida para hacerlos.
+
+</Explica>
+
+Los contenedores de C4, del tema 6, son otra cosa: allí son las partes de un dibujo.
+
+<Explica concepto="contenedor-o-maquina-virtual">
+
+Una **máquina virtual** lleva dentro **un sistema operativo entero**, con su núcleo. Los contenedores **comparten el núcleo** de la máquina donde están. Por eso arrancan enseguida y ocupan menos, pero están menos separados.
+
+</Explica>
+
+<Explica concepto="imagen">
+
+La **imagen** es el molde: un paquete guardado que **no cambia**. El **contenedor** es lo que se pone en marcha con ella. De una imagen salen todos los contenedores iguales que quieras.
+
+</Explica>
+
+La imagen es el paquete del tema 24: se construye una vez, se prueba y esa misma se publica.
+
+## Cómo se hace una imagen
+
+<Explica concepto="dockerfile">
+
+Los pasos para crearla se escriben en un archivo, el **Dockerfile**. Se parte de una imagen que ya existe y se añade lo propio.
+
+</Explica>
+
+```codigo
+FROM eclipse-temurin:25-jre
+WORKDIR /app
+COPY target/billetes/lib/ lib/
+COPY target/billetes/billetes.jar billetes.jar
+USER 1000
+EXPOSE 8080
+ENTRYPOINT ["java", "-jar", "billetes.jar"]
+```
+
+Parte de una imagen con Java 25. Copia las bibliotecas y luego el programa. Dice con qué usuario se ejecuta, en qué puerto escucha y qué se lanza al arrancar.
+
+<Explica concepto="capas-de-una-imagen">
+
+Cada paso que cambia archivos deja una **capa** guardada. Si nada ha cambiado hasta ahí, **se aprovecha la de la otra vez**. En cuanto un paso cambia, se repiten él y los siguientes. Por eso va **primero lo que casi nunca cambia**: las bibliotecas antes que el programa.
+
+</Explica>
+
+<Explica concepto="imagen-pequena">
+
+Una imagen lleva **solo lo que hace falta para ejecutar**: ni el compilador ni las pruebas. Baja antes y tiene menos sitios por donde entrar. Y el programa se ejecuta con **un usuario normal**, no con el que puede todo.
+
+</Explica>
+
+<Explica concepto="version-fijada">
+
+Una imagen se nombra con una **etiqueta**, como `postgres:18.4`. La etiqueta `latest` no dice cuál es, y mañana puede ser otra. Se pone **la versión**, y al publicar la tuya, una etiqueta distinta cada vez.
+
+</Explica>
+
+<Explica concepto="contenedor-desechable">
+
+Un contenedor **se puede tirar en cualquier momento** y arrancar otro igual. Lo que escriba dentro **se pierde con él**. Los datos van fuera: en una base, o en un **volumen**, que es un disco que sigue ahí.
+
+</Explica>
+
+<Explica concepto="varios-a-la-vez">
+
+Para trabajar en tu ordenador necesitas además la base y la cola. Con *Docker Compose* se describen **todos en un archivo** y se arrancan con una orden.
+
+</Explica>
+
+## Quién cuida las cajas
+
+Un sábado a las cinco se estropea un servidor con seis contenedores. Compose no ayuda: cuida los de **una** máquina.
+
+<Explica concepto="orquestador">
+
+Un **orquestador** reparte contenedores entre **muchas máquinas** y los mantiene en marcha: los arranca, los cambia de sitio y los sustituye. El más usado es *Kubernetes*.
+
+</Explica>
+
+<Explica concepto="estado-deseado">
+
+No se le dan órdenes, sino **lo que se quiere**: "tres copias de Billetes 2.7". Él **compara sin parar** lo que hay con lo que se pidió, y corrige la diferencia. Si muere una copia, hay dos y se querían tres: arranca otra.
+
+</Explica>
+
+<Diagrama nombre="tema-25/orquestador" />
+
+<Explica concepto="nombres-de-kubernetes">
+
+En Kubernetes hay tres nombres que salen siempre:
+
+| Nombre | Qué es |
+|---|---|
+| *Pod* | Lo más pequeño que se arranca: un contenedor, o unos pocos muy unidos |
+| *Deployment* | Cuántas copias se quieren y de qué imagen |
+| *Service* | Un nombre fijo que reparte las llamadas entre las copias |
+
+</Explica>
+
+```codigo
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: billetes
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: billetes
+  template:
+    metadata:
+      labels:
+        app: billetes
+    spec:
+      containers:
+        - name: billetes
+          image: registro.example/billetes:2.7
+          ports:
+            - containerPort: 8080
+          readinessProbe:
+            httpGet:
+              path: /listo
+              port: 8080
+          livenessProbe:
+            httpGet:
+              path: /vivo
+              port: 8080
+          resources:
+            requests:
+              memory: 512Mi
+              cpu: 250m
+            limits:
+              memory: 512Mi
+```
+
+No hace falta aprendérselo. Busca en él tres cosas: cuántas copias, qué imagen y cómo se sabe si va bien.
+
+<Explica concepto="servicio-con-nombre">
+
+Las copias nacen y mueren, y cada una tiene su dirección. Billetes llama a `http://pagos`, un **nombre que no cambia**, y la plataforma manda la llamada a una copia que esté lista. Es el descubrimiento de servicios del tema 16, ya hecho.
+
+</Explica>
+
+<Explica concepto="vivo-o-listo">
+
+El orquestador hace a cada copia dos preguntas distintas:
+
+- **¿Estás viva?** Si no contesta bien varias veces, **la reinicia**.
+- **¿Estás lista para atender?** Si no, **deja de mandarle llamadas**, pero no la toca.
+
+</Explica>
+
+Una copia que está arrancando está viva y aún no está lista. Y ojo: si "¿estás viva?" mira también la base de datos, cuando falle la base **se reiniciarán todas las copias**, y eso no arregla la base.
+
+<Explica concepto="pedir-y-limitar">
+
+Cada contenedor dice cuánta memoria y procesador **pide**, para encontrarle sitio, y cuál es su **límite**. Si se pasa de memoria, se cierra. Sin límites, uno que se desboca deja sin sitio a los demás.
+
+</Explica>
+
+<Explica concepto="crecer-solo">
+
+Puede **añadir y quitar copias él solo** según el trabajo que haya. Sirve si el servicio **no guarda nada dentro** y si lo que tiene detrás aguanta: diez copias de Billetes con una base atascada solo la atascan más.
+
+</Explica>
+
+<Explica concepto="ajustes-y-claves">
+
+También entrega a cada contenedor sus **ajustes y sus claves** al arrancar, y así la misma imagen vale en ensayo y en la calle. En Kubernetes, un *Secret* **no va cifrado** si no se configura: hay que limitar quién lo lee.
+
+</Explica>
+
+## ¿Hace falta todo esto?
+
+<Explica concepto="orquestador-no">
+
+Un orquestador es **otro sistema que hay que aprender y cuidar**. Con uno o dos programas basta con una máquina y Compose, o con una **plataforma** a la que le das la imagen y ella la ejecuta. Compensa con muchos servicios, muchas copias y gente que lo sepa llevar.
+
+</Explica>
+
+Usar contenedores no obliga a tener microservicios. Un monolito también va muy bien en uno.
+
+## Lo que hace Vencejo
+
+Cada servicio tiene su Dockerfile, y la línea crea la imagen una vez. Con ocho servicios y unas treinta copias, usan Kubernetes, pero **contratado**: la empresa de la nube cuida del orquestador y Vencejo, de sus servicios.
+
+El sábado siguiente se para otro servidor a las cinco y diez. A las cinco y veinte sus copias están en otros. Iván se entera el lunes, tomando café.
+
+## Para practicar
+
+En los ejercicios leerás Dockerfile y archivos de Kubernetes, ordenarás capas, dirás qué hace el orquestador en cada caso y cuándo sobra.

@@ -1,0 +1,6 @@
+nombre: { es: "Pedir y limitar", en: "Requests and limits" }
+tipo: regla
+definicion:
+  es: "Cada contenedor dice cuánta memoria y procesador pide y de cuánto no puede pasar."
+  en: "Each container says how much memory and processor it requests and what it cannot exceed."
+relacionados: [orquestador, compartimentos]

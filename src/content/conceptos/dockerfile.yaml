@@ -1,0 +1,6 @@
+nombre: { es: "Dockerfile", en: "Dockerfile" }
+tipo: metodo
+definicion:
+  es: "El archivo con los pasos para crear una imagen a partir de otra."
+  en: "The file with the steps to create an image from another one."
+relacionados: [capas-de-una-imagen, imagen-pequena]

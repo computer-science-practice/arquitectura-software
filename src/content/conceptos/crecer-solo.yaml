@@ -1,0 +1,6 @@
+nombre: { es: "Copias según el trabajo", en: "Copies according to the work" }
+tipo: metodo
+definicion:
+  es: "El orquestador añade y quita copias, si el servicio no guarda nada dentro."
+  en: "The orchestrator adds and removes copies, if the service keeps nothing inside."
+relacionados: [elasticidad-del-sistema, contenedor-desechable]

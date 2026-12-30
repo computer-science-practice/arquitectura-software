@@ -1,0 +1,9 @@
+nombre: { es: "Viva o lista", en: "Alive or ready" }
+tipo: regla
+definicion:
+  es: "Si una copia no está viva, se reinicia; si no está lista, deja de recibir llamadas."
+  en: "If a copy is not alive, it is restarted; if it is not ready, it stops getting calls."
+relacionados: [orquestador]
+errores:
+  - es: "Mirar la base de datos en \"¿estás viva?\": se reiniciarían todas."
+    en: "Checking the database in \"are you alive?\": all of them would be restarted."

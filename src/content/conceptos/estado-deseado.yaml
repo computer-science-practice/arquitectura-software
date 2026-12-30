@@ -1,0 +1,6 @@
+nombre: { es: "Estado deseado", en: "Desired state" }
+tipo: definicion
+definicion:
+  es: "Se dice lo que se quiere, y el orquestador corrige sin parar la diferencia con lo que hay."
+  en: "You say what you want, and the orchestrator constantly corrects the difference with what there is."
+relacionados: [orquestador]

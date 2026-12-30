@@ -1,0 +1,6 @@
+nombre: { es: "Un nombre que no cambia", en: "A name that does not change" }
+tipo: metodo
+definicion:
+  es: "Se llama a un servicio por su nombre, y la plataforma elige una copia lista."
+  en: "A service is called by its name, and the platform chooses a ready copy."
+relacionados: [encontrar-el-servicio, nombres-de-kubernetes]

@@ -1,0 +1,6 @@
+nombre: { es: "Pod, Deployment y Service", en: "Pod, Deployment and Service" }
+tipo: definicion
+definicion:
+  es: "Lo que se arranca, cuántas copias se quieren y el nombre fijo que reparte las llamadas."
+  en: "What is started, how many copies are wanted and the fixed name that shares out the calls."
+relacionados: [orquestador, servicio-con-nombre]

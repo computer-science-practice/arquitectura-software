@@ -1,0 +1,6 @@
+nombre: { es: "Imagen pequeña", en: "Small image" }
+tipo: regla
+definicion:
+  es: "Solo lleva lo que hace falta para ejecutar, con un usuario normal."
+  en: "It carries only what is needed to run, with an ordinary user."
+relacionados: [dockerfile, minimo-permiso]

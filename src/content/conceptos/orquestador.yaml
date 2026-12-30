@@ -1,0 +1,7 @@
+nombre: { es: "Orquestador", en: "Orchestrator" }
+tipo: definicion
+definicion:
+  es: "Reparte contenedores entre muchas máquinas y los mantiene en marcha."
+  en: "It spreads containers over many machines and keeps them running."
+alias: { es: ["Kubernetes"], en: ["Kubernetes"] }
+relacionados: [estado-deseado, nombres-de-kubernetes, orquestador-no]

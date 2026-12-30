@@ -1,0 +1,6 @@
+nombre: { es: "Cuándo sobra un orquestador", en: "When an orchestrator is too much" }
+tipo: regla
+definicion:
+  es: "Con uno o dos programas basta una máquina o una plataforma que ejecute la imagen."
+  en: "With one or two programs, one machine or a platform that runs the image is enough."
+relacionados: [orquestador, microservicios-no]

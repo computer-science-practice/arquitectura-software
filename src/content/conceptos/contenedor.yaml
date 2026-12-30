@@ -1,0 +1,10 @@
+nombre: { es: "Contenedor", en: "Container" }
+tipo: definicion
+definicion:
+  es: "Un programa en marcha con todo lo que necesita y aislado de los demás."
+  en: "A running program with everything it needs, isolated from the others."
+alias: { es: ["Docker"], en: ["Docker"] }
+relacionados: [imagen, contenedor-o-maquina-virtual, contenedor-desechable]
+errores:
+  - es: "Confundirlo con los contenedores de C4."
+    en: "Mixing it up with C4 containers."

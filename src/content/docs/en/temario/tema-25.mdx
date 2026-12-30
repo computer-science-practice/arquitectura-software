@@ -1,0 +1,211 @@
+---
+title: 'Topic 25. Containers and orchestration'
+description: 'Putting a program and everything it needs into a box that starts the same everywhere, and letting a platform keep as many boxes running as needed.'
+sidebar:
+  label: '25. Containers and orchestration'
+  order: 25
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Search starts on Iván's computer but not on the server: the Java version there is older. They fix it, and then Reports stops starting, because it wanted the old one.
+
+There are two problems. The first, **that each program should carry its own things**. The second comes later: with eight services and several copies of each, **who looks after them at five in the morning**.
+
+## A box with everything inside
+
+<Explica concepto="contenedor">
+
+A **container** is a running program **with everything it needs** (its Java, its libraries, its files), **isolated** from the others. *Docker* is the best-known tool for making them.
+
+</Explica>
+
+The C4 containers of topic 6 are something else: there they are the parts of a drawing.
+
+<Explica concepto="contenedor-o-maquina-virtual">
+
+A **virtual machine** carries **a whole operating system** inside, kernel included. Containers **share the kernel** of the machine they are on. That is why they start at once and take up less space, but are less separated.
+
+</Explica>
+
+<Explica concepto="imagen">
+
+The **image** is the mould: a stored package that **does not change**. The **container** is what you start with it. From one image come as many identical containers as you like.
+
+</Explica>
+
+The image is the package of topic 24: it is built once, tested, and that same one is released.
+
+## How an image is made
+
+<Explica concepto="dockerfile">
+
+The steps to create it are written in a file, the **Dockerfile**. You start from an image that already exists and add your own things.
+
+</Explica>
+
+```codigo
+FROM eclipse-temurin:25-jre
+WORKDIR /app
+COPY target/tickets/lib/ lib/
+COPY target/tickets/tickets.jar tickets.jar
+USER 1000
+EXPOSE 8080
+ENTRYPOINT ["java", "-jar", "tickets.jar"]
+```
+
+It starts from an image with Java 25. It copies the libraries and then the program. It says which user runs it, which port it listens on and what is launched on starting.
+
+<Explica concepto="capas-de-una-imagen">
+
+Each step that changes files leaves a stored **layer**. If nothing has changed up to that point, **last time's is reused**. As soon as a step changes, it and the following ones are repeated. That is why **what hardly ever changes goes first**: the libraries before the program.
+
+</Explica>
+
+<Explica concepto="imagen-pequena">
+
+An image carries **only what is needed to run**: neither the compiler nor the tests. It downloads sooner and has fewer ways in. And the program runs as **an ordinary user**, not the one who can do everything.
+
+</Explica>
+
+<Explica concepto="version-fijada">
+
+An image is named with a **tag**, such as `postgres:18.4`. The `latest` tag does not say which one it is, and tomorrow it may be another. Write **the version**, and when releasing yours, a different tag each time.
+
+</Explica>
+
+<Explica concepto="contenedor-desechable">
+
+A container **can be thrown away at any moment** and another identical one started. Whatever it writes inside **is lost with it**. Data goes outside: in a database, or in a **volume**, which is a disk that stays there.
+
+</Explica>
+
+<Explica concepto="varios-a-la-vez">
+
+To work on your computer you also need the database and the queue. With *Docker Compose* they are **all described in one file** and started with one command.
+
+</Explica>
+
+## Who looks after the boxes
+
+One Saturday at five, a server with six containers breaks down. Compose does not help: it looks after those on **one** machine.
+
+<Explica concepto="orquestador">
+
+An **orchestrator** spreads containers over **many machines** and keeps them running: it starts them, moves them and replaces them. The most used is *Kubernetes*.
+
+</Explica>
+
+<Explica concepto="estado-deseado">
+
+You do not give it orders, but **what you want**: "three copies of Tickets 2.7". It **constantly compares** what there is with what was asked for, and corrects the difference. If a copy dies, there are two and three are wanted: it starts another.
+
+</Explica>
+
+<Diagrama nombre="tema-25/orquestador" />
+
+<Explica concepto="nombres-de-kubernetes">
+
+In Kubernetes three names come up all the time:
+
+| Name | What it is |
+|---|---|
+| *Pod* | The smallest thing that is started: one container, or a few closely tied ones |
+| *Deployment* | How many copies are wanted, and of which image |
+| *Service* | A fixed name that shares out the calls among the copies |
+
+</Explica>
+
+```codigo
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: tickets
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: tickets
+  template:
+    metadata:
+      labels:
+        app: tickets
+    spec:
+      containers:
+        - name: tickets
+          image: registry.example/tickets:2.7
+          ports:
+            - containerPort: 8080
+          readinessProbe:
+            httpGet:
+              path: /ready
+              port: 8080
+          livenessProbe:
+            httpGet:
+              path: /alive
+              port: 8080
+          resources:
+            requests:
+              memory: 512Mi
+              cpu: 250m
+            limits:
+              memory: 512Mi
+```
+
+There is no need to learn it by heart. Look for three things in it: how many copies, which image and how it knows whether all is well.
+
+<Explica concepto="servicio-con-nombre">
+
+Copies are born and die, and each has its own address. Tickets calls `http://payments`, a **name that does not change**, and the platform sends the call to a copy that is ready. It is the service discovery of topic 16, already done for you.
+
+</Explica>
+
+<Explica concepto="vivo-o-listo">
+
+The orchestrator asks each copy two different questions:
+
+- **Are you alive?** If it fails to answer properly several times, **it is restarted**.
+- **Are you ready to serve?** If not, **it stops sending it calls**, but leaves it alone.
+
+</Explica>
+
+A copy that is starting is alive but not ready yet. And beware: if "are you alive?" also checks the database, when the database fails **every copy will be restarted**, and that does not fix the database.
+
+<Explica concepto="pedir-y-limitar">
+
+Each container says how much memory and processor it **requests**, so that a place can be found for it, and what its **limit** is. If it goes over on memory, it is closed. Without limits, one that runs wild leaves no room for the rest.
+
+</Explica>
+
+<Explica concepto="crecer-solo">
+
+It can **add and remove copies by itself** depending on how much work there is. This works if the service **keeps nothing inside** and if what lies behind it can cope: ten copies of Tickets with a jammed database only jam it further.
+
+</Explica>
+
+<Explica concepto="ajustes-y-claves">
+
+It also hands each container its **settings and keys** on starting, so the same image works in staging and for real. In Kubernetes, a *Secret* is **not encrypted** unless configured: you have to limit who reads it.
+
+</Explica>
+
+## Is all this needed?
+
+<Explica concepto="orquestador-no">
+
+An orchestrator is **another system to learn and look after**. With one or two programs, one machine and Compose are enough, or a **platform** that you give the image to and it runs it. It pays off with many services, many copies and people who know how to run it.
+
+</Explica>
+
+Using containers does not force you to have microservices. A monolith does very well in one too.
+
+## What Vencejo does
+
+Each service has its Dockerfile, and the pipeline creates the image once. With eight services and some thirty copies, they use Kubernetes, but **hired**: the cloud company looks after the orchestrator and Vencejo, after its services.
+
+The following Saturday another server stops at ten past five. By twenty past, its copies are on others. Iván finds out on Monday, over coffee.
+
+## Practice
+
+In the exercises you will read Dockerfiles and Kubernetes files, put layers in order, and say what the orchestrator does in each case and when it is not needed.

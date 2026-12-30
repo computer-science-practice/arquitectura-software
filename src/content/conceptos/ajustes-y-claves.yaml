@@ -1,0 +1,6 @@
+nombre: { es: "Ajustes y claves al arrancar", en: "Settings and keys on starting" }
+tipo: metodo
+definicion:
+  es: "La plataforma se los da a cada contenedor; un Secret de Kubernetes no va cifrado si no se configura."
+  en: "The platform gives them to each container; a Kubernetes Secret is not encrypted unless configured."
+relacionados: [configuracion-fuera, secretos-fuera]

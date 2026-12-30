@@ -1,0 +1,7 @@
+nombre: { es: "Contenedor desechable", en: "Disposable container" }
+tipo: regla
+definicion:
+  es: "Se puede tirar y arrancar otro igual, así que los datos van fuera: en una base o en un volumen."
+  en: "It can be thrown away and another started, so data goes outside: in a database or a volume."
+alias: { es: ["Volumen"], en: ["Volume"] }
+relacionados: [contenedor, crecer-solo]

@@ -1,0 +1,6 @@
+nombre: { es: "Contenedor o máquina virtual", en: "Container or virtual machine" }
+tipo: regla
+definicion:
+  es: "La máquina virtual lleva un sistema operativo entero; los contenedores comparten el núcleo de su máquina."
+  en: "A virtual machine carries a whole operating system; containers share their machine's kernel."
+relacionados: [contenedor]

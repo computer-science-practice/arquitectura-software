@@ -1,0 +1,6 @@
+nombre: { es: "Capas de una imagen", en: "Image layers" }
+tipo: definicion
+definicion:
+  es: "Cada paso guarda la suya, y se aprovecha si nada ha cambiado hasta ahí. Va primero lo que menos cambia."
+  en: "Each step stores its own, reused if nothing has changed up to that point. What changes least goes first."
+relacionados: [dockerfile]
