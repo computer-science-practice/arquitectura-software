@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- monolito-en-capas
+- division-tecnica
+enunciado:
+  es: En el estilo en capas, ¿cómo se divide el programa?
+  en: In the layered style, how is the program divided?
+opciones:
+- texto:
+    es: 'Por partes del negocio: ventas, envíos, pagos'
+    en: 'By business part: sales, deliveries, payments'
+  porque:
+    es: Eso es el modular.
+    en: That is the modular one.
+- texto:
+    es: Por servicios, cada uno con su base de datos
+    en: By services, each with its own database
+  porque:
+    es: Ya no sería un monolito.
+    en: It would no longer be a monolith.
+- texto:
+    es: 'Por personas del equipo: Ana, Iván, Nora'
+    en: 'By team member: Ana, Iván, Nora'
+  porque:
+    es: No es un estilo.
+    en: That is not a style.
+- texto:
+    es: 'Por tipo de código: pantallas, reglas, datos'
+    en: 'By kind of code: screens, rules, data'
+  correcta: true
+  porque:
+    es: Es una división técnica.
+    en: It is a technical division.
+pistas:
+- es: Piensa en los nombres de las capas.
+  en: Think of the layers' names.
+explicacion:
+  es: Cada capa usa la que tiene debajo.
+  en: Each layer uses the one below it.

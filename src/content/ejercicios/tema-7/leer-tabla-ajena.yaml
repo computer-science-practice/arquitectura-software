@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tablas-de-cada-modulo
+enunciado:
+  es: En un monolito modular, Pedidos necesita el teléfono de una clienta, que es de Clientes. ¿Cómo lo
+    consigue?
+  en: In a modular monolith, Orders needs a customer's phone number, which belongs to Customers. How does
+    it get it?
+opciones:
+- texto:
+    es: Lee la tabla de clientes directamente
+    en: It reads the customers table directly
+  porque:
+    es: Los ata sin que se vea.
+    en: It ties them without it showing.
+- texto:
+    es: Copia la clase interna de Clientes
+    en: It copies Customers' internal class
+  porque:
+    es: Habría dos versiones.
+    en: There would be two versions.
+- texto:
+    es: Se lo vuelve a preguntar a la clienta
+    en: It asks the customer again
+  porque:
+    es: El dato ya está.
+    en: The data is already there.
+- texto:
+    es: Se lo pide a la entrada de Clientes
+    en: It asks Customers' entrance
+  correcta: true
+  porque:
+    es: Clientes puede cambiar sus tablas sin romper nada.
+    en: Customers can change its tables without breaking anything.
+pistas:
+- es: ¿De quién es la tabla?
+  en: Whose table is it?
+explicacion:
+  es: Aunque la base de datos sea una sola, las tablas tienen dueño.
+  en: Even with a single database, tables have an owner.

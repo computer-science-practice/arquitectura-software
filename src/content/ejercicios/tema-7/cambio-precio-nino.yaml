@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- monolito-modular
+- monolito-en-capas
+enunciado:
+  es: '"Los menores de 6 años no pagan": hay que cambiar un formulario, una regla y una consulta. ¿Qué
+    diferencia hay entre los dos estilos?'
+  en: '"Under-6s do not pay": a form, a rule and a query must change. What is the difference between the
+    two styles?'
+opciones:
+- texto:
+    es: 'Ninguna: en los dos hay que publicar tres programas'
+    en: 'None: in both, three programs must be released'
+  porque:
+    es: En los dos se publica uno.
+    en: In both, one is released.
+- texto:
+    es: En capas toca tres capas; en modular, un módulo
+    en: Layered touches three layers; modular, one module
+  correcta: true
+  porque:
+    es: En modular, las tres cosas viven juntas.
+    en: In modular, all three live together.
+- texto:
+    es: En capas toca una capa; en modular, tres módulos
+    en: Layered touches one layer; modular, three modules
+  porque:
+    es: Es al revés.
+    en: It is the other way round.
+- texto:
+    es: En modular no hay que cambiar el formulario
+    en: In modular the form need not change
+  porque:
+    es: También cambia, dentro del módulo.
+    en: It changes too, inside the module.
+pistas:
+- es: ¿Dónde vive cada una de las tres cosas?
+  en: Where does each of the three things live?
+explicacion:
+  es: Las líneas que cambian son las mismas; lo que cambia es dónde están.
+  en: The lines that change are the same; what differs is where they are.

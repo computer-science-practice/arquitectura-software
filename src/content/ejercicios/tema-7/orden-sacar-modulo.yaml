@@ -1,0 +1,25 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- monolito-modular
+- tablas-de-cada-modulo
+enunciado:
+  es: Un programa en capas quiere sacar algún día Pagos a un servicio. Ordena el camino con menos riesgo.
+  en: A layered program wants to move Payments out to a service one day. Put the least risky path in order.
+pasos:
+- es: Juntar todo lo de Pagos en un módulo
+  en: Gather everything about Payments in one module
+- es: Que los demás lo usen solo por su entrada
+  en: Have the others use it only through its entrance
+- es: Que nadie más lea sus tablas
+  en: Have nobody else read its tables
+- es: Ponerlo en otro programa, con su base de datos
+  en: Put it in another program, with its own database
+- es: Quitar del monolito el código que ya no se usa
+  en: Remove from the monolith the code no longer used
+pistas:
+- es: Primero se separa en el código, luego en los datos y al final en el despliegue.
+  en: First separate it in the code, then in the data and finally in deployment.
+explicacion:
+  es: En cualquier paso se puede parar y el programa sigue funcionando.
+  en: You can stop at any step and the program still works.

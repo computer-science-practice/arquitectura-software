@@ -41,7 +41,7 @@ Each topic builds on the previous ones, so it is best to follow the order.
 
 ### Styles
 
-7. Monoliths: layered and modular
+7. [Monoliths: layered and modular](temario/tema-7/) · [summary](resumen/tema-7/) · [exercises](ejercicios/tema-7/) · [exam](ejercicios/tema-7/examen/)
 8. Pipeline and microkernel
 9. Distributed systems: what gets harder
 10. Service-based, SOA and space-based

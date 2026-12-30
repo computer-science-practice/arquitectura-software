@@ -1,0 +1,69 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- monolito-en-capas
+enunciado:
+  es: ¿En qué capa va cada cosa?
+  en: Which layer does each thing go in?
+grupos:
+- id: pre
+  nombre:
+    es: Presentación
+    en: Presentation
+- id: neg
+  nombre:
+    es: Negocio
+    en: Business
+- id: acc
+  nombre:
+    es: Acceso a datos
+    en: Data access
+elementos:
+- texto:
+    es: Convertir una fila en un objeto
+    en: Turning a row into an object
+  grupo: acc
+  porque:
+    es: Trata con las tablas.
+    en: It deals with tables.
+- texto:
+    es: Enseñar los errores en rojo
+    en: Showing errors in red
+  grupo: pre
+  porque:
+    es: Es lo que se ve.
+    en: It is what is seen.
+- texto:
+    es: La consulta SQL que busca un pedido
+    en: The SQL query that finds an order
+  grupo: acc
+  porque:
+    es: Habla con la base de datos.
+    en: It talks to the database.
+- texto:
+    es: '"A partir de 100 € el envío es gratis"'
+    en: '"Over 100 €, delivery is free"'
+  grupo: neg
+  porque:
+    es: Es una regla.
+    en: It is a rule.
+- texto:
+    es: Decidir si un cupón vale
+    en: Deciding whether a coupon is valid
+  grupo: neg
+  porque:
+    es: Es una regla.
+    en: It is a rule.
+- texto:
+    es: El menú del móvil
+    en: The mobile menu
+  grupo: pre
+  porque:
+    es: Es una pantalla.
+    en: It is a screen.
+pistas:
+- es: ¿Se ve, se decide o se guarda?
+  en: Is it seen, decided or stored?
+explicacion:
+  es: Con las reglas en su capa se pueden cambiar las pantallas sin miedo.
+  en: With the rules in their layer, screens can be changed without fear.

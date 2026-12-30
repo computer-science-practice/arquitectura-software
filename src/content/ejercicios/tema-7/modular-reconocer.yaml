@@ -1,0 +1,76 @@
+tipo: test
+dificultad: baja
+conceptos:
+- monolito-modular
+enunciado:
+  es: Este es un solo programa. ¿Qué estilo es?
+  en: This is a single program. Which style is it?
+figura:
+  diagrama:
+    tipo: arquitectura
+    piezas:
+      s:
+        tipo: modulo
+        nombre: Socios|Members
+        en:
+        - 0.0
+        - 0.0
+      c:
+        tipo: modulo
+        nombre: Clases|Classes
+        en:
+        - 1.5
+        - 0.0
+      t:
+        tipo: modulo
+        nombre: Taquillas|Lockers
+        en:
+        - 3.0
+        - 0.0
+      bd:
+        tipo: base
+        nombre: Datos|Data
+        en:
+        - 1.5
+        - 1.4
+    areas:
+    - nombre: Un solo programa|A single program
+      piezas:
+      - s
+      - c
+      - t
+    llamadas:
+    - de: c
+      a: s
+    - de: s
+      a: bd
+    - de: c
+      a: bd
+    - de: t
+      a: bd
+opciones:
+- texto:
+    es: En capas
+    en: Layered
+  porque:
+    es: No hay pantallas, reglas y datos por separado.
+    en: There are no separate screens, rules and data.
+- texto:
+    es: Monolito modular
+    en: Modular monolith
+  correcta: true
+  porque:
+    es: Un programa dividido por partes del negocio.
+    en: One program divided by business parts.
+- texto:
+    es: Varios servicios
+    en: Several services
+  porque:
+    es: Todo va en un solo programa.
+    en: It is all in a single program.
+pistas:
+- es: ¿De qué tratan los nombres de las cajas?
+  en: What are the names of the boxes about?
+explicacion:
+  es: Cada módulo lleva dentro sus pantallas, reglas y datos.
+  en: Each module holds its own screens, rules and data.

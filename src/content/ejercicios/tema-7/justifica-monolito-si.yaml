@@ -1,0 +1,42 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- monolito
+enunciado:
+  es: 'Un amigo dice: "Un monolito es un programa mal hecho". Explícale por qué no es verdad y dile en
+    qué caso sí elegirías uno.'
+  en: 'A friend says: "A monolith is a badly made program". Explain why that is not true and say in which
+    case you would choose one.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 40
+  max: 90
+criterios:
+- es: Dice que monolito se refiere a cómo se despliega
+  en: It says that monolith refers to how it is deployed
+- es: Lo distingue de una bola de barro
+  en: It tells it apart from a ball of mud
+- es: Pone un caso en que conviene, con su razón
+  en: It gives a case in which it suits, with its reason
+ejemplo:
+  es: 'Monolito solo quiere decir que todo se publica como un único programa. Por dentro puede estar muy
+    ordenado. Lo que está mal hecho es una bola de barro, donde todo usa todo, y eso también puede pasar
+    con muchos servicios.
+
+
+    Elegiría un monolito para la web de una clínica pequeña. La llevan dos personas y todas sus partes
+    necesitan lo mismo. Hay una sola cosa que instalar y vigilar.'
+  en: 'Monolith only means that everything is released as a single program. Inside it can be very tidy.
+    What is badly made is a ball of mud, where everything uses everything, and that can also happen with
+    many services.
+
+
+    I would choose a monolith for a small clinic''s website. Two people run it and all its parts need
+    the same. There is only one thing to install and look after.'
+pistas:
+- es: ¿Habla de cómo se publica o de cómo está por dentro?
+  en: Is it about how it is released or what it is like inside?
+explicacion:
+  es: Vale cualquier caso pequeño en el que ninguna parte pida algo especial.
+  en: Any small case works in which no part asks for anything special.

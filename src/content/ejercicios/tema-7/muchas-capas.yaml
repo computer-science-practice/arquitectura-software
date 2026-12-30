@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- capas-de-paso
+enunciado:
+  es: Un equipo tiene siete capas. Buscar un producto pasa por seis que solo llaman a la siguiente. Casi
+    todo el programa es así. ¿Qué es lo más razonable?
+  en: A team has seven layers. Finding a product goes through six that only call the next one. Almost
+    the whole program is like that. What is most reasonable?
+opciones:
+- texto:
+    es: Abrir las siete, para saltarlas todas
+    en: Open all seven, so as to skip them all
+  porque:
+    es: No quedaría ninguna que aísle.
+    en: None would be left to isolate.
+- texto:
+    es: Quitar capas o cambiar de estilo
+    en: Remove layers or change style
+  correcta: true
+  porque:
+    es: Casi todo pasa de largo.
+    en: Almost everything passes straight through.
+- texto:
+    es: Añadir una octava que reparta mejor
+    en: Add an eighth that shares out better
+  porque:
+    es: Una capa de paso más.
+    en: One more pass-through layer.
+- texto:
+    es: 'Nada: cuantas más capas, mejor diseño'
+    en: 'Nothing: the more layers, the better the design'
+  porque:
+    es: Cada capa tiene que ganarse su sitio.
+    en: Each layer must earn its place.
+pistas:
+- es: ¿Qué aporta cada una?
+  en: What does each one add?
+explicacion:
+  es: Una capa que no hace nada se paga en cada cambio.
+  en: A layer that does nothing is paid for in every change.

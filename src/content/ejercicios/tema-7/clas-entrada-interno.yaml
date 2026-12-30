@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- entrada-de-un-modulo
+enunciado:
+  es: Módulo Envíos. ¿Va en la entrada o es interno?
+  en: Deliveries module. Does it go in the entrance or is it internal?
+grupos:
+- id: ent
+  nombre:
+    es: Entrada
+    en: Entrance
+- id: int
+  nombre:
+    es: Interno
+    en: Internal
+elementos:
+- texto:
+    es: La clase que lee la tabla de repartidores
+    en: The class that reads the couriers table
+  grupo: int
+  porque:
+    es: Es cómo lo hace.
+    en: It is how it does it.
+- texto:
+    es: '`dondeEsta(envio)`, que usa Atención al cliente'
+    en: '`whereIs(delivery)`, which Customer support uses'
+  grupo: ent
+  porque:
+    es: Lo necesitan otros.
+    en: Others need it.
+- texto:
+    es: La fórmula que elige la furgoneta
+    en: The formula that picks the van
+  grupo: int
+  porque:
+    es: Puede cambiar mañana.
+    en: It may change tomorrow.
+- texto:
+    es: Un objeto que guarda rutas a medio calcular
+    en: An object that keeps half-worked-out routes
+  grupo: int
+  porque:
+    es: A nadie más le sirve.
+    en: It is no use to anyone else.
+- texto:
+    es: '`calcularPrecio(peso, ciudad)`, que usa Pedidos'
+    en: '`workOutPrice(weight, city)`, which Orders uses'
+  grupo: ent
+  porque:
+    es: Lo necesitan otros.
+    en: Others need it.
+pistas:
+- es: ¿Lo necesita alguien de fuera?
+  en: Does anyone outside need it?
+explicacion:
+  es: Cuanto menos se enseña, más se puede cambiar.
+  en: The less you show, the more you can change.

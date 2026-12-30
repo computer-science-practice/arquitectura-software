@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- monolito
+- quantum-de-arquitectura
+enunciado:
+  es: En un monolito modular muy bien hecho, un informe gasta toda la memoria y se paran las ventas. ¿Qué
+    indica?
+  en: In a very well-made modular monolith, a report uses up all the memory and sales stop. What does
+    it show?
+opciones:
+- texto:
+    es: Que Informes leía las tablas de Ventas
+    en: That Reports was reading Sales' tables
+  porque:
+    es: El fallo es de memoria.
+    en: The fault is about memory.
+- texto:
+    es: Que los módulos estaban mal divididos
+    en: That the modules were badly divided
+  porque:
+    es: El enunciado dice que no.
+    en: The text says they were not.
+- texto:
+    es: Que hacía falta una capa entre los dos
+    en: That a layer was needed between them
+  porque:
+    es: También compartiría la memoria.
+    en: It would share the memory too.
+- texto:
+    es: Que los módulos comparten el mismo programa
+    en: That the modules share the same program
+  correcta: true
+  porque:
+    es: Separados en el código, juntos al ejecutar.
+    en: Separate in the code, together when running.
+pistas:
+- es: ¿Qué comparten al funcionar?
+  en: What do they share when running?
+explicacion:
+  es: Dividir bien ayuda a cambiar, pero no aísla de los fallos.
+  en: Dividing well helps with change, but does not isolate failures.

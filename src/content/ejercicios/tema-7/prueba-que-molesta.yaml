@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- proteger-los-modulos
+- funcion-de-aptitud
+- el-porque
+enunciado:
+  es: Una función de aptitud impide usar clases internas de Stock. Ventas necesita un dato que la entrada
+    no ofrece. ¿Cuál es la solución que respeta la arquitectura?
+  en: A fitness function prevents using Stock's internal classes. Sales needs data that the entrance does
+    not offer. Which solution respects the architecture?
+opciones:
+- texto:
+    es: Añadir a la entrada un método para ese dato
+    en: Add a method for that data to the entrance
+  correcta: true
+  porque:
+    es: Stock decide qué enseña y cómo.
+    en: Stock decides what to show and how.
+- texto:
+    es: Leer el dato de la tabla, que la prueba no ve
+    en: Read the data from the table, which the test does not see
+  porque:
+    es: Es saltársela por detrás.
+    en: That is dodging it from behind.
+- texto:
+    es: Copiar la clase interna dentro de Ventas
+    en: Copy the internal class into Sales
+  porque:
+    es: Dos copias que cambiarán por separado.
+    en: Two copies that will change separately.
+- texto:
+    es: Añadir una excepción a la prueba para Ventas
+    en: Add an exception to the test for Sales
+  porque:
+    es: Mañana habrá otra.
+    en: Tomorrow there will be another.
+pistas:
+- es: ¿Quién debe decidir qué se enseña?
+  en: Who should decide what is shown?
+explicacion:
+  es: La prueba no está para prohibir, sino para que se hable.
+  en: The test is not there to forbid, but to make people talk.

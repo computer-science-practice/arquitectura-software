@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- tablas-de-cada-modulo
+enunciado:
+  es: Informes necesita ventas y clientes. Alguien escribe una consulta que une las tablas de los dos
+    módulos. Funciona. ¿Qué problema trae?
+  en: Reports needs sales and customers. Someone writes a query joining both modules' tables. It works.
+    What problem does it bring?
+opciones:
+- texto:
+    es: Que los datos de Clientes quedan borrados
+    en: The Customers data is deleted
+  porque:
+    es: Leer no borra.
+    en: Reading does not delete.
+- texto:
+    es: Que ahora hay dos programas que publicar
+    en: Now there are two programs to release
+  porque:
+    es: Sigue habiendo uno.
+    en: There is still one.
+- texto:
+    es: Que la base de datos no permite unir tablas ajenas
+    en: The database does not allow joining others' tables
+  porque:
+    es: Sí lo permite, y ahí está el peligro.
+    en: It does, and that is the danger.
+- texto:
+    es: Si Clientes cambia una columna, Informes se rompe
+    en: If Customers changes a column, Reports breaks
+  correcta: true
+  porque:
+    es: Hay un lazo que el código no enseña.
+    en: There is a tie the code does not show.
+pistas:
+- es: ¿Quién sabe que Informes mira esas columnas?
+  en: Who knows that Reports looks at those columns?
+explicacion:
+  es: Se piden los datos por la entrada de cada módulo y se juntan después.
+  en: The data is requested through each module's entrance and then put together.

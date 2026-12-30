@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- monolito
+enunciado:
+  es: ¿Por qué una llamada entre dos partes de un monolito no falla ni tarda, como podría pasar entre
+    dos servicios?
+  en: Why does a call between two parts of a monolith not fail or take long, as could happen between two
+    services?
+opciones:
+- texto:
+    es: Porque un monolito siempre tiene menos código
+    en: Because a monolith always has less code
+  porque:
+    es: Puede tener mucho más.
+    en: It can have much more.
+- texto:
+    es: Porque la base de datos guarda la respuesta
+    en: Because the database keeps the answer
+  porque:
+    es: No interviene.
+    en: It is not involved.
+- texto:
+    es: Porque se hace de noche, cuando no hay nadie
+    en: Because it is done at night, when nobody is around
+  porque:
+    es: Se hace en el momento.
+    en: It is done at once.
+- texto:
+    es: Porque no sale de la memoria del programa
+    en: Because it never leaves the program's memory
+  correcta: true
+  porque:
+    es: No hay red por medio.
+    en: There is no network in between.
+pistas:
+- es: ¿Qué hay entre dos servicios que aquí no hay?
+  en: What is there between two services that is not here?
+explicacion:
+  es: Es una de las grandes ventajas del monolito.
+  en: It is one of the monolith's great advantages.

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- capa-cerrada-o-abierta
+- registro-de-decision
+enunciado:
+  es: Un equipo abre la capa de reglas "porque así las pantallas de solo lectura van directas a los datos
+    y van más rápido". ¿Qué pierde?
+  en: A team opens the rules layer "because that way read-only screens go straight to the data and are
+    faster". What does it lose?
+opciones:
+- texto:
+    es: Cambiar los datos sin tocar las pantallas
+    en: Changing the data without touching the screens
+  correcta: true
+  porque:
+    es: Las pantallas ya dependen de las tablas.
+    en: Screens now depend on the tables.
+- texto:
+    es: Nada, si las pantallas no cambian datos
+    en: Nothing, if screens do not change data
+  porque:
+    es: También dependen de ellos al leer.
+    en: They depend on it when reading too.
+- texto:
+    es: Que el sistema sea un solo programa
+    en: The system being a single program
+  porque:
+    es: Lo sigue siendo.
+    en: It still is.
+- texto:
+    es: Poder tener más de una pantalla de lectura
+    en: Being able to have more than one read screen
+  porque:
+    es: Puede tener las que quiera.
+    en: It can have as many as it likes.
+pistas:
+- es: ¿Para qué se cierran las capas?
+  en: What are layers closed for?
+explicacion:
+  es: Puede compensar, pero hay que saber qué se paga y apuntarlo.
+  en: It may be worth it, but you must know the price and write it down.

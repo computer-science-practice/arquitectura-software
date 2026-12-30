@@ -1,0 +1,26 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- monolito-modular
+- proteger-los-modulos
+- registro-de-decision
+enunciado:
+  es: Un equipo decide pasar a modular y quiere que dure. Ordena.
+  en: A team decides to move to modular and wants it to last. Put it in order.
+pasos:
+- es: Escribir el registro, con el porqué
+  en: Write the record, with the why
+- es: Acordar los módulos y sus entradas
+  en: Agree on the modules and their entrances
+- es: Mover el código del primero
+  en: Move the first one's code
+- es: Poner una prueba que falle si se saltan su entrada
+  en: Add a test that fails if its entrance is skipped
+- es: Repetir con los demás, uno a uno
+  en: Repeat with the others, one by one
+pistas:
+- es: No se puede vigilar un límite que aún no existe.
+  en: You cannot watch a boundary that does not exist yet.
+explicacion:
+  es: Sin la prueba, el primero ya estaría mezclado al llegar al último.
+  en: Without the test, the first would already be mixed up by the time you reach the last.

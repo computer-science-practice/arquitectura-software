@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- capa-cerrada-o-abierta
+- aflojar-lazos
+enunciado:
+  es: Las pantallas leen las tablas directamente, porque la capa de reglas se abrió para ir más rápido.
+    Hay que cambiar de base de datos. ¿Cuánto se toca?
+  en: Screens read the tables directly, because the rules layer was opened to go faster. The database
+    must be changed. How much is touched?
+opciones:
+- texto:
+    es: Solo la capa de reglas
+    en: Only the rules layer
+  porque:
+    es: Justo esa es la que se salta.
+    en: That is precisely the one skipped.
+- texto:
+    es: Nada, porque las tablas se llaman igual
+    en: Nothing, because the tables have the same names
+  porque:
+    es: La forma de consultarlas cambia.
+    en: The way of querying them changes.
+- texto:
+    es: La capa de datos y muchas pantallas
+    en: The data layer and many screens
+  correcta: true
+  porque:
+    es: Las capas ya no aíslan.
+    en: The layers no longer isolate.
+- texto:
+    es: Solo la capa de datos
+    en: Only the data layer
+  porque:
+    es: Así sería con las capas cerradas.
+    en: That would be so with closed layers.
+pistas:
+- es: ¿Quién conoce las tablas?
+  en: Who knows the tables?
+explicacion:
+  es: La velocidad de hoy se paga el día del cambio.
+  en: Today's speed is paid for on the day of the change.

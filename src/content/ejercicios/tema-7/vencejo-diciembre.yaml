@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- monolito
+- compromiso
+enunciado:
+  es: Una tienda de juguetes tiene un monolito que solo se queda corto una semana al año. ¿Qué es lo más
+    barato que funciona?
+  en: A toy shop has a monolith that only falls short one week a year. What is the cheapest thing that
+    works?
+opciones:
+- texto:
+    es: Pasarlo de capas a módulos antes de esa semana
+    en: Move it from layers to modules before that week
+  porque:
+    es: No aguanta más gente por eso.
+    en: That does not make it cope with more people.
+- texto:
+    es: Cerrar la web cuando entre demasiada gente
+    en: Close the website when too many people come in
+  porque:
+    es: Es la semana en que más se vende.
+    en: It is the week with most sales.
+- texto:
+    es: Partirlo en servicios que se puedan ampliar
+    en: Split it into services that can be enlarged
+  porque:
+    es: Se paga todo el año.
+    en: You pay all year.
+- texto:
+    es: Poner más copias del programa esa semana
+    en: Add more copies of the program that week
+  correcta: true
+  porque:
+    es: Se paga siete días.
+    en: You pay for seven days.
+pistas:
+- es: ¿Cuántos días al año duele?
+  en: How many days a year does it hurt?
+explicacion:
+  es: Copiar todo es un derroche, pero pequeño si dura poco.
+  en: Copying everything is wasteful, but only slightly if it is brief.

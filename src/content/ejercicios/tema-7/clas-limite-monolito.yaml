@@ -1,0 +1,59 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- monolito
+- caracteristicas-por-quantum
+enunciado:
+  es: ¿Se arregla dividiendo mejor un monolito por dentro?
+  en: Can it be fixed by dividing a monolith better inside?
+grupos:
+- id: si
+  nombre:
+    es: Sí
+    en: 'Yes'
+- id: 'no'
+  nombre:
+    es: 'No: hacen falta varios programas'
+    en: 'No: several programs are needed'
+elementos:
+- texto:
+    es: Un cambio pequeño toca nueve archivos de sitios distintos
+    en: A small change touches nine files in different places
+  grupo: si
+  porque:
+    es: Es cuestión de juntar lo que cambia junto.
+    en: It is a matter of putting together what changes together.
+- texto:
+    es: La búsqueda necesita cien copias y el resto, dos
+    en: Search needs a hundred copies and the rest, two
+  grupo: 'no'
+  porque:
+    es: Solo se copia entero.
+    en: It can only be copied whole.
+- texto:
+    es: Una parte tiene que publicarse cada hora y otra solo una vez al año, tras una inspección
+    en: One part must be released every hour and another only once a year, after an inspection
+  grupo: 'no'
+  porque:
+    es: Se publica todo junto.
+    en: It is all released together.
+- texto:
+    es: Dos equipos se pisan al tocar las mismas clases
+    en: Two teams collide touching the same classes
+  grupo: si
+  porque:
+    es: Un módulo para cada uno.
+    en: A module for each.
+- texto:
+    es: Los pagos deben seguir aunque se caiga todo lo demás
+    en: Payments must carry on even if everything else goes down
+  grupo: 'no'
+  porque:
+    es: Un programa se para entero.
+    en: A program stops whole.
+pistas:
+- es: ¿El problema es al cambiar el código o al ejecutarlo y publicarlo?
+  en: Is the problem in changing the code or in running and releasing it?
+explicacion:
+  es: Los módulos arreglan los problemas del código, no los del despliegue.
+  en: Modules fix code problems, not deployment ones.

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- monolito-modular
+enunciado:
+  es: ¿Por qué es más fácil sacar un servicio de un monolito modular que de uno en capas?
+  en: Why is it easier to take a service out of a modular monolith than out of a layered one?
+opciones:
+- texto:
+    es: El de capas no se puede cambiar una vez hecho
+    en: The layered one cannot be changed once made
+  porque:
+    es: Se puede, con más trabajo.
+    en: It can, with more work.
+- texto:
+    es: La parte ya está junta y con su entrada
+    en: The part is already together and has an entrance
+  correcta: true
+  porque:
+    es: Se saca una caja.
+    en: You take out one box.
+- texto:
+    es: El modular ya funciona repartido por la red
+    en: The modular one already runs over the network
+  porque:
+    es: Es un solo programa.
+    en: It is a single program.
+- texto:
+    es: El modular no guarda nada en la base de datos
+    en: The modular one stores nothing in the database
+  porque:
+    es: Guarda, por módulos.
+    en: It does, by module.
+pistas:
+- es: ¿Dónde está el código de esa parte en cada estilo?
+  en: Where is that part's code in each style?
+explicacion:
+  es: En capas habría que recoger trozos de todas.
+  en: With layers you would have to gather pieces from all of them.

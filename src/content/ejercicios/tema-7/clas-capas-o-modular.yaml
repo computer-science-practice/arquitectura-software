@@ -1,0 +1,59 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- monolito-en-capas
+- monolito-modular
+enunciado:
+  es: Dos listas de carpetas. ¿De qué estilo es cada carpeta?
+  en: Two lists of folders. Which style does each folder belong to?
+grupos:
+- id: cap
+  nombre:
+    es: En capas
+    en: Layered
+- id: mod
+  nombre:
+    es: Modular
+    en: Modular
+elementos:
+- texto:
+    es: '`cocina`'
+    en: '`kitchen`'
+  grupo: mod
+  porque:
+    es: Parte de un restaurante.
+    en: Part of a restaurant.
+- texto:
+    es: '`consultas`'
+    en: '`queries`'
+  grupo: cap
+  porque:
+    es: Tipo de código.
+    en: Kind of code.
+- texto:
+    es: '`pantallas`'
+    en: '`screens`'
+  grupo: cap
+  porque:
+    es: Tipo de código.
+    en: Kind of code.
+- texto:
+    es: '`reservas`'
+    en: '`bookings`'
+  grupo: mod
+  porque:
+    es: Parte del negocio.
+    en: Part of the business.
+- texto:
+    es: '`proveedores`'
+    en: '`suppliers`'
+  grupo: mod
+  porque:
+    es: Parte del negocio.
+    en: Part of the business.
+pistas:
+- es: ¿Sabrías a qué se dedica la empresa?
+  en: Could you tell what the company does?
+explicacion:
+  es: Con abrir el proyecto ya se ve el estilo.
+  en: Just opening the project shows the style.

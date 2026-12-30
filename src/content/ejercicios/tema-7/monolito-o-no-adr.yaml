@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- monolito
+- registro-de-decision
+- compromiso
+enunciado:
+  es: 'Un artículo dice: "Las grandes empresas usan cientos de servicios". Una tienda con tres programadores
+    y un monolito modular que va bien se plantea cambiar. ¿Qué pregunta decide?'
+  en: 'An article says: "Big companies use hundreds of services". A shop with three programmers and a
+    modular monolith that works well is considering a change. Which question decides?'
+opciones:
+- texto:
+    es: ¿Cuántos servicios tienen esas empresas grandes?
+    en: How many services do those big companies have?
+  porque:
+    es: Sus problemas son otros.
+    en: Their problems are different.
+- texto:
+    es: ¿Qué estilo está más de moda entre programadores?
+    en: Which style is most fashionable among programmers?
+  porque:
+    es: No es un motivo del negocio.
+    en: That is not a business reason.
+- texto:
+    es: ¿Cuántas líneas de código tiene ya el programa?
+    en: How many lines of code does the program already have?
+  porque:
+    es: El tamaño solo no obliga.
+    en: Size alone does not force it.
+- texto:
+    es: ¿Qué parte necesita algo que hoy no puede tener?
+    en: Which part needs something it cannot have today?
+  correcta: true
+  porque:
+    es: Sin eso, se paga por nada.
+    en: Without that, you pay for nothing.
+pistas:
+- es: ¿Qué duele hoy?
+  en: What hurts today?
+explicacion:
+  es: Si no duele nada, la mejor decisión es apuntar que se sigue igual, y por qué.
+  en: If nothing hurts, the best decision is to write down that nothing changes, and why.

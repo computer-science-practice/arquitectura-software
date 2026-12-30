@@ -20,3 +20,7 @@ Al final de cada tema hay unos pocos para justificar una decisión por escrito, 
 4. [Medir y vigilar las características](tema-4/) · [examen](tema-4/examen/)
 5. [Dividir un sistema en componentes](tema-5/) · [examen](tema-5/examen/)
 6. [Decidir, documentar y valorar riesgos](tema-6/) · [examen](tema-6/examen/)
+
+## Estilos
+
+7. [Monolitos: en capas y modular](tema-7/) · [examen](tema-7/examen/)

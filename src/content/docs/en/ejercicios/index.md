@@ -20,3 +20,7 @@ At the end of each topic there are a few to justify a decision in writing, which
 4. [Measuring and guarding the characteristics](tema-4/) · [exam](tema-4/examen/)
 5. [Dividing a system into components](tema-5/) · [exam](tema-5/examen/)
 6. [Deciding, documenting and assessing risks](tema-6/) · [exam](tema-6/examen/)
+
+## Styles
+
+7. [Monoliths: layered and modular](tema-7/) · [exam](tema-7/examen/)

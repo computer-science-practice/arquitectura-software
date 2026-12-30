@@ -1,0 +1,25 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- bola-de-barro
+- proteger-los-modulos
+enunciado:
+  es: Ordena cómo un monolito modular se convierte en una bola de barro.
+  en: Put in order how a modular monolith turns into a ball of mud.
+pasos:
+- es: Los módulos tienen entradas claras, pero nadie las vigila
+  en: Modules have clear entrances, but nobody watches them
+- es: Con prisa, alguien usa una clase interna de otro módulo
+  en: In a hurry, someone uses another module's internal class
+- es: Los demás ven el atajo y lo copian
+  en: The others see the shortcut and copy it
+- es: Los módulos ya se usan unos a otros en círculo
+  en: The modules already use each other in circles
+- es: Cambiar cualquier cosa rompe algo en otro sitio
+  en: Changing anything breaks something elsewhere
+pistas:
+- es: Empieza bien y se estropea poco a poco.
+  en: It starts well and goes bad little by little.
+explicacion:
+  es: Una prueba automática lo habría parado en el segundo paso.
+  en: An automatic test would have stopped it at the second step.

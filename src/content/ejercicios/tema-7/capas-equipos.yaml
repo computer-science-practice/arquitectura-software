@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- monolito-en-capas
+- ley-de-conway
+enunciado:
+  es: Una empresa tiene un grupo de pantallas, otro de Java y otro de bases de datos, y no quiere cambiarlos.
+    ¿Qué estilo saldrá con más naturalidad?
+  en: A company has a screens group, a Java group and a database group, and does not want to change them.
+    Which style will come out most naturally?
+opciones:
+- texto:
+    es: 'En capas: el sistema copia a los grupos'
+    en: 'Layered: the system copies the groups'
+  correcta: true
+  porque:
+    es: Es la ley de Conway.
+    en: It is Conway's law.
+- texto:
+    es: 'Ninguno: hacen falta grupos nuevos'
+    en: 'None: new groups are needed'
+  porque:
+    es: Se puede trabajar en capas.
+    en: You can work in layers.
+- texto:
+    es: 'Modular: es el mejor para tres grupos'
+    en: 'Modular: it is best for three groups'
+  porque:
+    es: Lo es si van por partes del negocio.
+    en: It is if they follow business parts.
+- texto:
+    es: 'Modular: cada grupo elige un módulo'
+    en: 'Modular: each group picks a module'
+  porque:
+    es: Ninguno sabe hacer un módulo entero.
+    en: None can make a whole module.
+pistas:
+- es: ¿Cómo están repartidas las personas?
+  en: How are people shared out?
+explicacion:
+  es: Si quieren uno modular, tendrán que cambiar los equipos.
+  en: If they want a modular one, they will have to change the teams.

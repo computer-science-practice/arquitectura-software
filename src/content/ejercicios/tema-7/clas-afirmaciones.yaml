@@ -1,0 +1,67 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- monolito
+- monolito-modular
+- monolito-en-capas
+enunciado:
+  es: ¿Verdadero o falso?
+  en: True or false?
+grupos:
+- id: ver
+  nombre:
+    es: Verdadero
+    en: 'True'
+- id: fal
+  nombre:
+    es: Falso
+    en: 'False'
+elementos:
+- texto:
+    es: Un monolito puede funcionar en varias copias a la vez
+    en: A monolith can run in several copies at once
+  grupo: ver
+  porque:
+    es: Copias completas.
+    en: Whole copies.
+- texto:
+    es: Un fallo de memoria en un módulo puede parar a todos
+    en: A memory failure in one module can stop them all
+  grupo: ver
+  porque:
+    es: Comparten programa.
+    en: They share a program.
+- texto:
+    es: Con una sola base de datos no puede haber módulos
+    en: With a single database there can be no modules
+  grupo: fal
+  porque:
+    es: Cada uno tiene sus tablas.
+    en: Each has its own tables.
+- texto:
+    es: Un monolito modular se puede ampliar módulo a módulo
+    en: A modular monolith can be enlarged module by module
+  grupo: fal
+  porque:
+    es: Se copia entero.
+    en: It is copied whole.
+- texto:
+    es: Un monolito siempre es una bola de barro
+    en: A monolith is always a ball of mud
+  grupo: fal
+  porque:
+    es: Puede estar muy bien dividido.
+    en: It can be very well divided.
+- texto:
+    es: En capas, un cambio de tecnología suele quedarse en una capa
+    en: With layers, a technology change usually stays in one layer
+  grupo: ver
+  porque:
+    es: Si están cerradas.
+    en: If they are closed.
+pistas:
+- es: Separa lo que se ve en el código de lo que pasa al ejecutar.
+  en: Separate what is seen in the code from what happens when running.
+explicacion:
+  es: Casi todas las confusiones vienen de mezclar esas dos cosas.
+  en: Almost all confusion comes from mixing those two things.

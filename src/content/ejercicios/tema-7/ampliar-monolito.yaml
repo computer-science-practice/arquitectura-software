@@ -1,0 +1,33 @@
+tipo: test
+dificultad: baja
+conceptos:
+- monolito
+enunciado:
+  es: De un programa solo se queda corta la parte de buscar. Es un monolito. ¿Qué se puede ampliar?
+  en: Only the search part of a program falls short. It is a monolith. What can be enlarged?
+opciones:
+- texto:
+    es: Solo el programa entero, con más copias
+    en: Only the whole program, with more copies
+  correcta: true
+  porque:
+    es: Las partes no se copian por separado.
+    en: Parts are not copied separately.
+- texto:
+    es: Solo la búsqueda, con dos copias más
+    en: Only the search, with two more copies
+  porque:
+    es: Haría falta que fuera otro programa.
+    en: It would have to be another program.
+- texto:
+    es: 'Nada: un monolito no admite copias'
+    en: 'Nothing: a monolith does not allow copies'
+  porque:
+    es: Sí, pero completas.
+    en: It does, but whole ones.
+pistas:
+- es: ¿Cómo se despliega?
+  en: How is it deployed?
+explicacion:
+  es: Se paga por copiar también lo que no hacía falta.
+  en: You pay for copying what was not needed too.

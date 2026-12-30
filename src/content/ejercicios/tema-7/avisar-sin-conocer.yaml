@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- comunicar-modulos
+enunciado:
+  es: En un monolito modular, Ventas anuncia "venta hecha" y tres módulos lo escuchan. ¿Qué se gana?
+  en: In a modular monolith, Sales announces "sale made" and three modules listen. What is gained?
+opciones:
+- texto:
+    es: Ventas no conoce a los que escuchan
+    en: Sales does not know who is listening
+  correcta: true
+  porque:
+    es: Se añade un cuarto sin tocar Ventas.
+    en: A fourth is added without touching Sales.
+- texto:
+    es: Cada módulo se publica por separado
+    en: Each module is released separately
+  porque:
+    es: Sigue siendo un solo programa.
+    en: It is still a single program.
+- texto:
+    es: Ya no hace falta ninguna base de datos
+    en: A database is no longer needed
+  porque:
+    es: Los datos se siguen guardando.
+    en: Data is still stored.
+- texto:
+    es: Es más fácil seguir qué pasa después
+    en: It is easier to follow what happens next
+  porque:
+    es: Es más difícil.
+    en: It is harder.
+pistas:
+- es: Si mañana hay un cuarto interesado, ¿qué se toca?
+  en: If there is a fourth interested party tomorrow, what is touched?
+explicacion:
+  es: Se paga con un camino menos claro.
+  en: You pay with a less clear path.

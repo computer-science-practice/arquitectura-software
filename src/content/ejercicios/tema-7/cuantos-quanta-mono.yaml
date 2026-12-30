@@ -1,0 +1,19 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- monolito
+- quantum-de-arquitectura
+enunciado:
+  es: Un monolito modular tiene seis módulos y una base de datos. ¿Cuántos *quanta* son?
+  en: A modular monolith has six modules and one database. How many quanta is that?
+respuestas:
+  es:
+  - '1'
+  en:
+  - '1'
+pistas:
+- es: ¿Se pueden publicar por separado?
+  en: Can they be released separately?
+explicacion:
+  es: 'Se despliega como una sola cosa: un *quantum*, por muchos módulos que tenga.'
+  en: 'It is deployed as one thing: a single quantum, however many modules it has.'

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- estilo-de-arquitectura
+enunciado:
+  es: ¿Cuál de estos es un **estilo de arquitectura**, y no un patrón de diseño?
+  en: Which of these is an **architecture style**, not a design pattern?
+opciones:
+- texto:
+    es: Decorador
+    en: Decorator
+  porque:
+    es: Añade algo a un objeto.
+    en: It adds something to an object.
+- texto:
+    es: En capas
+    en: Layered
+  correcta: true
+  porque:
+    es: Da la forma de todo el sistema.
+    en: It gives the whole system its shape.
+- texto:
+    es: Adaptador
+    en: Adapter
+  porque:
+    es: Une dos interfaces que no encajan.
+    en: It joins two interfaces that do not fit.
+- texto:
+    es: Observador
+    en: Observer
+  porque:
+    es: Resuelve cómo avisar a unos objetos.
+    en: It solves how to notify some objects.
+pistas:
+- es: ¿Cuál describe el sistema entero?
+  en: Which one describes the whole system?
+explicacion:
+  es: Un sistema en capas puede llevar muchos patrones dentro.
+  en: A layered system can have many patterns inside.

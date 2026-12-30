@@ -19,7 +19,7 @@ Versión condensada de cada tema, pensada para repasar.
 
 ## Estilos
 
-7. Monolitos: en capas y modular
+7. [Monolitos: en capas y modular](tema-7/)
 8. Tuberías y micronúcleo
 9. Sistemas distribuidos: qué se complica
 10. Basados en servicios, SOA y basada en espacio

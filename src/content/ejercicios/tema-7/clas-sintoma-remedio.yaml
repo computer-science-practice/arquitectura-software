@@ -1,0 +1,69 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- capas-de-paso
+- proteger-los-modulos
+- monolito
+- monolito-modular
+enunciado:
+  es: Todos son monolitos. ¿Qué remedio va a la causa?
+  en: They are all monoliths. Which remedy goes to the cause?
+grupos:
+- id: cap
+  nombre:
+    es: Quitar capas
+    en: Remove layers
+- id: vig
+  nombre:
+    es: Vigilar los límites
+    en: Watch the boundaries
+- id: sep
+  nombre:
+    es: Separar una parte en otro programa
+    en: Move one part to another program
+- id: mod
+  nombre:
+    es: Dividir por negocio
+    en: Divide by business
+elementos:
+- texto:
+    es: La conversión de audio deja sin memoria a la caja registradora
+    en: Audio conversion leaves the till without memory
+  grupo: sep
+  porque:
+    es: Hay que aislarla al ejecutar.
+    en: It must be isolated when running.
+- texto:
+    es: Una parte debe pasar una inspección antes de publicarse y retrasa a las demás
+    en: One part must pass an inspection before release and delays the others
+  grupo: sep
+  porque:
+    es: Necesita su propio ritmo.
+    en: It needs its own pace.
+- texto:
+    es: Los módulos eran buenos, pero cada mes hay más usos de clases internas
+    en: The modules were good, but every month there are more uses of internal classes
+  grupo: vig
+  porque:
+    es: Falta una comprobación.
+    en: A check is missing.
+- texto:
+    es: Está en tres capas, y cada norma nueva obliga a coordinar a tres equipos
+    en: It has three layers, and each new rule means coordinating three teams
+  grupo: mod
+  porque:
+    es: Los cambios son del negocio.
+    en: The changes are business ones.
+- texto:
+    es: Casi todas las peticiones cruzan cinco clases que solo llaman a la siguiente
+    en: Almost every request crosses five classes that only call the next one
+  grupo: cap
+  porque:
+    es: No aportan nada.
+    en: They add nothing.
+pistas:
+- es: ¿El fallo es de forma, de vigilancia o de despliegue?
+  en: Is the fault one of shape, watching or deployment?
+explicacion:
+  es: Cambiar de estilo no siempre es el remedio.
+  en: Changing style is not always the remedy.

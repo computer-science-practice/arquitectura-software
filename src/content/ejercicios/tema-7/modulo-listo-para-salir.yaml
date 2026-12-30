@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tablas-de-cada-modulo
+- quantum-de-arquitectura
+- entrada-de-un-modulo
+enunciado:
+  es: Se quiere sacar Pagos a un servicio. El código solo se usa por su entrada, pero Informes lee la
+    tabla `pagos` con una consulta. ¿Qué hay que hacer **antes**?
+  en: Payments is to be moved out to a service. Its code is only used through its entrance, but Reports
+    reads the `payments` table with a query. What must be done **first**?
+opciones:
+- texto:
+    es: 'Nada: el código ya está bien separado'
+    en: 'Nothing: the code is already well separated'
+  porque:
+    es: Los datos no.
+    en: The data is not.
+- texto:
+    es: Que Informes pida los datos a Pagos
+    en: Have Reports ask Payments for the data
+  correcta: true
+  porque:
+    es: Si no, los dos seguirían atados por la tabla.
+    en: Otherwise, both would stay tied by the table.
+- texto:
+    es: Sacar también Informes en el mismo servicio
+    en: Move Reports out too, in the same service
+  porque:
+    es: Son trabajos distintos.
+    en: They are different jobs.
+- texto:
+    es: Hacer públicas las clases internas de Pagos
+    en: Make Payments' internal classes public
+  porque:
+    es: Sería ir hacia atrás.
+    en: That would be going backwards.
+pistas:
+- es: 'Hay dos clases de lazos: en el código y en los datos.'
+  en: 'There are two kinds of ties: in the code and in the data.'
+explicacion:
+  es: El lazo de los datos es el que más cuesta ver y deshacer.
+  en: The data tie is the hardest to see and undo.

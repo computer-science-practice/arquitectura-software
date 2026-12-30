@@ -1,0 +1,62 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- proteger-los-modulos
+enunciado:
+  es: ¿Qué manera de proteger los módulos es?
+  en: Which way of protecting modules is it?
+grupos:
+- id: len
+  nombre:
+    es: El lenguaje
+    en: The language
+- id: apt
+  nombre:
+    es: Una función de aptitud
+    en: A fitness function
+- id: men
+  nombre:
+    es: Menos llamadas
+    en: Fewer calls
+elementos:
+- texto:
+    es: Una clase sin modificador, visible solo en su paquete
+    en: A class without a modifier, visible only in its package
+  grupo: len
+  porque:
+    es: Es una regla de Java.
+    en: It is a Java rule.
+- texto:
+    es: Quitar `public` a las clases internas
+    en: Removing `public` from internal classes
+  grupo: len
+  porque:
+    es: El compilador lo impide.
+    en: The compiler prevents it.
+- texto:
+    es: Juntar dos módulos que se llaman sin parar
+    en: Joining two modules that call each other all the time
+  grupo: men
+  porque:
+    es: Eran uno.
+    en: They were one.
+- texto:
+    es: Cada cambio se revisa solo antes de publicar
+    en: Every change is checked by itself before release
+  grupo: apt
+  porque:
+    es: Vigila siempre.
+    en: It is always watching.
+- texto:
+    es: Una prueba falla si Ventas usa algo interno de Stock
+    en: A test fails if Sales uses something internal to Stock
+  grupo: apt
+  porque:
+    es: Se comprueba sola.
+    en: It checks itself.
+pistas:
+- es: ¿Lo impide el compilador, lo vigila una prueba o se reorganiza?
+  en: Does the compiler prevent it, a test watch it or is it reorganised?
+explicacion:
+  es: Las tres se usan a la vez.
+  en: All three are used at once.

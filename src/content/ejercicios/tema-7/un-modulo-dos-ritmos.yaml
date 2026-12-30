@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- monolito
+- caracteristicas-por-quantum
+enunciado:
+  es: Un monolito modular va bien. De sus siete módulos, solo el de Vídeo necesita máquinas con tarjeta
+    gráfica. Hoy todas las copias del programa la llevan, y son carísimas. ¿Qué propones?
+  en: A modular monolith works well. Of its seven modules, only Video needs machines with a graphics card.
+    Today every copy of the program has one, and they are very expensive. What do you propose?
+opciones:
+- texto:
+    es: Pasar todo a capas, que es más barato
+    en: Move everything to layers, which is cheaper
+  porque:
+    es: Las copias seguirían llevando tarjeta.
+    en: Copies would still carry a card.
+- texto:
+    es: Sacar los siete, para que todos sean iguales
+    en: Take out all seven, so that they are all equal
+  porque:
+    es: Seis no lo necesitan.
+    en: Six do not need it.
+- texto:
+    es: Sacar solo Vídeo y dejar el resto junto
+    en: Take out only Video and leave the rest together
+  correcta: true
+  porque:
+    es: Solo esa parte pide algo distinto.
+    en: Only that part asks for something different.
+- texto:
+    es: Dividir Vídeo en más módulos por dentro
+    en: Divide Video into more modules inside
+  porque:
+    es: Seguiría en el mismo programa.
+    en: It would still be in the same program.
+pistas:
+- es: ¿Cuántos módulos tienen una necesidad especial?
+  en: How many modules have a special need?
+explicacion:
+  es: No hay que elegir entre un programa y siete.
+  en: You do not have to choose between one program and seven.

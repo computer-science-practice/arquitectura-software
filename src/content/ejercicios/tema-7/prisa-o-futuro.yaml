@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- monolito-en-capas
+- monolito-modular
+- ultimo-momento-razonable
+enunciado:
+  es: Una empresa nueva no sabe aún qué partes tendrá su negocio. Tiene que salir en dos meses. ¿Qué defensa
+    del estilo en capas es más sólida?
+  en: A new company does not know yet which parts its business will have. It must launch in two months.
+    Which defence of the layered style is most solid?
+opciones:
+- texto:
+    es: Aún no se sabe por dónde cortar los módulos
+    en: It is not known yet where to cut the modules
+  correcta: true
+  porque:
+    es: Unos límites inventados saldrían mal.
+    en: Made-up boundaries would turn out wrong.
+- texto:
+    es: En capas nunca se convierte en bola de barro
+    en: Layered never turns into a ball of mud
+  porque:
+    es: También puede pasar.
+    en: It can happen too.
+- texto:
+    es: Los módulos no valen para empresas nuevas
+    en: Modules are no good for new companies
+  porque:
+    es: Valen, si se sabe cuáles.
+    en: They are, if you know which ones.
+- texto:
+    es: Luego se pasa a servicios sin esfuerzo
+    en: Later it is moved to services effortlessly
+  porque:
+    es: Desde capas cuesta más.
+    en: From layers it is harder.
+pistas:
+- es: ¿Qué falta saber para dividir por negocio?
+  en: What must you know to divide by business?
+explicacion:
+  es: 'Y se deja apuntado: "se revisará cuando sepamos qué partes hay".'
+  en: 'And you write down: "to be reviewed when we know which parts there are".'

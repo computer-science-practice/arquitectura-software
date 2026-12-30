@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- monolito
+- facilidad-de-publicar
+- elasticidad-del-sistema
+enunciado:
+  es: Un monolito guarda en su memoria el carrito de cada cliente. En rebajas se ponen tres copias, y
+    muchos clientes ven su carrito vacío. ¿Por qué?
+  en: A monolith keeps each customer's basket in its memory. In the sales three copies are set up, and
+    many customers see an empty basket. Why?
+opciones:
+- texto:
+    es: Un monolito no puede tener más de una copia
+    en: A monolith cannot have more than one copy
+  porque:
+    es: Puede, si no guarda cosas en su memoria.
+    en: It can, if it keeps nothing in its memory.
+- texto:
+    es: La base de datos borra los carritos repetidos
+    en: The database deletes repeated baskets
+  porque:
+    es: No están en la base de datos.
+    en: They are not in the database.
+- texto:
+    es: Cada petición puede ir a una copia distinta
+    en: Each request may go to a different copy
+  correcta: true
+  porque:
+    es: El carrito está en la memoria de otra.
+    en: The basket is in another one's memory.
+- texto:
+    es: El programa está en capas y no por módulos
+    en: The program is layered and not modular
+  porque:
+    es: Pasaría igual en los dos.
+    en: It would happen in both.
+pistas:
+- es: ¿Dónde se guardó el carrito y quién contesta ahora?
+  en: Where was the basket stored and who is answering now?
+explicacion:
+  es: Para poner copias, lo que importa debe estar fuera del programa, como en la base de datos.
+  en: To add copies, what matters must be outside the program, such as in the database.

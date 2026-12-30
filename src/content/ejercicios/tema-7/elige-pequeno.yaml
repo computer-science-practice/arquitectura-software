@@ -1,0 +1,35 @@
+tipo: test
+dificultad: baja
+conceptos:
+- monolito-en-capas
+enunciado:
+  es: Dos estudiantes tienen un mes para la web de una carrera popular, que se usará un solo día. ¿Qué
+    estilo eliges?
+  en: Two students have a month for the website of a fun run, which will be used on a single day. Which
+    style do you choose?
+opciones:
+- texto:
+    es: 'Ninguno: con un mes no da tiempo a tener estilo'
+    en: 'None: a month is not enough to have a style'
+  porque:
+    es: Así empieza la bola de barro.
+    en: That is how the ball of mud starts.
+- texto:
+    es: Varios servicios, por si un día la usa más gente
+    en: Several services, in case more people use it one day
+  porque:
+    es: Se usa un solo día.
+    en: It is used on a single day.
+- texto:
+    es: 'En capas: es conocido y rápido de montar'
+    en: 'Layered: it is well known and quick to set up'
+  correcta: true
+  porque:
+    es: Casi no habrá cambios.
+    en: There will be hardly any changes.
+pistas:
+- es: Poco tiempo, poca gente, poca vida.
+  en: Little time, few people, short life.
+explicacion:
+  es: Es justo el caso para el que mejor funciona.
+  en: It is exactly the case it works best for.

@@ -19,7 +19,7 @@ A condensed version of each topic, for revision.
 
 ## Styles
 
-7. Monoliths: layered and modular
+7. [Monoliths: layered and modular](tema-7/)
 8. Pipeline and microkernel
 9. Distributed systems: what gets harder
 10. Service-based, SOA and space-based

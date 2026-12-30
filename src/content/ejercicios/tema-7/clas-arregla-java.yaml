@@ -1,0 +1,61 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- entrada-de-un-modulo
+- proteger-los-modulos
+enunciado:
+  es: 'Módulo Stock: la interfaz `Existencias` es pública y `TablaStock` no debería usarse desde fuera.
+    ¿Está bien cada cosa?'
+  en: 'Stock module: the `StockLevels` interface is public and `StockTable` should not be used from outside.
+    Is each thing right?'
+grupos:
+- id: bie
+  nombre:
+    es: Bien
+    en: Right
+- id: mal
+  nombre:
+    es: Mal
+    en: Wrong
+elementos:
+- texto:
+    es: Ventas guarda una variable de tipo `Existencias`
+    en: Sales keeps a variable of type `StockLevels`
+  grupo: bie
+  porque:
+    es: Usa la entrada.
+    en: It uses the entrance.
+- texto:
+    es: Una clase de Stock usa `TablaStock`
+    en: A Stock class uses `StockTable`
+  grupo: bie
+  porque:
+    es: Está dentro.
+    en: It is inside.
+- texto:
+    es: '`TablaStock` lleva `public` para que Ventas la cree'
+    en: '`StockTable` is `public` so that Sales can create it'
+  grupo: mal
+  porque:
+    es: Enseña lo interno.
+    en: It shows what is internal.
+- texto:
+    es: '`Existencias` tiene un método que devuelve una `TablaStock`'
+    en: '`StockLevels` has a method that returns a `StockTable`'
+  grupo: mal
+  porque:
+    es: Lo interno se escapa por la entrada.
+    en: The internal part leaks through the entrance.
+- texto:
+    es: Ventas lee la tabla `stock` con SQL
+    en: Sales reads the `stock` table with SQL
+  grupo: mal
+  porque:
+    es: La tabla es de Stock.
+    en: The table belongs to Stock.
+pistas:
+- es: ¿Quién está dentro y quién fuera del módulo?
+  en: Who is inside and who is outside the module?
+explicacion:
+  es: Lo interno también se puede escapar por lo que devuelve un método.
+  en: The internal part can also leak through what a method returns.

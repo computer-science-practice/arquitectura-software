@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- monolito-modular
+- monolito-en-capas
+enunciado:
+  es: 'Un equipo dice: "Es modular, y dentro del módulo Facturas hay pantallas, reglas y consultas". Otro
+    contesta: "Entonces es en capas". ¿Quién tiene razón?'
+  en: 'One team says: "It is modular, and inside the Invoices module there are screens, rules and queries".
+    Another answers: "Then it is layered". Who is right?'
+opciones:
+- texto:
+    es: 'El segundo: si hay capas, es en capas'
+    en: 'The second: if there are layers, it is layered'
+  porque:
+    es: Tendrían que cruzar todo el programa.
+    en: They would have to cross the whole program.
+- texto:
+    es: 'Ninguno: mezclar los dos da una bola de barro'
+    en: 'Neither: mixing the two gives a ball of mud'
+  porque:
+    es: Es una combinación muy corriente.
+    en: It is a very common combination.
+- texto:
+    es: 'Los dos: es la mitad de cada uno'
+    en: 'Both: it is half of each'
+  porque:
+    es: El estilo lo da la forma general.
+    en: The style is given by the general shape.
+- texto:
+    es: 'El primero: manda la división de fuera'
+    en: 'The first: the outer division is what counts'
+  correcta: true
+  porque:
+    es: Las capas ordenan el interior de un módulo.
+    en: Layers organise the inside of a module.
+pistas:
+- es: Si cambia una norma de las facturas, ¿cuántas cajas de fuera se tocan?
+  en: If an invoice rule changes, how many outer boxes are touched?
+explicacion:
+  es: 'Una sola: la prueba es dónde cae un cambio.'
+  en: 'Just one: the test is where a change falls.'

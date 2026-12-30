@@ -1,0 +1,59 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- capa-cerrada-o-abierta
+enunciado:
+  es: 'Hay cuatro capas: Pantallas, Reglas, Comunes y Datos. Solo Comunes está **abierta**. ¿Se permite
+    cada llamada?'
+  en: 'There are four layers: Screens, Rules, Shared and Data. Only Shared is **open**. Is each call allowed?'
+grupos:
+- id: si
+  nombre:
+    es: Permitida
+    en: Allowed
+- id: 'no'
+  nombre:
+    es: Prohibida
+    en: Forbidden
+elementos:
+- texto:
+    es: Pantallas llama a Reglas
+    en: Screens calls Rules
+  grupo: si
+  porque:
+    es: Es la de debajo.
+    en: It is the one below.
+- texto:
+    es: Pantallas llama a Comunes
+    en: Screens calls Shared
+  grupo: 'no'
+  porque:
+    es: También se salta Reglas.
+    en: It also skips Rules.
+- texto:
+    es: Reglas llama a Datos
+    en: Rules calls Data
+  grupo: si
+  porque:
+    es: 'Comunes está abierta: se puede saltar.'
+    en: 'Shared is open: it can be skipped.'
+- texto:
+    es: Pantallas llama a Datos
+    en: Screens calls Data
+  grupo: 'no'
+  porque:
+    es: Se salta Reglas, que está cerrada.
+    en: It skips Rules, which is closed.
+- texto:
+    es: Reglas llama a Comunes
+    en: Rules calls Shared
+  grupo: si
+  porque:
+    es: Es la de debajo.
+    en: It is the one below.
+pistas:
+- es: ¿Qué capas se salta la llamada? ¿Están abiertas?
+  en: Which layers does the call skip? Are they open?
+explicacion:
+  es: Solo se salta lo que está abierto.
+  en: Only what is open is skipped.

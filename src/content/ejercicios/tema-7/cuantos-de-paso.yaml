@@ -1,0 +1,20 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- capas-de-paso
+enunciado:
+  es: De 200 peticiones, 170 cruzan las capas sin que nadie haga nada con ellas. ¿Qué tanto por ciento
+    es?
+  en: Out of 200 requests, 170 cross the layers without anyone doing anything with them. What percentage
+    is that?
+respuestas:
+  es:
+  - '85'
+  en:
+  - '85'
+pistas:
+- es: 170 entre 200.
+  en: 170 over 200.
+explicacion:
+  es: 'El 85 %. Muy por encima del 20 % que se considera normal: este estilo no encaja.'
+  en: '85%. Far above the 20% considered normal: this style does not fit.'

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- capa-cerrada-o-abierta
+enunciado:
+  es: ¿Qué quiere decir que una capa está **cerrada**?
+  en: What does it mean for a layer to be **closed**?
+opciones:
+- texto:
+    es: Que ya no se puede cambiar su código
+    en: Its code can no longer be changed
+  porque:
+    es: Se puede cambiar.
+    en: It can be changed.
+- texto:
+    es: Que solo la usa la persona que la hizo
+    en: Only the person who made it uses it
+  porque:
+    es: La usan las demás capas.
+    en: The other layers use it.
+- texto:
+    es: 'Que no se puede saltar: hay que pasar por ella'
+    en: 'It cannot be skipped: you have to go through it'
+  correcta: true
+  porque:
+    es: Así aísla a las de arriba de las de abajo.
+    en: That way it isolates those above from those below.
+- texto:
+    es: Que no tiene ninguna clase pública
+    en: It has no public classes
+  porque:
+    es: Entonces nadie podría usarla.
+    en: Then nobody could use it.
+pistas:
+- es: Piensa en el camino de una petición.
+  en: Think of a request's path.
+explicacion:
+  es: Si no hay un motivo para abrirla, se deja cerrada.
+  en: Unless there is a reason to open it, it stays closed.

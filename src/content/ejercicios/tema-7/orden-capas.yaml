@@ -1,0 +1,22 @@
+tipo: ordenar
+dificultad: baja
+conceptos:
+- monolito-en-capas
+enunciado:
+  es: Ordena por dónde pasa una petición, con todas las capas cerradas.
+  en: Put in order the path of a request, with all layers closed.
+pasos:
+- es: Presentación
+  en: Presentation
+- es: Negocio
+  en: Business
+- es: Acceso a datos
+  en: Data access
+- es: Base de datos
+  en: Database
+pistas:
+- es: Empieza donde hace clic la persona.
+  en: It starts where the person clicks.
+explicacion:
+  es: La respuesta vuelve por el mismo camino, al revés.
+  en: The answer comes back the same way, in reverse.

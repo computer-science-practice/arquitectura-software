@@ -1,0 +1,25 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- monolito-modular
+- tablas-de-cada-modulo
+enunciado:
+  es: Un programa en capas se pasa a modular, empezando por Avisos. Ordena.
+  en: A layered program is moved to modular, starting with Notices. Put it in order.
+pasos:
+- es: Juntar en un paquete sus pantallas, reglas y consultas
+  en: Gather its screens, rules and queries in one package
+- es: Decidir qué clases forman la entrada
+  en: Decide which classes form the entrance
+- es: Cambiar a los demás para que usen solo esa entrada
+  en: Change the others so that they only use that entrance
+- es: Quitar `public` a todo lo interno
+  en: Remove `public` from everything internal
+- es: Seguir con el módulo siguiente
+  en: Go on with the next module
+pistas:
+- es: No puedes cerrar algo mientras alguien lo usa.
+  en: You cannot close something while someone is using it.
+explicacion:
+  es: Si se quita `public` antes de tiempo, el programa no compila.
+  en: If `public` is removed too soon, the program does not compile.

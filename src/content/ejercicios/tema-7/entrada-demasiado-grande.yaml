@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- entrada-de-un-modulo
+- acoplamiento-entrante-y-saliente
+enunciado:
+  es: La entrada de Clientes tiene 64 métodos públicos, uno por cada cosa que alguien pidió. ¿Qué problema
+    hay?
+  en: Customers' entrance has 64 public methods, one for each thing someone asked for. What is the problem?
+opciones:
+- texto:
+    es: 'Casi todo está fuera: apenas se puede cambiar'
+    en: 'Almost everything is outside: hardly anything can change'
+  correcta: true
+  porque:
+    es: Alguien usa cada método.
+    en: Someone uses each method.
+- texto:
+    es: Que hace falta un módulo para cada método
+    en: Each method needs its own module
+  porque:
+    es: Serían demasiado pequeños.
+    en: They would be too small.
+- texto:
+    es: 'Ninguno: es mejor enseñar todo desde el principio'
+    en: 'None: it is better to show everything from the start'
+  porque:
+    es: Lo que se enseña ata.
+    en: What you show ties you.
+- texto:
+    es: Que Java no admite tantos métodos públicos
+    en: Java does not allow so many public methods
+  porque:
+    es: Los admite.
+    en: It does.
+pistas:
+- es: ¿Qué queda dentro que se pueda cambiar sin avisar?
+  en: What is left inside that can change without telling anyone?
+explicacion:
+  es: Una entrada ofrece trabajos, no todos los detalles.
+  en: An entrance offers jobs, not every detail.

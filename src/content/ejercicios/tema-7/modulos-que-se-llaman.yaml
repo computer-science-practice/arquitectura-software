@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- proteger-los-modulos
+- tamano-de-un-componente
+enunciado:
+  es: Para atender un pedido, Precios llama a Ofertas nueve veces y Ofertas a Precios otras cuatro. Siempre
+    cambian juntos. ¿Qué haces?
+  en: To handle an order, Prices calls Offers nine times and Offers calls Prices another four. They always
+    change together. What do you do?
+opciones:
+- texto:
+    es: Prohibir que se llamen
+    en: Forbid them to call each other
+  porque:
+    es: Se necesitan para trabajar.
+    en: They need each other to work.
+- texto:
+    es: Juntarlos en un módulo
+    en: Join them into one module
+  correcta: true
+  porque:
+    es: El límite estaba mal puesto.
+    en: The boundary was in the wrong place.
+- texto:
+    es: Hacer públicas todas sus clases
+    en: Make all their classes public
+  porque:
+    es: Se mezclarían aún más.
+    en: They would mix even more.
+- texto:
+    es: Pasar cada uno a un servicio
+    en: Move each to a service
+  porque:
+    es: Trece llamadas por la red.
+    en: Thirteen calls over the network.
+pistas:
+- es: ¿Son dos trabajos o uno?
+  en: Is it two jobs or one?
+explicacion:
+  es: Los límites se ponen donde hay pocas llamadas.
+  en: Boundaries go where there are few calls.

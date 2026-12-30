@@ -1,0 +1,26 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- monolito-en-capas
+- monolito-modular
+- bola-de-barro
+enunciado:
+  es: 'La norma de las devoluciones cambia: hay que tocar su formulario, su regla y su consulta. Ordena
+    de **menos** a más partes que revisar.'
+  en: 'The returns rule changes: its form, rule and query must be touched. Put in order from **fewest**
+    to most parts to review.'
+pasos:
+- es: Modular, con las devoluciones en su módulo
+  en: Modular, with returns in their own module
+- es: Modular, con las devoluciones repartidas entre Ventas y Almacén
+  en: Modular, with returns split between Sales and Warehouse
+- es: 'En capas: pantallas, reglas y consultas'
+  en: 'Layered: screens, rules and queries'
+- es: Una bola de barro de doscientas clases sin límites
+  en: A ball of mud with two hundred classes and no boundaries
+pistas:
+- es: Uno, dos, tres… o quién sabe.
+  en: One, two, three… or who knows.
+explicacion:
+  es: Un corte modular malo se acerca a las capas; un buen corte es lo que da la ventaja.
+  en: A bad modular cut comes close to layers; the good cut is what gives the advantage.

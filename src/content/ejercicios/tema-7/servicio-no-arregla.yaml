@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- bola-de-barro
+- quantum-de-arquitectura
+enunciado:
+  es: 'Un programa es una bola de barro. La dirección propone: "Lo partimos en diez servicios y se arregla".
+    ¿Qué es lo más probable?'
+  en: 'A program is a ball of mud. Management proposes: "We split it into ten services and it is fixed".
+    What is most likely?'
+opciones:
+- texto:
+    es: 'Queda igual: el estilo no influye en nada'
+    en: 'It stays the same: style has no influence'
+  porque:
+    es: 'Empeora: las llamadas tardan y fallan.'
+    en: 'It gets worse: calls are slow and fail.'
+- texto:
+    es: 'Se arregla: diez piezas son más fáciles que una'
+    en: 'It is fixed: ten pieces are easier than one'
+  porque:
+    es: No, si para todo hacen falta las diez.
+    en: Not if all ten are needed for everything.
+- texto:
+    es: 'Se arregla: la red obliga a poner límites'
+    en: 'It is fixed: the network forces boundaries'
+  porque:
+    es: También se puede llamar a todos por la red.
+    en: You can call everyone over the network too.
+- texto:
+    es: La misma bola, ahora con fallos de red
+    en: The same ball, now with network failures
+  correcta: true
+  porque:
+    es: Las dependencias siguen y salen por la red.
+    en: The dependencies are still there and go over the network.
+pistas:
+- es: ¿Desaparecen las flechas al partirlo?
+  en: Do the arrows disappear when it is split?
+explicacion:
+  es: 'Antes de separar hay que ordenar: primero modular.'
+  en: 'Before separating you must tidy up: first modular.'

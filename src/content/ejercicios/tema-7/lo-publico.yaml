@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- entrada-de-un-modulo
+enunciado:
+  es: ¿Qué parte de un módulo pueden usar los demás?
+  en: Which part of a module can the others use?
+opciones:
+- texto:
+    es: 'Nada: un módulo no se puede usar'
+    en: 'Nothing: a module cannot be used'
+  porque:
+    es: Entonces no serviría.
+    en: Then it would be useless.
+- texto:
+    es: 'Su entrada: unas pocas clases públicas'
+    en: 'Its entrance: a few public classes'
+  correcta: true
+  porque:
+    es: Lo demás es interno.
+    en: Everything else is internal.
+- texto:
+    es: Sus tablas, pero no sus clases
+    en: Its tables, but not its classes
+  porque:
+    es: Las tablas también son suyas.
+    en: The tables belong to it too.
+- texto:
+    es: Todo, porque están en el mismo programa
+    en: Everything, since they are in the same program
+  porque:
+    es: Poder no quiere decir deber.
+    en: Being able to does not mean you should.
+pistas:
+- es: 'Como una tienda: hay mostrador y hay almacén.'
+  en: 'Like a shop: there is a counter and a storeroom.'
+explicacion:
+  es: Lo interno puede cambiar sin avisar a nadie.
+  en: Internal things can change without telling anyone.

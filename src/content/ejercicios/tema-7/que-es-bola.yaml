@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- bola-de-barro
+enunciado:
+  es: En un programa, cualquier clase usa cualquier otra y nadie sabe qué se rompe al cambiar algo. ¿Cómo
+    se llama?
+  en: In a program, any class uses any other and nobody knows what breaks when something changes. What
+    is it called?
+opciones:
+- texto:
+    es: Monolito modular
+    en: Modular monolith
+  porque:
+    es: Ahí hay módulos con límites.
+    en: That has modules with boundaries.
+- texto:
+    es: Capa abierta
+    en: Open layer
+  porque:
+    es: Es una capa que se puede saltar.
+    en: That is a layer that can be skipped.
+- texto:
+    es: Capas de paso
+    en: Pass-through layers
+  porque:
+    es: Son capas que no hacen nada.
+    en: Those are layers that do nothing.
+- texto:
+    es: Gran bola de barro
+    en: Big ball of mud
+  correcta: true
+  porque:
+    es: No tiene arquitectura.
+    en: It has no architecture.
+pistas:
+- es: No hay ningún límite.
+  en: There are no boundaries.
+explicacion:
+  es: Se llega sin querer, con pequeños atajos.
+  en: You get there without meaning to, through small shortcuts.

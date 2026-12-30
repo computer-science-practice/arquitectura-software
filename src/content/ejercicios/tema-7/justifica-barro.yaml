@@ -1,0 +1,82 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- bola-de-barro
+- proteger-los-modulos
+- monolito-modular
+enunciado:
+  es: Un periódico tiene un programa de ocho años en el que todo usa todo. Cada cambio rompe algo. La
+    directora quiere tirarlo y hacer veinte servicios. No se puede dejar de publicar noticias ni un día.
+    Escribe tu propuesta, con los pasos y los riesgos.
+  en: A newspaper has an eight-year-old program in which everything uses everything. Every change breaks
+    something. The director wants to throw it away and build twenty services. News cannot stop being published
+    for a single day. Write your proposal, with its steps and risks.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 120
+  max: 220
+criterios:
+- es: Explica por qué veinte servicios no arreglan la mezcla
+  en: It explains why twenty services do not fix the mixing
+- es: Propone ordenar primero en módulos
+  en: It proposes tidying into modules first
+- es: Va por partes, sin parar el periódico
+  en: It goes in parts, without stopping the newspaper
+- es: Dice cómo se vigilarán los límites
+  en: It says how the boundaries will be watched
+- es: Dice cuándo sí se separaría una parte
+  en: It says when a part would be separated
+- es: Reconoce un riesgo o un coste
+  en: It admits a risk or a cost
+ejemplo:
+  es: 'El problema no es que sea un solo programa, sino que todo usa todo. Si lo partimos ahora en veinte
+    servicios, esas mismas dependencias irán por la red: habrá la misma mezcla y, además, llamadas que
+    tardan y fallan.
+
+
+    Propongo ordenarlo sin parar. Primero, con la redacción, buscaría las partes del negocio: Noticias,
+    Suscripciones, Publicidad y Comentarios. Empezaría por Comentarios, que es pequeño y, si falla, no
+    impide publicar. Juntaría su código en un módulo, le pondría una entrada y haría que los demás solo
+    usaran esa. Después, sus tablas. Y luego, el siguiente.
+
+
+    Cada módulo terminado llevaría una prueba que falla si alguien se salta su entrada. Sin ella, en un
+    año estaríamos igual.
+
+
+    Cuando estén los cuatro, miraría si alguno necesita algo distinto. Quizá Noticias tenga que aguantar
+    un millón de visitas y convenga sacarlo. Entonces será mover una caja.
+
+
+    El riesgo es que tardaremos meses en notar la mejora, y habrá presión para tomar atajos. Por eso enseñaría
+    cada mes cuántos cambios rompen algo.'
+  en: 'The problem is not that it is a single program, but that everything uses everything. If we split
+    it into twenty services now, those same dependencies will go over the network: there will be the same
+    mixing and, on top, calls that are slow and fail.
+
+
+    I propose tidying it without stopping. First, with the newsroom, I would look for the parts of the
+    business: News, Subscriptions, Advertising and Comments. I would start with Comments, which is small
+    and, if it fails, does not stop publishing. I would gather its code in a module, give it an entrance
+    and make the others use only that. Then its tables. And then the next one.
+
+
+    Each finished module would have a test that fails if anyone skips its entrance. Without it, in a year
+    we would be back where we started.
+
+
+    When all four are done, I would see whether any needs something different. News may have to cope with
+    a million visits and be worth moving out. By then it will be a matter of moving one box.
+
+
+    The risk is that it will take months to notice the improvement, and there will be pressure to take
+    shortcuts. That is why I would show every month how many changes break something.'
+pistas:
+- es: ¿Qué pasa con las flechas del dibujo si solo se parte en trozos?
+  en: What happens to the arrows in the drawing if you just cut it into pieces?
+explicacion:
+  es: 'Lo importante es el orden: primero los límites en el código, después en los datos y, si hace falta,
+    en el despliegue.'
+  en: 'What matters is the order: first the boundaries in the code, then in the data and, if needed, in
+    deployment.'

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- capas-de-paso
+- capa-cerrada-o-abierta
+enunciado:
+  es: En un programa en capas, el 15 % de las peticiones pasa de largo por la capa de reglas. Alguien
+    propone abrirla. ¿Qué le dices?
+  en: In a layered program, 15% of requests pass straight through the rules layer. Someone proposes opening
+    it. What do you say?
+opciones:
+- texto:
+    es: 'No: una capa cerrada no se puede abrir nunca'
+    en: 'No: a closed layer can never be opened'
+  porque:
+    es: Se puede, con un motivo.
+    en: It can, with a reason.
+- texto:
+    es: 'Sí: ninguna petición debería pasar de largo'
+    en: 'Yes: no request should pass straight through'
+  porque:
+    es: Alguna siempre pasa.
+    en: Some always do.
+- texto:
+    es: 'No compensa: es poco y se perdería aislamiento'
+    en: 'Not worth it: it is little and isolation would be lost'
+  correcta: true
+  porque:
+    es: Un 15 % entra en lo normal.
+    en: 15% is within normal.
+- texto:
+    es: Sí, y así se puede quitar la capa de reglas
+    en: Yes, and then the rules layer can be removed
+  porque:
+    es: El 85 % la usa.
+    en: 85% uses it.
+pistas:
+- es: Compara el 15 % con lo que se considera normal.
+  en: Compare 15% with what is considered normal.
+explicacion:
+  es: Una llamada de más en la memoria no cuesta casi nada.
+  en: One extra in-memory call costs almost nothing.

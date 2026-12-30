@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- monolito-en-capas
+- monolito-modular
+- compromiso
+enunciado:
+  es: Una empresa de cinco personas venderá el mismo programa de contabilidad durante quince años. Las
+    normas de cada impuesto cambian todos los años; la tecnología, casi nunca. ¿Qué estilo eliges?
+  en: A company of five will sell the same accounting program for fifteen years. The rules for each tax
+    change every year; the technology, hardly ever. Which style do you choose?
+opciones:
+- texto:
+    es: Modular, con un módulo por impuesto
+    en: Modular, with one module per tax
+  correcta: true
+  porque:
+    es: El cambio más repetido cae en un sitio.
+    en: The most repeated change falls in one place.
+- texto:
+    es: En capas, porque son solo cinco personas
+    en: Layered, because there are only five people
+  porque:
+    es: Cinco personas pueden con módulos.
+    en: Five people can handle modules.
+- texto:
+    es: Servicios, porque quince años son muchos
+    en: Services, because fifteen years is a long time
+  porque:
+    es: Nada pide características distintas.
+    en: Nothing asks for different characteristics.
+- texto:
+    es: En capas, porque la tecnología no cambia
+    en: Layered, because the technology does not change
+  porque:
+    es: Justo esa es la ventaja que no se usaría.
+    en: That is precisely the advantage it would not use.
+pistas:
+- es: ¿Qué cambio se repetirá quince veces?
+  en: Which change will be repeated fifteen times?
+explicacion:
+  es: El tamaño del equipo no decide aquí; el tipo de cambio, sí.
+  en: Team size does not decide here; the kind of change does.

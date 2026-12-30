@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- entrada-de-un-modulo
+enunciado:
+  es: 'Dos paquetes: `pagos` e `informes`. ¿Qué puede usar una clase de `informes`?'
+  en: 'Two packages: `payments` and `reports`. What can a class in `reports` use?'
+figura:
+  java:
+    es: "// Paquete pagos\npublic interface Cobros {\n    double cobradoHoy();\n}\n\nclass CobrosEnBase\
+      \ implements Cobros {\n    public double cobradoHoy() { return 0; }\n}"
+    en: "// Package payments\npublic interface Charges {\n    double chargedToday();\n}\n\nclass DatabaseCharges\
+      \ implements Charges {\n    public double chargedToday() { return 0; }\n}"
+opciones:
+- texto:
+    es: Las dos
+    en: Both
+  porque:
+    es: La clase solo se ve en su paquete.
+    en: The class is only visible in its package.
+- texto:
+    es: Solo la clase
+    en: Only the class
+  porque:
+    es: No lleva `public`.
+    en: It has no `public`.
+- texto:
+    es: Ninguna
+    en: Neither
+  porque:
+    es: La interfaz es pública.
+    en: The interface is public.
+- texto:
+    es: Solo la interfaz
+    en: Only the interface
+  correcta: true
+  porque:
+    es: Es lo único `public`.
+    en: It is the only `public` one.
+pistas:
+- es: Mira qué lleva `public` delante del nombre.
+  en: Look at what has `public` before its name.
+explicacion:
+  es: Es la entrada del módulo; la clase es interna.
+  en: It is the module's entrance; the class is internal.

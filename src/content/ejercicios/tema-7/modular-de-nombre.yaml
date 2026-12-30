@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- monolito-modular
+- entrada-de-un-modulo
+- bola-de-barro
+enunciado:
+  es: Un programa tiene seis carpetas con nombres del negocio. Todas las clases son públicas y cada módulo
+    usa en promedio 40 clases de los demás. ¿Qué es?
+  en: A program has six folders with business names. All classes are public and each module uses on average
+    40 classes from the others. What is it?
+opciones:
+- texto:
+    es: Seis servicios que comparten el mismo código
+    en: Six services sharing the same code
+  porque:
+    es: Es un solo programa.
+    en: It is a single program.
+- texto:
+    es: Un monolito en capas, porque todo se comunica
+    en: A layered monolith, because everything communicates
+  porque:
+    es: No hay capas.
+    en: There are no layers.
+- texto:
+    es: Un monolito modular, porque hay seis módulos
+    en: A modular monolith, because there are six modules
+  porque:
+    es: No hay entradas ni nada interno.
+    en: There are no entrances and nothing internal.
+- texto:
+    es: Una bola de barro con carpetas bien puestas
+    en: A ball of mud with tidy folders
+  correcta: true
+  porque:
+    es: Los nombres no ponen límites.
+    en: Names do not set boundaries.
+pistas:
+- es: ¿Qué se puede cambiar sin romper a otros?
+  en: What can be changed without breaking others?
+explicacion:
+  es: Lo que hace el módulo es el límite, no la carpeta.
+  en: What makes a module is the boundary, not the folder.

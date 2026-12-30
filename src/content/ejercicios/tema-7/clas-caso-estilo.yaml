@@ -1,0 +1,59 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- monolito-en-capas
+- monolito-modular
+enunciado:
+  es: Un solo programa en todos los casos. ¿Qué estilo encaja mejor?
+  en: A single program in every case. Which style fits best?
+grupos:
+- id: cap
+  nombre:
+    es: En capas
+    en: Layered
+- id: mod
+  nombre:
+    es: Modular
+    en: Modular
+elementos:
+- texto:
+    es: 'Cuatro equipos: compras, almacén, tienda y reparto'
+    en: 'Four teams: purchases, warehouse, shop and delivery'
+  grupo: mod
+  porque:
+    es: Un módulo por equipo.
+    en: One module per team.
+- texto:
+    es: Se cambiará de base de datos dos veces este año y las reglas no se tocan
+    en: The database will change twice this year and the rules will not be touched
+  grupo: cap
+  porque:
+    es: El cambio cae en una capa.
+    en: The change falls in one layer.
+- texto:
+    es: Una aseguradora que cambia las normas de cada seguro todos los meses
+    en: An insurer that changes each policy's rules every month
+  grupo: mod
+  porque:
+    es: Cada cambio, en su módulo.
+    en: Each change, in its module.
+- texto:
+    es: Un prototipo para enseñar a un inversor dentro de tres semanas
+    en: A prototype to show an investor in three weeks
+  grupo: cap
+  porque:
+    es: Rápido y de vida corta.
+    en: Quick and short-lived.
+- texto:
+    es: Dentro de un año quizá haya que sacar los pagos a otro programa
+    en: In a year payments may have to move to another program
+  grupo: mod
+  porque:
+    es: La caja ya estará hecha.
+    en: The box will already be there.
+pistas:
+- es: '¿Qué va a cambiar más: el negocio o la tecnología?'
+  en: 'What will change more: the business or the technology?'
+explicacion:
+  es: Cada estilo abarata un tipo de cambio.
+  en: Each style makes one kind of change cheap.

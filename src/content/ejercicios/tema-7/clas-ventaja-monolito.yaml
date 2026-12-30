@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- monolito
+enunciado:
+  es: ¿Es ventaja o problema de un monolito?
+  en: Is it an advantage or a problem of a monolith?
+grupos:
+- id: ven
+  nombre:
+    es: Ventaja
+    en: Advantage
+- id: pro
+  nombre:
+    es: Problema
+    en: Problem
+elementos:
+- texto:
+    es: Para cambiar una línea se publica todo
+    en: Changing one line means releasing everything
+  grupo: pro
+  porque:
+    es: Va en una pieza.
+    en: It is one piece.
+- texto:
+    es: Las llamadas entre partes son muy rápidas
+    en: Calls between parts are very fast
+  grupo: ven
+  porque:
+    es: No hay red.
+    en: There is no network.
+- texto:
+    es: Cuesta poco mantenerlo en marcha
+    en: It costs little to keep running
+  grupo: ven
+  porque:
+    es: Una pieza que vigilar.
+    en: One piece to look after.
+- texto:
+    es: Solo hay una cosa que instalar
+    en: There is only one thing to install
+  grupo: ven
+  porque:
+    es: Es sencillo.
+    en: It is simple.
+- texto:
+    es: Un error de memoria en los informes para también las ventas
+    en: A memory error in reports stops sales too
+  grupo: pro
+  porque:
+    es: Comparten programa.
+    en: They share a program.
+pistas:
+- es: ¿Ayuda o estorba al equipo?
+  en: Does it help or hinder the team?
+explicacion:
+  es: Para muchos sistemas pequeños, las ventajas pesan más.
+  en: For many small systems, the advantages weigh more.

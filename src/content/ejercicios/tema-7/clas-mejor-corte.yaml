@@ -1,0 +1,61 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- monolito-modular
+- comunicar-modulos
+enunciado:
+  es: 'Se dividirá una tienda en módulos. Cada día hay estas llamadas: Precios-Ofertas 9000, Pedidos-Precios
+    800, Pedidos-Envíos 700, Envíos-Mapas 8500, Avisos-Pedidos 600. ¿Juntos o separados?'
+  en: 'A shop will be divided into modules. Every day there are these calls: Prices-Offers 9000, Orders-Prices
+    800, Orders-Deliveries 700, Deliveries-Maps 8500, Notices-Orders 600. Together or apart?'
+grupos:
+- id: jun
+  nombre:
+    es: Mismo módulo
+    en: Same module
+- id: sep
+  nombre:
+    es: Módulos distintos
+    en: Different modules
+elementos:
+- texto:
+    es: Pedidos y Envíos
+    en: Orders and Deliveries
+  grupo: sep
+  porque:
+    es: Pocas llamadas.
+    en: Few calls.
+- texto:
+    es: Pedidos y Precios
+    en: Orders and Prices
+  grupo: sep
+  porque:
+    es: Pocas llamadas.
+    en: Few calls.
+- texto:
+    es: Precios y Ofertas
+    en: Prices and Offers
+  grupo: jun
+  porque:
+    es: Se llaman sin parar.
+    en: They call each other all the time.
+- texto:
+    es: Avisos y Pedidos
+    en: Notices and Orders
+  grupo: sep
+  porque:
+    es: Pocas llamadas.
+    en: Few calls.
+- texto:
+    es: Envíos y Mapas
+    en: Deliveries and Maps
+  grupo: jun
+  porque:
+    es: Se llaman sin parar.
+    en: They call each other all the time.
+pistas:
+- es: El límite va por donde pasan menos llamadas.
+  en: The boundary goes where fewest calls pass.
+explicacion:
+  es: 'Salen cuatro módulos: Precios y Ofertas, Envíos y Mapas, Pedidos y Avisos.'
+  en: 'Four modules come out: Prices and Offers, Deliveries and Maps, Orders, and Notices.'

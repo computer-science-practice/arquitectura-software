@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- monolito
+enunciado:
+  es: ¿Qué es un monolito?
+  en: What is a monolith?
+opciones:
+- texto:
+    es: Un sistema que se despliega como un solo programa
+    en: A system deployed as a single program
+  correcta: true
+  porque:
+    es: Se publica, se copia y se para entero.
+    en: It is released, copied and stopped whole.
+- texto:
+    es: Un programa con una sola clase y miles de líneas
+    en: A program with a single class and thousands of lines
+  porque:
+    es: Puede tener cientos de clases ordenadas.
+    en: It can have hundreds of tidy classes.
+- texto:
+    es: Un sistema que solo puede tener un usuario a la vez
+    en: A system that can only have one user at a time
+  porque:
+    es: Puede tener miles.
+    en: It can have thousands.
+- texto:
+    es: Un programa mal hecho que nadie se atreve a tocar
+    en: A badly made program nobody dares touch
+  porque:
+    es: Eso es una bola de barro.
+    en: That is a ball of mud.
+pistas:
+- es: Piensa en cómo se publica, no en cómo es por dentro.
+  en: Think about how it is released, not what it is like inside.
+explicacion:
+  es: 'Es sencillo y barato: no es un insulto.'
+  en: 'It is simple and cheap: it is not an insult.'

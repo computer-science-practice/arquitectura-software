@@ -1,0 +1,67 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- monolito-en-capas
+- monolito-modular
+enunciado:
+  es: Una cadena de guarderías quiere un programa para inscripciones, comedor, asistencia y cobros. Lo
+    harán cuatro personas y lo usarán diez años. Cada curso cambian las normas del comedor y de las ayudas.
+    ¿En capas o modular? Elige y defiéndelo.
+  en: A chain of nurseries wants a program for enrolment, meals, attendance and charges. Four people will
+    make it and it will be used for ten years. Every school year the rules on meals and grants change.
+    Layered or modular? Choose and defend it.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 80
+  max: 150
+criterios:
+- es: Elige uno con claridad
+  en: It clearly chooses one
+- es: Se apoya en qué cambia y cada cuánto
+  en: It relies on what changes and how often
+- es: Dice cuáles serían los módulos o las capas
+  en: It says what the modules or layers would be
+- es: Explica cómo se evitará que se mezclen
+  en: It explains how mixing will be avoided
+- es: Dice qué se pierde
+  en: It says what is lost
+ejemplo:
+  es: 'Lo haría modular, con cuatro módulos: Inscripciones, Comedor, Asistencia y Cobros.
+
+
+    Se usará diez años, y cada curso cambian las normas del comedor y de las ayudas. Con módulos, el cambio
+    del comedor se queda en Comedor. En capas habría que tocar pantallas, reglas y consultas todos los
+    años.
+
+
+    Cada módulo tendrá una entrada pública y sus propias tablas. Además, pondría una prueba que falle
+    si alguien usa algo interno de otro. Con cuatro personas y diez años, sin esa prueba acabaría todo
+    mezclado.
+
+
+    Se pierde algo al principio: hay que pensar los límites antes de empezar, y montarlo en capas sería
+    más rápido. También seguirá siendo un solo programa que se publica entero, pero aquí no molesta: ninguna
+    parte necesita nada especial.'
+  en: 'I would make it modular, with four modules: Enrolment, Meals, Attendance and Charges.
+
+
+    It will be used for ten years, and every school year the rules on meals and grants change. With modules,
+    the meals change stays in Meals. With layers, screens, rules and queries would have to be touched
+    every year.
+
+
+    Each module will have a public entrance and its own tables. I would also add a test that fails if
+    anyone uses something internal to another. With four people and ten years, without that test it would
+    all end up mixed.
+
+
+    Something is lost at the start: the boundaries must be thought out before beginning, and setting it
+    up in layers would be quicker. It will also still be a single program released whole, but that is
+    no trouble here: no part needs anything special.'
+pistas:
+- es: Busca el cambio que se repetirá diez veces.
+  en: Look for the change that will happen ten times.
+explicacion:
+  es: Defender las capas es posible si explicas cómo harás barato el cambio de cada curso.
+  en: Defending layers is possible if you explain how you will make each year's change cheap.

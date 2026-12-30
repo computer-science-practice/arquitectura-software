@@ -1,0 +1,71 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- entrada-de-un-modulo
+- tablas-de-cada-modulo
+- proteger-los-modulos
+enunciado:
+  es: Monolito modular. ¿Qué se incumple?
+  en: Modular monolith. What is broken?
+grupos:
+- id: ent
+  nombre:
+    es: Se salta la entrada
+    en: The entrance is skipped
+- id: tab
+  nombre:
+    es: Usa tablas ajenas
+    en: It uses others' tables
+- id: nad
+  nombre:
+    es: Nada
+    en: Nothing
+elementos:
+- texto:
+    es: Pagos cambia sus tablas y nadie más lo nota
+    en: Payments changes its tables and nobody else notices
+  grupo: nad
+  porque:
+    es: Es señal de que está bien.
+    en: It is a sign that it is right.
+- texto:
+    es: Envíos hace una consulta que une `envios` con `clientes`
+    en: Deliveries runs a query joining `deliveries` with `customers`
+  grupo: tab
+  porque:
+    es: '`clientes` no es suya.'
+    en: '`customers` is not its own.'
+- texto:
+    es: Un informe suma directamente la columna `importe` de Pagos
+    en: A report directly adds up Payments' `amount` column
+  grupo: tab
+  porque:
+    es: Se ata a esa columna.
+    en: It ties itself to that column.
+- texto:
+    es: Pedidos llama a `Precios.calcular`, que es público y está en la entrada
+    en: Orders calls `Prices.workOut`, which is public and in the entrance
+  grupo: nad
+  porque:
+    es: Es lo previsto.
+    en: It is as intended.
+- texto:
+    es: Una prueba de Ventas usa una clase interna de Stock para prepararse
+    en: A Sales test uses an internal Stock class to set itself up
+  grupo: ent
+  porque:
+    es: Las pruebas también atan.
+    en: Tests tie things too.
+- texto:
+    es: Pedidos crea un objeto de una clase interna de Precios
+    en: Orders creates an object of an internal class of Prices
+  grupo: ent
+  porque:
+    es: Debería usar la entrada.
+    en: It should use the entrance.
+pistas:
+- es: ¿Por el código, por los datos o por la puerta?
+  en: Through the code, through the data or through the door?
+explicacion:
+  es: 'Los dos atajos funcionan hoy: por eso son peligrosos.'
+  en: 'Both shortcuts work today: that is why they are dangerous.'

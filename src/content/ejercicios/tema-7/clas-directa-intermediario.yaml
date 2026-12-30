@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- comunicar-modulos
+enunciado:
+  es: Módulos de un mismo programa. ¿Llamada directa o anuncio a un intermediario?
+  en: Modules of one program. Direct call or announcement to a go-between?
+grupos:
+- id: dir
+  nombre:
+    es: Llamada directa
+    en: Direct call
+- id: anu
+  nombre:
+    es: Anuncio
+    en: Announcement
+elementos:
+- texto:
+    es: Pedidos necesita saber ya si hay existencias
+    en: Orders needs to know now whether there is stock
+  grupo: dir
+  porque:
+    es: Necesita la respuesta.
+    en: It needs the answer.
+- texto:
+    es: Un módulo usa otro en un solo sitio, y no se espera ninguno más
+    en: One module uses another in a single place, and no more are expected
+  grupo: dir
+  porque:
+    es: Lo sencillo basta.
+    en: Simple is enough.
+- texto:
+    es: Al darse de baja un socio, quien tenga datos suyos los borra
+    en: When a member leaves, whoever holds their data deletes it
+  grupo: anu
+  porque:
+    es: No se sabe quiénes serán.
+    en: It is not known who they will be.
+- texto:
+    es: Reservas pregunta el precio antes de enseñarlo
+    en: Bookings asks for the price before showing it
+  grupo: dir
+  porque:
+    es: Sin respuesta no sigue.
+    en: Without an answer it cannot go on.
+- texto:
+    es: Al vender, se enteran Puntos, Avisos e Informes, y pronto más
+    en: On a sale, Points, Notices and Reports find out, and soon more
+  grupo: anu
+  porque:
+    es: Quien vende no tiene por qué conocerlos.
+    en: The seller need not know them.
+pistas:
+- es: ¿Hace falta la respuesta? ¿Cuántos se interesan?
+  en: Is the answer needed? How many are interested?
+explicacion:
+  es: Lo directo es la opción normal; el anuncio, cuando hay motivo.
+  en: Direct is the normal option; announcing, when there is a reason.

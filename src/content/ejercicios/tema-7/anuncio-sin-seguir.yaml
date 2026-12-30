@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- comunicar-modulos
+- compromiso
+enunciado:
+  es: 'Un monolito modular usa anuncios para todo. Un pedido no llega y nadie sabe por qué: hay que seguir
+    siete anuncios de módulo en módulo. ¿Qué conclusión es más razonable?'
+  en: 'A modular monolith uses announcements for everything. An order does not arrive and nobody knows
+    why: seven announcements must be followed from module to module. Which conclusion is most reasonable?'
+opciones:
+- texto:
+    es: Hay que volver a un programa en capas
+    en: You must go back to a layered program
+  porque:
+    es: El problema es cómo se hablan, no la división.
+    en: The problem is how they talk, not the division.
+- texto:
+    es: Hay que pasar cada módulo a un servicio
+    en: Each module must become a service
+  porque:
+    es: Seguirlo costaría aún más.
+    en: Following it would cost even more.
+- texto:
+    es: Hay que quitar todos los anuncios del programa
+    en: All announcements must be removed from the program
+  porque:
+    es: Con varios interesados sí ayudan.
+    en: With several interested parties they do help.
+- texto:
+    es: Donde solo hay un interesado, basta llamar
+    en: Where only one party is interested, a call is enough
+  correcta: true
+  porque:
+    es: El intermediario se paga sin aprovecharlo.
+    en: The go-between is paid for but not used.
+pistas:
+- es: ¿Cuándo ayuda un intermediario?
+  en: When does a go-between help?
+explicacion:
+  es: Cada forma de comunicarse tiene su sitio.
+  en: Each way of communicating has its place.

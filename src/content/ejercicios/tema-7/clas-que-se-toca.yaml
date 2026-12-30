@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- monolito-en-capas
+enunciado:
+  es: 'Capas cerradas: Pantallas, Reglas, Consultas. Para cada cambio, ¿cuántas capas se tocan?'
+  en: 'Closed layers: Screens, Rules, Queries. For each change, how many layers are touched?'
+grupos:
+- id: una
+  nombre:
+    es: Una
+    en: One
+- id: tre
+  nombre:
+    es: Las tres
+    en: All three
+elementos:
+- texto:
+    es: Una consulta lenta se escribe de otra forma
+    en: A slow query is written differently
+  grupo: una
+  porque:
+    es: Solo Consultas.
+    en: Only Queries.
+- texto:
+    es: El descuento pasa del 10 al 15 %
+    en: The discount goes from 10 to 15%
+  grupo: una
+  porque:
+    es: Solo Reglas.
+    en: Only Rules.
+- texto:
+    es: El cliente puede poner, corregir y ver una nota en su pedido
+    en: The customer can add, correct and see a note on the order
+  grupo: tre
+  porque:
+    es: Cruza todo el programa.
+    en: It crosses the whole program.
+- texto:
+    es: Se pide, se comprueba y se guarda la talla de zapato
+    en: Shoe size is asked for, checked and stored
+  grupo: tre
+  porque:
+    es: Entra por arriba y llega abajo.
+    en: It comes in at the top and reaches the bottom.
+- texto:
+    es: El botón pasa a la derecha
+    en: The button moves to the right
+  grupo: una
+  porque:
+    es: Solo Pantallas.
+    en: Only Screens.
+pistas:
+- es: ¿Hay un dato nuevo que va de la pantalla a la tabla?
+  en: Is there new data going from the screen to the table?
+explicacion:
+  es: Las capas aíslan muy bien los cambios de un solo tipo.
+  en: Layers isolate changes of a single kind very well.
