@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- modulo
+enunciado:
+  es: ¿Qué es un módulo?
+  en: What is a module?
+opciones:
+- texto:
+    es: Un grupo de código relacionado, con un límite
+    en: A group of related code, with a boundary
+  correcta: true
+  porque:
+    es: Es una división lógica.
+    en: It is a logical division.
+- texto:
+    es: Una persona que se encarga de una parte
+    en: A person in charge of one part
+  porque:
+    es: Es código, no gente.
+    en: It is code, not people.
+- texto:
+    es: Un servidor donde se ejecuta parte del sistema
+    en: A server where part of the system runs
+  porque:
+    es: Un módulo no dice dónde se ejecuta.
+    en: A module does not say where it runs.
+- texto:
+    es: Un archivo de más de mil líneas de código
+    en: A file with more than a thousand lines of code
+  porque:
+    es: El tamaño no lo define.
+    en: Size does not define it.
+pistas:
+- es: En Java sería un paquete.
+  en: In Java it would be a package.
+explicacion:
+  es: Dice qué va con qué.
+  en: It says what goes with what.

@@ -1,0 +1,35 @@
+tipo: test
+dificultad: baja
+conceptos:
+- falta-de-cohesion
+enunciado:
+  es: En una clase, los métodos se reparten en dos grupos que no comparten ningún atributo ni se llaman
+    entre ellos. ¿Qué indica?
+  en: In a class, the methods fall into two groups that share no attributes and do not call each other.
+    What does that suggest?
+opciones:
+- texto:
+    es: Que la clase está muy cohesionada
+    en: That the class is very cohesive
+  porque:
+    es: Es lo contrario.
+    en: It is the opposite.
+- texto:
+    es: Que la clase tiene demasiados usuarios
+    en: That the class has too many users
+  porque:
+    es: Se mira lo de dentro, no quién la usa.
+    en: We look inside, not at who uses it.
+- texto:
+    es: Que puede haber dos clases en una
+    en: That there may be two classes in one
+  correcta: true
+  porque:
+    es: Cada grupo vive sin el otro.
+    en: Each group lives without the other.
+pistas:
+- es: ¿Se podrían separar sin tocar nada?
+  en: Could they be separated without touching anything?
+explicacion:
+  es: Es una pista; decide también si tiene sentido que vayan juntos.
+  en: It is a clue; whether they make sense together decides too.

@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- depender-de-lo-estable
+- acoplamiento-entrante-y-saliente
+enunciado:
+  es: Socios usa Cuotas, y Cuotas empieza a usar Socios para mirar un nombre. ¿Qué se pierde sobre todo?
+  en: Members uses Fees, and Fees starts using Members to look up a name. What is mainly lost?
+opciones:
+- texto:
+    es: La abstracción de los dos módulos baja a cero
+    en: The abstractness of both modules drops to zero
+  porque:
+    es: A solo mira interfaces.
+    en: A only looks at interfaces.
+- texto:
+    es: Los dos módulos pasan a tener inestabilidad 1
+    en: Both modules now have instability 1
+  porque:
+    es: 'Cada uno tiene entrante y saliente: I queda en medio.'
+    en: 'Each has incoming and outgoing: I is in the middle.'
+- texto:
+    es: 'Nada: usar solo un nombre no es una dependencia'
+    en: 'Nothing: using just a name is not a dependency'
+  porque:
+    es: Lo es, aunque sea para un dato.
+    en: It is, even for one piece of data.
+- texto:
+    es: Ya no se puede cambiar o probar uno sin el otro
+    en: One can no longer be changed or tested without the other
+  correcta: true
+  porque:
+    es: En la práctica son un solo módulo.
+    en: In practice they are a single module.
+pistas:
+- es: ¿Cuál es el estable y cuál el inestable?
+  en: Which is the stable one and which the unstable one?
+explicacion:
+  es: Se arregla pasándole a Cuotas el nombre, sin que lo vaya a buscar.
+  en: It is fixed by giving Fees the name, instead of it going to look for it.

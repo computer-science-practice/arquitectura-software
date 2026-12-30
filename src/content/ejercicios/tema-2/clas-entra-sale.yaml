@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- acoplamiento-entrante-y-saliente
+enunciado:
+  es: Mira el módulo Reservas. ¿Cada flecha es entrante o saliente **para él**?
+  en: Look at the Bookings module. Is each arrow incoming or outgoing **for it**?
+grupos:
+- id: ent
+  nombre:
+    es: Entrante
+    en: Incoming
+- id: sal
+  nombre:
+    es: Saliente
+    en: Outgoing
+elementos:
+- texto:
+    es: Informes → Reservas
+    en: Reports → Bookings
+  grupo: ent
+  porque:
+    es: Informes lo usa a él.
+    en: Reports uses it.
+- texto:
+    es: Reservas → Calendario
+    en: Bookings → Calendar
+  grupo: sal
+  porque:
+    es: Él usa Calendario.
+    en: It uses Calendar.
+- texto:
+    es: Web → Reservas
+    en: Web → Bookings
+  grupo: ent
+  porque:
+    es: Web lo usa a él.
+    en: Web uses it.
+- texto:
+    es: Reservas → Correo
+    en: Bookings → Email
+  grupo: sal
+  porque:
+    es: Él usa Correo.
+    en: It uses Email.
+- texto:
+    es: Reservas → Salas
+    en: Bookings → Rooms
+  grupo: sal
+  porque:
+    es: Él usa Salas.
+    en: It uses Rooms.
+pistas:
+- es: La flecha sale de quien necesita.
+  en: The arrow leaves the one that needs.
+explicacion:
+  es: Tiene 2 entrantes y 3 salientes.
+  en: It has 2 incoming and 3 outgoing.

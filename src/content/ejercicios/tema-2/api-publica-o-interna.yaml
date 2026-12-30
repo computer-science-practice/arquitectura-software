@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- aflojar-lazos
+- lazos-del-codigo
+enunciado:
+  es: Una biblioteca pública la usan cientos de programas de otras empresas. ¿Qué cambio **no** les obliga
+    a tocar nada?
+  en: A public library is used by hundreds of programs from other companies. Which change does **not**
+    force them to touch anything?
+opciones:
+- texto:
+    es: Calcular lo mismo por dentro de otra forma
+    en: Calculating the same thing differently inside
+  correcta: true
+  porque:
+    es: Nadie de fuera conoce lo de dentro.
+    en: Nobody outside knows the inside.
+- texto:
+    es: Cambiar de sitio dos parámetros del mismo tipo
+    en: Swapping two parameters of the same type
+  porque:
+    es: Compilaría y daría resultados equivocados.
+    en: It would compile and give wrong results.
+- texto:
+    es: Dar un nombre más claro a un método
+    en: Giving a method a clearer name
+  porque:
+    es: Es el lazo más débil, pero lo comparten cientos.
+    en: It is the weakest tie, but hundreds share it.
+- texto:
+    es: Devolver -1 en vez de 0 cuando no hay resultado
+    en: Returning -1 instead of 0 when there is no result
+  porque:
+    es: Cambia un significado que otros conocen.
+    en: It changes a meaning others know.
+pistas:
+- es: ¿Qué lazos llegan hasta fuera?
+  en: Which ties reach the outside?
+explicacion:
+  es: Hasta un lazo débil sale caro si lo comparten muchos que no puedes cambiar.
+  en: Even a weak tie is expensive when shared by many you cannot change.

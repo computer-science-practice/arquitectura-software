@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- zona-de-dolor
+- abstraccion-de-un-modulo
+enunciado:
+  es: Correos lo usan ocho módulos y no usa ninguno. Tiene cinco clases concretas y cambia cada mes. ¿Qué
+    arreglo baja más su distancia **sin** tocar quién lo usa?
+  en: Eight modules use Mail and it uses none. It has five concrete classes and changes every month. Which
+    fix lowers its distance the most **without** touching who uses it?
+opciones:
+- texto:
+    es: Partirlo en cinco módulos concretos más pequeños
+    en: Splitting it into five smaller concrete modules
+  porque:
+    es: Siguen siendo concretos y muy usados.
+    en: They are still concrete and heavily used.
+- texto:
+    es: Hacer que Correos use otros ocho módulos
+    en: Making Mail use eight other modules
+  porque:
+    es: Sube I, pero lo hace frágil sin arreglar nada.
+    en: I goes up, but it becomes fragile and nothing is fixed.
+- texto:
+    es: Que los demás dependan de interfaces suyas
+    en: Having the others depend on its interfaces
+  correcta: true
+  porque:
+    es: 'Sube A, e I sigue en 0: D baja.'
+    en: 'A goes up and I stays at 0: D goes down.'
+- texto:
+    es: Copiar sus clases dentro de cada módulo que lo usa
+    en: Copying its classes into each module that uses it
+  porque:
+    es: Cambia quién lo usa y crea lazos de algoritmo.
+    en: It changes who uses it and creates algorithm ties.
+pistas:
+- es: I es 0. ¿Qué tiene que valer A para que D baje?
+  en: I is 0. What should A be for D to go down?
+explicacion:
+  es: 'Estable y abstracto: los cambios se quedan detrás de la interfaz.'
+  en: 'Stable and abstract: the changes stay behind the interface.'

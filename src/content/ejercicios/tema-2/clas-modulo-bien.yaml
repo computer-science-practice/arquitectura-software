@@ -1,0 +1,59 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- modulo
+- modularidad
+enunciado:
+  es: Una agenda de contactos se reparte en módulos. ¿Es un buen motivo para juntar código?
+  en: A contacts app is divided into modules. Is it a good reason to put code together?
+grupos:
+- id: si
+  nombre:
+    es: Buen motivo
+    en: Good reason
+- id: 'no'
+  nombre:
+    es: Mal motivo
+    en: Bad reason
+elementos:
+- texto:
+    es: Lo escribió la misma persona
+    en: The same person wrote it
+  grupo: 'no'
+  porque:
+    es: La persona se irá; el código queda.
+    en: The person will leave; the code stays.
+- texto:
+    es: Siempre cambia a la vez
+    en: It always changes at the same time
+  grupo: si
+  porque:
+    es: Así un cambio toca un solo módulo.
+    en: That way a change touches a single module.
+- texto:
+    es: Los archivos empiezan por la misma letra
+    en: The files start with the same letter
+  grupo: 'no'
+  porque:
+    es: No tiene que ver con lo que hacen.
+    en: It has nothing to do with what they do.
+- texto:
+    es: Todo trata de los cumpleaños
+    en: It is all about birthdays
+  grupo: si
+  porque:
+    es: Va junto por lo que hace.
+    en: It belongs together because of what it does.
+- texto:
+    es: No se sabía dónde ponerlo
+    en: Nobody knew where to put it
+  grupo: 'no'
+  porque:
+    es: Así nacen los módulos cajón de sastre.
+    en: That is how junk-drawer modules are born.
+pistas:
+- es: ¿Va junto por una razón de verdad?
+  en: Is there a real reason for it to be together?
+explicacion:
+  es: Lo que cambia junto, vive junto.
+  en: What changes together lives together.

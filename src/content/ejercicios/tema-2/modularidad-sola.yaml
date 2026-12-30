@@ -1,0 +1,33 @@
+tipo: test
+dificultad: baja
+conceptos:
+- modularidad
+enunciado:
+  es: Si nadie vigila la modularidad de un sistema, ¿qué le pasa con el tiempo?
+  en: If nobody watches a system's modularity, what happens to it over time?
+opciones:
+- texto:
+    es: Se queda como estaba
+    en: It stays as it was
+  porque:
+    es: Cada cambio añade algún atajo.
+    en: Each change adds some shortcut.
+- texto:
+    es: Empeora
+    en: It gets worse
+  correcta: true
+  porque:
+    es: Los atajos se van sumando.
+    en: Shortcuts keep adding up.
+- texto:
+    es: Mejora, porque el equipo aprende
+    en: It improves, because the team learns
+  porque:
+    es: Aprender no ordena el código solo.
+    en: Learning does not tidy the code by itself.
+pistas:
+- es: Piensa en una habitación que nadie ordena.
+  en: Think of a room nobody tidies.
+explicacion:
+  es: Por eso hay que medirla.
+  en: That is why it has to be measured.

@@ -1,0 +1,33 @@
+tipo: test
+dificultad: baja
+conceptos:
+- depender-de-lo-estable
+enunciado:
+  es: ¿Hacia dónde deben ir las dependencias?
+  en: Which way should dependencies point?
+opciones:
+- texto:
+    es: Hacia los módulos más estables
+    en: Towards the more stable modules
+  correcta: true
+  porque:
+    es: Lo que apenas cambia no sacude a los demás.
+    en: What hardly changes does not shake the others.
+- texto:
+    es: Hacia los módulos que más cambian
+    en: Towards the modules that change most
+  porque:
+    es: Cada cambio arrastraría a los demás.
+    en: Each change would drag the others along.
+- texto:
+    es: Hacia los módulos más pequeños
+    en: Towards the smallest modules
+  porque:
+    es: El tamaño no cuenta.
+    en: Size does not count.
+pistas:
+- es: ¿Preferirías apoyarte en una roca o en una barca?
+  en: Would you rather lean on a rock or on a boat?
+explicacion:
+  es: Apóyate en lo que no se mueve.
+  en: Lean on what does not move.

@@ -1,0 +1,66 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- lazos-del-codigo
+- lazos-al-ejecutar
+enunciado:
+  es: ¿Se ve leyendo el código o solo al ejecutar?
+  en: Can it be seen by reading the code or only when running?
+grupos:
+- id: cod
+  nombre:
+    es: Leyendo el código
+    en: Reading the code
+- id: eje
+  nombre:
+    es: Al ejecutar
+    en: When running
+elementos:
+- texto:
+    es: Los dos esperan un número entero
+    en: Both expect an integer
+  grupo: cod
+  porque:
+    es: Es un lazo de tipo.
+    en: It is a type tie.
+- texto:
+    es: Los parámetros van en un orden fijo
+    en: The parameters go in a fixed order
+  grupo: cod
+  porque:
+    es: 'Es un lazo de posición: se ve en la llamada.'
+    en: 'It is a position tie: it is seen in the call.'
+- texto:
+    es: Hay que iniciar sesión antes de pedir los datos
+    en: You must log in before asking for the data
+  grupo: eje
+  porque:
+    es: Es un lazo de orden.
+    en: It is an order tie.
+- texto:
+    es: Si dos personas pagan a la vez, algo falla
+    en: If two people pay at once, something fails
+  grupo: eje
+  porque:
+    es: Es un lazo de momento.
+    en: It is a timing tie.
+- texto:
+    es: El total tiene que ser igual a la suma de las partes
+    en: The total must equal the sum of the parts
+  grupo: eje
+  porque:
+    es: Es un lazo de valores.
+    en: It is a values tie.
+- texto:
+    es: Los dos usan el mismo nombre de método
+    en: Both use the same method name
+  grupo: cod
+  porque:
+    es: Es un lazo de nombre.
+    en: It is a name tie.
+pistas:
+- es: '"Antes", "a la vez" y "siempre igual" suceden en marcha.'
+  en: '"Before", "at once" and "always equal" happen while running.'
+explicacion:
+  es: Los que solo se ven al ejecutar son los más fuertes.
+  en: The ones only seen when running are the strongest.

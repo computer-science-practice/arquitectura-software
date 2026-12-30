@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- falta-de-cohesion
+enunciado:
+  es: 'Una clase `Utilidades` tiene un solo atributo, un registro de errores, que usan todos sus métodos:
+    enviar correos, redondear y leer archivos. La medida dice "un grupo". ¿Está cohesionada?'
+  en: 'A `Utilities` class has a single attribute, an error log, used by all its methods: sending emails,
+    rounding and reading files. The measure says "one group". Is it cohesive?'
+opciones:
+- texto:
+    es: 'Sí: un solo grupo es la mejor nota posible'
+    en: 'Yes: a single group is the best possible score'
+  porque:
+    es: Buena nota, mal diseño.
+    en: Good score, bad design.
+- texto:
+    es: 'No: comparten el registro, no un propósito'
+    en: 'No: they share the log, not a purpose'
+  correcta: true
+  porque:
+    es: La medida solo ve la estructura.
+    en: The measure only sees structure.
+- texto:
+    es: 'No: haría falta que tuviera más atributos'
+    en: 'No: it would need to have more attributes'
+  porque:
+    es: Más atributos no le dan un propósito.
+    en: More attributes do not give it a purpose.
+- texto:
+    es: 'Sí: todos los métodos usan el mismo atributo'
+    en: 'Yes: every method uses the same attribute'
+  porque:
+    es: Es un atributo que usaría cualquier clase.
+    en: It is an attribute any class would use.
+pistas:
+- es: ¿Cómo describirías la clase en una frase, sin decir "y"?
+  en: How would you describe the class in one sentence, without saying "and"?
+explicacion:
+  es: El registro une los métodos por casualidad.
+  en: The log joins the methods by accident.

@@ -11,7 +11,7 @@ A condensed version of each topic, for revision.
 ## Thinking about architecture
 
 1. [What architecture is and what an architect decides](tema-1/)
-2. Modules, coupling and cohesion
+2. [Modules, coupling and cohesion](tema-2/)
 3. Which characteristics a system needs
 4. Measuring and guarding the characteristics
 5. Dividing a system into components

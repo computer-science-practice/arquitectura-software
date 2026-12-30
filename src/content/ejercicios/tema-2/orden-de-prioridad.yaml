@@ -1,0 +1,25 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- distancia-al-equilibrio
+- zona-de-dolor
+enunciado:
+  es: Ordena los módulos por urgencia, del que **más** merece un arreglo al que menos.
+  en: Put the modules in order of urgency, from the one that **most** deserves fixing to the least.
+pasos:
+- es: D = 0,95, muy usado y cambia cada semana
+  en: D = 0,95, heavily used and changes every week
+- es: D = 0,9, muy usado y cambia dos veces al año
+  en: D = 0,9, heavily used and changes twice a year
+- es: D = 0,9, muy usado y no ha cambiado en cinco años
+  en: D = 0,9, heavily used and unchanged for five years
+- es: D = 0,05, y cambia cada semana
+  en: D = 0,05, and changes every week
+pistas:
+- es: Una D alta solo duele si hay cambios.
+  en: A high D only hurts if there are changes.
+- es: El último está equilibrado.
+  en: The last one is balanced.
+explicacion:
+  es: Primero, dolor con cambios. El equilibrado no necesita nada, aunque cambie mucho.
+  en: First, pain with changes. The balanced one needs nothing, even if it changes a lot.

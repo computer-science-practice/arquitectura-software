@@ -1,0 +1,42 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- falta-de-cohesion
+enunciado:
+  es: Una clase `Receta` tiene los métodos `ingredientes()`, `añadirIngrediente()`, `imprimirEnPdf()`
+    y `elegirImpresora()`. Los dos primeros usan la lista de ingredientes; los otros dos, la impresora.
+    ¿La partirías? Explica por qué con lo que sabes de cohesión.
+  en: A `Recipe` class has the methods `ingredients()`, `addIngredient()`, `printToPdf()` and `choosePrinter()`.
+    The first two use the ingredient list; the other two, the printer. Would you split it? Explain why
+    with what you know about cohesion.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 40
+  max: 90
+criterios:
+- es: Dice cuántos grupos sueltos hay y por qué
+  en: It says how many loose groups there are and why
+- es: Decide si la parte y da nombre a las clases
+  en: It decides whether to split it and names the classes
+- es: Dice qué se gana al cambiar algo después
+  en: It says what is gained when something changes later
+ejemplo:
+  es: 'Sí. Hay dos grupos sueltos: los métodos de los ingredientes comparten la lista, y los de imprimir
+    comparten la impresora. Entre ellos no hay ningún atributo en común.
+
+
+    Haría una clase Receta, con los ingredientes, y otra, ImpresoraDeRecetas, que recibe una receta y
+    la imprime. Así, si cambia la impresora o el formato, no se toca la receta.'
+  en: 'Yes. There are two loose groups: the ingredient methods share the list, and the printing ones share
+    the printer. They have no attribute in common.
+
+
+    I would make a Recipe class, with the ingredients, and another, RecipePrinter, which receives a recipe
+    and prints it. That way, if the printer or the format changes, the recipe is not touched.'
+pistas:
+- es: ¿Qué atributos usa cada método?
+  en: Which attributes does each method use?
+explicacion:
+  es: Aquí el número y el sentido común dicen lo mismo; no siempre pasa.
+  en: Here the number and common sense say the same; that is not always so.

@@ -1,0 +1,33 @@
+tipo: test
+dificultad: baja
+conceptos:
+- acoplamiento-entrante-y-saliente
+enunciado:
+  es: Quince módulos usan el módulo Fechas, y él no usa ninguno. ¿Qué pasa si Fechas cambia?
+  en: Fifteen modules use the Dates module, and it uses none. What happens if Dates changes?
+opciones:
+- texto:
+    es: No pasa nada, porque él no usa ninguno
+    en: Nothing, because it uses none
+  porque:
+    es: Eso solo lo protege a él.
+    en: That only protects Dates itself.
+- texto:
+    es: Cualquiera de los quince puede romperlo
+    en: Any of the fifteen may break it
+  porque:
+    es: 'Sería al revés: él no depende de ellos.'
+    en: 'It would be the other way round: it does not depend on them.'
+- texto:
+    es: Puede romper a los quince
+    en: It may break all fifteen
+  correcta: true
+  porque:
+    es: Todos dependen de él.
+    en: They all depend on it.
+pistas:
+- es: ¿Quién necesita a quién?
+  en: Who needs whom?
+explicacion:
+  es: Con mucho acoplamiento entrante, un cambio es delicado.
+  en: With a lot of incoming coupling, a change is delicate.

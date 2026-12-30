@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- aflojar-lazos
+- lazos-del-codigo
+enunciado:
+  es: Solo hay tiempo para quitar un lazo. ¿Cuál quitas?
+  en: There is only time to remove one tie. Which one do you remove?
+opciones:
+- texto:
+    es: La misma fórmula, repetida dos veces en una clase
+    en: The same formula, repeated twice in one class
+  porque:
+    es: Es fuerte, pero está cerca.
+    en: It is strong, but close by.
+- texto:
+    es: La misma fórmula de recargo, copiada en cinco módulos
+    en: The same surcharge formula, copied in five modules
+  correcta: true
+  porque:
+    es: Es fuerte, está lejos y la comparten cinco.
+    en: It is strong, far apart and shared by five.
+- texto:
+    es: Un nombre de método que usan treinta módulos distintos
+    en: A method name used by thirty different modules
+  porque:
+    es: Lo comparten muchos, pero es el más débil.
+    en: Many share it, but it is the weakest.
+- texto:
+    es: El orden de dos parámetros en un método privado
+    en: The order of two parameters in a private method
+  porque:
+    es: No sale de la clase.
+    en: It does not leave the class.
+pistas:
+- es: Mira fuerza, distancia y cuántos lo comparten.
+  en: Look at strength, distance and how many share it.
+explicacion:
+  es: 'Fuerte, lejos y repartido: la peor mezcla.'
+  en: 'Strong, far apart and widespread: the worst mix.'

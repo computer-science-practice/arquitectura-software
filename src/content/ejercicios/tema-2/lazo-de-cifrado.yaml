@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- lazos-del-codigo
+enunciado:
+  es: La aplicación y el servidor calculan por separado el dígito de control de una tarjeta, con el mismo
+    método. Alguien lo mejora solo en el servidor y todas las tarjetas fallan. ¿Qué lazo era?
+  en: The app and the server each calculate a card's check digit, using the same method. Someone improves
+    it only on the server and every card fails. Which tie was it?
+opciones:
+- texto:
+    es: De algoritmo
+    en: Algorithm
+  correcta: true
+  porque:
+    es: Los dos tienen que calcular igual.
+    en: Both must calculate it the same way.
+- texto:
+    es: De identidad
+    en: Identity
+  porque:
+    es: No comparten un objeto.
+    en: They do not share an object.
+- texto:
+    es: De momento
+    en: Timing
+  porque:
+    es: No depende de cuándo se calcule.
+    en: It does not depend on when it is calculated.
+- texto:
+    es: De posición
+    en: Position
+  porque:
+    es: No hay parámetros descolocados.
+    en: There are no misplaced parameters.
+pistas:
+- es: ¿Qué cambió en un sitio y no en el otro?
+  en: What changed in one place and not in the other?
+explicacion:
+  es: 'Es el lazo del código más fuerte: ningún compilador avisa.'
+  en: 'It is the strongest code tie: no compiler warns you.'

@@ -1,0 +1,60 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- acoplamiento-entrante-y-saliente
+enunciado:
+  es: El módulo Facturas usa seis módulos y nadie lo usa. El módulo Clientes no usa ninguno y lo usan
+    seis. ¿De cuál habla cada frase?
+  en: The Invoices module uses six modules and nobody uses it. The Customers module uses none and six
+    use it. Which one does each sentence describe?
+grupos:
+- id: fac
+  nombre:
+    es: Facturas
+    en: Invoices
+- id: cli
+  nombre:
+    es: Clientes
+    en: Customers
+elementos:
+- texto:
+    es: Se puede reescribir sin avisar a nadie
+    en: It can be rewritten without telling anyone
+  grupo: fac
+  porque:
+    es: Nadie lo usa.
+    en: Nobody uses it.
+- texto:
+    es: Su inestabilidad es 0
+    en: Its instability is 0
+  grupo: cli
+  porque:
+    es: 0 entre 6.
+    en: 0 out of 6.
+- texto:
+    es: Conviene que tenga interfaces
+    en: It is worth giving it interfaces
+  grupo: cli
+  porque:
+    es: Así puede cambiar por dentro.
+    en: That way it can change inside.
+- texto:
+    es: Un cambio suyo puede romper a seis
+    en: A change in it may break six
+  grupo: cli
+  porque:
+    es: Seis dependen de él.
+    en: Six depend on it.
+- texto:
+    es: Se puede romper por cambios de fuera
+    en: It may break because of outside changes
+  grupo: fac
+  porque:
+    es: Depende de seis.
+    en: It depends on six.
+pistas:
+- es: Uno manda sobre muchos; el otro depende de muchos.
+  en: One rules over many; the other depends on many.
+explicacion:
+  es: 'Entrante alto: cuidado al cambiarlo. Saliente alto: cuidado con los demás.'
+  en: 'High incoming: careful when changing it. High outgoing: careful with the others.'

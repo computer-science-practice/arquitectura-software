@@ -1,0 +1,25 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- modularidad
+- aflojar-lazos
+enunciado:
+  es: Un módulo de tarifas duele cada vez que cambia. Ordena un arreglo sin sustos.
+  en: A fares module hurts every time it changes. Put a safe fix in order.
+pasos:
+- es: Mirar quién lo usa y qué lazos tiene con cada uno
+  en: See who uses it and which ties it has with each
+- es: Escribir pruebas de lo que hace hoy
+  en: Write tests for what it does today
+- es: Poner una interfaz delante, sin cambiar lo que hace
+  en: Put an interface in front, without changing what it does
+- es: Pasar a los que lo usan, uno a uno, a la interfaz
+  en: Move its users, one by one, to the interface
+- es: Cambiar lo de dentro
+  en: Change what is inside
+pistas:
+- es: Primero, entender y protegerse; el cambio de verdad, al final.
+  en: First understand and protect yourself; the real change, at the end.
+explicacion:
+  es: Cuando todos usan la interfaz, lo de dentro cambia sin que se enteren.
+  en: When everyone uses the interface, the inside changes without them noticing.

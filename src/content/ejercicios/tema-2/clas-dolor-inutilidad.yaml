@@ -1,0 +1,52 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- zona-de-dolor
+- zona-de-inutilidad
+enunciado:
+  es: ¿En qué esquina está cada módulo?
+  en: Which corner is each module in?
+grupos:
+- id: dol
+  nombre:
+    es: Zona de dolor
+    en: Zone of pain
+- id: inu
+  nombre:
+    es: Zona de inutilidad
+    en: Zone of uselessness
+elementos:
+- texto:
+    es: Un módulo de clases abstractas de un proyecto que se canceló
+    en: A module of abstract classes from a cancelled project
+  grupo: inu
+  porque:
+    es: Nadie las usa.
+    en: Nobody uses them.
+- texto:
+    es: 'Cálculo de impuestos: lo usan doce módulos y no tiene interfaces'
+    en: 'Tax calculation: twelve modules use it and it has no interfaces'
+  grupo: dol
+  porque:
+    es: Muy usado y concreto.
+    en: Heavily used and concrete.
+- texto:
+    es: Ocho interfaces "por si acaso" que nadie usa
+    en: Eight interfaces "just in case" that nobody uses
+  grupo: inu
+  porque:
+    es: Abstracto y sin usar.
+    en: Abstract and unused.
+- texto:
+    es: 'Clientes: veinte clases concretas de las que dependen todos'
+    en: 'Customers: twenty concrete classes everyone depends on'
+  grupo: dol
+  porque:
+    es: Cualquier cambio llega a todos.
+    en: Any change reaches everyone.
+pistas:
+- es: ¿Lo usa alguien?
+  en: Does anyone use it?
+explicacion:
+  es: Una duele al cambiarla; la otra sobra.
+  en: One hurts to change; the other is not needed.

@@ -1,0 +1,51 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- aflojar-lazos
+enunciado:
+  es: ¿El cambio afloja el lazo o lo aprieta?
+  en: Does the change loosen the tie or tighten it?
+grupos:
+- id: afl
+  nombre:
+    es: Lo afloja
+    en: Loosens it
+- id: apr
+  nombre:
+    es: Lo aprieta
+    en: Tightens it
+elementos:
+- texto:
+    es: Pasar un objeto con nombres en vez de seis textos en fila
+    en: Passing an object with names instead of six texts in a row
+  grupo: afl
+  porque:
+    es: De posición a nombre.
+    en: From position to name.
+- texto:
+    es: Usar `Estado.PAGADO` en vez de un `2`
+    en: Using `Status.PAID` instead of a `2`
+  grupo: afl
+  porque:
+    es: De significado a nombre.
+    en: From meaning to name.
+- texto:
+    es: Copiar el cálculo del descuento en otro módulo
+    en: Copying the discount calculation into another module
+  grupo: apr
+  porque:
+    es: Aparece un lazo de algoritmo.
+    en: An algorithm tie appears.
+- texto:
+    es: Quitar un `enum` y usar números para escribir menos
+    en: Removing an `enum` and using numbers to type less
+  grupo: apr
+  porque:
+    es: De nombre a significado.
+    en: From name to meaning.
+pistas:
+- es: ¿Será más fácil o más difícil notar que falta un cambio?
+  en: Will it be easier or harder to notice a missing change?
+explicacion:
+  es: Los nombres los comprueba el compilador.
+  en: The compiler checks names.

@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- aflojar-lazos
+enunciado:
+  es: Hay que dejar algunos lazos fuertes. ¿Dónde se pueden aceptar?
+  en: Some strong ties have to stay. Where can they be accepted?
+grupos:
+- id: ok
+  nombre:
+    es: Se puede aceptar
+    en: Acceptable
+- id: 'no'
+  nombre:
+    es: Hay que aflojarlo
+    en: Should be loosened
+elementos:
+- texto:
+    es: Una clase privada y la que la usa comparten un número con significado
+    en: A private class and the one using it share a meaningful number
+  grupo: ok
+  porque:
+    es: No sale del módulo.
+    en: It does not leave the module.
+- texto:
+    es: Dos métodos de la misma clase tienen que llamarse en orden
+    en: Two methods of the same class must be called in order
+  grupo: ok
+  porque:
+    es: Está cerca y lo ve quien toca la clase.
+    en: It is close by, and whoever touches the class sees it.
+- texto:
+    es: Tres módulos repiten la fórmula de los intereses
+    en: Three modules repeat the interest formula
+  grupo: 'no'
+  porque:
+    es: Lazo de algoritmo entre módulos.
+    en: An algorithm tie between modules.
+- texto:
+    es: Dos módulos usan el mismo nombre de método
+    en: Two modules use the same method name
+  grupo: ok
+  porque:
+    es: Es el lazo más débil.
+    en: It is the weakest tie.
+- texto:
+    es: Dos servicios de equipos distintos entienden igual el código `9`
+    en: Two services from different teams understand code `9` in the same way
+  grupo: 'no'
+  porque:
+    es: Lejos y fácil de olvidar.
+    en: Far apart and easy to forget.
+pistas:
+- es: Fuerte y cerca, vale. ¿Y fuerte y lejos?
+  en: Strong and close is fine. What about strong and far?
+explicacion:
+  es: Cuanto más lejos están dos partes, más débil debe ser el lazo.
+  en: The further apart two parts are, the weaker the tie should be.

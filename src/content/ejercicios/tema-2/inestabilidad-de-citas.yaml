@@ -1,0 +1,83 @@
+tipo: test
+dificultad: media
+conceptos:
+- inestabilidad
+- acoplamiento-entrante-y-saliente
+enunciado:
+  es: ¿Cuál es la inestabilidad de Citas?
+  en: What is the instability of Appointments?
+figura:
+  diagrama:
+    tipo: arquitectura
+    piezas:
+      c:
+        tipo: modulo
+        nombre: Citas|Appointments
+        en:
+        - 1.4
+        - 1.0
+      e0:
+        tipo: modulo
+        nombre: Web|Web
+        en:
+        - 0.0
+        - 1.0
+      s0:
+        tipo: modulo
+        nombre: Médicos|Doctors
+        en:
+        - 2.8
+        - 0.0
+      s1:
+        tipo: modulo
+        nombre: Correo|Email
+        en:
+        - 2.8
+        - 1.0
+      s2:
+        tipo: modulo
+        nombre: Salas|Rooms
+        en:
+        - 2.8
+        - 2.0
+    llamadas:
+    - de: e0
+      a: c
+    - de: c
+      a: s0
+    - de: c
+      a: s1
+    - de: c
+      a: s2
+opciones:
+- texto:
+    es: 0,3
+    en: 0,3
+  porque:
+    es: Se divide entre el total de flechas, no entre 10.
+    en: You divide by the total number of arrows, not by 10.
+- texto:
+    es: 0,25
+    en: 0,25
+  porque:
+    es: Has puesto arriba las entrantes.
+    en: You put the incoming ones on top.
+- texto:
+    es: 0,75
+    en: 0,75
+  correcta: true
+  porque:
+    es: 3 entre 4.
+    en: 3 out of 4.
+- texto:
+    es: '1'
+    en: '1'
+  porque:
+    es: Sería así si nadie lo usara.
+    en: That would be the case if nobody used it.
+pistas:
+- es: Salientes entre entrantes más salientes.
+  en: Outgoing over incoming plus outgoing.
+explicacion:
+  es: '1 entrantes y 3 salientes: 3 / 4 = 0,75.'
+  en: '1 incoming and 3 outgoing: 3 / 4 = 0,75.'

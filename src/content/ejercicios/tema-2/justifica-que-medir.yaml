@@ -1,0 +1,54 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- zona-de-dolor
+- distancia-al-equilibrio
+enunciado:
+  es: Una herramienta da D = 0,9 en dos módulos concretos y muy usados. Uno calcula la letra de los documentos
+    de identidad y no ha cambiado en ocho años. El otro calcula descuentos y cambia cada mes. Tienes una
+    semana. ¿En qué la gastas y qué harías?
+  en: A tool gives D = 0,9 for two concrete, heavily used modules. One calculates the check letter of
+    identity documents and has not changed in eight years. The other calculates discounts and changes
+    every month. You have one week. What do you spend it on and what would you do?
+idioma: web
+corrige: razonamiento
+extension:
+  min: 60
+  max: 130
+criterios:
+- es: Elige el módulo de descuentos
+  en: It chooses the discounts module
+- es: Explica por qué la misma D no pesa igual en los dos
+  en: It explains why the same D does not weigh the same in both
+- es: Propone un arreglo concreto, como poner una interfaz
+  en: It proposes a concrete fix, such as adding an interface
+- es: Dice qué se pierde o qué cuesta
+  en: It says what is lost or what it costs
+ejemplo:
+  es: 'Gastaría la semana en los descuentos. Los dos están en la zona de dolor, pero esa zona solo duele
+    al cambiar: el de la letra lleva ocho años igual, y el de descuentos rompe algo cada mes.
+
+
+    Pondría una interfaz con lo que los demás necesitan, por ejemplo "dame el precio final", y haría que
+    todos la usaran. Los descuentos nuevos quedarían detrás y los demás módulos no se enterarían.
+
+
+    Cuesta una semana sin funciones nuevas y añade una pieza más que entender. Aun así, se recupera en
+    pocos meses.'
+  en: 'I would spend the week on discounts. Both are in the zone of pain, but that zone only hurts when
+    things change: the check letter one has been the same for eight years, and the discounts one breaks
+    something every month.
+
+
+    I would add an interface with what the others need, for example "give me the final price", and have
+    everyone use it. New discounts would sit behind it and the other modules would not notice.
+
+
+    It costs a week without new features and adds one more piece to understand. Even so, it pays for itself
+    in a few months.'
+pistas:
+- es: ¿Cuál de los dos va a cambiar?
+  en: Which of the two is going to change?
+explicacion:
+  es: El número dice dónde mirar; el historial de cambios, dónde actuar.
+  en: The number says where to look; the change history, where to act.

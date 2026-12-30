@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- inestabilidad
+enunciado:
+  es: ¿Qué significa que un módulo tenga inestabilidad 1?
+  en: What does it mean for a module to have instability 1?
+opciones:
+- texto:
+    es: Que lo usan todos los demás módulos
+    en: That every other module uses it
+  porque:
+    es: Eso daría un valor cerca de 0.
+    en: That would give a value close to 0.
+- texto:
+    es: Que nadie lo usa, y él usa a otros
+    en: That nobody uses it, and it uses others
+  correcta: true
+  porque:
+    es: 'Es fácil de cambiar: nadie se entera.'
+    en: 'It is easy to change: nobody notices.'
+- texto:
+    es: Que lo ha escrito alguien sin experiencia
+    en: That someone without experience wrote it
+  porque:
+    es: Solo cuenta dependencias.
+    en: It only counts dependencies.
+- texto:
+    es: Que falla más que los demás módulos
+    en: That it fails more than the other modules
+  porque:
+    es: No habla de fallos.
+    en: It is not about failures.
+pistas:
+- es: Salientes entre el total.
+  en: Outgoing over total.
+explicacion:
+  es: Inestable quiere decir fácil de cambiar.
+  en: Unstable means easy to change.

@@ -1,0 +1,24 @@
+tipo: ordenar
+dificultad: baja
+conceptos:
+- lazos-del-codigo
+enunciado:
+  es: Ordena estos lazos del código, del más débil al más fuerte.
+  en: Put these code ties in order, from weakest to strongest.
+pasos:
+- es: Nombre
+  en: Name
+- es: Tipo
+  en: Type
+- es: Significado
+  en: Meaning
+- es: Posición
+  en: Position
+- es: Algoritmo
+  en: Algorithm
+pistas:
+- es: Empieza por el que descubre enseguida el compilador.
+  en: Start with the one the compiler finds at once.
+explicacion:
+  es: Cuanto más fuerte, más fácil es olvidar un cambio.
+  en: The stronger it is, the easier it is to forget a change.

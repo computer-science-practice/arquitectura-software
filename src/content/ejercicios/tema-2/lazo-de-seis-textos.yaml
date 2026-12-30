@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- lazos-del-codigo
+- aflojar-lazos
+enunciado:
+  es: '`enviar("Ana", "Calle 3", "Lugo", "27001")` se usa en cuatro módulos. Hay que añadir el piso tras
+    la calle. ¿Qué cambio evita que vuelva a pasar?'
+  en: '`send("Ana", "Street 3", "Lugo", "27001")` is used in four modules. The flat has to be added after
+    the street. Which change stops this from happening again?'
+opciones:
+- texto:
+    es: Pasar un objeto `Direccion` con campos con nombre
+    en: Passing an `Address` object with named fields
+  correcta: true
+  porque:
+    es: El lazo de posición pasa a ser de nombre.
+    en: The position tie becomes a name tie.
+- texto:
+    es: Poner el piso al final, para no mover los demás textos
+    en: Putting the flat at the end, so as not to move the other texts
+  porque:
+    es: Sigue siendo un lazo de posición.
+    en: It is still a position tie.
+- texto:
+    es: Copiar el método en cada módulo que lo usa
+    en: Copying the method into each module that uses it
+  porque:
+    es: Aparece un lazo de algoritmo, más fuerte.
+    en: An algorithm tie appears, which is stronger.
+- texto:
+    es: Apuntar el orden de los textos en un documento
+    en: Writing the order of the texts in a document
+  porque:
+    es: Nadie lo comprueba al compilar.
+    en: Nobody checks it at compile time.
+pistas:
+- es: ¿Qué lazo hay ahora? ¿Cuál es más débil?
+  en: Which tie is there now? Which one is weaker?
+explicacion:
+  es: Con nombres, añadir un campo no descoloca a nadie.
+  en: With names, adding a field does not misplace anyone.

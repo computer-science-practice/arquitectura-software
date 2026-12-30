@@ -1,0 +1,24 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- distancia-al-equilibrio
+- abstraccion-de-un-modulo
+- inestabilidad
+enunciado:
+  es: Al módulo Horarios lo usan 4 módulos y él usa 1. Tiene 10 tipos en total. ¿Cuántos tendrían que
+    ser interfaces para que D fuera 0?
+  en: 4 modules use the Timetables module and it uses 1. It has 10 types in total. How many of them would
+    have to be interfaces for D to be 0?
+respuestas:
+  es:
+  - '8'
+  en:
+  - '8'
+pistas:
+- es: Calcula I. ¿Cuánto tiene que valer A para que sumen 1?
+  en: Calculate I. What must A be for them to add up to 1?
+- es: A = interfaces / 10.
+  en: A = interfaces / 10.
+explicacion:
+  es: 'I = 1/5 = 0,2, así que A tiene que ser 0,8: 0,8 · 10 = 8.'
+  en: 'I = 1/5 = 0,2, so A must be 0,8: 0,8 · 10 = 8.'

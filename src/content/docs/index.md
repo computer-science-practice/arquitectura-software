@@ -32,7 +32,7 @@ Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
 ### Pensar la arquitectura
 
 1. [Qué es la arquitectura y qué decide un arquitecto](temario/tema-1/) · [resumen](resumen/tema-1/) · [ejercicios](ejercicios/tema-1/) · [examen](ejercicios/tema-1/examen/)
-2. Módulos, acoplamiento y cohesión
+2. [Módulos, acoplamiento y cohesión](temario/tema-2/) · [resumen](resumen/tema-2/) · [ejercicios](ejercicios/tema-2/) · [examen](ejercicios/tema-2/examen/)
 3. Qué características necesita un sistema
 4. Medir y vigilar las características
 5. Dividir un sistema en componentes

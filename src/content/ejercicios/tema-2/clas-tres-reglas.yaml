@@ -1,0 +1,62 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- aflojar-lazos
+enunciado:
+  es: ¿Qué regla se aplica en cada arreglo?
+  en: Which rule does each fix apply?
+grupos:
+- id: afl
+  nombre:
+    es: Aflojar
+    en: Loosen
+- id: ace
+  nombre:
+    es: Acercar
+    en: Bring closer
+- id: red
+  nombre:
+    es: Reducir quién lo comparte
+    en: Reduce who shares it
+elementos:
+- texto:
+    es: Pasar `new Rango(desde, hasta)` en vez de dos fechas seguidas a un método con siete parámetros
+    en: Passing `new Range(from, to)` instead of two dates in a row to a method with seven parameters
+  grupo: afl
+  porque:
+    es: De posición a nombre.
+    en: From position to name.
+- texto:
+    es: Cambiar `1`, `2` y `3` por `Color.ROJO`, `Color.VERDE` y `Color.AZUL`
+    en: Changing `1`, `2` and `3` to `Colour.RED`, `Colour.GREEN` and `Colour.BLUE`
+  grupo: afl
+  porque:
+    es: De significado a nombre.
+    en: From meaning to name.
+- texto:
+    es: Meter en una clase los tres métodos que hay que llamar en orden
+    en: Putting in one class the three methods that must be called in order
+  grupo: ace
+  porque:
+    es: El orden queda en un sitio.
+    en: The order stays in one place.
+- texto:
+    es: Llevar al mismo módulo las dos clases que calculan el recargo
+    en: Moving the two classes that calculate the surcharge into the same module
+  grupo: ace
+  porque:
+    es: El lazo sigue, pero cerca.
+    en: The tie remains, but close by.
+- texto:
+    es: De doce módulos que leían el archivo, ahora solo lo lee uno
+    en: Out of twelve modules that read the file, now only one does
+  grupo: red
+  porque:
+    es: El formato lo conoce uno.
+    en: Only one knows the format.
+pistas:
+- es: ¿Cambia el tipo de lazo, la distancia o el número de partes?
+  en: Does the kind of tie, the distance or the number of parts change?
+explicacion:
+  es: Las tres se pueden combinar.
+  en: All three can be combined.

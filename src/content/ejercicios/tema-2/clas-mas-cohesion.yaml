@@ -1,0 +1,72 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- falta-de-cohesion
+- modulo
+enunciado:
+  es: Un módulo Tienda hace demasiadas cosas. ¿A qué módulo nuevo va cada una, si se juntan las que cambian
+    a la vez?
+  en: A Shop module does too many things. Which new module does each one go to, if things that change
+    together are grouped?
+grupos:
+- id: pre
+  nombre:
+    es: Precios
+    en: Prices
+- id: env
+  nombre:
+    es: Envíos
+    en: Deliveries
+- id: cat
+  nombre:
+    es: Catálogo
+    en: Catalogue
+elementos:
+- texto:
+    es: El descuento de los jueves
+    en: The Thursday discount
+  grupo: pre
+  porque:
+    es: Cambia con las ofertas.
+    en: It changes with the offers.
+- texto:
+    es: El plazo de entrega de cada provincia
+    en: The delivery time for each province
+  grupo: env
+  porque:
+    es: Depende del transporte.
+    en: It depends on transport.
+- texto:
+    es: Buscar productos por nombre
+    en: Searching products by name
+  grupo: cat
+  porque:
+    es: Trabaja con las fichas.
+    en: It works with the product pages.
+- texto:
+    es: La ficha con la foto de un producto
+    en: A product's page with its photo
+  grupo: cat
+  porque:
+    es: Cambia con los productos.
+    en: It changes with the products.
+- texto:
+    es: Elegir la empresa de transporte según el peso
+    en: Choosing the carrier by weight
+  grupo: env
+  porque:
+    es: Cambia con los transportistas.
+    en: It changes with the carriers.
+- texto:
+    es: El precio especial para socios
+    en: The special price for members
+  grupo: pre
+  porque:
+    es: Es otra oferta.
+    en: It is another offer.
+pistas:
+- es: ¿Quién pediría cambiarla?
+  en: Who would ask for it to change?
+explicacion:
+  es: Si cambian por la misma razón, van juntas.
+  en: If they change for the same reason, they belong together.

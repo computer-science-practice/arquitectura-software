@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- distancia-al-equilibrio
+- inestabilidad
+- abstraccion-de-un-modulo
+enunciado:
+  es: Al módulo Tarifas lo usan 3 módulos y él usa 1. Tiene 4 tipos, y 1 es una interfaz. ¿Cuál es su
+    distancia D?
+  en: 3 modules use the Fares module and it uses 1. It has 4 types, and 1 is an interface. What is its
+    distance D?
+opciones:
+- texto:
+    es: '1'
+    en: '1'
+  porque:
+    es: Sería el peor caso, con A e I a 0 o a 1.
+    en: That would be the worst case, with A and I both at 0 or 1.
+- texto:
+    es: 0,25
+    en: 0,25
+  porque:
+    es: Eso es solo la inestabilidad.
+    en: That is only the instability.
+- texto:
+    es: 0,5
+    en: 0,5
+  correcta: true
+  porque:
+    es: '|0,25 + 0,25 − 1| = 0,5.'
+    en: '|0,25 + 0,25 − 1| = 0,5.'
+- texto:
+    es: '0'
+    en: '0'
+  porque:
+    es: Has restado A e I en vez de sumarlas.
+    en: You subtracted A and I instead of adding them.
+pistas:
+- es: Primero I y A; después |A + I − 1|.
+  en: First I and A; then |A + I − 1|.
+explicacion:
+  es: 'I = 1/4 = 0,25; A = 1/4 = 0,25; D = 0,5. Queda a medio camino: conviene mirarlo.'
+  en: 'I = 1/4 = 0,25; A = 1/4 = 0,25; D = 0,5. It is halfway: worth a look.'

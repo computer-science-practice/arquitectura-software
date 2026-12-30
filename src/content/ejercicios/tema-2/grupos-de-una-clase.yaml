@@ -1,0 +1,28 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- falta-de-cohesion
+enunciado:
+  es: ¿Cuántos grupos sueltos de métodos hay en esta clase?
+  en: How many loose groups of methods are there in this class?
+figura:
+  java:
+    es: "class Cafetera {\n    private int agua, granos, tazas;\n\n    void llenar(int ml) { agua += ml;\
+      \ }\n    boolean puedeHacer() { return agua > 40 && granos > 7; }\n    void moler() { granos +=\
+      \ 7; }\n    void apuntarTaza() { tazas++; }\n    int tazasDeHoy() { return tazas; }\n}"
+    en: "class CoffeeMaker {\n    private int water, beans, cups;\n\n    void fill(int ml) { water +=\
+      \ ml; }\n    boolean canBrew() { return water > 40 && beans > 7; }\n    void grind() { beans +=\
+      \ 7; }\n    void countCup() { cups++; }\n    int cupsToday() { return cups; }\n}"
+respuestas:
+  es:
+  - '2'
+  en:
+  - '2'
+pistas:
+- es: '`puedeHacer` usa dos atributos: ¿a quién une?'
+  en: '`canBrew` uses two attributes: whom does it join?'
+explicacion:
+  es: '`puedeHacer` une `llenar` (agua) con `moler` (granos). `apuntarTaza` y `tazasDeHoy` comparten `tazas`
+    y quedan aparte. Dos grupos.'
+  en: '`canBrew` joins `fill` (water) with `grind` (beans). `countCup` and `cupsToday` share `cups` and
+    stay apart. Two groups.'

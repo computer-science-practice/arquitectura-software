@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- abstraccion-de-un-modulo
+- compromiso
+enunciado:
+  es: Un equipo pone una interfaz delante de cada clase del sistema, también de las que nadie usa fuera
+    de su módulo. ¿Qué consigue?
+  en: A team puts an interface in front of every class in the system, even those nobody uses outside their
+    module. What does it achieve?
+opciones:
+- texto:
+    es: Que todos los módulos queden equilibrados
+    en: Leaving every module balanced
+  porque:
+    es: Los que nadie usa se equilibran siendo concretos.
+    en: Those nobody uses are balanced by being concrete.
+- texto:
+    es: Acercar muchos módulos a la zona de inutilidad
+    en: Bringing many modules closer to the zone of uselessness
+  correcta: true
+  porque:
+    es: Abstracción donde nadie la necesita.
+    en: Abstraction where nobody needs it.
+- texto:
+    es: Bajar el acoplamiento saliente de todos a cero
+    en: Lowering everyone's outgoing coupling to zero
+  porque:
+    es: Siguen usando a los demás.
+    en: They still use the others.
+- texto:
+    es: Quitar todos los lazos de significado del código
+    en: Removing every meaning tie from the code
+  porque:
+    es: Una interfaz no explica un número.
+    en: An interface does not explain a number.
+pistas:
+- es: ¿Quién se beneficia de una interfaz que no usa nadie?
+  en: Who benefits from an interface nobody uses?
+explicacion:
+  es: 'Las interfaces cuestan: se ponen donde hay otros que dependen y cambios que esconder.'
+  en: 'Interfaces have a cost: they go where others depend on you and there are changes to hide.'

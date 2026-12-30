@@ -1,0 +1,63 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- aflojar-lazos
+- lazos-del-codigo
+- lazos-al-ejecutar
+enunciado:
+  es: Dos equipos de un hospital comparten datos de citas. Hoy, los dos entienden que el estado `4` es
+    "no se presentó", los dos calculan por su cuenta la duración de una cita y los dos guardan el número
+    de huecos libres, que a veces no coincide. Di qué lazos hay, cuál arreglarías primero y cómo.
+  en: Two hospital teams share appointment data. Today, both understand that status `4` means "did not
+    attend", both calculate the length of an appointment on their own and both store the number of free
+    slots, which sometimes does not match. Say which ties there are, which one you would fix first and
+    how.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 100
+  max: 190
+criterios:
+- es: 'Nombra los tres lazos: significado, algoritmo y valores'
+  en: 'It names the three ties: meaning, algorithm and values'
+- es: Elige uno para empezar y lo razona con su fuerza o con el daño que hace
+  en: It chooses one to start with and justifies it by its strength or the damage it does
+- es: Propone cómo aflojar o quitar ese lazo
+  en: It proposes how to loosen or remove that tie
+- es: Dice qué haría con los otros dos
+  en: It says what to do with the other two
+- es: Reconoce qué se pierde con el cambio
+  en: It acknowledges what is lost with the change
+ejemplo:
+  es: 'Hay tres lazos entre equipos distintos. El estado 4 es de significado: los dos tienen que saber
+    lo que quiere decir. La duración es de algoritmo: los dos repiten el mismo cálculo. Los huecos libres
+    son de valores: dos números que siempre deberían coincidir.
+
+
+    Empezaría por los huecos. Es el lazo más fuerte y ya está haciendo daño, porque a veces no coinciden.
+    Haría que solo un equipo guardara ese número y que el otro se lo preguntara. Así deja de haber dos
+    copias que puedan separarse. A cambio, el segundo equipo depende de que el primero esté funcionando,
+    y consultar es más lento que mirar lo propio.
+
+
+    Después haría lo mismo con la duración: que la calcule uno y la mande ya hecha. El estado 4 es lo
+    más fácil: cambiar el número por un nombre, NO_PRESENTADO, compartido por los dos.'
+  en: 'There are three ties between different teams. Status 4 is a meaning tie: both must know what it
+    means. The length is an algorithm tie: both repeat the same calculation. The free slots are a values
+    tie: two numbers that should always match.
+
+
+    I would start with the slots. It is the strongest tie and is already doing damage, because sometimes
+    they do not match. I would have only one team store that number and the other ask for it. That way
+    there are no longer two copies that can drift apart. In exchange, the second team depends on the first
+    one being up, and asking is slower than looking at your own data.
+
+
+    Then I would do the same with the length: let one calculate it and send it ready-made. Status 4 is
+    the easiest: change the number for a name, DID_NOT_ATTEND, shared by both.'
+pistas:
+- es: Pon nombre a cada lazo y ordénalos por fuerza.
+  en: Name each tie and order them by strength.
+explicacion:
+  es: También se puede defender empezar por el más barato, si explicas que da resultado enseguida.
+  en: You can also defend starting with the cheapest, if you explain that it gives quick results.

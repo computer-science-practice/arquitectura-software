@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- distancia-al-equilibrio
+- inestabilidad
+- abstraccion-de-un-modulo
+enunciado:
+  es: Al módulo Mapas lo usan 4 módulos y él usa 1. Tiene 10 tipos, y 1 es una interfaz. ¿Cuál es su distancia
+    D?
+  en: 4 modules use the Maps module and it uses 1. It has 10 types, and 1 is an interface. What is its
+    distance D?
+opciones:
+- texto:
+    es: 0,2
+    en: 0,2
+  porque:
+    es: Eso es solo la inestabilidad.
+    en: That is only the instability.
+- texto:
+    es: 0,7
+    en: 0,7
+  correcta: true
+  porque:
+    es: '|0,1 + 0,2 − 1| = 0,7.'
+    en: '|0,1 + 0,2 − 1| = 0,7.'
+- texto:
+    es: 0,3
+    en: 0,3
+  porque:
+    es: Falta restar 1.
+    en: You still have to subtract 1.
+- texto:
+    es: 0,1
+    en: 0,1
+  porque:
+    es: Has restado A e I en vez de sumarlas.
+    en: You subtracted A and I instead of adding them.
+pistas:
+- es: Primero I y A; después |A + I − 1|.
+  en: First I and A; then |A + I − 1|.
+explicacion:
+  es: I = 1/5 = 0,2; A = 1/10 = 0,1; D = 0,7. Está cerca de la zona de dolor.
+  en: I = 1/5 = 0,2; A = 1/10 = 0,1; D = 0,7. It is close to the zone of pain.

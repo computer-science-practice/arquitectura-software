@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- zona-de-dolor
+enunciado:
+  es: ¿Qué módulo está en la zona de dolor?
+  en: Which module is in the zone of pain?
+opciones:
+- texto:
+    es: Uno que usan todos y es casi todo interfaces
+    en: One that everyone uses and is almost all interfaces
+  porque:
+    es: 'Está equilibrado: estable y abstracto.'
+    en: 'It is balanced: stable and abstract.'
+- texto:
+    es: Uno que usan todos y no tiene interfaces
+    en: One that everyone uses and has no interfaces
+  correcta: true
+  porque:
+    es: Muy usado y concreto.
+    en: Heavily used and concrete.
+- texto:
+    es: Uno que no usa nadie y no tiene interfaces
+    en: One that nobody uses and has no interfaces
+  porque:
+    es: 'También está equilibrado: inestable y concreto.'
+    en: 'It is balanced too: unstable and concrete.'
+- texto:
+    es: Uno que no usa nadie y es todo interfaces
+    en: One that nobody uses and is all interfaces
+  porque:
+    es: Esa es la zona de inutilidad.
+    en: That is the zone of uselessness.
+pistas:
+- es: Duele cambiarlo porque…
+  en: It hurts to change because…
+explicacion:
+  es: Cada cambio llega a muchos y no hay una interfaz que lo pare.
+  en: Each change reaches many and no interface stops it.

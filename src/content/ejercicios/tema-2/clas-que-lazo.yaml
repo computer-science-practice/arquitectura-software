@@ -1,0 +1,74 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- lazos-del-codigo
+- lazos-al-ejecutar
+enunciado:
+  es: ¿Qué lazo hay en cada caso?
+  en: Which tie is there in each case?
+grupos:
+- id: sig
+  nombre:
+    es: Significado
+    en: Meaning
+- id: pos
+  nombre:
+    es: Posición
+    en: Position
+- id: alg
+  nombre:
+    es: Algoritmo
+    en: Algorithm
+- id: val
+  nombre:
+    es: Valores
+    en: Values
+elementos:
+- texto:
+    es: En cada línea va primero el nombre y luego la edad
+    en: Each line has the name first and then the age
+  grupo: pos
+  porque:
+    es: Importa el sitio.
+    en: The place matters.
+- texto:
+    es: '`area(3, 5)`: primero el ancho y después el alto de la ventana'
+    en: '`window(3, 5)`: first the width and then the height'
+  grupo: pos
+  porque:
+    es: Al revés sería otra ventana.
+    en: The other way round it would be another window.
+- texto:
+    es: El número de piezas en caja más las vendidas tiene que dar siempre 500
+    en: Pieces in the box plus pieces sold must always add up to 500
+  grupo: val
+  porque:
+    es: Dos valores que cambian a la vez.
+    en: Two values that change together.
+- texto:
+    es: Dos programas redondean los precios con la misma regla
+    en: Two programs round prices with the same rule
+  grupo: alg
+  porque:
+    es: Los dos repiten el cálculo.
+    en: Both repeat the calculation.
+- texto:
+    es: Un precio de `-1` quiere decir "consultar"
+    en: A price of `-1` means "ask"
+  grupo: sig
+  porque:
+    es: 'El -1 no es un precio: es un aviso.'
+    en: 'The -1 is not a price: it is a signal.'
+- texto:
+    es: Una letra "B" en un archivo quiere decir "de baja"
+    en: A letter "B" in a file means "left the company"
+  grupo: sig
+  porque:
+    es: Hay que saber qué es "B".
+    en: You must know what "B" is.
+pistas:
+- es: ¿Qué tienen que saber los dos lados?
+  en: What do both sides need to know?
+explicacion:
+  es: Ponerle nombre al lazo ayuda a saber cómo aflojarlo.
+  en: Naming the tie helps to know how to loosen it.

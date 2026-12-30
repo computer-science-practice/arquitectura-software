@@ -1,0 +1,83 @@
+tipo: test
+dificultad: alta
+conceptos:
+- inestabilidad
+- depender-de-lo-estable
+enunciado:
+  es: Se borra la flecha de Informes a Ventas. ¿Qué le pasa a la inestabilidad de **Ventas**?
+  en: The arrow from Reports to Sales is removed. What happens to the instability of **Sales**?
+figura:
+  diagrama:
+    tipo: arquitectura
+    piezas:
+      inf:
+        tipo: modulo
+        nombre: Informes|Reports
+        en:
+        - 0.0
+        - 0.0
+      web:
+        tipo: modulo
+        nombre: Web|Web
+        en:
+        - 0.0
+        - 1.2
+      ven:
+        tipo: modulo
+        nombre: Ventas|Sales
+        en:
+        - 1.5
+        - 0.6
+      din:
+        tipo: modulo
+        nombre: Dinero|Money
+        en:
+        - 3.0
+        - 0.0
+      cli:
+        tipo: modulo
+        nombre: Clientes|Customers
+        en:
+        - 3.0
+        - 1.2
+    llamadas:
+    - de: inf
+      a: ven
+    - de: web
+      a: ven
+    - de: ven
+      a: din
+    - de: ven
+      a: cli
+opciones:
+- texto:
+    es: Baja de 0,5 a 0,33
+    en: It falls from 0,5 to 0,33
+  porque:
+    es: Bajaría si se quitara una saliente.
+    en: It would fall if an outgoing one were removed.
+- texto:
+    es: Sube de 0,67 a 1, porque nadie lo usa
+    en: It rises from 0,67 to 1, because nobody uses it
+  porque:
+    es: Todavía lo usa Web.
+    en: Web still uses it.
+- texto:
+    es: Sigue en 0,5, porque Ventas no cambia
+    en: It stays at 0,5, because Sales does not change
+  porque:
+    es: Las entrantes también cuentan.
+    en: Incoming ones count too.
+- texto:
+    es: Sube de 0,5 a 0,67
+    en: It rises from 0,5 to 0,67
+  correcta: true
+  porque:
+    es: De 2/4 a 2/3.
+    en: From 2/4 to 2/3.
+pistas:
+- es: Cuenta antes y después.
+  en: Count before and after.
+explicacion:
+  es: Con menos módulos encima, es un poco más fácil de cambiar.
+  en: With fewer modules on top, it is a little easier to change.

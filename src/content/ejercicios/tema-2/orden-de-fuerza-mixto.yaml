@@ -1,0 +1,25 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- lazos-del-codigo
+- lazos-al-ejecutar
+enunciado:
+  es: Ordena estos casos, del lazo más débil al más fuerte.
+  en: Put these cases in order, from the weakest tie to the strongest.
+pasos:
+- es: Dos módulos usan un método llamado `buscar`
+  en: Two modules use a method called `find`
+- es: Dos módulos saben que `X` significa "agotado"
+  en: Two modules know that `X` means "sold out"
+- es: Dos módulos repiten el cálculo de una letra de control
+  en: Two modules repeat the calculation of a check letter
+- es: Un módulo falla si el otro no ha arrancado antes
+  en: One module fails if the other has not started first
+- es: Dos módulos guardan un saldo que tiene que ser siempre igual
+  en: Two modules store a balance that must always be the same
+pistas:
+- es: Primero los del código; después, los que se ven al ejecutar.
+  en: First the ones in the code; then the ones seen when running.
+explicacion:
+  es: Nombre, significado, algoritmo, orden y valores.
+  en: Name, meaning, algorithm, order and values.

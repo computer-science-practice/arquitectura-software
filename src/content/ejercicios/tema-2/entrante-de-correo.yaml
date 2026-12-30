@@ -1,0 +1,53 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- acoplamiento-entrante-y-saliente
+enunciado:
+  es: ¿Cuál es el acoplamiento **entrante** de Correo?
+  en: What is the **incoming** coupling of Email?
+figura:
+  diagrama:
+    tipo: arquitectura
+    piezas:
+      clases:
+        tipo: modulo
+        nombre: Clases|Classes
+        en:
+        - 0.0
+        - 0.0
+      socios:
+        tipo: modulo
+        nombre: Socios|Members
+        en:
+        - 0.0
+        - 1.0
+      correo:
+        tipo: modulo
+        nombre: Correo|Email
+        en:
+        - 1.4
+        - 0.5
+      plantillas:
+        tipo: modulo
+        nombre: Plantillas|Templates
+        en:
+        - 2.8
+        - 0.5
+    llamadas:
+    - de: clases
+      a: correo
+    - de: socios
+      a: correo
+    - de: correo
+      a: plantillas
+respuestas:
+  es:
+  - '2'
+  en:
+  - '2'
+pistas:
+- es: Cuenta solo las flechas que le llegan.
+  en: Count only the arrows that reach it.
+explicacion:
+  es: 'Clases y Socios lo usan: 2. La flecha hacia Plantillas es saliente.'
+  en: 'Classes and Members use it: 2. The arrow to Templates is outgoing.'

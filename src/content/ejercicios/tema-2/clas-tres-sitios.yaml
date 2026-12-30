@@ -1,0 +1,64 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- zona-de-dolor
+- zona-de-inutilidad
+- distancia-al-equilibrio
+enunciado:
+  es: Se han medido cinco módulos. ¿Dónde está cada uno?
+  en: Five modules have been measured. Where is each one?
+grupos:
+- id: dol
+  nombre:
+    es: Zona de dolor
+    en: Zone of pain
+- id: equ
+  nombre:
+    es: Equilibrado
+    en: Balanced
+- id: inu
+  nombre:
+    es: Zona de inutilidad
+    en: Zone of uselessness
+elementos:
+- texto:
+    es: A = 0,4 e I = 0,55
+    en: A = 0,4 and I = 0,55
+  grupo: equ
+  porque:
+    es: D = 0,05.
+    en: D = 0,05.
+- texto:
+    es: A = 1 e I = 0,9
+    en: A = 1 and I = 0,9
+  grupo: inu
+  porque:
+    es: D = 0,9, con todo cerca de 1.
+    en: D = 0,9, with everything close to 1.
+- texto:
+    es: A = 0,05 e I = 0,1
+    en: A = 0,05 and I = 0,1
+  grupo: dol
+  porque:
+    es: D = 0,85, con todo cerca de 0.
+    en: D = 0,85, with everything close to 0.
+- texto:
+    es: A = 0 e I = 1
+    en: A = 0 and I = 1
+  grupo: equ
+  porque:
+    es: 'D = 0: concreto y nadie lo usa.'
+    en: 'D = 0: concrete and nobody uses it.'
+- texto:
+    es: A = 0,9 e I = 0,1
+    en: A = 0,9 and I = 0,1
+  grupo: equ
+  porque:
+    es: 'D = 0: estable y abstracto.'
+    en: 'D = 0: stable and abstract.'
+pistas:
+- es: 'Suma A e I: ¿se acerca a 1?'
+  en: 'Add A and I: is it close to 1?'
+explicacion:
+  es: A + I cerca de 1, bien; cerca de 0, dolor; cerca de 2, inutilidad.
+  en: A + I close to 1, fine; close to 0, pain; close to 2, uselessness.

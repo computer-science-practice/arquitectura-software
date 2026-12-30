@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- aflojar-lazos
+- cambiar-juntos
+enunciado:
+  es: Dos equipos comparten un archivo donde la columna 4 a veces va vacía, y vacía quiere decir "pagado
+    en efectivo". Un equipo empieza a dejarla vacía cuando **no se sabe**. ¿Qué pasará?
+  en: Two teams share a file where column 4 is sometimes empty, and empty means "paid in cash". One team
+    starts leaving it empty when it is **not known**. What will happen?
+opciones:
+- texto:
+    es: Nada fallará, y los datos saldrán mal
+    en: Nothing will fail, and the data will be wrong
+  correcta: true
+  porque:
+    es: Los lazos de significado se rompen en silencio.
+    en: Meaning ties break silently.
+- texto:
+    es: El compilador avisará al otro equipo
+    en: The compiler will warn the other team
+  porque:
+    es: No comprueba lo que quiere decir un hueco.
+    en: It does not check what a blank means.
+- texto:
+    es: No pasará nada malo, porque la columna sigue ahí
+    en: Nothing bad, because the column is still there
+  porque:
+    es: Ha cambiado lo que significa.
+    en: What it means has changed.
+- texto:
+    es: El programa se parará con un error claro
+    en: The program will stop with a clear error
+  porque:
+    es: El archivo sigue siendo válido.
+    en: The file is still valid.
+pistas:
+- es: ¿Quién se da cuenta de que un hueco ya no significa lo mismo?
+  en: Who notices that a blank no longer means the same?
+explicacion:
+  es: Por eso los lazos fuertes son peligrosos entre equipos.
+  en: That is why strong ties are dangerous between teams.

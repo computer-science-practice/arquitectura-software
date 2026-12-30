@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- lazos-del-codigo
+- cambiar-juntos
+enunciado:
+  es: ¿Cuál de estos descuidos descubre el compilador de Java?
+  en: Which of these slips does the Java compiler find?
+opciones:
+- texto:
+    es: Usar un `2` cuando "pagado" ha pasado a ser el `3`
+    en: Using a `2` when "paid" has become `3`
+  porque:
+    es: 'Los dos son números: compila.'
+    en: 'Both are numbers: it compiles.'
+- texto:
+    es: Llamar a un método con su nombre antiguo
+    en: Calling a method by its old name
+  correcta: true
+  porque:
+    es: El nombre ya no existe.
+    en: The name no longer exists.
+- texto:
+    es: Redondear los céntimos de otra forma en un módulo
+    en: Rounding the cents differently in one module
+  porque:
+    es: El cálculo es válido, aunque no coincida.
+    en: The calculation is valid, even if it does not match.
+- texto:
+    es: 'Dar la vuelta a dos textos: `viaje("Teruel", "Soria")`'
+    en: 'Swapping two texts: `trip("Teruel", "Soria")`'
+  porque:
+    es: 'Los dos son textos: compila.'
+    en: 'Both are texts: it compiles.'
+pistas:
+- es: El compilador mira nombres y tipos.
+  en: The compiler looks at names and types.
+explicacion:
+  es: Por eso interesa convertir los demás lazos en nombres.
+  en: That is why it pays to turn the other ties into names.

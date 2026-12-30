@@ -1,0 +1,33 @@
+tipo: test
+dificultad: baja
+conceptos:
+- inestabilidad
+enunciado:
+  es: La pantalla de inicio cambia cada semana. ¿Cómo conviene que sea?
+  en: The home screen changes every week. What should it be like?
+opciones:
+- texto:
+    es: Da lo mismo, porque es una pantalla
+    en: It does not matter, because it is a screen
+  porque:
+    es: Importa quién la usa, no lo que es.
+    en: What matters is who uses it, not what it is.
+- texto:
+    es: 'Inestable: que nadie dependa de ella'
+    en: 'Unstable: nobody depending on it'
+  correcta: true
+  porque:
+    es: Así se cambia sin romper nada.
+    en: That way it changes without breaking anything.
+- texto:
+    es: 'Estable: que todos dependan de ella'
+    en: 'Stable: everyone depending on it'
+  porque:
+    es: Cada semana rompería a todos.
+    en: It would break everyone every week.
+pistas:
+- es: ¿Quién sufre cuando cambia?
+  en: Who suffers when it changes?
+explicacion:
+  es: Lo que cambia mucho, en el lado inestable.
+  en: What changes a lot belongs on the unstable side.

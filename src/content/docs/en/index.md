@@ -33,7 +33,7 @@ Each topic builds on the previous ones, so it is best to follow the order.
 ### Thinking about architecture
 
 1. [What architecture is and what an architect decides](temario/tema-1/) · [summary](resumen/tema-1/) · [exercises](ejercicios/tema-1/) · [exam](ejercicios/tema-1/examen/)
-2. Modules, coupling and cohesion
+2. [Modules, coupling and cohesion](temario/tema-2/) · [summary](resumen/tema-2/) · [exercises](ejercicios/tema-2/) · [exam](ejercicios/tema-2/examen/)
 3. Which characteristics a system needs
 4. Measuring and guarding the characteristics
 5. Dividing a system into components

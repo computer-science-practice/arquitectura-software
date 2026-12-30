@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- inestabilidad
+- distancia-al-equilibrio
+enunciado:
+  es: El módulo P tiene A = 0 e I = 1. El módulo Q tiene A = 0 e I = 0. Los dos cambian cada semana. ¿Cuál
+    preocupa?
+  en: Module P has A = 0 and I = 1. Module Q has A = 0 and I = 0. Both change every week. Which one is
+    worrying?
+opciones:
+- texto:
+    es: P, porque es inestable y puede fallar en cualquier momento
+    en: P, because it is unstable and may fail at any moment
+  porque:
+    es: Inestable es fácil de cambiar, no que falle.
+    en: Unstable means easy to change, not that it fails.
+- texto:
+    es: Q, porque cada cambio llega a quienes lo usan
+    en: Q, because each change reaches those who use it
+  correcta: true
+  porque:
+    es: Está en la zona de dolor.
+    en: It is in the zone of pain.
+- texto:
+    es: Ninguno, porque a los dos les falta poco para A = 1
+    en: Neither, because both are close to A = 1
+  porque:
+    es: Los dos tienen A = 0.
+    en: Both have A = 0.
+- texto:
+    es: Los dos por igual, porque tienen A = 0
+    en: Both equally, because they have A = 0
+  porque:
+    es: 'P es concreto pero nadie lo usa: D = 0.'
+    en: 'P is concrete but nobody uses it: D = 0.'
+pistas:
+- es: Calcula D para cada uno.
+  en: Calculate D for each.
+explicacion:
+  es: D de P = 0; D de Q = 1.
+  en: P's D = 0; Q's D = 1.

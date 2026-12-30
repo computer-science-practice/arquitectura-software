@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- distancia-al-equilibrio
+- inestabilidad
+enunciado:
+  es: Un equipo ve que su módulo tiene A = 0 e I = 0. Para "arreglarlo", lo hace depender de otros doce
+    módulos que no necesita. D baja. ¿Ha mejorado?
+  en: A team sees its module has A = 0 and I = 0. To "fix it", they make it depend on twelve other modules
+    it does not need. D goes down. Has it improved?
+opciones:
+- texto:
+    es: 'Sí: un módulo inestable es fácil de cambiar'
+    en: 'Yes: an unstable module is easy to change'
+  porque:
+    es: Lo sigue usando mucha gente.
+    en: Many still use it.
+- texto:
+    es: 'Sí: con la D más baja, el módulo está mejor'
+    en: 'Yes: with a lower D, the module is better'
+  porque:
+    es: Se ha perseguido el número, no el problema.
+    en: They chased the number, not the problem.
+- texto:
+    es: 'No: ahora además se rompe por culpa de otros'
+    en: 'No: now it also breaks because of others'
+  correcta: true
+  porque:
+    es: Los que lo usan siguen igual de atados, y él depende de doce.
+    en: Those using it are just as tied, and it depends on twelve.
+- texto:
+    es: No, porque D no ha cambiado nada
+    en: No, because D has not changed at all
+  porque:
+    es: D sí baja; eso es lo engañoso.
+    en: D does go down; that is the misleading part.
+pistas:
+- es: ¿Qué sufre quien usa el módulo antes y después?
+  en: What do its users suffer before and after?
+explicacion:
+  es: Una medida es una pista. Si se mejora solo el número, deja de servir.
+  en: A measure is a clue. If only the number improves, it stops being useful.

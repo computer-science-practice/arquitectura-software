@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- lazos-al-ejecutar
+enunciado:
+  es: Dos módulos usan un contador de plazas. Cada uno crea el suyo, con el mismo valor al empezar, y
+    se venden plazas de más. ¿Qué lazo se ha roto?
+  en: Two modules use a counter of places. Each creates its own, with the same starting value, and too
+    many places are sold. Which tie was broken?
+opciones:
+- texto:
+    es: 'De nombre: los contadores se llaman distinto'
+    en: 'Name: the counters have different names'
+  porque:
+    es: Con el mismo nombre fallaría igual.
+    en: With the same name it would still fail.
+- texto:
+    es: 'De posición: los parámetros están cambiados'
+    en: 'Position: the parameters are swapped'
+  porque:
+    es: No se habla de parámetros.
+    en: Parameters are not mentioned.
+- texto:
+    es: 'De tipo: un contador es entero y el otro no'
+    en: 'Type: one counter is an integer and the other is not'
+  porque:
+    es: Los dos cuentan bien, cada uno por su lado.
+    en: Both count correctly, each on its own.
+- texto:
+    es: 'De identidad: tenía que ser el mismo contador'
+    en: 'Identity: it had to be the same counter'
+  correcta: true
+  porque:
+    es: Uno igual no basta.
+    en: An equal one is not enough.
+pistas:
+- es: ¿Igual o el mismo?
+  en: Equal or the same?
+explicacion:
+  es: Es el lazo más fuerte de todos.
+  en: It is the strongest tie of all.

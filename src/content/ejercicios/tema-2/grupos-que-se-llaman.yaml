@@ -1,0 +1,28 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- falta-de-cohesion
+enunciado:
+  es: ¿Cuántos grupos sueltos hay en esta clase?
+  en: How many loose groups are there in this class?
+figura:
+  java:
+    es: "class Carta {\n    private String texto, sello;\n\n    int palabras() { return texto.split(\"\
+      \ \").length; }\n    boolean esLarga() { return palabras() > 300; }\n    void franquear(String s)\
+      \ { sello = s; }\n    boolean lista() { return esLarga() && sello != null; }\n}"
+    en: "class Letter {\n    private String text, stamp;\n\n    int words() { return text.split(\" \"\
+      ).length; }\n    boolean isLong() { return words() > 300; }\n    void addStamp(String s) { stamp\
+      \ = s; }\n    boolean ready() { return isLong() && stamp != null; }\n}"
+respuestas:
+  es:
+  - '1'
+  en:
+  - '1'
+pistas:
+- es: Llamar a otro método también une.
+  en: Calling another method also joins.
+explicacion:
+  es: '`esLarga` llama a `palabras`; `lista` llama a `esLarga` y usa `sello`, igual que `franquear`. Todo
+    queda unido: un grupo.'
+  en: '`isLong` calls `words`; `ready` calls `isLong` and uses `stamp`, just like `addStamp`. Everything
+    is joined: one group.'

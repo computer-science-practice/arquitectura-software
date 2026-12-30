@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- distancia-al-equilibrio
+- inestabilidad
+- abstraccion-de-un-modulo
+enunciado:
+  es: Al módulo Permisos lo usan 9 módulos y él usa 1. Tiene 10 tipos, y 8 son interfaces. ¿Cuál es su
+    distancia D?
+  en: 9 modules use the Permissions module and it uses 1. It has 10 types, and 8 are interfaces. What
+    is its distance D?
+opciones:
+- texto:
+    es: 0,9
+    en: 0,9
+  porque:
+    es: Falta restar 1.
+    en: You still have to subtract 1.
+- texto:
+    es: 0,1
+    en: 0,1
+  correcta: true
+  porque:
+    es: '|0,8 + 0,1 − 1| = 0,1.'
+    en: '|0,8 + 0,1 − 1| = 0,1.'
+- texto:
+    es: 0,8
+    en: 0,8
+  porque:
+    es: Eso es solo la abstracción.
+    en: That is only the abstractness.
+- texto:
+    es: 0,7
+    en: 0,7
+  porque:
+    es: Has restado A e I en vez de sumarlas.
+    en: You subtracted A and I instead of adding them.
+pistas:
+- es: Primero I y A; después |A + I − 1|.
+  en: First I and A; then |A + I − 1|.
+explicacion:
+  es: 'I = 1/10 = 0,1; A = 8/10 = 0,8; D = 0,1. Estable y abstracto: equilibrado.'
+  en: 'I = 1/10 = 0,1; A = 8/10 = 0,8; D = 0,1. Stable and abstract: balanced.'

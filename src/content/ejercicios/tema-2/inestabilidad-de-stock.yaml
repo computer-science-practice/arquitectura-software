@@ -1,0 +1,83 @@
+tipo: test
+dificultad: media
+conceptos:
+- inestabilidad
+- acoplamiento-entrante-y-saliente
+enunciado:
+  es: ¿Cuál es la inestabilidad de Stock?
+  en: What is the instability of Stock?
+figura:
+  diagrama:
+    tipo: arquitectura
+    piezas:
+      c:
+        tipo: modulo
+        nombre: Stock|Stock
+        en:
+        - 1.4
+        - 1.0
+      e0:
+        tipo: modulo
+        nombre: Tienda|Shop
+        en:
+        - 0.0
+        - 0.0
+      e1:
+        tipo: modulo
+        nombre: Informes|Reports
+        en:
+        - 0.0
+        - 1.0
+      e2:
+        tipo: modulo
+        nombre: Web|Web
+        en:
+        - 0.0
+        - 2.0
+      s0:
+        tipo: modulo
+        nombre: Proveedores|Suppliers
+        en:
+        - 2.8
+        - 1.0
+    llamadas:
+    - de: e0
+      a: c
+    - de: e1
+      a: c
+    - de: e2
+      a: c
+    - de: c
+      a: s0
+opciones:
+- texto:
+    es: 0,75
+    en: 0,75
+  porque:
+    es: Has puesto arriba las entrantes.
+    en: You put the incoming ones on top.
+- texto:
+    es: 0,1
+    en: 0,1
+  porque:
+    es: Se divide entre el total de flechas, no entre 10.
+    en: You divide by the total number of arrows, not by 10.
+- texto:
+    es: 0,25
+    en: 0,25
+  correcta: true
+  porque:
+    es: 1 entre 4.
+    en: 1 out of 4.
+- texto:
+    es: '1'
+    en: '1'
+  porque:
+    es: Sería así si nadie lo usara.
+    en: That would be the case if nobody used it.
+pistas:
+- es: Salientes entre entrantes más salientes.
+  en: Outgoing over incoming plus outgoing.
+explicacion:
+  es: '3 entrantes y 1 salientes: 1 / 4 = 0,25.'
+  en: '3 incoming and 1 outgoing: 1 / 4 = 0,25.'

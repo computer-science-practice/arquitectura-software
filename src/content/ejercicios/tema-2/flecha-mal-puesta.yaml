@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- depender-de-lo-estable
+- inestabilidad
+enunciado:
+  es: Un módulo de fechas (I = 0,1) empieza a usar el de ofertas (I = 0,9), que cambia cada semana. ¿Qué
+    problema hay?
+  en: A dates module (I = 0,1) starts using the offers one (I = 0,9), which changes every week. What is
+    the problem?
+opciones:
+- texto:
+    es: 'Ninguno: ofertas es más fácil de cambiar'
+    en: 'None: offers is easier to change'
+  porque:
+    es: Precisamente por eso es mal apoyo.
+    en: That is exactly why it is bad support.
+- texto:
+    es: Fechas pasa a ser un módulo abstracto
+    en: Dates becomes an abstract module
+  porque:
+    es: Usar otro módulo no añade interfaces.
+    en: Using another module does not add interfaces.
+- texto:
+    es: Ofertas ya no podrá volver a cambiar nunca más
+    en: Offers will never be able to change again
+  porque:
+    es: Podrá, pero sacudirá a más gente.
+    en: It will, but it will shake more people.
+- texto:
+    es: Fechas, que muchos usan, hereda los cambios de ofertas
+    en: Dates, which many use, inherits the changes in offers
+  correcta: true
+  porque:
+    es: La flecha va hacia lo menos estable.
+    en: The arrow points to what is less stable.
+pistas:
+- es: ¿Hacia dónde deben ir las flechas?
+  en: Which way should arrows point?
+explicacion:
+  es: Lo estable no debe apoyarse en lo que se mueve.
+  en: What is stable should not lean on what moves.

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- modulo
+- modularidad
+enunciado:
+  es: Hay que añadir el recargo por maleta grande. Los precios están en Tarifas; la ficha del viaje, en
+    Viajes; y Útiles guarda "lo que no cabe en otro sitio". ¿Dónde va?
+  en: A surcharge for large suitcases has to be added. Prices are in Fares; the trip's details, in Trips;
+    and Utilities holds "whatever does not fit elsewhere". Where does it go?
+opciones:
+- texto:
+    es: En Tarifas
+    en: In Fares
+  correcta: true
+  porque:
+    es: Cambiará cuando cambien los precios.
+    en: It will change when prices change.
+- texto:
+    es: En Viajes, porque la maleta va en el autobús
+    en: In Trips, because the suitcase travels on the coach
+  porque:
+    es: El recargo es un precio.
+    en: The surcharge is a price.
+- texto:
+    es: En Útiles, para no molestar a nadie
+    en: In Utilities, so as not to bother anyone
+  porque:
+    es: Así crece un cajón de sastre del que acaban dependiendo todos.
+    en: That is how a junk drawer everyone depends on grows.
+- texto:
+    es: En los tres, para tenerlo siempre a mano
+    en: In all three, to always have it at hand
+  porque:
+    es: Serían tres copias que cambiar a la vez.
+    en: That would be three copies to change at once.
+pistas:
+- es: ¿Con qué cambiará?
+  en: What will it change with?
+explicacion:
+  es: Lo que cambia junto va junto.
+  en: What changes together goes together.

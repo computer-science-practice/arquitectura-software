@@ -1,0 +1,59 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- falta-de-cohesion
+- distancia-al-equilibrio
+enunciado:
+  es: Una herramienta mide el código. ¿Lo dice el número o lo tiene que decidir una persona?
+  en: A tool measures the code. Does the number say it or does a person have to decide?
+grupos:
+- id: num
+  nombre:
+    es: Lo dice el número
+    en: The number says it
+- id: per
+  nombre:
+    es: Lo decide una persona
+    en: A person decides
+elementos:
+- texto:
+    es: Hay tres grupos de métodos que no comparten nada
+    en: There are three groups of methods that share nothing
+  grupo: num
+  porque:
+    es: Se cuenta.
+    en: It is counted.
+- texto:
+    es: La distancia de un módulo ha pasado de 0,2 a 0,6
+    en: A module's distance has gone from 0,2 to 0,6
+  grupo: num
+  porque:
+    es: Se calcula.
+    en: It is calculated.
+- texto:
+    es: Si merece la pena gastar una semana en bajarla
+    en: Whether it is worth spending a week lowering it
+  grupo: per
+  porque:
+    es: Hay que saber si el módulo va a cambiar.
+    en: You need to know whether the module will change.
+- texto:
+    es: Si dos cálculos iguales lo son por casualidad
+    en: Whether two equal calculations are equal by chance
+  grupo: per
+  porque:
+    es: Hay que conocer el negocio.
+    en: You need to know the business.
+- texto:
+    es: Si esos tres grupos deben ser tres clases
+    en: Whether those three groups should be three classes
+  grupo: per
+  porque:
+    es: Depende de si tienen sentido juntos.
+    en: It depends on whether they make sense together.
+pistas:
+- es: ¿Hace falta conocer la empresa para contestar?
+  en: Do you need to know the company to answer?
+explicacion:
+  es: Las medidas dicen dónde mirar.
+  en: Measures tell you where to look.

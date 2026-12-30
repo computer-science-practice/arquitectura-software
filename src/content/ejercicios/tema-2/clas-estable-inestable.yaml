@@ -1,0 +1,51 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- inestabilidad
+enunciado:
+  es: ¿Está más cerca de ser estable o inestable?
+  en: Is it closer to being stable or unstable?
+grupos:
+- id: est
+  nombre:
+    es: Estable (cerca de 0)
+    en: Stable (close to 0)
+- id: ine
+  nombre:
+    es: Inestable (cerca de 1)
+    en: Unstable (close to 1)
+elementos:
+- texto:
+    es: Lo usan nueve módulos y él no usa ninguno
+    en: Nine modules use it and it uses none
+  grupo: est
+  porque:
+    es: Inestabilidad 0.
+    en: Instability 0.
+- texto:
+    es: Lo usan ocho módulos y él usa uno
+    en: Eight modules use it and it uses one
+  grupo: est
+  porque:
+    es: 1 entre 9.
+    en: 1 out of 9.
+- texto:
+    es: Usa cinco módulos y nadie lo usa
+    en: It uses five modules and nobody uses it
+  grupo: ine
+  porque:
+    es: Inestabilidad 1.
+    en: Instability 1.
+- texto:
+    es: Lo usa un módulo y él usa siete
+    en: One module uses it and it uses seven
+  grupo: ine
+  porque:
+    es: 7 entre 8.
+    en: 7 out of 8.
+pistas:
+- es: 'Pocas salientes: estable.'
+  en: 'Few outgoing: stable.'
+explicacion:
+  es: Se divide lo que sale entre el total.
+  en: Outgoing is divided by the total.

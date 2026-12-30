@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- lazos-al-ejecutar
+enunciado:
+  es: Un programa falla si se llama a `enviar()` antes que a `conectar()`. ¿Qué lazo hay entre las dos
+    llamadas?
+  en: A program fails if `send()` is called before `connect()`. Which tie is there between the two calls?
+opciones:
+- texto:
+    es: De orden
+    en: Order
+  correcta: true
+  porque:
+    es: Importa cuál va primero.
+    en: It matters which goes first.
+- texto:
+    es: De nombre
+    en: Name
+  porque:
+    es: Existe, pero no es lo que falla.
+    en: It exists, but it is not what fails.
+- texto:
+    es: De identidad
+    en: Identity
+  porque:
+    es: Sería usar el mismo objeto.
+    en: That would be using the same object.
+- texto:
+    es: De posición
+    en: Position
+  porque:
+    es: Es el orden de los parámetros, no de las llamadas.
+    en: That is the order of the parameters, not of the calls.
+pistas:
+- es: ¿Qué hay que respetar para que no falle?
+  en: What has to be respected so it does not fail?
+explicacion:
+  es: Solo se nota al ejecutar.
+  en: It is only noticed when running.

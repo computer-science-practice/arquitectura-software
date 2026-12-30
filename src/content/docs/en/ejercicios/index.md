@@ -15,3 +15,4 @@ At the end of each topic there are a few to justify a decision in writing, which
 ## Thinking about architecture
 
 1. [What architecture is and what an architect decides](tema-1/) · [exam](tema-1/examen/)
+2. [Modules, coupling and cohesion](tema-2/) · [exam](tema-2/examen/)

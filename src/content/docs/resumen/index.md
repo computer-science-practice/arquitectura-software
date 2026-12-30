@@ -11,7 +11,7 @@ Versión condensada de cada tema, pensada para repasar.
 ## Pensar la arquitectura
 
 1. [Qué es la arquitectura y qué decide un arquitecto](tema-1/)
-2. Módulos, acoplamiento y cohesión
+2. [Módulos, acoplamiento y cohesión](tema-2/)
 3. Qué características necesita un sistema
 4. Medir y vigilar las características
 5. Dividir un sistema en componentes

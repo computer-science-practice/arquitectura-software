@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- cambiar-juntos
+- modularidad
+enunciado:
+  es: No hay flechas entre Menús y Etiquetas. Pero en el historial, nueve de cada diez cambios tocan los
+    dos. ¿Qué es lo más probable?
+  en: There are no arrows between Menus and Labels. But in the history, nine out of ten changes touch
+    both. What is most likely?
+opciones:
+- texto:
+    es: Que comparten un lazo que las flechas no muestran
+    en: That they share a tie the arrows do not show
+  correcta: true
+  porque:
+    es: Por ejemplo, un significado o un cálculo repetido.
+    en: For example, a meaning or a repeated calculation.
+- texto:
+    es: Que son independientes, porque ninguno usa al otro
+    en: That they are independent, because neither uses the other
+  porque:
+    es: Entonces no cambiarían siempre juntos.
+    en: Then they would not always change together.
+- texto:
+    es: Que el historial está mal, porque no hay flechas
+    en: That the history is wrong, because there are no arrows
+  porque:
+    es: Las flechas no lo ven todo.
+    en: Arrows do not see everything.
+- texto:
+    es: Que los dos módulos están en la zona de dolor
+    en: That both modules are in the zone of pain
+  porque:
+    es: Eso habla de cuántos los usan.
+    en: That is about how many use them.
+pistas:
+- es: Si al cambiar uno hay que cambiar el otro…
+  en: If changing one means changing the other…
+explicacion:
+  es: Lo que cambia siempre junto quizá debería estar en un solo módulo.
+  en: What always changes together perhaps belongs in a single module.

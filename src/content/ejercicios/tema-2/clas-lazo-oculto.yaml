@@ -1,0 +1,60 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- lazos-al-ejecutar
+- cambiar-juntos
+enunciado:
+  es: Un sistema de préstamos de una biblioteca falla de vez en cuando. ¿Qué lazo hay detrás de cada fallo?
+  en: A library loans system fails now and then. Which tie is behind each failure?
+grupos:
+- id: ord
+  nombre:
+    es: Orden
+    en: Order
+- id: mom
+  nombre:
+    es: Momento
+    en: Timing
+- id: val
+  nombre:
+    es: Valores
+    en: Values
+- id: ide
+  nombre:
+    es: Identidad
+    en: Identity
+elementos:
+- texto:
+    es: Dos personas piden el último ejemplar en el mismo segundo y se lo llevan las dos
+    en: Two people request the last copy in the same second and both get it
+  grupo: mom
+  porque:
+    es: Solo pasa si coinciden.
+    en: It only happens if they coincide.
+- texto:
+    es: La multa se calcula mal si el libro se marca como devuelto antes
+    en: The fine is wrong if the book is marked as returned first
+  grupo: ord
+  porque:
+    es: Importa qué va antes.
+    en: It matters what goes first.
+- texto:
+    es: El catálogo dice que hay dos ejemplares y préstamos dice que ninguno
+    en: The catalogue says there are two copies and loans says none
+  grupo: val
+  porque:
+    es: Dos datos que tenían que ir a la par.
+    en: Two pieces of data that should go together.
+- texto:
+    es: Cada módulo abre su propia lista de espera, y no saben una de la otra
+    en: Each module opens its own waiting list, and they do not know about each other
+  grupo: ide
+  porque:
+    es: Tenía que ser la misma lista.
+    en: It had to be the same list.
+pistas:
+- es: ¿Antes, a la vez, a la par o la misma?
+  en: Before, at once, in step or the same one?
+explicacion:
+  es: Ninguno se ve leyendo las flechas.
+  en: None of them can be seen by reading the arrows.

@@ -1,0 +1,60 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- falta-de-cohesion
+enunciado:
+  es: Una clase `Perro` guarda nombre, raza, dueño y teléfono del dueño. ¿Dónde iría cada método al partirla
+    en `Perro` y `Persona`?
+  en: A `Dog` class stores name, breed, owner and the owner's phone. Where would each method go if it
+    were split into `Dog` and `Person`?
+grupos:
+- id: per
+  nombre:
+    es: Perro
+    en: Dog
+- id: pna
+  nombre:
+    es: Persona
+    en: Person
+elementos:
+- texto:
+    es: '`esCachorro()`'
+    en: '`isPuppy()`'
+  grupo: per
+  porque:
+    es: Habla del animal.
+    en: It is about the animal.
+- texto:
+    es: '`cambiarTelefono(…)`'
+    en: '`changePhone(…)`'
+  grupo: pna
+  porque:
+    es: Usa el teléfono.
+    en: It uses the phone.
+- texto:
+    es: '`llamar()`'
+    en: '`call()`'
+  grupo: pna
+  porque:
+    es: Usa el teléfono.
+    en: It uses the phone.
+- texto:
+    es: '`descripcion()`, con nombre y raza'
+    en: '`description()`, with name and breed'
+  grupo: per
+  porque:
+    es: Usa los datos del animal.
+    en: It uses the animal's data.
+- texto:
+    es: '`cambiarRaza(…)`'
+    en: '`changeBreed(…)`'
+  grupo: per
+  porque:
+    es: Usa la raza.
+    en: It uses the breed.
+pistas:
+- es: ¿Qué atributos usa?
+  en: Which attributes does it use?
+explicacion:
+  es: Cada método se va con los datos que usa.
+  en: Each method goes with the data it uses.

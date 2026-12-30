@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- lazos-del-codigo
+enunciado:
+  es: En dos módulos aparece `if (tipo == 7)`, y el 7 quiere decir "socio de honor". ¿Qué lazo los une?
+  en: Two modules contain `if (type == 7)`, and 7 means "honorary member". Which tie joins them?
+opciones:
+- texto:
+    es: De algoritmo
+    en: Algorithm
+  porque:
+    es: No repiten un cálculo.
+    en: They do not repeat a calculation.
+- texto:
+    es: De nombre
+    en: Name
+  porque:
+    es: No comparten un nombre, sino un número.
+    en: They share a number, not a name.
+- texto:
+    es: De momento
+    en: Timing
+  porque:
+    es: No depende de cuándo se ejecuten.
+    en: It does not depend on when they run.
+- texto:
+    es: De significado
+    en: Meaning
+  correcta: true
+  porque:
+    es: Los dos tienen que saber qué es el 7.
+    en: Both must know what 7 is.
+pistas:
+- es: ¿Quién dice que 7 es "socio de honor"?
+  en: Who says that 7 is "honorary member"?
+explicacion:
+  es: Un `enum` lo cambiaría por un lazo de nombre.
+  en: An `enum` would turn it into a name tie.

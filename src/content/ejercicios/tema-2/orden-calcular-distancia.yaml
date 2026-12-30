@@ -1,0 +1,24 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- distancia-al-equilibrio
+enunciado:
+  es: Ordena los pasos para saber si un módulo está en la zona de dolor.
+  en: Put in order the steps to find out whether a module is in the zone of pain.
+pasos:
+- es: Contar las flechas que le llegan y las que salen
+  en: Count the arrows that reach it and the ones that leave it
+- es: 'Dividir las salientes entre el total: I'
+  en: 'Divide the outgoing by the total: I'
+- es: 'Dividir los tipos abstractos entre todos los tipos: A'
+  en: 'Divide the abstract types by all the types: A'
+- es: 'Sumar A e I, restar 1 y quitar el signo: D'
+  en: 'Add A and I, subtract 1 and drop the sign: D'
+- es: Si D está cerca de 1, mirar si A e I son casi 0
+  en: If D is close to 1, check whether A and I are almost 0
+pistas:
+- es: 'D también es alta en la zona de inutilidad: hay que mirar A e I al final.'
+  en: 'D is also high in the zone of uselessness: check A and I at the end.'
+explicacion:
+  es: Con D alta y todo cerca de 0, zona de dolor; con todo cerca de 1, zona de inutilidad.
+  en: With high D and everything close to 0, zone of pain; everything close to 1, zone of uselessness.

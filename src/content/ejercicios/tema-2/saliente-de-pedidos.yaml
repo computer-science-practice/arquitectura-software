@@ -1,0 +1,61 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- acoplamiento-entrante-y-saliente
+enunciado:
+  es: ¿Cuál es el acoplamiento **saliente** de Pedidos?
+  en: What is the **outgoing** coupling of Orders?
+figura:
+  diagrama:
+    tipo: arquitectura
+    piezas:
+      web:
+        tipo: modulo
+        nombre: Web|Web
+        en:
+        - 0.0
+        - 1.0
+      pedidos:
+        tipo: modulo
+        nombre: Pedidos|Orders
+        en:
+        - 1.3
+        - 1.0
+      cocina:
+        tipo: modulo
+        nombre: Cocina|Kitchen
+        en:
+        - 2.6
+        - 0.0
+      mesas:
+        tipo: modulo
+        nombre: Mesas|Tables
+        en:
+        - 2.6
+        - 1.0
+      caja:
+        tipo: modulo
+        nombre: Caja|Till
+        en:
+        - 2.6
+        - 2.0
+    llamadas:
+    - de: web
+      a: pedidos
+    - de: pedidos
+      a: cocina
+    - de: pedidos
+      a: mesas
+    - de: pedidos
+      a: caja
+respuestas:
+  es:
+  - '3'
+  en:
+  - '3'
+pistas:
+- es: Las que salen de Pedidos.
+  en: The ones that leave Orders.
+explicacion:
+  es: 'Usa Cocina, Mesas y Caja: 3. La de Web es entrante.'
+  en: 'It uses Kitchen, Tables and Till: 3. The one from Web is incoming.'

@@ -1,0 +1,35 @@
+tipo: test
+dificultad: media
+conceptos:
+- zona-de-dolor
+enunciado:
+  es: 'Un módulo que convierte kilómetros en millas lo usan veinte módulos y no tiene interfaces: D =
+    1. ¿Hay que arreglarlo?'
+  en: 'A module that converts kilometres to miles is used by twenty modules and has no interfaces: D =
+    1. Does it need fixing?'
+opciones:
+- texto:
+    es: 'No: casi nunca va a cambiar'
+    en: 'No: it will hardly ever change'
+  correcta: true
+  porque:
+    es: La zona de dolor duele al cambiar.
+    en: The zone of pain hurts when things change.
+- texto:
+    es: 'Sí: hay que conseguir que lo usen menos módulos'
+    en: 'Yes: fewer modules must be made to use it'
+  porque:
+    es: Copiarían el cálculo, que es peor.
+    en: They would copy the calculation, which is worse.
+- texto:
+    es: 'Sí: con D = 1 siempre hay que añadir interfaces'
+    en: 'Yes: with D = 1 interfaces must always be added'
+  porque:
+    es: El número avisa; no manda.
+    en: The number warns; it does not command.
+pistas:
+- es: ¿Cada cuánto cambia una milla?
+  en: How often does a mile change?
+explicacion:
+  es: Se gasta el esfuerzo donde hay cambios.
+  en: Effort is spent where there are changes.

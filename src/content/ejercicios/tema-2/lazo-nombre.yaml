@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- lazos-del-codigo
+enunciado:
+  es: Se cambia el nombre de un método y hay que cambiarlo también donde se llama. ¿Qué lazo es?
+  en: A method is renamed and the places that call it must change too. Which tie is it?
+opciones:
+- texto:
+    es: De orden
+    en: Order
+  porque:
+    es: Sería qué se ejecuta antes.
+    en: That would be what runs first.
+- texto:
+    es: De posición
+    en: Position
+  porque:
+    es: Sería el orden de los datos.
+    en: That would be the order of the data.
+- texto:
+    es: De significado
+    en: Meaning
+  porque:
+    es: Sería entender igual un valor.
+    en: That would be understanding a value the same way.
+- texto:
+    es: De nombre
+    en: Name
+  correcta: true
+  porque:
+    es: 'El más débil: el compilador avisa.'
+    en: 'The weakest: the compiler warns you.'
+pistas:
+- es: ¿En qué tienen que estar de acuerdo los dos lados?
+  en: What do both sides have to agree on?
+explicacion:
+  es: Es el lazo más fácil de arreglar.
+  en: It is the easiest tie to fix.
