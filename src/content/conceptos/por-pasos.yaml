@@ -1,0 +1,6 @@
+nombre: { es: "Componentes por pasos del trabajo", en: "Components by steps of the work" }
+tipo: metodo
+definicion:
+  es: "Se sigue un caso de principio a fin y se mira qué pieza hace falta en cada paso."
+  en: "Follow a case from start to finish and see which piece each step needs."
+relacionados: [por-actores-y-acciones, por-sucesos]

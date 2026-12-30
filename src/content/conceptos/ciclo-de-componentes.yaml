@@ -1,0 +1,9 @@
+nombre: { es: "Ciclo para encontrar componentes", en: "Cycle for finding components" }
+tipo: metodo
+definicion:
+  es: "Proponer, repartir las historias, mirar quién hace qué, mirar las características y reorganizar."
+  en: "Propose, share out the stories, look at who does what, look at the characteristics and reorganise."
+relacionados: [tamano-de-un-componente, caracteristicas-por-quantum]
+errores:
+  - es: "Quedarse con la primera propuesta."
+    en: "Settling for the first proposal."

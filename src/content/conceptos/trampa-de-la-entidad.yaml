@@ -1,0 +1,9 @@
+nombre: { es: "Trampa de la entidad", en: "Entity trap" }
+tipo: definicion
+definicion:
+  es: "Hacer un componente por cada tabla, que solo guarda y lee, y dejar el trabajo de verdad sin dueño."
+  en: "Making one component per table, which only saves and reads, and leaving the real work without an owner."
+relacionados: [por-actores-y-acciones, componente-de-arquitectura]
+errores:
+  - es: "Llamarlo \"gestor de…\" y creer que ya dice qué hace."
+    en: "Calling it \"… manager\" and believing that says what it does."

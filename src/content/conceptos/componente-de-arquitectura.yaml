@@ -1,0 +1,9 @@
+nombre: { es: "Componente de una arquitectura", en: "Architecture component" }
+tipo: definicion
+definicion:
+  es: "Pieza del sistema con una tarea clara, que se construye junta y se usa por una entrada conocida."
+  en: "A piece of the system with a clear job, built as a whole and used through a known entrance."
+ejemplo:
+  es: "Un paquete, una biblioteca o un servicio."
+  en: "A package, a library or a service."
+relacionados: [modulo, division-por-dominio, tamano-de-un-componente]

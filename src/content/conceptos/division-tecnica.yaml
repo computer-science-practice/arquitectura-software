@@ -1,0 +1,9 @@
+nombre: { es: "División técnica", en: "Technical division" }
+tipo: definicion
+definicion:
+  es: "Cada componente reúne el código del mismo tipo: pantallas, reglas o datos."
+  en: "Each component gathers code of the same kind: screens, rules or data."
+relacionados: [division-por-dominio, ley-de-conway]
+errores:
+  - es: "Creer que siempre es mala: en un programa pequeño funciona bien."
+    en: "Believing it is always bad: it works well in a small program."

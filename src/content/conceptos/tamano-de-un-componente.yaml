@@ -1,0 +1,7 @@
+nombre: { es: "Tamaño de un componente", en: "Size of a component" }
+tipo: definicion
+definicion:
+  es: "Demasiado grande, hace varias cosas; demasiado pequeño, no termina nada sin los demás."
+  en: "Too big, it does several things; too small, it finishes nothing without the others."
+alias: { es: ["Granularidad"], en: ["Granularity"] }
+relacionados: [ciclo-de-componentes, componente-de-arquitectura]

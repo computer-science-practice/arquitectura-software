@@ -1,0 +1,49 @@
+tipo: arquitectura
+piezas:
+  bus:
+    tipo: modulo
+    nombre: Búsqueda|Search
+    en:
+    - 0.0
+    - 0.0
+  hor:
+    tipo: modulo
+    nombre: Horarios|Timetables
+    en:
+    - 0.0
+    - 1.4
+  bil:
+    tipo: modulo
+    nombre: Billetes|Tickets
+    en:
+    - 1.6
+    - 0.0
+  pag:
+    tipo: modulo
+    nombre: Pagos|Payments
+    en:
+    - 3.2
+    - 0.0
+  avi:
+    tipo: modulo
+    nombre: Avisos|Notices
+    en:
+    - 3.2
+    - 1.4
+  inf:
+    tipo: modulo
+    nombre: Informes|Reports
+    en:
+    - 1.6
+    - 1.4
+llamadas:
+- de: bus
+  a: hor
+- de: bil
+  a: bus
+- de: bil
+  a: pag
+- de: bil
+  a: avi
+- de: inf
+  a: bil

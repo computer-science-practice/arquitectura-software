@@ -1,0 +1,6 @@
+nombre: { es: "Componentes por actores y acciones", en: "Components by actors and actions" }
+tipo: metodo
+definicion:
+  es: "Se apunta quién usa el sistema y qué hace; las acciones que tratan de lo mismo van juntas."
+  en: "Write down who uses the system and what they do; actions about the same thing go together."
+relacionados: [por-pasos, por-sucesos, trampa-de-la-entidad]

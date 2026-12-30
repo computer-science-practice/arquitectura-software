@@ -1,0 +1,164 @@
+---
+title: 'Topic 5. Dividing a system into components'
+description: 'What a component is, dividing by layers or by business areas, finding components from what people do, sharing out the work and reviewing the result.'
+sidebar:
+  label: '5. Dividing a system into components'
+  order: 5
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Vencejo wants to start a part of the program again. Nora wipes the whiteboard and asks where to cut. Iván draws three boxes: "screens", "logic" and "data". The head of the ticket office draws another four: "trips", "tickets", "payments" and "notices".
+
+Both have divided the same system. But they will work in very different ways. In this topic you will see how to choose the cuts and how to tell whether they are good.
+
+## What a component is
+
+<Explica concepto="componente-de-arquitectura">
+
+A **component** is a piece of the system with a **clear job**, built as a whole, which the others use through a known entrance. It is the box used to draw an architecture.
+
+</Explica>
+
+It resembles the module of topic 2, which is the logical division. The component is how that module **takes shape**:
+
+| Form | How it is used | Example |
+|---|---|---|
+| Package inside the program | Calling a method | The `tickets` package |
+| Library (a `.jar`) | Calling a method | The one that draws QR codes |
+| Service | Over the network | The payments service |
+
+In this topic it does not matter yet which of the three it will be. First you decide **which boxes there are**. Then, whether they go together or apart.
+
+## Two ways of cutting
+
+<Explica concepto="division-tecnica">
+
+In **technical division**, each component gathers code of the **same kind**: screens with screens, rules with rules, data with data. It is Iván's.
+
+</Explica>
+
+<Explica concepto="division-por-dominio">
+
+In **division by domain**, each component gathers everything about one **part of the business**: its screens, its rules and its data. It is the one drawn by the head of the ticket office.
+
+</Explica>
+
+<Diagrama nombre="tema-5/tecnica" />
+
+<Diagrama nombre="tema-5/dominio" />
+
+The test is an ordinary change: "a ticket can be put in a child's name". With technical division, all three boxes must be touched. With division by domain, only Tickets.
+
+| | Technical | By domain |
+|---|---|---|
+| A business change touches… | Many components | Almost always one |
+| A technology change touches… | One component | All of them |
+| It looks like… | How you program | How the company works |
+| Moving to services later is… | Hard | Easier |
+
+Businesses change their rules much more often than their database. That is why division by domain is usually preferred today. The technical one is still good for small programs, because it is well known and quick to set up.
+
+The two can be combined: by domain **on the outside** and, inside each component, by layers.
+
+## The system looks like the team
+
+<Explica concepto="ley-de-conway">
+
+**Conway's law** says that an organisation ends up making systems with the same shape as its way of **communicating**.
+
+</Explica>
+
+If there is a screens team, a server team and a database team, three layers will come out. And every change will need three meetings.
+
+It can also be used the other way round: if you want components by domain, form teams by domain, with someone who knows about screens and someone who knows about data in each one.
+
+## Finding the components
+
+Where do the boxes come from? Not from the list of tables, but from what people **do**.
+
+<Explica concepto="por-actores-y-acciones">
+
+**By actors and actions**: write down who uses the system and what they do. Actions about the same thing go to the same component.
+
+</Explica>
+
+| Who | What they do | Component |
+|---|---|---|
+| Passenger | Searches for a trip | Trips |
+| Passenger | Buys and cancels a ticket | Tickets |
+| Driver | Checks a ticket on boarding | Tickets |
+| Office | Creates a trip and changes the timetable | Trips |
+| Office | Gives the money back | Payments |
+
+<Explica concepto="por-pasos">
+
+**By steps of the work**: follow a case from start to finish and see which piece is needed at each step. For a purchase: search, book the seat, charge, send the ticket.
+
+</Explica>
+
+<Explica concepto="por-sucesos">
+
+**By events** (*event storming*): the team and the business people write on notes **what has happened**, in the past tense and in order: "seat booked", "payment accepted", "ticket sent". Events that go together point to a component.
+
+</Explica>
+
+The third is useful above all when the parts are going to communicate with messages. You will come back to it in topic 14.
+
+## The entity trap
+
+<Explica concepto="trampa-de-la-entidad">
+
+The **entity trap** is making one component per table: "customer manager", "ticket manager", "seat manager". They only know how to save, read and delete. The real work is left without an owner.
+
+</Explica>
+
+Selling a ticket does not fit in any of the three. Someone will put it in the first one they find, or spread it across all of them. Vague names are a clue: manager, controller, utilities. If the name does not say what **job** it does, the box is badly cut.
+
+If a program only saves and shows data, without rules, it does not need a better architecture: a tool that makes those screens by itself is enough.
+
+## A cycle, not a recipe
+
+Nobody gets it right first time. You go round once, look and correct.
+
+<Explica concepto="ciclo-de-componentes">
+
+1. **Propose** some starting components.
+2. **Share out** the stories or requirements: each one to a component.
+3. **Look at who does what**: does any do too much or almost nothing?
+4. **Look at the characteristics**: does any part need something different?
+5. **Reorganise**: split, join or move. And go back to step 2.
+
+</Explica>
+
+<Explica concepto="tamano-de-un-componente">
+
+**Size** can be wrong on both sides. If it is too **big**, it does several things and everyone touches it. If it is too **small**, it needs to call five others to finish any job.
+
+</Explica>
+
+Step 4 is the one most often forgotten. The rules for "looking up a trip" and "changing a timetable" are about the same thing, and look like a single component. But three thousand people look up trips at once, and two change timetables. They need different characteristics, so it may be worth separating them.
+
+## Vencejo goes round once
+
+**Proposal:** Trips, Tickets, Payments and Notices.
+
+**Sharing out.** The stories appear:
+
+- "As a passenger, I want to search for trips by date" → Trips.
+- "As a passenger, I want to choose a seat and pay" → Tickets, which uses Payments.
+- "As the office, I want to tell everyone about a delay" → Notices.
+- "As the office, I want to know how much was sold each month" → ?
+
+The last one has no place. Putting it in Tickets would fill it with sums and graphs. A new component comes out: Reports.
+
+**Characteristics.** Search gets almost all the visits. It is separated from the office, and Trips becomes two: Search and Timetables.
+
+<Diagrama nombre="tema-5/resultado" />
+
+Six components named after a job. Do they go in one program or in several? With topic 4 you can already answer: if the same characteristics are enough for all of them, in one. If not, in several *quanta*. Vencejo has two programmers and, for now, chooses **just one**, well divided inside.
+
+## Practice
+
+In the exercises you will take stories to their component, tell technical division from division by domain, spot entity traps and put the cycle in order.

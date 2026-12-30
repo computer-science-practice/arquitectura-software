@@ -1,0 +1,9 @@
+nombre: { es: "Ley de Conway", en: "Conway's law" }
+tipo: ley
+definicion:
+  es: "Una organización acaba haciendo sistemas con la forma de su manera de comunicarse."
+  en: "An organisation ends up making systems shaped like its way of communicating."
+ejemplo:
+  es: "Tres equipos por tecnología, tres capas."
+  en: "Three teams by technology, three layers."
+relacionados: [division-tecnica, division-por-dominio]

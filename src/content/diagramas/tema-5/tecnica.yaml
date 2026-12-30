@@ -1,0 +1,31 @@
+tipo: arquitectura
+piezas:
+  p:
+    tipo: modulo
+    nombre: Pantallas|Screens
+    en:
+    - 0.0
+    - 0.0
+    nota: viajes, billetes y pagos|trips, tickets, payments
+  l:
+    tipo: modulo
+    nombre: Reglas|Rules
+    en:
+    - 0.0
+    - 1.2
+    nota: viajes, billetes y pagos|trips, tickets, payments
+  d:
+    tipo: modulo
+    nombre: Datos|Data
+    en:
+    - 0.0
+    - 2.4
+    nota: viajes, billetes y pagos|trips, tickets, payments
+llamadas:
+- de: p
+  a: l
+- de: l
+  a: d
+descripcion: 'División técnica: tres componentes, pantallas, reglas y datos, y cada uno tiene un trozo
+  de viajes, billetes y pagos.|Technical division: three components, screens, rules and data, each holding
+  a piece of trips, tickets and payments.'

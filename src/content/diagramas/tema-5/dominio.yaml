@@ -1,0 +1,31 @@
+tipo: arquitectura
+piezas:
+  v:
+    tipo: modulo
+    nombre: Viajes|Trips
+    en:
+    - 0.0
+    - 0.0
+    nota: pantallas, reglas y datos|screens, rules, data
+  b:
+    tipo: modulo
+    nombre: Billetes|Tickets
+    en:
+    - 1.9
+    - 0.0
+    nota: pantallas, reglas y datos|screens, rules, data
+  p:
+    tipo: modulo
+    nombre: Pagos|Payments
+    en:
+    - 3.8
+    - 0.0
+    nota: pantallas, reglas y datos|screens, rules, data
+llamadas:
+- de: b
+  a: v
+- de: b
+  a: p
+descripcion: 'División por dominio: viajes, billetes y pagos son componentes, y cada uno tiene sus pantallas,
+  sus reglas y sus datos.|Division by domain: trips, tickets and payments are components, each with its
+  own screens, rules and data.'

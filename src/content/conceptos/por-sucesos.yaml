@@ -1,0 +1,10 @@
+nombre: { es: "Componentes por sucesos", en: "Components by events" }
+tipo: metodo
+definicion:
+  es: "Se apunta en orden lo que ha pasado y se agrupan los sucesos que van juntos."
+  en: "Write down in order what has happened and group the events that go together."
+ejemplo:
+  es: "Asiento reservado, pago aceptado, billete enviado."
+  en: "Seat booked, payment accepted, ticket sent."
+alias: { es: ["Event storming", "tormenta de eventos"], en: ["Event storming"] }
+relacionados: [por-actores-y-acciones, por-pasos]

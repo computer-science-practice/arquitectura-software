@@ -1,0 +1,164 @@
+---
+title: 'Tema 5. Dividir un sistema en componentes'
+description: 'Qué es un componente, dividir por capas o por áreas del negocio, encontrar componentes a partir de lo que hace la gente, repartir el trabajo y revisar el resultado.'
+sidebar:
+  label: '5. Dividir un sistema en componentes'
+  order: 5
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Vencejo quiere empezar de nuevo una parte del programa. Nora borra la pizarra y pregunta por dónde cortar. Iván dibuja tres cajas: "pantallas", "lógica" y "datos". La jefa de taquilla dibuja otras cuatro: "viajes", "billetes", "pagos" y "avisos".
+
+Los dos han dividido el mismo sistema. Pero trabajarán de forma muy distinta. En este tema verás cómo elegir los cortes y cómo saber si son buenos.
+
+## Qué es un componente
+
+<Explica concepto="componente-de-arquitectura">
+
+Un **componente** es una pieza del sistema con una **tarea clara**, que se construye junta y que los demás usan por una entrada conocida. Es la caja con la que se dibuja una arquitectura.
+
+</Explica>
+
+Se parece al módulo del tema 2, que es la división lógica. El componente es la forma en que ese módulo **toma cuerpo**:
+
+| Forma | Cómo se usa | Ejemplo |
+|---|---|---|
+| Paquete dentro del programa | Llamando a un método | El paquete `billetes` |
+| Biblioteca (un `.jar`) | Llamando a un método | La que dibuja los códigos QR |
+| Servicio | Por la red | El servicio de pagos |
+
+En este tema todavía no importa cuál de las tres será. Primero se decide **qué cajas hay**. Después, si van juntas o separadas.
+
+## Dos maneras de cortar
+
+<Explica concepto="division-tecnica">
+
+En la **división técnica**, cada componente reúne el código del **mismo tipo**: pantallas con pantallas, reglas con reglas, datos con datos. Es la de Iván.
+
+</Explica>
+
+<Explica concepto="division-por-dominio">
+
+En la **división por dominio**, cada componente reúne todo lo de una **parte del negocio**: sus pantallas, sus reglas y sus datos. Es la de la jefa de taquilla.
+
+</Explica>
+
+<Diagrama nombre="tema-5/tecnica" />
+
+<Diagrama nombre="tema-5/dominio" />
+
+La prueba es un cambio normal: "que el billete se pueda poner a nombre de un menor". Con la división técnica hay que tocar las tres cajas. Con la división por dominio, solo Billetes.
+
+| | Técnica | Por dominio |
+|---|---|---|
+| Un cambio del negocio toca… | Muchos componentes | Casi siempre uno |
+| Un cambio de tecnología toca… | Un componente | Todos |
+| Se parece a… | Cómo se programa | Cómo trabaja la empresa |
+| Pasar luego a servicios es… | Difícil | Más fácil |
+
+Los negocios cambian de reglas mucho más que de base de datos. Por eso hoy se suele preferir la división por dominio. La técnica sigue siendo buena en programas pequeños, porque es muy conocida y se monta enseguida.
+
+Las dos se combinan: **por fuera** por dominio y, dentro de cada componente, por capas.
+
+## El sistema se parece al equipo
+
+<Explica concepto="ley-de-conway">
+
+La **ley de Conway** dice que una organización acaba haciendo sistemas con la misma forma que su manera de **comunicarse**.
+
+</Explica>
+
+Si hay un equipo de pantallas, otro de servidor y otro de bases de datos, saldrán tres capas. Y para cada cambio harán falta tres reuniones.
+
+También se puede usar al revés: si quieres componentes por dominio, forma equipos por dominio, con alguien que sepa de pantallas y alguien que sepa de datos en cada uno.
+
+## Encontrar los componentes
+
+¿De dónde salen las cajas? No de la lista de tablas, sino de lo que **hace** la gente.
+
+<Explica concepto="por-actores-y-acciones">
+
+**Por actores y acciones**: se apunta quién usa el sistema y qué hace. Las acciones que tratan de lo mismo van al mismo componente.
+
+</Explica>
+
+| Quién | Qué hace | Componente |
+|---|---|---|
+| Viajera | Busca un viaje | Viajes |
+| Viajera | Compra y anula un billete | Billetes |
+| Conductor | Comprueba un billete al subir | Billetes |
+| Oficina | Crea un viaje y cambia el horario | Viajes |
+| Oficina | Devuelve el dinero | Pagos |
+
+<Explica concepto="por-pasos">
+
+**Por pasos del trabajo**: se sigue un caso de principio a fin y se mira qué pieza hace falta en cada paso. Para una compra: buscar, reservar el asiento, cobrar, enviar el billete.
+
+</Explica>
+
+<Explica concepto="por-sucesos">
+
+**Por sucesos** (*event storming*): el equipo y la gente del negocio apuntan en notas **lo que ha pasado**, en pasado y en orden: "asiento reservado", "pago aceptado", "billete enviado". Los sucesos que van juntos señalan un componente.
+
+</Explica>
+
+La tercera sirve sobre todo cuando las partes se van a comunicar con mensajes. Volverás a ella en el tema 14.
+
+## La trampa de la entidad
+
+<Explica concepto="trampa-de-la-entidad">
+
+La **trampa de la entidad** es hacer un componente por cada tabla: "gestor de clientes", "gestor de billetes", "gestor de asientos". Solo saben guardar, leer y borrar. El trabajo de verdad queda sin dueño.
+
+</Explica>
+
+Vender un billete no cabe en ninguno de los tres. Alguien lo meterá en el primero que encuentre, o repartido entre todos. Una pista son los nombres vagos: gestor, controlador, utilidades. Si el nombre no dice qué **trabajo** hace, la caja está mal cortada.
+
+Si un programa solo guarda y enseña datos, sin reglas, no necesita una arquitectura mejor: basta con una herramienta que haga esas pantallas sola.
+
+## Un ciclo, no una receta
+
+Nadie acierta a la primera. Se da una vuelta, se mira y se corrige.
+
+<Explica concepto="ciclo-de-componentes">
+
+1. **Proponer** unos componentes de partida.
+2. **Repartir** las historias o requisitos: cada uno, a un componente.
+3. **Mirar quién hace qué**: ¿alguno hace demasiado o casi nada?
+4. **Mirar las características**: ¿alguna parte necesita algo distinto?
+5. **Reorganizar**: partir, juntar o mover. Y volver al paso 2.
+
+</Explica>
+
+<Explica concepto="tamano-de-un-componente">
+
+El **tamaño** está mal por los dos lados. Si es demasiado **grande**, hace varias cosas y todo el mundo lo toca. Si es demasiado **pequeño**, necesita llamar a otros cinco para terminar cualquier trabajo.
+
+</Explica>
+
+El paso 4 es el que más se olvida. Las reglas de "consultar un viaje" y "cambiar un horario" son de lo mismo, y parecen un solo componente. Pero consultar lo hacen tres mil personas a la vez, y cambiar horarios, dos. Necesitan características distintas, así que puede convenir separarlos.
+
+## La vuelta de Vencejo
+
+**Propuesta:** Viajes, Billetes, Pagos y Avisos.
+
+**Reparto.** Aparecen las historias:
+
+- "Como viajera, quiero buscar viajes por fecha" → Viajes.
+- "Como viajera, quiero elegir asiento y pagar" → Billetes, que usa Pagos.
+- "Como oficina, quiero avisar a todos de un retraso" → Avisos.
+- "Como oficina, quiero saber cuánto se ha vendido cada mes" → ¿?
+
+La última no tiene sitio. Meterla en Billetes lo llenaría de sumas y gráficos. Sale un componente nuevo: Informes.
+
+**Características.** La búsqueda recibe casi todas las visitas. Se separa de la oficina, y Viajes queda en dos: Búsqueda y Horarios.
+
+<Diagrama nombre="tema-5/resultado" />
+
+Seis componentes con nombre de trabajo. ¿Van en un programa o en varios? Con lo del tema 4 ya se puede contestar: si a todos les bastan las mismas características, en uno. Si no, en varios *quanta*. Vencejo tiene dos programadores y, por ahora, elige **uno solo**, bien dividido por dentro.
+
+## Para practicar
+
+En los ejercicios llevarás historias a su componente, distinguirás la división técnica de la división por dominio, descubrirás trampas de la entidad y ordenarás el ciclo.

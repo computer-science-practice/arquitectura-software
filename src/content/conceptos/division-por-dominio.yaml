@@ -1,0 +1,6 @@
+nombre: { es: "División por dominio", en: "Division by domain" }
+tipo: definicion
+definicion:
+  es: "Cada componente reúne todo lo de una parte del negocio."
+  en: "Each component gathers everything about one part of the business."
+relacionados: [division-tecnica, ley-de-conway]
