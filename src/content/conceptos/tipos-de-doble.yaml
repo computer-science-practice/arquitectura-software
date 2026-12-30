@@ -1,0 +1,7 @@
+nombre: { es: "Tipos de doble", en: "Kinds of double" }
+tipo: regla
+definicion:
+  es: "El que contesta lo que le digas, el de mentira que funciona de manera simple y el que vigila si lo llaman."
+  en: "The one that answers what you tell it, the fake that works simply and the one that watches whether it is called."
+alias: { es: ["Stub", "Fake", "Mock"], en: ["Stub", "Fake", "Mock"] }
+relacionados: [doble-de-prueba, probar-que-hace]

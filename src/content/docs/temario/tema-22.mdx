@@ -1,0 +1,174 @@
+---
+title: 'Tema 22. Estrategia de pruebas y pruebas unitarias'
+description: 'Qué probar y con qué tipo de prueba, y cómo escribir pruebas unitarias rápidas, claras y que no se rompan cada vez que se ordena el código.'
+sidebar:
+  label: '22. Estrategia de pruebas y pruebas unitarias'
+  order: 22
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Billetes tiene 40 pruebas. Todas abren un navegador, compran un billete y miran la pantalla. Tardan 50 minutos, y casi siempre falla alguna "porque sí". El equipo ha aprendido a lanzarlas otra vez y a no mirarlas mucho.
+
+Un martes, un cambio en los descuentos cobra 0 € a las familias. Las 40 pruebas pasaron.
+
+## Para qué se prueba
+
+<Explica concepto="para-que-probar">
+
+Se prueba para **poder cambiar sin miedo**. Una buena colección de pruebas dice en pocos minutos si algo que funcionaba ha dejado de funcionar.
+
+</Explica>
+
+Una prueba que tarda una hora, que falla sin motivo o que nadie lee no da esa confianza, por muchas que haya.
+
+<Explica concepto="tamano-de-prueba">
+
+| Prueba | Qué pone en marcha | Tarda |
+|---|---|---|
+| **Unitaria** | Un trozo de código, en memoria | Milisegundos |
+| **De integración** | Tu código con una pieza de verdad: la base de datos, la cola | Segundos |
+| **De contrato** | Que dos servicios se entienden, sin juntarlos | Segundos |
+| **De extremo a extremo** | El sistema entero, como lo usa una persona | Minutos |
+
+</Explica>
+
+Cuanto más arranca una prueba, más se parece a la realidad. Y más tarda, más se rompe y menos dice **dónde** está el fallo.
+
+<Explica concepto="piramide-de-pruebas">
+
+La **pirámide de pruebas** dice cuántas de cada una: **muchas** unitarias, **bastantes menos** de integración y de contrato, y **muy pocas** de extremo a extremo.
+
+</Explica>
+
+<Diagrama nombre="tema-22/piramide" />
+
+<Explica concepto="piramide-del-reves">
+
+La **pirámide del revés** es lo que tenía Billetes: casi todo de extremo a extremo. Es lenta, falla por mil motivos y deja sin probar los casos raros.
+
+</Explica>
+
+No hay un número mágico. Un servicio que casi solo guarda y lee datos necesita más de integración, porque ahí está su riesgo. La pregunta es siempre la misma: **¿cuál es la prueba más pequeña que descubriría este fallo?**
+
+## Una buena prueba unitaria
+
+<Explica concepto="preparar-actuar-comprobar">
+
+Tiene tres partes: **preparar** los datos, **actuar** una vez y **comprobar** el resultado. Y su nombre dice qué se espera.
+
+</Explica>
+
+```java
+class DescuentoTest {
+
+    @Test
+    void cuatroViajerosPaganUnVeintePorCientoMenos() {
+        var compra = new Compra(4, 10000);              // preparar
+
+        int precio = new Descuento().precioFinal(compra); // actuar
+
+        assertEquals(8000, precio);                     // comprobar
+    }
+}
+```
+
+<Explica concepto="prueba-de-fiar">
+
+Una prueba unitaria **de fiar** es rápida, no depende de las demás, da **siempre el mismo resultado** y, si falla, se entiende por qué sin abrir el programa.
+
+</Explica>
+
+<Explica concepto="casos-limite">
+
+Los fallos se esconden en los **límites**. Si el descuento empieza en 4 viajeros, prueba con **3, 4** y con 0. No hacen falta el 5, el 6 y el 7: dicen lo mismo que el 4.
+
+</Explica>
+
+<Explica concepto="prueba-inestable">
+
+Una **prueba inestable** (*flaky*) falla a veces sin que nadie haya cambiado nada. Las causas de siempre: la hora, el azar, la red, el orden o esperar "medio segundo". Se arregla o se quita, porque enseña a no hacer caso.
+
+</Explica>
+
+La hora se arregla **pasándola desde fuera**. En vez de preguntar "¿qué hora es?" dentro del código, se recibe un reloj; en la prueba, se le da uno parado a las 12:00.
+
+## Probar sin lo de al lado
+
+Vender un billete necesita guardar en la base de datos y cobrar. En una prueba unitaria no hay ni una cosa ni la otra.
+
+<Explica concepto="doble-de-prueba">
+
+Un **doble** ocupa el sitio de una pieza de verdad durante la prueba. Gracias a los puertos del tema 15, el centro no nota la diferencia.
+
+</Explica>
+
+<Explica concepto="tipos-de-doble">
+
+| Doble | Qué hace | Para qué |
+|---|---|---|
+| **Que contesta** (*stub*) | Devuelve lo que le digas | "El cobro dice que no" |
+| **De mentira** (*fake*) | Funciona, pero simple: una lista en vez de la base | Guardar y volver a leer |
+| **Que vigila** (*mock*) | Apunta si lo han llamado, y cómo | "Se ha mandado un aviso" |
+
+</Explica>
+
+```java
+class VenderBilleteTest {
+
+    @Test
+    void siElCobroFallaNoSeAvisa() {
+        var pagos = mock(Pagos.class);
+        var avisos = mock(Avisos.class);
+        when(pagos.cobra(1800)).thenReturn(false);
+
+        boolean vendido = new VenderBillete(pagos, avisos).vende(1800);
+
+        assertFalse(vendido);
+        verify(avisos, never()).envia(anyString());
+    }
+}
+```
+
+Mockito fabrica dobles que contestan y que vigilan. Aquí `pagos` contesta que no, y `avisos` vigila que nadie lo llame.
+
+<Explica concepto="probar-que-hace">
+
+**Prueba qué hace, no cómo lo hace**. Si cada prueba comprueba qué método llama a cuál, ordenar el código rompe cien pruebas aunque todo siga funcionando.
+
+</Explica>
+
+Los dobles son para lo que está **fuera**: la base, la red, el reloj, otros servicios. Las clases del centro se usan de verdad.
+
+## ¿Cuántas hacen falta?
+
+<Explica concepto="cobertura">
+
+La **cobertura** dice qué parte del código **se ha ejecutado** durante las pruebas. Un 30 % avisa de que falta mucho. Un 100 % no asegura que funcione: una prueba puede ejecutar una línea **sin comprobar** el resultado.
+
+</Explica>
+
+<Explica concepto="mutaciones">
+
+Las **mutaciones** lo miden mejor. Una herramienta cambia el código a propósito, `>=` por `>`, y vuelve a lanzar las pruebas. Si **ninguna falla**, ahí falta una comprobación.
+
+</Explica>
+
+<Explica concepto="probar-segun-el-riesgo">
+
+Se prueba más **donde un fallo cuesta más o es más fácil**: cálculos con dinero, reglas con muchos casos, código que cambia cada semana. Un método que solo devuelve un dato no necesita prueba propia.
+
+</Explica>
+
+Y cada fallo que llega a la calle deja una prueba: primero se escribe la que falla, y después se arregla.
+
+## Lo que hace Vencejo
+
+Nora se queda con 3 de las 40 pruebas de navegador. El equipo escribe 300 unitarias para las reglas de Billetes y Descuentos, que tardan cuatro segundos. La de la familia que paga 0 € es la primera.
+
+Falta saber si Billetes y Pagos se entienden cuando se hablan de verdad. Es el tema siguiente.
+
+## Para practicar
+
+En los ejercicios elegirás el tipo de prueba, buscarás casos límite, distinguirás dobles y encontrarás pruebas que pasan sin comprobar nada.

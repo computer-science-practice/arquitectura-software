@@ -1,0 +1,9 @@
+nombre: { es: "Cobertura", en: "Coverage" }
+tipo: definicion
+definicion:
+  es: "Qué parte del código se ha ejecutado durante las pruebas; no dice si se comprobó algo."
+  en: "Which part of the code was run during the tests; it does not say whether anything was checked."
+relacionados: [mutaciones]
+errores:
+  - es: "Tomar el 100 % como garantía."
+    en: "Taking 100% as a guarantee."

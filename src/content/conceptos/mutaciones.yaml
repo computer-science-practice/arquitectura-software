@@ -1,0 +1,6 @@
+nombre: { es: "Mutaciones", en: "Mutation testing" }
+tipo: metodo
+definicion:
+  es: "Cambiar el código a propósito y ver si alguna prueba falla; si no, falta una comprobación."
+  en: "Changing the code on purpose and seeing whether any test fails; if not, a check is missing."
+relacionados: [cobertura, casos-limite]

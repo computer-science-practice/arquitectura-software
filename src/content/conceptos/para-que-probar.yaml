@@ -1,0 +1,6 @@
+nombre: { es: "Para qué se prueba", en: "What testing is for" }
+tipo: definicion
+definicion:
+  es: "Para poder cambiar el código sin miedo a romper lo que funcionaba."
+  en: "To be able to change the code without fear of breaking what worked."
+relacionados: [piramide-de-pruebas, prueba-de-fiar]

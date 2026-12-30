@@ -1,0 +1,174 @@
+---
+title: 'Topic 22. Testing strategy and unit tests'
+description: 'What to test and with which kind of test, and how to write unit tests that are fast, clear and do not break every time the code is tidied up.'
+sidebar:
+  label: '22. Testing strategy and unit tests'
+  order: 22
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Tickets has 40 tests. They all open a browser, buy a ticket and look at the screen. They take 50 minutes, and nearly always one fails "just because". The team has learnt to run them again and not look too closely.
+
+One Tuesday, a change in discounts charges families €0. All 40 tests passed.
+
+## What testing is for
+
+<Explica concepto="para-que-probar">
+
+You test **to be able to change without fear**. A good set of tests tells you in a few minutes whether something that worked has stopped working.
+
+</Explica>
+
+A test that takes an hour, fails for no reason or that nobody reads gives no such confidence, however many there are.
+
+<Explica concepto="tamano-de-prueba">
+
+| Test | What it starts up | Takes |
+|---|---|---|
+| **Unit** | A piece of code, in memory | Milliseconds |
+| **Integration** | Your code with a real piece: the database, the queue | Seconds |
+| **Contract** | That two services understand each other, without joining them | Seconds |
+| **End to end** | The whole system, as a person uses it | Minutes |
+
+</Explica>
+
+The more a test starts up, the closer it is to reality. And the longer it takes, the more it breaks and the less it says **where** the fault is.
+
+<Explica concepto="piramide-de-pruebas">
+
+The **test pyramid** says how many of each: **many** unit tests, **far fewer** integration and contract tests, and **very few** end-to-end ones.
+
+</Explica>
+
+<Diagrama nombre="tema-22/piramide" />
+
+<Explica concepto="piramide-del-reves">
+
+The **upside-down pyramid** is what Tickets had: almost everything end to end. It is slow, fails for a thousand reasons and leaves the odd cases untested.
+
+</Explica>
+
+There is no magic number. A service that does little more than store and read data needs more integration tests, because that is where its risk lies. The question is always the same: **what is the smallest test that would catch this fault?**
+
+## A good unit test
+
+<Explica concepto="preparar-actuar-comprobar">
+
+It has three parts: **arrange** the data, **act** once and **assert** the result. And its name says what is expected.
+
+</Explica>
+
+```java
+class DiscountTest {
+
+    @Test
+    void fourPassengersPayTwentyPercentLess() {
+        var purchase = new Purchase(4, 10000);            // arrange
+
+        int price = new Discount().finalPrice(purchase);  // act
+
+        assertEquals(8000, price);                        // assert
+    }
+}
+```
+
+<Explica concepto="prueba-de-fiar">
+
+A **trustworthy** unit test is fast, does not depend on the others, **always gives the same result** and, if it fails, you understand why without opening the program.
+
+</Explica>
+
+<Explica concepto="casos-limite">
+
+Faults hide at the **boundaries**. If the discount starts at 4 passengers, test with **3, 4** and 0. There is no need for 5, 6 and 7: they say the same as 4.
+
+</Explica>
+
+<Explica concepto="prueba-inestable">
+
+A **flaky test** fails sometimes without anyone having changed anything. The usual causes: the time, chance, the network, the order or waiting "half a second". It is fixed or removed, because it teaches people to ignore it.
+
+</Explica>
+
+The time is fixed by **passing it in from outside**. Instead of asking "what time is it?" inside the code, it receives a clock; in the test, it is given one stopped at 12:00.
+
+## Testing without the neighbours
+
+Selling a ticket needs to store in the database and to charge. In a unit test there is neither.
+
+<Explica concepto="doble-de-prueba">
+
+A **test double** takes the place of a real piece during the test. Thanks to the ports from topic 15, the centre does not notice the difference.
+
+</Explica>
+
+<Explica concepto="tipos-de-doble">
+
+| Double | What it does | What for |
+|---|---|---|
+| **Stub** | Returns what you tell it | "The charge says no" |
+| **Fake** | Works, but simply: a list instead of the database | Storing and reading back |
+| **Mock** | Notes whether it was called, and how | "A notice was sent" |
+
+</Explica>
+
+```java
+class SellTicketTest {
+
+    @Test
+    void ifTheChargeFailsNoNoticeIsSent() {
+        var payments = mock(Payments.class);
+        var notices = mock(Notices.class);
+        when(payments.charge(1800)).thenReturn(false);
+
+        boolean sold = new SellTicket(payments, notices).sell(1800);
+
+        assertFalse(sold);
+        verify(notices, never()).send(anyString());
+    }
+}
+```
+
+Mockito makes doubles that answer and that watch. Here `payments` answers no, and `notices` watches that nobody calls it.
+
+<Explica concepto="probar-que-hace">
+
+**Test what it does, not how it does it**. If every test checks which method calls which, tidying up the code breaks a hundred tests even though everything still works.
+
+</Explica>
+
+Doubles are for what is **outside**: the database, the network, the clock, other services. The classes in the centre are used for real.
+
+## How many are needed?
+
+<Explica concepto="cobertura">
+
+**Coverage** says which part of the code **has been run** during the tests. 30% warns you that a lot is missing. 100% does not ensure that it works: a test can run a line **without checking** the result.
+
+</Explica>
+
+<Explica concepto="mutaciones">
+
+**Mutation testing** measures it better. A tool changes the code on purpose, `>=` to `>`, and runs the tests again. If **none fails**, a check is missing there.
+
+</Explica>
+
+<Explica concepto="probar-segun-el-riesgo">
+
+You test more **where a fault costs more or is more likely**: calculations with money, rules with many cases, code that changes every week. A method that only returns a piece of data does not need its own test.
+
+</Explica>
+
+And every fault that gets out leaves a test behind: first you write the one that fails, and then you fix it.
+
+## What Vencejo does
+
+Nora keeps 3 of the 40 browser tests. The team writes 300 unit tests for the rules in Tickets and Discounts, which take four seconds. The one about the family paying €0 comes first.
+
+What is still unknown is whether Tickets and Payments understand each other when they really talk. That is the next topic.
+
+## Practice
+
+In the exercises you will choose the kind of test, look for boundary cases, tell doubles apart and find tests that pass without checking anything.

@@ -1,0 +1,6 @@
+nombre: { es: "Preparar, actuar y comprobar", en: "Arrange, act, assert" }
+tipo: metodo
+definicion:
+  es: "Las tres partes de una prueba; se actúa una sola vez."
+  en: "The three parts of a test; you act just once."
+relacionados: [prueba-de-fiar]

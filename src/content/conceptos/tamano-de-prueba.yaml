@@ -1,0 +1,6 @@
+nombre: { es: "Tipos de prueba", en: "Kinds of test" }
+tipo: definicion
+definicion:
+  es: "Unitaria, de integración, de contrato y de extremo a extremo, según lo que ponen en marcha."
+  en: "Unit, integration, contract and end to end, depending on what they start up."
+relacionados: [piramide-de-pruebas]

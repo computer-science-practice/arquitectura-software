@@ -1,0 +1,51 @@
+tipo: arquitectura
+piezas:
+  e:
+    tipo: modulo
+    nombre: De extremo a extremo|End to end
+    en:
+    - 1.5
+    - 0.0
+  c:
+    tipo: modulo
+    nombre: De contrato|Contract
+    en:
+    - 0.8
+    - 1.0
+  i:
+    tipo: modulo
+    nombre: De integración|Integration
+    en:
+    - 2.2
+    - 1.0
+  u1:
+    tipo: modulo
+    nombre: Unitaria|Unit
+    en:
+    - 0.0
+    - 2.0
+    resalta: true
+  u2:
+    tipo: modulo
+    nombre: Unitaria|Unit
+    en:
+    - 1.0
+    - 2.0
+    resalta: true
+  u3:
+    tipo: modulo
+    nombre: Unitaria|Unit
+    en:
+    - 2.0
+    - 2.0
+    resalta: true
+  u4:
+    tipo: modulo
+    nombre: Unitaria|Unit
+    en:
+    - 3.0
+    - 2.0
+    resalta: true
+descripcion: 'La pirámide de pruebas: muchas unitarias abajo, menos de contrato e integración en medio
+  y muy pocas de extremo a extremo arriba.|The test pyramid: many unit tests at the bottom, fewer contract
+  and integration ones in the middle and very few end-to-end ones at the top.'

@@ -1,0 +1,9 @@
+nombre: { es: "Casos límite", en: "Boundary cases" }
+tipo: metodo
+definicion:
+  es: "Probar justo antes y justo en el valor donde cambia el resultado, y los extremos."
+  en: "Testing right before and right at the value where the result changes, and the extremes."
+ejemplo:
+  es: "Descuento desde 4: probar 3 y 4."
+  en: "Discount from 4: test 3 and 4."
+relacionados: [mutaciones]

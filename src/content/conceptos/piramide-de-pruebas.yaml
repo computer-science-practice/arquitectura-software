@@ -1,0 +1,6 @@
+nombre: { es: "Pirámide de pruebas", en: "Test pyramid" }
+tipo: regla
+definicion:
+  es: "Muchas unitarias, bastantes menos de integración y de contrato, y muy pocas de extremo a extremo."
+  en: "Many unit tests, far fewer integration and contract ones, and very few end-to-end ones."
+relacionados: [tamano-de-prueba, piramide-del-reves]

@@ -1,0 +1,6 @@
+nombre: { es: "Probar qué hace, no cómo", en: "Testing what it does, not how" }
+tipo: regla
+definicion:
+  es: "Comprobar el resultado; si se comprueban las llamadas internas, ordenar el código rompe las pruebas."
+  en: "Checking the result; if internal calls are checked, tidying up the code breaks the tests."
+relacionados: [tipos-de-doble]

@@ -1,0 +1,6 @@
+nombre: { es: "Doble de prueba", en: "Test double" }
+tipo: definicion
+definicion:
+  es: "Ocupa el sitio de una pieza de verdad durante la prueba."
+  en: "It takes the place of a real piece during the test."
+relacionados: [tipos-de-doble, puerto]

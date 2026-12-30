@@ -1,0 +1,6 @@
+nombre: { es: "Prueba de fiar", en: "Trustworthy test" }
+tipo: regla
+definicion:
+  es: "Rápida, no depende de las demás, da siempre lo mismo y se entiende cuando falla."
+  en: "Fast, independent of the others, always gives the same and is understood when it fails."
+relacionados: [prueba-inestable, preparar-actuar-comprobar]

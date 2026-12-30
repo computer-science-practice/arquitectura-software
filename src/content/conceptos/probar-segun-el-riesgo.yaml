@@ -1,0 +1,6 @@
+nombre: { es: "Probar según el riesgo", en: "Testing by risk" }
+tipo: regla
+definicion:
+  es: "Más pruebas donde un fallo cuesta más o es más fácil que ocurra."
+  en: "More tests where a fault costs more or is more likely."
+relacionados: [para-que-probar, cobertura]

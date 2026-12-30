@@ -1,0 +1,9 @@
+nombre: { es: "Prueba inestable", en: "Flaky test" }
+tipo: definicion
+definicion:
+  es: "Falla a veces sin que nada haya cambiado: por la hora, el azar, la red, el orden o las esperas."
+  en: "It fails sometimes although nothing has changed: because of the time, chance, the network, the order or waits."
+relacionados: [prueba-de-fiar]
+errores:
+  - es: "Lanzarla otra vez hasta que pase."
+    en: "Running it again until it passes."

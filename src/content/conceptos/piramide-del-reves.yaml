@@ -1,0 +1,6 @@
+nombre: { es: "Pirámide del revés", en: "Upside-down pyramid" }
+tipo: regla
+definicion:
+  es: "Casi todo de extremo a extremo: lento, falla por mil motivos y no prueba los casos raros."
+  en: "Almost everything end to end: slow, fails for a thousand reasons and does not test odd cases."
+relacionados: [piramide-de-pruebas, prueba-inestable]
