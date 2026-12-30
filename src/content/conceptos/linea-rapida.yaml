@@ -1,0 +1,6 @@
+nombre: { es: "Una línea rápida", en: "A fast pipeline" }
+tipo: regla
+definicion:
+  es: "Lo rápido va primero, y lo que no depende de otro paso va a la vez."
+  en: "Fast things go first, and whatever does not depend on another step runs at the same time."
+relacionados: [linea-de-publicacion, piramide-de-pruebas]

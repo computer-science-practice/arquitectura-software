@@ -1,0 +1,6 @@
+nombre: { es: "Construir una sola vez", en: "Build only once" }
+tipo: regla
+definicion:
+  es: "El paquete que pasó las pruebas es el mismo que se publica."
+  en: "The package that passed the tests is the same one that is released."
+relacionados: [configuracion-fuera, linea-de-publicacion]

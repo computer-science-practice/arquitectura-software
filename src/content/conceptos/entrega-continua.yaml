@@ -1,0 +1,7 @@
+nombre: { es: "Entrega y despliegue continuos", en: "Continuous delivery and deployment" }
+tipo: definicion
+definicion:
+  es: "En la entrega, una persona decide cuándo se publica lo que ya está listo; en el despliegue, se publica solo."
+  en: "In delivery, a person decides when to release what is ready; in deployment, it releases itself."
+alias: { es: ["CD", "Despliegue continuo"], en: ["CD", "Continuous deployment"] }
+relacionados: [linea-de-publicacion]

@@ -1,0 +1,189 @@
+---
+title: 'Tema 24. DevOps, integración y entrega continuas'
+description: 'De guardar un cambio a tenerlo en marcha sin miedo: juntar el trabajo cada día, dejar que una máquina lo compruebe todo y publicar poco y a menudo.'
+sidebar:
+  label: '24. DevOps, integración y entrega continuas'
+  order: 24
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Iván publica Billetes a mano, con una hoja de once pasos. Un martes se salta el séptimo: cambiar la configuración de pruebas por la buena. Durante cuarenta minutos, la web vende con los precios inventados de las pruebas.
+
+La respuesta de siempre sería publicar menos veces y con más cuidado. La que funciona es la contraria: **publicar más a menudo, y que los once pasos los dé una máquina**.
+
+## Hacerlo y cuidarlo
+
+<Explica concepto="devops">
+
+**DevOps** es una manera de trabajar en la que quienes **hacen** el programa y quienes lo **mantienen en marcha** son un mismo equipo, o trabajan como si lo fueran. No es un programa que se instala ni un puesto.
+
+</Explica>
+
+Si van separados, unos quieren cambiar cosas y otros quieren que nada cambie. Los dos tienen razón, y discuten.
+
+<Explica concepto="quien-lo-hace-lo-cuida">
+
+Cuando **quien lo hace también lo cuida**, le llegan a él los avisos de lo que falla. Enseguida escribe programas más fáciles de cuidar.
+
+</Explica>
+
+<Explica concepto="cambios-pequenos">
+
+**Cuanto más pequeño es un cambio, menos riesgo tiene**. Si algo falla tras publicar tres líneas, se sabe dónde mirar. Si se publicó el trabajo de un mes, no.
+
+</Explica>
+
+## Juntar el trabajo cada día
+
+Dos personas trabajan tres semanas por separado y juntan lo suyo el último día. Han tocado los mismos archivos y pensaban cosas distintas. Arreglarlo cuesta otra semana.
+
+<Explica concepto="integracion-continua">
+
+La **integración continua** (*CI*) consiste en que cada persona junta su trabajo con el de los demás **al menos una vez al día**, y en que cada vez una máquina **lo compila y lo prueba**.
+
+</Explica>
+
+Tener la máquina no basta. Si cada uno guarda su trabajo aparte durante semanas, no hay integración continua, por muchas pruebas que se lancen.
+
+<Explica concepto="ramas-cortas">
+
+Para eso las **ramas** duran **horas o un día o dos**, no semanas. Se separa un trozo pequeño, se revisa y se junta con la rama principal.
+
+</Explica>
+
+<Explica concepto="interruptor">
+
+¿Y si algo está a medias? Se junta igual, detrás de un **interruptor** (*feature flag*): el código ya está, pero **apagado**, y se enciende cuando esté listo. Después **el interruptor se borra**, o acabará habiendo cien.
+
+</Explica>
+
+<Explica concepto="rama-rota">
+
+Si la rama principal **deja de pasar las pruebas**, arreglarlo va **antes que todo lo demás**. Si no se ve en unos minutos, se deshace el cambio. Mientras siga rota, nadie sabe si lo suyo está bien.
+
+</Explica>
+
+## La línea de publicación
+
+<Explica concepto="linea-de-publicacion">
+
+La **línea de publicación** (*pipeline*) son los pasos por los que pasa **todo** cambio, siempre iguales y sin manos: compilar, probar, empaquetar, publicar. Si uno falla, **los siguientes no se ejecutan**.
+
+</Explica>
+
+<Diagrama nombre="tema-24/linea" />
+
+Este cambio no llega a los usuarios, y su autor lo sabe en tres minutos.
+
+<Explica concepto="linea-rapida">
+
+**Lo rápido va primero**, para enterarse cuanto antes, y lo que no depende de otro paso va **a la vez**. Si la línea tarda una hora, la gente junta varios cambios para no esperar y vuelven a ser grandes.
+
+</Explica>
+
+Los pasos se escriben en un archivo que se guarda **con el código**. En GitHub, uno pequeño es así:
+
+```codigo
+name: Billetes
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  comprobar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: 25
+          cache: maven
+      - run: mvn --batch-mode verify
+```
+
+Se lee así: con cada cambio que llega a `main`, y con cada propuesta de cambio, prepara Java y lanza todas las pruebas. `verify` compila, prueba y empaqueta.
+
+<Explica concepto="construir-una-vez">
+
+**Se construye una sola vez.** El paquete que pasó las pruebas es **el mismo** que se publica. Si se vuelve a compilar para publicar, sale otro paquete, y ese no lo ha probado nadie.
+
+</Explica>
+
+<Explica concepto="configuracion-fuera">
+
+Lo que cambia de un sitio a otro, como la dirección de la base, va **fuera del paquete** y se le da **al arrancar**. Es el paso siete de la hoja de Iván, y así no hay que acordarse.
+
+</Explica>
+
+<Explica concepto="entorno-de-ensayo">
+
+Un **entorno** es un sitio donde se ejecuta el sistema. Además del de verdad, suele haber uno de **ensayo**, **lo más parecido posible**, donde se publica antes. Cuanto más se diferencian, menos dice.
+
+</Explica>
+
+<Explica concepto="infraestructura-como-codigo">
+
+Con la **infraestructura como código**, las máquinas, las redes y las bases también se describen **en archivos** guardados con el resto. Se revisan, se repiten y se puede ver quién cambió qué. Nadie las toca a mano.
+
+</Explica>
+
+<Explica concepto="llaves-de-la-linea">
+
+La línea **tiene las llaves de todo**: puede publicar. Por eso lleva los permisos justos, los secretos no se escriben en sus archivos y se vigila **qué programas de otros** usa.
+
+</Explica>
+
+## ¿Quién pulsa el botón?
+
+<Explica concepto="entrega-continua">
+
+En la **entrega continua**, cada cambio que pasa la línea **podría publicarse ya**, y una **persona** decide cuándo. En el **despliegue continuo** no hay botón: si pasa, **se publica solo**.
+
+</Explica>
+
+Las dos se abrevian *CD*, y por eso se confunden. La segunda pide mucha confianza en las pruebas y en lo que se vigila después. No es obligatoria: una aplicación de móvil, por ejemplo, depende de la revisión de la tienda.
+
+## ¿Vamos mejor?
+
+<Explica concepto="medir-la-entrega">
+
+Hay cinco medidas muy usadas, del programa de investigación *DORA*:
+
+| Medida | Pregunta |
+|---|---|
+| Tiempo de entrega | ¿Cuánto pasa desde que se guarda un cambio hasta que está en marcha? |
+| Frecuencia | ¿Cada cuánto se publica? |
+| Recuperación | Si una publicación sale mal, ¿cuánto se tarda en arreglarla? |
+| Cambios que fallan | ¿Qué parte de las publicaciones hay que arreglar enseguida? |
+| Trabajo repetido | ¿Qué parte de las publicaciones no estaban previstas y se hicieron por un fallo? |
+
+</Explica>
+
+Las tres primeras hablan de ir **deprisa**; las dos últimas, de ir **seguros**. Lo que han visto año tras año es que **los equipos buenos suelen ir bien en las dos cosas**: publicar poco y a menudo ayuda a ambas.
+
+Sirven para que un equipo se compare **consigo mismo**. Si se usan para dar premios, la gente mejora el número y no el trabajo.
+
+## Lo que hace Vencejo
+
+Los once pasos de Iván pasan a una línea, y el paquete recibe la configuración al arrancar. Cada equipo tiene la suya.
+
+| Billetes | Antes | Ahora |
+|---|---|---|
+| Publica | cada tres semanas | cuatro veces por semana |
+| Tiempo de entrega | 16 días | 5 horas |
+| Publicaciones que fallan | 1 de cada 4 | 1 de cada 20 |
+| Recuperación | 3 horas | 20 minutos |
+
+Eligen entrega continua, con botón. Nora no quiere que nada salga solo un viernes por la tarde, cuando más billetes se venden.
+
+## Para practicar
+
+En los ejercicios ordenarás líneas de publicación, buscarás el paso que falta, distinguirás las dos CD y leerás las medidas de un equipo.

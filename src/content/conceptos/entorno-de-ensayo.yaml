@@ -1,0 +1,7 @@
+nombre: { es: "Entorno de ensayo", en: "Staging environment" }
+tipo: definicion
+definicion:
+  es: "Un sitio lo más parecido posible al de verdad, donde se publica antes."
+  en: "A place as similar as possible to the real one, where you release first."
+alias: { es: ["Preproducción", "Staging"], en: ["Staging"] }
+relacionados: [configuracion-fuera]

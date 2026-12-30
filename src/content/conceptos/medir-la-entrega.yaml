@@ -1,0 +1,10 @@
+nombre: { es: "Medir la entrega", en: "Measuring delivery" }
+tipo: definicion
+definicion:
+  es: "Tiempo de entrega, frecuencia, recuperación, cambios que fallan y trabajo repetido."
+  en: "Lead time, frequency, recovery, change fail rate and rework."
+alias: { es: ["DORA"], en: ["DORA"] }
+relacionados: [cambios-pequenos]
+errores:
+  - es: "Usarlas para comparar o premiar equipos."
+    en: "Using them to compare or reward teams."

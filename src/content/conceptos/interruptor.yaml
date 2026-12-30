@@ -1,0 +1,10 @@
+nombre: { es: "Interruptor", en: "Feature flag" }
+tipo: metodo
+definicion:
+  es: "Permite tener código a medias junto al demás, apagado, y encenderlo cuando esté listo."
+  en: "It lets half-done code sit with the rest, off, and be turned on when ready."
+alias: { es: ["Feature flag", "Feature toggle"], en: ["Feature toggle", "Switch"] }
+relacionados: [ramas-cortas]
+errores:
+  - es: "No borrarlo nunca: cada interruptor es un camino más que probar."
+    en: "Never deleting it: each switch is one more path to test."

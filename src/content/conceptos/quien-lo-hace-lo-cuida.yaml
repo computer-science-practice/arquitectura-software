@@ -1,0 +1,6 @@
+nombre: { es: "Quien lo hace, lo cuida", en: "Whoever makes it looks after it" }
+tipo: regla
+definicion:
+  es: "Los avisos de lo que falla llegan a quien lo programó, que así lo hace más fácil de cuidar."
+  en: "Alerts about what fails reach whoever programmed it, who then makes it easier to look after."
+relacionados: [devops]

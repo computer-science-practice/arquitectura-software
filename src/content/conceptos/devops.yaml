@@ -1,0 +1,9 @@
+nombre: { es: "DevOps", en: "DevOps" }
+tipo: definicion
+definicion:
+  es: "Quienes hacen el programa y quienes lo mantienen en marcha trabajan como un solo equipo."
+  en: "Those who make the program and those who keep it running work as a single team."
+relacionados: [quien-lo-hace-lo-cuida, equipo-dueno]
+errores:
+  - es: "Creer que es una herramienta o un puesto."
+    en: "Thinking it is a tool or a job title."

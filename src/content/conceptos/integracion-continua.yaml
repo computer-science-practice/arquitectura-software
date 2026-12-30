@@ -1,0 +1,10 @@
+nombre: { es: "Integración continua", en: "Continuous integration" }
+tipo: definicion
+definicion:
+  es: "Cada persona junta su trabajo con el de los demás al menos una vez al día, y una máquina lo compila y lo prueba."
+  en: "Each person joins their work with everyone else's at least once a day, and a machine builds and tests it."
+alias: { es: ["CI"], en: ["CI"] }
+relacionados: [ramas-cortas, rama-rota, linea-de-publicacion]
+errores:
+  - es: "Lanzar pruebas en ramas que duran semanas: eso no es integrar."
+    en: "Running tests on branches that last weeks: that is not integrating."

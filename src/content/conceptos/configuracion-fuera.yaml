@@ -1,0 +1,6 @@
+nombre: { es: "La configuración, fuera", en: "Configuration outside" }
+tipo: regla
+definicion:
+  es: "Lo que cambia de un entorno a otro no va en el paquete: se le da al arrancar."
+  en: "Whatever changes between environments is not in the package: it is given on starting."
+relacionados: [construir-una-vez, secretos-fuera]

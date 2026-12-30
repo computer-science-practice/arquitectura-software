@@ -1,0 +1,6 @@
+nombre: { es: "Ramas cortas", en: "Short branches" }
+tipo: regla
+definicion:
+  es: "Duran horas o un día o dos, y se juntan enseguida con la principal."
+  en: "They last hours, or a day or two, and soon join the main branch."
+relacionados: [integracion-continua, interruptor]

@@ -1,0 +1,6 @@
+nombre: { es: "La rama rota, lo primero", en: "A broken branch comes first" }
+tipo: regla
+definicion:
+  es: "Si la principal no pasa las pruebas, se arregla o se deshace el cambio antes que nada."
+  en: "If the main branch fails its tests, it is fixed or the change undone before anything else."
+relacionados: [integracion-continua]

@@ -1,0 +1,189 @@
+---
+title: 'Topic 24. DevOps, continuous integration and delivery'
+description: 'From saving a change to having it running without fear: joining the work every day, letting a machine check everything and releasing little and often.'
+sidebar:
+  label: '24. DevOps, continuous integration and delivery'
+  order: 24
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Iván releases Tickets by hand, with an eleven-step sheet. One Tuesday he skips the seventh: swapping the test configuration for the real one. For forty minutes, the website sells at the made-up test prices.
+
+The usual answer would be to release less often and more carefully. The one that works is the opposite: **release more often, and have a machine take the eleven steps**.
+
+## Making it and looking after it
+
+<Explica concepto="devops">
+
+**DevOps** is a way of working in which those who **make** the program and those who **keep it running** are one team, or work as if they were. It is not a program you install, nor a job title.
+
+</Explica>
+
+If they are separate, some want to change things and others want nothing to change. Both are right, and they argue.
+
+<Explica concepto="quien-lo-hace-lo-cuida">
+
+When **whoever makes it also looks after it**, the alerts about what fails reach them. They soon write programs that are easier to look after.
+
+</Explica>
+
+<Explica concepto="cambios-pequenos">
+
+**The smaller a change, the less risk it carries**. If something fails after releasing three lines, you know where to look. If a month's work was released, you do not.
+
+</Explica>
+
+## Joining the work every day
+
+Two people work separately for three weeks and join their work on the last day. They have touched the same files and had different ideas in mind. Fixing it takes another week.
+
+<Explica concepto="integracion-continua">
+
+**Continuous integration** (*CI*) means that each person joins their work with everyone else's **at least once a day**, and that each time a machine **builds and tests it**.
+
+</Explica>
+
+Having the machine is not enough. If each person keeps their work apart for weeks, there is no continuous integration, however many tests are run.
+
+<Explica concepto="ramas-cortas">
+
+That is why **branches** last **hours, or a day or two**, not weeks. You split off a small piece, it is reviewed and it joins the main branch.
+
+</Explica>
+
+<Explica concepto="interruptor">
+
+And if something is half done? It is joined anyway, behind a **switch** (*feature flag*): the code is there, but **off**, and it is turned on when ready. Afterwards **the switch is deleted**, or there will end up being a hundred.
+
+</Explica>
+
+<Explica concepto="rama-rota">
+
+If the main branch **stops passing the tests**, fixing it comes **before everything else**. If the cause is not clear within minutes, the change is undone. While it is broken, nobody knows whether their own work is fine.
+
+</Explica>
+
+## The release pipeline
+
+<Explica concepto="linea-de-publicacion">
+
+The **release pipeline** is the steps that **every** change goes through, always the same and hands-free: build, test, package, release. If one fails, **the following ones do not run**.
+
+</Explica>
+
+<Diagrama nombre="tema-24/linea" />
+
+This change does not reach users, and its author knows within about three minutes.
+
+<Explica concepto="linea-rapida">
+
+**Fast things go first**, to find out as soon as possible, and whatever does not depend on another step runs **at the same time**. If the pipeline takes an hour, people group several changes to avoid waiting, and they become big again.
+
+</Explica>
+
+The steps are written in a file kept **with the code**. On GitHub, a small one looks like this:
+
+```codigo
+name: Tickets
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: 25
+          cache: maven
+      - run: mvn --batch-mode verify
+```
+
+It reads like this: with every change reaching `main`, and with every proposed change, prepare Java and run all the tests. `verify` builds, tests and packages.
+
+<Explica concepto="construir-una-vez">
+
+**Build only once.** The package that passed the tests is **the same one** that is released. If you build again to release, you get another package, and nobody has tested that one.
+
+</Explica>
+
+<Explica concepto="configuracion-fuera">
+
+Whatever changes from one place to another, such as the database address, stays **outside the package** and is given to it **on starting**. It is step seven on Iván's sheet, and this way there is nothing to remember.
+
+</Explica>
+
+<Explica concepto="entorno-de-ensayo">
+
+An **environment** is a place where the system runs. Besides the real one, there is usually a **staging** one, **as similar as possible**, where you release first. The more they differ, the less it tells you.
+
+</Explica>
+
+<Explica concepto="infraestructura-como-codigo">
+
+With **infrastructure as code**, machines, networks and databases are also described **in files** kept with the rest. They are reviewed, repeated, and you can see who changed what. Nobody touches them by hand.
+
+</Explica>
+
+<Explica concepto="llaves-de-la-linea">
+
+The pipeline **holds the keys to everything**: it can release. So it gets just the permissions it needs, secrets are not written in its files, and you watch **which programs by others** it uses.
+
+</Explica>
+
+## Who presses the button?
+
+<Explica concepto="entrega-continua">
+
+In **continuous delivery**, every change that passes the pipeline **could be released right away**, and a **person** decides when. In **continuous deployment** there is no button: if it passes, **it releases itself**.
+
+</Explica>
+
+Both are shortened to *CD*, which is why they get mixed up. The second demands great trust in the tests and in what is watched afterwards. It is not compulsory: a mobile app, for example, depends on the store's review.
+
+## Are we doing better?
+
+<Explica concepto="medir-la-entrega">
+
+There are five widely used measures, from the *DORA* research programme:
+
+| Measure | Question |
+|---|---|
+| Lead time | How long from saving a change until it is running? |
+| Frequency | How often do you release? |
+| Recovery | If a release goes wrong, how long does it take to fix? |
+| Change fail rate | What share of releases have to be fixed straight away? |
+| Rework | What share of releases were unplanned and made because of a fault? |
+
+</Explica>
+
+The first three are about going **fast**; the last two, about going **safely**. What they have seen year after year is that **good teams tend to do well at both**: releasing little and often helps both.
+
+They are for a team to compare itself **with itself**. If they are used to hand out prizes, people improve the number and not the work.
+
+## What Vencejo does
+
+Iván's eleven steps become a pipeline, and the package receives its configuration on starting. Each team has its own.
+
+| Tickets | Before | Now |
+|---|---|---|
+| Releases | every three weeks | four times a week |
+| Lead time | 16 days | 5 hours |
+| Releases that fail | 1 in 4 | 1 in 20 |
+| Recovery | 3 hours | 20 minutes |
+
+They choose continuous delivery, with a button. Nora does not want anything going out by itself on a Friday afternoon, when most tickets are sold.
+
+## Practice
+
+In the exercises you will put pipelines in order, look for the missing step, tell the two CDs apart and read a team's measures.

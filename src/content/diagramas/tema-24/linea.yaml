@@ -1,0 +1,21 @@
+tipo: linea-publicacion
+descripcion: Seis pasos. Los tres primeros van bien, los contratos fallan y los dos últimos no se ejecutan.|Six
+  steps. The first three pass, the contracts fail and the last two do not run.
+porFila: 6
+pasos:
+- nombre: Compilar|Build
+  nota: 20 s
+  estado: bien
+- nombre: Unitarias|Unit tests
+  nota: 10 s
+  estado: bien
+- nombre: Integración|Integration
+  nota: 2 min
+  estado: bien
+- nombre: Contratos|Contracts
+  nota: 40 s
+  estado: mal
+- nombre: Empaquetar|Package
+  estado: parado
+- nombre: Publicar|Release
+  estado: parado

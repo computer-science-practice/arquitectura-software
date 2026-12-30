@@ -1,0 +1,6 @@
+nombre: { es: "Las llaves de la línea", en: "The pipeline's keys" }
+tipo: regla
+definicion:
+  es: "Puede publicar: lleva los permisos justos, sin secretos escritos, y se vigila lo que usa de otros."
+  en: "It can release: it gets just the permissions it needs, with no written secrets, and what it uses from others is watched."
+relacionados: [minimo-permiso, secretos-fuera]

@@ -1,0 +1,7 @@
+nombre: { es: "Línea de publicación", en: "Release pipeline" }
+tipo: definicion
+definicion:
+  es: "Los pasos automáticos, siempre iguales, por los que pasa todo cambio; si uno falla, los demás no se ejecutan."
+  en: "The automatic steps, always the same, that every change goes through; if one fails, the rest do not run."
+alias: { es: ["Pipeline"], en: ["Pipeline", "Deployment pipeline"] }
+relacionados: [linea-rapida, construir-una-vez, entrega-continua]

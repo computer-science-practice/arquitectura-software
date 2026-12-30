@@ -1,0 +1,7 @@
+nombre: { es: "Infraestructura como código", en: "Infrastructure as code" }
+tipo: metodo
+definicion:
+  es: "Las máquinas, las redes y las bases se describen en archivos guardados con el código, y nadie las toca a mano."
+  en: "Machines, networks and databases are described in files kept with the code, and nobody touches them by hand."
+alias: { es: ["IaC"], en: ["IaC"] }
+relacionados: [linea-de-publicacion]

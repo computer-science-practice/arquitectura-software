@@ -1,0 +1,6 @@
+nombre: { es: "Cambios pequeños", en: "Small changes" }
+tipo: regla
+definicion:
+  es: "Cuanto más pequeño es lo que se publica, menos riesgo y más fácil saber qué ha fallado."
+  en: "The smaller the release, the lower the risk and the easier it is to know what failed."
+relacionados: [integracion-continua, medir-la-entrega]
