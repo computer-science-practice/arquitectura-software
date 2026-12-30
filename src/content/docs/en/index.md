@@ -25,6 +25,15 @@ Sistemas Distribuidos" in Spanish. The content may also vary: compare it with th
 - **Concepts**: one card per idea, style or pattern. Linked terms in the text open a small window
   with the definition, without leaving the page.
 - **Summary**: each topic on one page, for revision.
+- **[Exercises](ejercicios/)**: 60 per topic, easy, intermediate and hard, checked instantly, plus a few more to justify a decision in
+  writing. Each topic also has an exam.
+- **[Quick practice](practica-rapida/)**: random exercises one at a time, for when you have a
+  moment. You choose the topics and the level, and stop whenever you want.
+- **[Final exam](examen-final/)**: ten intermediate and hard questions from the topics you
+  choose, without knowing which topic each one comes from.
+- **[Projects](proyectos/)**: three Java programs, with Spring Boot and Docker, that make up a small microservice system.
+- **[Resources](recursos/)**: open books, videos and free tools.
+- **[References](referencias/)**: where the material comes from, with the subject's bibliography.
 
 Each topic builds on the previous ones, so it is best to follow the order.
 

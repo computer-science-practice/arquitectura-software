@@ -1,0 +1,115 @@
+---
+title: 'Projects'
+description: 'Three linked projects, in Java with Spring Boot and Docker: a microservice, two that talk to each other and their automatic release.'
+tableOfContents: false
+---
+
+The exercises check whether you have understood each idea; the projects, whether you can use them together. There are three and they are **linked**: one service, then another that talks to it and, finally, the contracts and the release. Each one starts with the previous one already solved, so you can do any of the three.
+
+They are not graded or handed in. What needs to be installed is in [Resources](../recursos/).
+
+## How to work
+
+You need Java 21 or later and [Docker](https://docs.docker.com/get-started/get-docker/) running: the tests start their database and their queue by themselves, and remove them at the end. Maven does not have to be installed; the first time it is downloaded, with the libraries, and it takes a few minutes.
+
+In the `code` folder there is one folder per service. From each one, type:
+
+```sh
+./mvnw test
+```
+
+On Windows it is `.\mvnw test`. If macOS or Linux says you do not have permission, `sh mvnw test`. The code compiles from the start, and the tests say what is missing. The `solution` folder has one way of doing it, to compare with yours at the end.
+
+The passwords in the files are for testing and only work on your computer.
+
+## Project 1. A microservice that sells tickets
+
+*Topics 14–15*
+
+Vencejo wants to take ticket sales out of its long-standing program and into a separate service. The skeleton is set up with the
+hexagonal architecture: the domain in the centre, the ports around it and the adapters outside. What goes inside is missing:
+where it says `to do`, for now it only throws an error.
+
+**Your job:** completing it until the tests pass. What each part has to do is in the comment above it. An order that works, from
+the inside out:
+
+1. `Trip`, the aggregate: booking a seat, cancelling a ticket and knowing which seats are free. It needs neither Spring nor a
+   database: `./mvnw test -Dtest=TripTest`.
+2. `TicketService`: the steps for selling and cancelling. Look at what happens if two people change the same trip at once.
+3. `TripsInPostgres`: saving the trip only if nobody has changed it since it was read.
+4. `TicketController` and `WebErrors`: the missing addresses and which HTTP code goes with each refusal.
+
+`ArchitectureTest` watches that the domain uses nothing from outside. It passes from the start and has to go on passing.
+
+**To see it running**, from the `tickets` folder (on Windows, with Git Bash):
+
+```sh
+./mvnw package
+docker compose --profile all up --build -d
+curl http://localhost:8080/trips/1
+curl -H "Content-Type: application/json" \
+  -d '{"seat": 7, "email": "ana@example.com"}' \
+  http://localhost:8080/trips/1/tickets
+docker compose --profile all down -v
+```
+
+**To go further:** keep the trips in memory, with another adapter, and start the service with it. What have you had to touch in
+the domain?
+
+**[Download the project](project-1.zip)** (ZIP, 33 tests)
+
+## Project 2. Two services that talk to each other
+
+*Topics 16–18*
+
+Charging is no longer up to Tickets: there is now a Payments service, with its own database. Tickets asks it for the charges
+over HTTP and waits for the answer, because it needs it to sell. Refunds are in no hurry: they go in a message, through a queue.
+Project 1 comes solved and is the starting point.
+
+**Your job:** completing what is missing in the two services. An order that works:
+
+1. `Charges`, in Payments: the same operation can arrive twice and is charged only once.
+2. `Messages`, in Payments: listening to the queue and cancelling the charge. A message that makes no sense cannot block the rest.
+3. `PaymentsOverHttp`, in Tickets: the time limit, and repeating only what makes sense to repeat.
+4. `TicketService`: if Payments does not answer, there is no knowing whether it has charged. What happens to the seat? And to the money?
+5. `TripsInPostgres` and `Courier`: the outbox, so that the change and its message are stored together or not at all.
+
+**To try all of it**, `Purchase.java` buys and cancels a ticket with everything running. First run `./mvnw package` in each
+service, and then, from the folder that holds both:
+
+```sh
+docker compose --profile all up --build -d
+java Purchase.java
+docker compose --profile all down -v
+```
+
+**To go further:** with everything running, stop Payments (`docker compose stop payments`), try to buy and start it again. What
+did the customer get? And Payments? Then think of another case: Tickets goes down right between booking the seat and confirming
+it. Who releases that seat? The solution does not solve it.
+
+**[Download the project](project-2.zip)** (ZIP, 53 tests)
+
+## Project 3. Contracts and automatic release
+
+*Topics 23–25*
+
+The two services work, but each team wants to release its own without starting the other's. They need contracts that check
+themselves, and a pipeline that tests and releases each change. Here the program is not touched: the work is around it.
+
+**Your job:**
+
+1. `ContractWithPaymentsTest`, in Tickets: what Tickets needs from Payments. When it passes, it writes `contracts/tickets-payments.json`.
+2. `MeetsTheContractTest`, in Payments: running that contract against the real Payments. The one for the message, which goes the
+   other way, is already done and serves as a model.
+3. `WholeServiceTest`, in Tickets: ten people ask for the same seat at once.
+4. Each service's `Dockerfile`, with a user without privileges and the libraries in a layer of their own.
+5. `.github/workflows/release.yml`: testing the two services and releasing their images, only if everything passes and only from `main`.
+
+`Review.java` looks at the contracts, the `Dockerfile`s and the pipeline, and says what is missing: `java Review.java`. It is only
+a guide. To see the pipeline running you need to push the contents of `code` to a GitHub repository of yours. `Purchase.java` is
+still there to try everything together, as in project 2.
+
+**To go further:** change the name of `state` in Payments and run the tests of both services. Which one notices? Would any have
+noticed without the contract?
+
+**[Download the project](project-3.zip)** (ZIP, 60 tests)

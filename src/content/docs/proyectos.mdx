@@ -1,0 +1,115 @@
+---
+title: 'Proyectos'
+description: 'Tres proyectos encadenados, en Java con Spring Boot y Docker: un microservicio, dos que se hablan y su publicación automática.'
+tableOfContents: false
+---
+
+Los ejercicios comprueban si has entendido cada idea; los proyectos, si sabes usarlas juntas. Son tres y van **encadenados**: un servicio, después otro que habla con él y, por último, los contratos y la publicación. Cada uno empieza con el anterior ya resuelto, así que se puede hacer cualquiera de los tres.
+
+No llevan nota ni se entregan. Lo que hay que instalar está en [Recursos](../recursos/).
+
+## Cómo se trabaja
+
+Hacen falta Java 21 o posterior y [Docker](https://docs.docker.com/get-started/get-docker/) en marcha: las pruebas levantan solas su base de datos y su cola, y las quitan al acabar. Maven no hay que instalarlo; la primera vez se descarga, con las bibliotecas, y tarda unos minutos.
+
+En la carpeta `codigo` hay una carpeta por servicio. Desde la de cada uno, escribe:
+
+```sh
+./mvnw test
+```
+
+En Windows es `.\mvnw test`. Si en macOS o Linux dice que no tienes permiso, `sh mvnw test`. El código compila desde el principio, y las pruebas dicen qué falta. La carpeta `solucion` tiene una forma de hacerlo, para compararla con la tuya al final.
+
+Las claves que aparecen en los archivos son de prueba y solo sirven en tu ordenador.
+
+## Proyecto 1. Un microservicio que vende billetes
+
+*Temas 14–15*
+
+Vencejo quiere sacar la venta de billetes de su programa de siempre y llevarla a un servicio aparte. El esqueleto está
+montado con la arquitectura hexagonal: el dominio en el centro, los puertos alrededor y los adaptadores fuera. Falta lo de
+dentro: donde pone `por hacer`, ahora solo se lanza un error.
+
+**Tu trabajo:** completarlo hasta que pasen las pruebas. Lo que tiene que hacer cada parte está en el comentario que lleva
+encima. Un orden que funciona, de dentro afuera:
+
+1. `Viaje`, el agregado: reservar un asiento, anular un billete y saber qué asientos quedan libres. No necesita ni Spring ni
+   base de datos: `./mvnw test -Dtest=ViajeTest`.
+2. `ServicioDeBilletes`: los pasos de vender y de anular. Fíjate en qué pasa si dos personas cambian el mismo viaje a la vez.
+3. `ViajesEnPostgres`: guardar el viaje solo si nadie lo ha cambiado desde que se leyó.
+4. `BilletesControlador` y `ErroresWeb`: las direcciones que faltan y qué código de HTTP lleva cada rechazo.
+
+`ArquitecturaTest` vigila que el dominio no use nada de fuera. Pasa desde el principio y tiene que seguir pasando.
+
+**Para verlo en marcha**, desde la carpeta `billetes` (en Windows, con Git Bash):
+
+```sh
+./mvnw package
+docker compose --profile todo up --build -d
+curl http://localhost:8080/viajes/1
+curl -H "Content-Type: application/json" \
+  -d '{"asiento": 7, "correo": "ana@example.com"}' \
+  http://localhost:8080/viajes/1/billetes
+docker compose --profile todo down -v
+```
+
+**Para seguir:** guarda los viajes en memoria, con otro adaptador, y arranca el servicio con él. ¿Qué has tenido que tocar
+del dominio?
+
+**[Descargar el proyecto](proyecto-1.zip)** (ZIP, 33 pruebas)
+
+## Proyecto 2. Dos servicios que se hablan
+
+*Temas 16–18*
+
+Cobrar deja de ser cosa de Billetes: ahora hay un servicio de Pagos, con su propia base de datos. Billetes le pide los cobros
+por HTTP y espera la respuesta, porque la necesita para vender. Las devoluciones no corren prisa: van en un mensaje, por una
+cola. El proyecto 1 está resuelto y es el punto de partida.
+
+**Tu trabajo:** completar lo que falta en los dos servicios. Un orden que funciona:
+
+1. `Cobros`, en Pagos: la misma operación puede llegar dos veces y solo se cobra una.
+2. `Mensajes`, en Pagos: escuchar la cola y anular el cobro. Un mensaje que no se entiende no puede atascar a los demás.
+3. `PagosPorHttp`, en Billetes: el tiempo límite, y repetir solo lo que tiene sentido repetir.
+4. `ServicioDeBilletes`: si Pagos no contesta, no se sabe si ha cobrado. ¿Qué se hace con el asiento? ¿Y con el dinero?
+5. `ViajesEnPostgres` y `Cartero`: la bandeja de salida, para que el cambio y su mensaje se guarden juntos o ninguno.
+
+**Para probarlo entero**, `Compra.java` compra y anula un billete con todo en marcha. Antes, lanza `./mvnw package` en cada
+servicio, y después, desde la carpeta que tiene los dos:
+
+```sh
+docker compose --profile todo up --build -d
+java Compra.java
+docker compose --profile todo down -v
+```
+
+**Para seguir:** con todo en marcha, para Pagos (`docker compose stop pagos`), intenta comprar y vuelve a arrancarlo. ¿Qué ha
+recibido el cliente? ¿Y Pagos? Después piensa en otro caso: Billetes se cae justo entre reservar el asiento y confirmarlo.
+¿Quién suelta ese asiento? La solución no lo resuelve.
+
+**[Descargar el proyecto](proyecto-2.zip)** (ZIP, 53 pruebas)
+
+## Proyecto 3. Contratos y publicación automática
+
+*Temas 23–25*
+
+Los dos servicios funcionan, pero cada equipo quiere publicar el suyo sin levantar el del otro. Hacen falta contratos que se
+comprueben solos, y una línea que pruebe y publique cada cambio. Aquí el programa no se toca: el trabajo está alrededor.
+
+**Tu trabajo:**
+
+1. `ContratoConPagosTest`, en Billetes: lo que Billetes necesita de Pagos. Al pasar, escribe `contratos/billetes-pagos.json`.
+2. `CumpleElContratoTest`, en Pagos: lanzar ese contrato contra el Pagos de verdad. El del mensaje, que va al revés, ya está
+   hecho y sirve de modelo.
+3. `ServicioEnteroTest`, en Billetes: diez personas piden el mismo asiento a la vez.
+4. El `Dockerfile` de cada servicio, con un usuario sin permisos y con las bibliotecas en su propia capa.
+5. `.github/workflows/publicar.yml`: probar los dos servicios y publicar sus imágenes, solo si todo pasa y solo desde `main`.
+
+`Revision.java` mira los contratos, los `Dockerfile` y la línea, y dice qué falta: `java Revision.java`. Es orientativa. Para
+ver la línea en marcha hace falta subir el contenido de `codigo` a un repositorio tuyo de GitHub. `Compra.java` sigue sirviendo
+para probarlo todo junto, como en el proyecto 2.
+
+**Para seguir:** cambia en Pagos el nombre de `estado` y lanza las pruebas de los dos servicios. ¿Cuál se entera? ¿Se habría
+enterado alguna sin el contrato?
+
+**[Descargar el proyecto](proyecto-3.zip)** (ZIP, 60 pruebas)

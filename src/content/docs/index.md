@@ -24,6 +24,15 @@ Distribuidos". El contenido también puede variar: compáralo con la guía docen
 - **Conceptos**: una ficha por idea, estilo o patrón. Los términos enlazados del texto abren
   una ventanita con la definición, sin salir de la página.
 - **Resumen**: cada tema en una página, para repasar.
+- **[Ejercicios](ejercicios/)**: 60 por tema, de nivel fácil, medio y difícil, con corrección al momento, y unos cuantos más para justificar una
+  decisión por escrito. Cada tema tiene además un examen.
+- **[Práctica rápida](practica-rapida/)**: ejercicios al azar de uno en uno, para un rato suelto.
+  Eliges los temas y el nivel, y lo dejas cuando quieras.
+- **[Examen final](examen-final/)**: diez preguntas de nivel medio y difícil de los temas que
+  elijas, sin saber de cuál es cada una.
+- **[Proyectos](proyectos/)**: tres programas en Java, con Spring Boot y Docker, que forman un pequeño sistema de microservicios.
+- **[Recursos](recursos/)**: libros abiertos, vídeos y herramientas gratuitas.
+- **[Referencias](referencias/)**: de dónde sale el material, con la bibliografía de la asignatura.
 
 Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
 
