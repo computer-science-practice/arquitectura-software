@@ -1,0 +1,10 @@
+nombre: { es: "Coherencia final", en: "Eventual consistency" }
+tipo: definicion
+definicion:
+  es: "Los datos repartidos pueden no coincidir un rato, pero acaban coincidiendo."
+  en: "Data that is spread out may not match for a while, but ends up matching."
+alias: { es: ["Consistencia eventual"], en: ["Eventually consistent"] }
+relacionados: [sistema-distribuido]
+errores:
+  - es: "Usarla para algo que tiene que cuadrar siempre, como no vender dos veces un asiento."
+    en: "Using it for something that must always add up, such as not selling a seat twice."

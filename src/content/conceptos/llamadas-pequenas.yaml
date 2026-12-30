@@ -1,0 +1,6 @@
+nombre: { es: "Pocas llamadas y completas", en: "Few, complete calls" }
+tipo: regla
+definicion:
+  es: "Por la red, mejor pedir todo de una vez que hacer muchas llamadas pequeñas."
+  en: "Over the network, it is better to ask for everything at once than to make many small calls."
+relacionados: [latencia-de-la-red, datos-de-mas]

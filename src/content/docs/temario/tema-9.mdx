@@ -1,0 +1,183 @@
+---
+title: 'Tema 9. Sistemas distribuidos: qué se complica'
+description: 'Qué cambia al pasar de un programa a varios: la red falla y tarda, una respuesta puede perderse, los datos no coinciden al momento y seguir una petición cuesta más.'
+sidebar:
+  label: '9. Sistemas distribuidos: qué se complica'
+  order: 9
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Iván ha leído sobre servicios y quiere probar. En una tarde saca Pagos del programa de Vencejo y lo pone en otra máquina. El código casi no cambia: donde ponía `pagos.cobrar(...)`, ahora hay una llamada por la red.
+
+El lunes, una viajera llama enfadada. Le han cobrado dos veces el mismo billete. En el programa de siempre eso no podía pasar.
+
+Los estilos que vienen ahora reparten el sistema en varios programas. Antes de verlos conviene saber qué se paga.
+
+## Un sistema en varias máquinas
+
+<Explica concepto="sistema-distribuido">
+
+Un sistema es **distribuido** cuando sus partes se ejecutan en programas distintos, casi siempre en máquinas distintas, y se comunican **por la red**.
+
+</Explica>
+
+Se gana lo que un monolito no puede dar: ampliar solo una parte, publicarla sola y que las demás sigan si se cae. Es decir, varios *quanta*. Pero la red no se comporta como la memoria.
+
+<Explica concepto="suposiciones-falsas">
+
+Las **suposiciones falsas** de los sistemas distribuidos son ideas que valen dentro de un programa y dejan de valer con una red en medio:
+
+1. la red siempre funciona;
+2. una llamada no tarda nada;
+3. cabe todo lo que queramos enviar;
+4. la red es segura;
+5. las máquinas están siempre en el mismo sitio;
+6. la lleva una sola persona;
+7. enviar datos es gratis;
+8. toda la red es igual.
+
+</Explica>
+
+Se conocen desde los años noventa, y se siguen creyendo. En lo que queda de tema verás las consecuencias de las tres primeras, que son las que más se notan.
+
+## Tarda
+
+<Explica concepto="latencia-de-la-red">
+
+La **latencia** es lo que tarda un mensaje en ir y volver. Una llamada en memoria tarda nanosegundos. Una por la red, milisegundos: **miles de veces más**, y a veces mucho más que su media.
+
+</Explica>
+
+Con una llamada no se nota. Pero se **suman**. Enseñar un viaje con sus 40 asientos, preguntando por cada uno a 20 ms, son $40 · 20 = 800$ ms. Si se piden los 40 de una vez, 20 ms.
+
+Si las llamadas no dependen unas de otras, también se pueden hacer a la vez. Entonces no se suman: se espera a la más lenta.
+
+<Explica concepto="llamadas-pequenas">
+
+En un sistema distribuido conviene hacer **pocas llamadas y completas**, y no muchas pequeñas. Un diseño que va muy bien dentro de un programa puede ser lentísimo por la red.
+
+</Explica>
+
+<Explica concepto="datos-de-mas">
+
+Tampoco hay que pasarse: enviar **datos que el otro no usa** llena la red y crea dependencias. Si Avisos solo necesita el correo, no se le manda la ficha entera.
+
+</Explica>
+
+Con la ficha entera de 50 kB y 2000 peticiones por segundo son 100 MB cada segundo. Con solo el correo, 0,1 kB, son 0,2 MB.
+
+## Falla a medias
+
+Un monolito funciona o no funciona. Un sistema distribuido puede estar **medio roto**.
+
+<Explica concepto="fallo-parcial">
+
+Hay un **fallo parcial** cuando una parte del sistema deja de funcionar y las demás siguen. Hay que decidir de antemano qué hace cada una cuando otra no contesta.
+
+</Explica>
+
+El peor caso no es que diga "no". Es que **no diga nada**.
+
+<Diagrama nombre="tema-9/perdida" />
+
+<Explica concepto="no-saber-que-paso">
+
+Cuando una llamada por la red no contesta, **no se sabe qué ha pasado**. Quizá la petición no llegó. Quizá se hizo y se perdió la respuesta. Quizá el otro sigue trabajando.
+
+</Explica>
+
+Eso es lo que le pasó a la viajera. Billetes no recibió respuesta, volvió a pedir el cobro, y Pagos cobró dos veces.
+
+Las defensas empiezan por dos:
+
+<Explica concepto="tiempo-limite">
+
+Un **tiempo límite** (*timeout*) es lo máximo que se espera una respuesta. Sin él, quien llama puede quedarse esperando para siempre y ocupar sitio a los demás.
+
+</Explica>
+
+<Explica concepto="operacion-repetible">
+
+Una operación es **repetible** (*idempotente*) si hacerla varias veces deja lo mismo que hacerla una vez.
+
+</Explica>
+
+"Poner la dirección en Calle Sol 3" es repetible. "Sumar 20 € al total" no lo es. Pero se puede arreglar con un **número de operación**: Billetes envía "cobro 8841, 20 €". Si Pagos ya ha visto el 8841, no cobra otra vez y contesta lo mismo que la primera.
+
+```java
+class Pagos {
+    private final Map<String, String> hechos = new HashMap<>();
+    int cobros = 0;
+
+    String cobrar(String numero, double importe) {
+        if (hechos.containsKey(numero)) return hechos.get(numero);
+        cobros++;                              // aquí se cobra de verdad
+        hechos.put(numero, "cobrado");
+        return "cobrado";
+    }
+}
+```
+
+En el tema 16 verás más defensas: reintentar bien y dejar de llamar a quien está caído.
+
+## Esperar o no esperar
+
+<Explica concepto="llamada-que-espera">
+
+En una comunicación **síncrona**, quien llama **espera** la respuesta. En una **asíncrona**, deja un mensaje y **sigue** con lo suyo.
+
+</Explica>
+
+| | Síncrona | Asíncrona |
+|---|---|---|
+| Ejemplo | Llamar por teléfono | Enviar una carta |
+| Si el otro está caído | Falla o espera | El mensaje aguarda |
+| Respuesta | Al momento | Más tarde, o ninguna |
+| Seguir qué ha pasado | Fácil | Difícil |
+| *Quanta* | Uno, mientras dura | Pueden ser varios |
+
+Esperar es más sencillo. No esperar aguanta mejor los fallos. En general, se espera cuando **hace falta la respuesta para seguir**.
+
+## Los datos no coinciden al momento
+
+En una base de datos, reservar el asiento y guardar el pago van en una **transacción**: o se hacen los dos o ninguno. Con un servicio y una base de datos para cada cosa, esa transacción ya no existe.
+
+<Explica concepto="coherencia-final">
+
+Hay **coherencia final** (*eventual consistency*) cuando los datos repartidos pueden no coincidir durante un rato, pero acaban coincidiendo si no llegan más cambios.
+
+</Explica>
+
+La viajera ha pagado y su cuenta tarda dos segundos en enseñar el billete. A veces da igual, y a veces no. Que el informe de ventas vaya un minuto por detrás no molesta a nadie. Que dos personas compren el mismo asiento, sí. **Lo que tiene que cuadrar siempre va junto**, en el mismo servicio y la misma base de datos.
+
+Cuando no puede ir junto hay que deshacer a mano lo hecho a medias. Son las sagas, del tema 18.
+
+## Más cosas que cuidar
+
+<Explica concepto="cambiar-lo-que-se-envia">
+
+Dos servicios no se publican a la vez. Durante un rato conviven **versiones distintas**, así que lo que se envía tiene que cambiar sin romper al que aún no se ha actualizado: se **añaden** campos, y no se quitan ni se cambian de nombre de golpe.
+
+</Explica>
+
+<Explica concepto="seguir-una-peticion">
+
+Una petición pasa por varios programas, cada uno con sus propios registros. Para seguirla se le pone un **identificador** al entrar, y todos lo apuntan y lo pasan.
+
+</Explica>
+
+Y además hay más máquinas que pagar, más que publicar y más puertas que cerrar, porque lo que va por la red se puede leer.
+
+<Explica concepto="precio-de-distribuir">
+
+**Repartir tiene un precio** que se paga desde el primer día. Solo compensa si alguna parte necesita algo que un solo programa no le puede dar.
+
+</Explica>
+
+Vencejo hace sus cuentas. Pagos funciona igual de bien dentro del monolito, y repartirlo solo le ha traído un cobro doble. Iván lo devuelve a su sitio. Lo vivido queda en el registro 9: "Pagos sigue dentro. Se revisará si algún día necesita algo distinto". Ese día llegará, pero todavía no es hoy.
+
+## Para practicar
+
+En los ejercicios sumarás esperas, decidirás qué hacer cuando nadie contesta, distinguirás operaciones repetibles de las que no lo son y verás qué datos tienen que ir juntos.

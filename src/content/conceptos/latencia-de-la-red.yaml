@@ -1,0 +1,6 @@
+nombre: { es: "Latencia de la red", en: "Network latency" }
+tipo: definicion
+definicion:
+  es: "Lo que tarda un mensaje en ir y volver; miles de veces más que una llamada en memoria."
+  en: "How long a message takes to go and come back; thousands of times longer than a call in memory."
+relacionados: [llamadas-pequenas, percentil]

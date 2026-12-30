@@ -1,0 +1,6 @@
+nombre: { es: "Cambiar lo que se envía sin romper", en: "Changing what is sent without breaking" }
+tipo: regla
+definicion:
+  es: "Se añaden campos; no se quitan ni se renombran de golpe, porque conviven versiones."
+  en: "Fields are added; they are not removed or renamed all at once, because versions live together."
+relacionados: [contrato-de-un-complemento, facilidad-de-publicar]

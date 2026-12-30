@@ -1,0 +1,10 @@
+nombre: { es: "Operación repetible", en: "Repeatable operation" }
+tipo: definicion
+definicion:
+  es: "Hacerla varias veces deja lo mismo que hacerla una vez."
+  en: "Doing it several times leaves the same as doing it once."
+ejemplo:
+  es: "Poner una dirección lo es; sumar 20 € no, salvo con un número de operación."
+  en: "Setting an address is; adding 20 € is not, unless there is an operation number."
+alias: { es: ["Idempotente", "idempotencia"], en: ["Idempotent", "idempotence"] }
+relacionados: [no-saber-que-paso]

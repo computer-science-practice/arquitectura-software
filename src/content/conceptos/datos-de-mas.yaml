@@ -1,0 +1,6 @@
+nombre: { es: "No enviar datos de más", en: "Not sending extra data" }
+tipo: regla
+definicion:
+  es: "Lo que el otro no usa llena la red y crea dependencias."
+  en: "What the other does not use fills the network and creates dependencies."
+relacionados: [llamadas-pequenas]

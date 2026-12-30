@@ -1,0 +1,6 @@
+nombre: { es: "Fallo parcial", en: "Partial failure" }
+tipo: definicion
+definicion:
+  es: "Una parte del sistema deja de funcionar y las demás siguen."
+  en: "One part of the system stops working and the others carry on."
+relacionados: [tolerancia-a-fallos, no-saber-que-paso, tiempo-limite]

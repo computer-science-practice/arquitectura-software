@@ -1,0 +1,6 @@
+nombre: { es: "El precio de repartir", en: "The price of spreading out" }
+tipo: regla
+definicion:
+  es: "Un sistema distribuido cuesta más desde el primer día; compensa si una parte necesita algo que un programa solo no le da."
+  en: "A distributed system costs more from day one; it is worth it if a part needs something a single program cannot give it."
+relacionados: [sistema-distribuido, caracteristicas-por-quantum, compromiso]

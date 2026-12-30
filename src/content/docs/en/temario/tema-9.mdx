@@ -1,0 +1,183 @@
+---
+title: 'Topic 9. Distributed systems: what gets harder'
+description: 'What changes when going from one program to several: the network fails and takes time, an answer may be lost, data does not match at once and following a request is harder.'
+sidebar:
+  label: '9. Distributed systems: what gets harder'
+  order: 9
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Iván has read about services and wants to try. In one afternoon he takes Payments out of Vencejo's program and puts it on another machine. The code hardly changes: where it said `payments.charge(...)`, there is now a call over the network.
+
+On Monday, an angry passenger phones. She has been charged twice for the same ticket. In the old program that could not happen.
+
+The styles that come next spread the system over several programs. Before seeing them, it is worth knowing what is paid.
+
+## A system on several machines
+
+<Explica concepto="sistema-distribuido">
+
+A system is **distributed** when its parts run in different programs, almost always on different machines, and communicate **over the network**.
+
+</Explica>
+
+You gain what a monolith cannot give: enlarging only one part, releasing it alone and having the others carry on if it goes down. That is, several *quanta*. But the network does not behave like memory.
+
+<Explica concepto="suposiciones-falsas">
+
+The **false assumptions** of distributed systems are ideas that hold inside a program and stop holding with a network in between:
+
+1. the network always works;
+2. a call takes no time;
+3. anything we want to send fits;
+4. the network is secure;
+5. machines are always in the same place;
+6. a single person runs it;
+7. sending data is free;
+8. the whole network is the same.
+
+</Explica>
+
+They have been known since the nineties, and people still believe them. In the rest of the topic you will see the consequences of the first three, which are the most noticeable.
+
+## It takes time
+
+<Explica concepto="latencia-de-la-red">
+
+**Latency** is how long a message takes to go and come back. A call in memory takes nanoseconds. One over the network, milliseconds: **thousands of times longer**, and sometimes much longer than its average.
+
+</Explica>
+
+With one call you do not notice. But they **add up**. Showing a trip with its 40 seats, asking about each one at 20 ms, is $40 · 20 = 800$ ms. If all 40 are requested at once, 20 ms.
+
+If the calls do not depend on each other, they can also be made at the same time. Then they do not add up: you wait for the slowest.
+
+<Explica concepto="llamadas-pequenas">
+
+In a distributed system it is better to make **few, complete calls** than many small ones. A design that works very well inside a program can be extremely slow over the network.
+
+</Explica>
+
+<Explica concepto="datos-de-mas">
+
+Do not overdo it either: sending **data the other does not use** fills the network and creates dependencies. If Notices only needs the email, it is not sent the full record.
+
+</Explica>
+
+With the full 50 kB record and 2000 requests per second, that is 100 MB every second. With just the email, 0,1 kB, it is 0,2 MB.
+
+## It fails halfway
+
+A monolith works or does not work. A distributed system can be **half broken**.
+
+<Explica concepto="fallo-parcial">
+
+There is a **partial failure** when one part of the system stops working and the others carry on. You have to decide beforehand what each one does when another does not answer.
+
+</Explica>
+
+The worst case is not that it says "no". It is that it **says nothing**.
+
+<Diagrama nombre="tema-9/perdida" />
+
+<Explica concepto="no-saber-que-paso">
+
+When a call over the network does not answer, **you do not know what happened**. Perhaps the request did not arrive. Perhaps it was done and the answer was lost. Perhaps the other is still working.
+
+</Explica>
+
+That is what happened to the passenger. Tickets got no answer, asked for the charge again, and Payments charged twice.
+
+The defences start with two:
+
+<Explica concepto="tiempo-limite">
+
+A **timeout** is the longest an answer is waited for. Without it, the caller may be left waiting forever, taking up room from the others.
+
+</Explica>
+
+<Explica concepto="operacion-repetible">
+
+An operation is **repeatable** (*idempotent*) if doing it several times leaves the same as doing it once.
+
+</Explica>
+
+"Set the address to 3 Sun Street" is repeatable. "Add 20 € to the total" is not. But it can be fixed with an **operation number**: Tickets sends "charge 8841, 20 €". If Payments has already seen 8841, it does not charge again and gives the same answer as the first time.
+
+```java
+class Payments {
+    private final Map<String, String> done = new HashMap<>();
+    int charges = 0;
+
+    String charge(String number, double amount) {
+        if (done.containsKey(number)) return done.get(number);
+        charges++;                             // this is where it is really charged
+        done.put(number, "charged");
+        return "charged";
+    }
+}
+```
+
+In topic 16 you will see more defences: retrying properly and no longer calling whoever is down.
+
+## To wait or not to wait
+
+<Explica concepto="llamada-que-espera">
+
+In **synchronous** communication, the caller **waits** for the answer. In **asynchronous** communication, it leaves a message and **carries on**.
+
+</Explica>
+
+| | Synchronous | Asynchronous |
+|---|---|---|
+| Example | Making a phone call | Sending a letter |
+| If the other is down | It fails or waits | The message waits |
+| Answer | At once | Later, or none |
+| Following what happened | Easy | Hard |
+| *Quanta* | One, while it lasts | There may be several |
+
+Waiting is simpler. Not waiting copes better with failures. In general, you wait when **you need the answer to go on**.
+
+## Data does not match at once
+
+In one database, booking the seat and storing the payment go in a **transaction**: either both are done or neither. With a service and a database for each thing, that transaction no longer exists.
+
+<Explica concepto="coherencia-final">
+
+There is **eventual consistency** when data that is spread out may not match for a while, but ends up matching if no more changes arrive.
+
+</Explica>
+
+The passenger has paid and her account takes two seconds to show the ticket. Sometimes it does not matter, and sometimes it does. The sales report being a minute behind bothers nobody. Two people buying the same seat does. **What must always add up goes together**, in the same service and the same database.
+
+When it cannot go together, whatever was half done must be undone by hand. Those are sagas, in topic 18.
+
+## More things to look after
+
+<Explica concepto="cambiar-lo-que-se-envia">
+
+Two services are not released at the same time. For a while **different versions** live together, so what is sent must change without breaking whoever has not been updated yet: fields are **added**, and not removed or renamed all at once.
+
+</Explica>
+
+<Explica concepto="seguir-una-peticion">
+
+A request goes through several programs, each with its own logs. To follow it, it is given an **identifier** on entry, and everyone notes it down and passes it on.
+
+</Explica>
+
+And there are also more machines to pay for, more to release and more doors to lock, because what goes over the network can be read.
+
+<Explica concepto="precio-de-distribuir">
+
+**Spreading out has a price** that is paid from day one. It is only worth it if some part needs something that a single program cannot give it.
+
+</Explica>
+
+Vencejo does its sums. Payments works just as well inside the monolith, and separating it has only brought a double charge. Iván puts it back. The experience is kept in record 9: "Payments stays inside. To be reviewed if one day it needs something different". That day will come, but it is not today.
+
+## Practice
+
+In the exercises you will add up waits, decide what to do when nobody answers, tell repeatable operations from those that are not and see which data must go together.

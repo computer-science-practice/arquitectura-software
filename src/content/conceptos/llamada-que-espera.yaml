@@ -1,0 +1,6 @@
+nombre: { es: "Comunicación síncrona y asíncrona", en: "Synchronous and asynchronous communication" }
+tipo: definicion
+definicion:
+  es: "En la síncrona, quien llama espera la respuesta; en la asíncrona, deja un mensaje y sigue."
+  en: "In synchronous communication, the caller waits for the answer; in asynchronous, it leaves a message and carries on."
+relacionados: [quantum-de-arquitectura, fallo-parcial]

@@ -1,0 +1,7 @@
+nombre: { es: "Suposiciones falsas sobre la red", en: "False assumptions about the network" }
+tipo: definicion
+definicion:
+  es: "Ideas que valen dentro de un programa y no por la red: que nunca falla, que no tarda, que todo cabe…"
+  en: "Ideas that hold inside a program and not over the network: that it never fails, takes no time, that everything fits…"
+alias: { es: ["Falacias de los sistemas distribuidos"], en: ["Fallacies of distributed computing"] }
+relacionados: [latencia-de-la-red, fallo-parcial]

@@ -1,0 +1,7 @@
+nombre: { es: "Seguir una petición", en: "Following a request" }
+tipo: metodo
+definicion:
+  es: "Un identificador puesto al entrar que todos los servicios apuntan y pasan."
+  en: "An identifier set on entry that every service notes and passes on."
+alias: { es: ["Identificador de correlación"], en: ["Correlation identifier"] }
+relacionados: [sistema-distribuido]

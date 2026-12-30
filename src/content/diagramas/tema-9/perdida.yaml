@@ -1,0 +1,26 @@
+tipo: secuencia
+participantes:
+  b: Billetes|Tickets
+  p: Pagos|Payments
+mensajes:
+- de: b
+  a: p
+  texto: cobrar 20 €|charge 20 €
+- de: p
+  a: p
+  texto: cobra|charges
+- de: p
+  a: b
+  texto: cobrado|charged
+  tipo: respuesta
+  pierde: true
+- de: b
+  a: p
+  texto: cobrar 20 € otra vez|charge 20 € again
+- de: p
+  a: p
+  texto: cobra otra vez|charges again
+- de: p
+  a: b
+  texto: cobrado|charged
+  tipo: respuesta

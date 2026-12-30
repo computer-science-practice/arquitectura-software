@@ -1,0 +1,6 @@
+nombre: { es: "Sistema distribuido", en: "Distributed system" }
+tipo: definicion
+definicion:
+  es: "Sus partes se ejecutan en programas distintos y se comunican por la red."
+  en: "Its parts run in different programs and communicate over the network."
+relacionados: [monolito, quantum-de-arquitectura, precio-de-distribuir, suposiciones-falsas]

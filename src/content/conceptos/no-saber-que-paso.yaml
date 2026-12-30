@@ -1,0 +1,9 @@
+nombre: { es: "No saber qué pasó", en: "Not knowing what happened" }
+tipo: definicion
+definicion:
+  es: "Sin respuesta, no se sabe si la petición no llegó, si se hizo o si sigue en marcha."
+  en: "Without an answer, you do not know whether the request never arrived, was done or is still going."
+relacionados: [fallo-parcial, operacion-repetible, tiempo-limite]
+errores:
+  - es: "Dar por hecho que, si no contesta, no se ha hecho."
+    en: "Taking for granted that no answer means it was not done."

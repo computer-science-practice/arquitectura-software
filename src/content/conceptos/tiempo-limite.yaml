@@ -1,0 +1,7 @@
+nombre: { es: "Tiempo límite", en: "Timeout" }
+tipo: definicion
+definicion:
+  es: "Lo máximo que se espera una respuesta."
+  en: "The longest an answer is waited for."
+alias: { es: ["Timeout"], en: ["Time limit"] }
+relacionados: [no-saber-que-paso, fallo-parcial]
