@@ -1,0 +1,6 @@
+nombre: { es: "Zona de inutilidad", en: "Zone of uselessness" }
+tipo: definicion
+definicion:
+  es: "Módulos casi todo interfaces que nadie usa."
+  en: "Modules that are almost all interfaces and that nobody uses."
+relacionados: [distancia-al-equilibrio, zona-de-dolor]

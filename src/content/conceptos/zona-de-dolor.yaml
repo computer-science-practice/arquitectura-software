@@ -1,0 +1,9 @@
+nombre: { es: "Zona de dolor", en: "Zone of pain" }
+tipo: definicion
+definicion:
+  es: "Módulos muy usados y sin interfaces: cambiarlos rompe a muchos."
+  en: "Heavily used modules with no interfaces: changing them breaks many."
+relacionados: [distancia-al-equilibrio, zona-de-inutilidad]
+errores:
+  - es: "Alarmarse por un módulo que nunca cambia: allí no duele."
+    en: "Being alarmed by a module that never changes: there it does not hurt."

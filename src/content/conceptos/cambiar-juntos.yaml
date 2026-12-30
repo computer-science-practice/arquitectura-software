@@ -1,0 +1,7 @@
+nombre: { es: "Cambiar juntos", en: "Changing together" }
+tipo: definicion
+definicion:
+  es: "Si cambias una parte, hay que cambiar la otra para que el sistema siga bien."
+  en: "If you change one part, the other must change for the system to remain correct."
+alias: { es: ["Connascence", "conacimiento"], en: ["Connascence"] }
+relacionados: [lazos-del-codigo, lazos-al-ejecutar, aflojar-lazos]

@@ -1,0 +1,6 @@
+nombre: { es: "Modularidad", en: "Modularity" }
+tipo: definicion
+definicion:
+  es: "Lo bien repartido que está un sistema en módulos. Si nadie la vigila, empeora."
+  en: "How well a system is divided into modules. If nobody watches it, it gets worse."
+relacionados: [modulo, falta-de-cohesion]

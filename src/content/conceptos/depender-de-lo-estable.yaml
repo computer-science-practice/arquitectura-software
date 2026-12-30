@@ -1,0 +1,6 @@
+nombre: { es: "Depender de lo estable", en: "Depending on what is stable" }
+tipo: regla
+definicion:
+  es: "Las dependencias deben ir hacia módulos más estables."
+  en: "Dependencies should point towards more stable modules."
+relacionados: [inestabilidad]

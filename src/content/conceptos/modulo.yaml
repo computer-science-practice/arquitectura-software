@@ -1,0 +1,6 @@
+nombre: { es: "Módulo", en: "Module" }
+tipo: definicion
+definicion:
+  es: "Grupo de código relacionado, con un nombre y un límite. Es una división lógica."
+  en: "A group of related code, with a name and a boundary. It is a logical division."
+relacionados: [modularidad, acoplamiento-entrante-y-saliente, { id: diseno-software/modulo, nombre: { es: "Módulo (Diseño de Software)", en: "Module (Software Design)" } }]

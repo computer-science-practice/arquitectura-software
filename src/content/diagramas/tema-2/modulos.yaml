@@ -1,0 +1,35 @@
+tipo: arquitectura
+piezas:
+  billetes:
+    tipo: modulo
+    nombre: Billetes|Tickets
+    en:
+    - 0.0
+    - 0.5
+  viajes:
+    tipo: modulo
+    nombre: Viajes|Trips
+    en:
+    - 1.4
+    - 0.0
+  pagos:
+    tipo: modulo
+    nombre: Pagos|Payments
+    en:
+    - 1.4
+    - 1.0
+  avisos:
+    tipo: modulo
+    nombre: Avisos|Notices
+    en:
+    - 2.8
+    - 0.0
+llamadas:
+- de: billetes
+  a: viajes
+- de: billetes
+  a: pagos
+- de: viajes
+  a: avisos
+- de: pagos
+  a: avisos

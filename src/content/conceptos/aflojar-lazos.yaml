@@ -1,0 +1,9 @@
+nombre: { es: "Aflojar los lazos", en: "Loosening the ties" }
+tipo: metodo
+definicion:
+  es: "Cambiar lazos fuertes por débiles, dejar los fuertes dentro de un módulo y que los compartan pocas partes."
+  en: "Replace strong ties with weak ones, keep the strong ones inside a module and have few parts share them."
+ejemplo:
+  es: "Un `enum` en vez de un número: el significado pasa a ser un nombre."
+  en: "An `enum` instead of a number: the meaning becomes a name."
+relacionados: [cambiar-juntos, lazos-del-codigo]

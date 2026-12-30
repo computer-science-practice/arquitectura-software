@@ -1,0 +1,8 @@
+nombre: { es: "Distancia al equilibrio", en: "Distance from the balance" }
+tipo: definicion
+definicion:
+  es: "Cuánto se aleja un módulo de compensar abstracción e inestabilidad."
+  en: "How far a module is from balancing abstractness and instability."
+formula: "D = \\lvert A + I - 1 \\rvert"
+alias: { es: ["Distancia a la secuencia principal"], en: ["Distance from the main sequence"] }
+relacionados: [inestabilidad, abstraccion-de-un-modulo, zona-de-dolor, zona-de-inutilidad]

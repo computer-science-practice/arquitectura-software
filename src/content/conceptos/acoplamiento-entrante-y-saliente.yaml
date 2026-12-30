@@ -1,0 +1,10 @@
+nombre: { es: "Acoplamiento entrante y saliente", en: "Incoming and outgoing coupling" }
+tipo: definicion
+definicion:
+  es: "Entrante: cuántos módulos lo usan. Saliente: cuántos usa él."
+  en: "Incoming: how many modules use it. Outgoing: how many it uses."
+alias: { es: ["Aferente y eferente"], en: ["Afferent and efferent"] }
+relacionados: [inestabilidad, modulo]
+errores:
+  - es: "Contar al revés: la flecha sale de quien necesita."
+    en: "Counting the wrong way round: the arrow leaves the one that needs."

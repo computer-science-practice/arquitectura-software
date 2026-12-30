@@ -1,0 +1,7 @@
+nombre: { es: "Falta de cohesión", en: "Lack of cohesion" }
+tipo: metodo
+definicion:
+  es: "Se unen los métodos que comparten atributos o se llaman; cada grupo suelto es una clase escondida."
+  en: "Methods that share attributes or call each other are joined; each loose group is a hidden class."
+alias: { es: ["LCOM"], en: ["LCOM"] }
+relacionados: [modularidad, { id: diseno-software/cohesion, nombre: { es: "Cohesión", en: "Cohesion" } }]

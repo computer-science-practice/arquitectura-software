@@ -1,0 +1,223 @@
+---
+title: 'Topic 2. Modules, coupling and cohesion'
+description: 'How to tell whether a system is well divided: counting dependencies, measuring cohesion and seeing which parts have to change together.'
+sidebar:
+  label: '2. Modules, coupling and cohesion'
+  order: 2
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Vencejo's program has been running for a year. One Monday a small change is requested: the delay email should also say the bay. Iván estimates one hour and it takes three days. Trips, tickets and even payments had to be touched.
+
+The program has modules, but they are **badly separated**. How easy a system is to change depends a great deal on this. In this topic you will see how to measure it, instead of arguing from memory.
+
+## Modules
+
+<Explica concepto="modulo">
+
+A **module** is a group of related code, with a name and a boundary: in Java, a package or a set of packages. It is a **logical** division: it says what goes with what, not where it runs.
+
+</Explica>
+
+<Explica concepto="modularidad">
+
+**Modularity** is how well a system is divided into modules. Hardly anyone asks for it, because the user does not see it, but without it everything else costs more: changing, testing and sharing out the work.
+
+</Explica>
+
+A system does not go bad all at once. It goes bad through small shortcuts: a class that looks where it should not, a copied piece of data. If nobody watches it, modularity **always gets worse**.
+
+Two ideas from [Software Design](https://computer-science-practice.github.io/diseno-software/en/temario/tema-1/) as a reminder:
+
+- **Cohesion**: what is inside a module is together for a reason. Better high.
+- **Coupling**: how much a module depends on others. Better low.
+
+Here we go one step further: putting numbers on them.
+
+## Counting arrows
+
+<Diagrama nombre="tema-2/modulos" />
+
+An arrow says "needs": Tickets uses Trips.
+
+<Explica concepto="acoplamiento-entrante-y-saliente">
+
+A module's **incoming** coupling is how many modules use it: the arrows that reach it. Its **outgoing** coupling is how many it uses: the arrows that leave it.
+
+</Explica>
+
+With a lot of incoming coupling, a module is **delicate**: if it changes, it may break many. With a lot of outgoing coupling, it is **fragile**: any of the others may break it.
+
+<Explica concepto="inestabilidad">
+
+**Instability** puts the two counts together in a number between 0 and 1:
+
+$$
+I = \frac{\text{outgoing}}{\text{incoming} + \text{outgoing}}
+$$
+
+At 0, nobody outside forces it to change and others depend on it: it is **stable**. At 1, it depends on others and nobody depends on it: it is **unstable**.
+
+</Explica>
+
+| Module | Incoming | Outgoing | $I$ |
+|---|---|---|---|
+| Tickets | 0 | 2 | $\frac{2}{2} = 1$ |
+| Trips | 1 | 1 | $\frac{1}{2} = 0{,}5$ |
+| Payments | 1 | 1 | $0{,}5$ |
+| Notices | 2 | 0 | $\frac{0}{2} = 0$ |
+
+"Unstable" is not an insult. It means **easy to change**, because nobody notices. Screens should be unstable: they change every week.
+
+<Explica concepto="depender-de-lo-estable">
+
+Arrows should point **towards what is more stable**. If a module that can hardly change depends on another that changes a lot, the second one's changes shake it.
+
+</Explica>
+
+In the drawing this holds: from 1 to 0,5 and from 0,5 to 0. If Notices started using Tickets, the arrow would go the wrong way and there would also be a cycle.
+
+## Neither stone nor smoke
+
+Notices is stable, because two modules use it. But the company wants to change it often: email today, text messages tomorrow. How can it be stable and still change? With **interfaces**: the others depend on the `Notice` interface, and what is inside changes without them noticing.
+
+<Explica concepto="abstraccion-de-un-modulo">
+
+A module's **abstractness** is what share of its types are interfaces or abstract classes:
+
+$$
+A = \frac{\text{interfaces and abstract classes}}{\text{total classes and interfaces}}
+$$
+
+At 0, everything is concrete code. At 1, everything is interfaces.
+
+</Explica>
+
+<Explica concepto="distancia-al-equilibrio">
+
+What we want is for the two to balance: $A + I = 1$. A heavily used module should be abstract, and one that nobody uses, concrete. The **distance** says how far away it is:
+
+$$
+D = \lvert A + I - 1 \rvert
+$$
+
+Close to 0 is fine. Close to 1, it needs a look.
+
+</Explica>
+
+There are two bad corners:
+
+<Explica concepto="zona-de-dolor">
+
+In the **zone of pain** are the modules that are heavily used and not at all abstract ($A$ and $I$ close to 0). Changing them breaks many.
+
+</Explica>
+
+<Explica concepto="zona-de-inutilidad">
+
+In the **zone of uselessness** are those that are all interfaces and that nobody uses ($A$ and $I$ close to 1). A lot of abstraction for nothing.
+
+</Explica>
+
+Notices has four classes and no interfaces: $A = 0$, $I = 0$ and $D = \lvert 0 + 0 - 1 \rvert = 1$. It is right in the zone of pain. That is why the bay change took three days. If interfaces are added until three out of every four types are abstract, $D = \lvert 0{,}75 + 0 - 1 \rvert = 0{,}25$.
+
+The numbers **warn**, they do not command. A class like `String` is in the zone of pain and it does not matter, because it hardly ever changes.
+
+## Measuring cohesion
+
+Can numbers show that a class does two jobs? We can look at which methods use which data.
+
+<Explica concepto="falta-de-cohesion">
+
+A class's **lack of cohesion** can be seen by joining the methods that share an attribute or call each other. If **one group** is left at the end, it is cohesive. If **several loose groups** are left, there are several classes packed into one.
+
+</Explica>
+
+```java
+class Trip {
+    private String origin, destination;
+    private double price, discount;
+
+    String route() { return origin + " - " + destination; }
+    boolean leavesFrom(String city) { return origin.equals(city); }
+    double total() { return price - discount; }
+    void reduce(double amount) { discount += amount; }
+}
+```
+
+`route` and `leavesFrom` share `origin`. `total` and `reduce` share `discount`. The two groups have nothing in common: **two groups**, that is, two classes: `Trip` and `Fare`.
+
+The measure only sees structure. Two methods not sharing data is a clue. The decision depends on whether it makes sense for them to be together.
+
+## What has to change at the same time
+
+Arrows say that two parts depend on each other, but not **how**. And not every way is equally bad.
+
+<Explica concepto="cambiar-juntos">
+
+Two parts **change together** (*connascence*) if changing one means changing the other for the system to remain correct. The stronger the tie, the harder it is to notice that a change is missing.
+
+</Explica>
+
+The ones you can see by **reading the code**, from weakest to strongest:
+
+<Explica concepto="lazos-del-codigo">
+
+| They must agree on… | Example |
+|---|---|
+| the **name** | a method is called `charge` |
+| the **type** | it expects an `int` |
+| the **meaning** | status `3` means "cancelled" |
+| the **position** | `book("Soria", "Teruel")`: origin first, then destination |
+| the **algorithm** | the website and the server encrypt the password the same way |
+
+</Explica>
+
+The ones only seen **when running**, which are stronger still:
+
+<Explica concepto="lazos-al-ejecutar">
+
+| They must agree on… | Example |
+|---|---|
+| the **order** | the connection must be opened before sending |
+| the **timing** | something fails if two things happen at once |
+| the **values** | if a seat is sold, the free seats go down by one |
+| the **identity** | both must use the same object, not an equal one |
+
+</Explica>
+
+The compiler finds a wrong name. Nobody finds a wrong meaning: `if (status == 3)` still compiles even if 3 now means something else.
+
+<Explica concepto="aflojar-lazos">
+
+Three rules for improving:
+
+1. **Loosen**: replace a strong tie with a weaker one. With `Status.CANCELLED`, the meaning becomes a name.
+2. **Bring closer**: strong ties, only inside the same module. Between modules, weak ones.
+3. **Reduce**: the fewer parts share the tie, the better.
+
+</Explica>
+
+```java
+int status = 3;
+if (status == 3) { /* what was 3? */ }
+
+Status now = Status.CANCELLED;
+if (now == Status.CANCELLED) { /* it explains itself */ }
+```
+
+## What was wrong with the email
+
+With what we have seen, Iván can now explain the three days:
+
+- Notices had no interfaces and two modules used it: **zone of pain**.
+- The email received five texts in a row, and adding the bay meant changing the order everywhere: a **position** tie between different modules.
+- "Delayed" was written as a `2` in Trips and in Notices: a **meaning** tie.
+
+The fix: a `Notice` interface, a `Delay` object with its fields instead of five texts, and an `enum` for the statuses. The next change will indeed take an hour.
+
+## Practice
+
+In the exercises you will count arrows, calculate $I$, $A$ and $D$, look for loose groups in a class and tell ties apart by their strength.

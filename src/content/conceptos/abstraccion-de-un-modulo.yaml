@@ -1,0 +1,7 @@
+nombre: { es: "Abstracción de un módulo", en: "Abstractness of a module" }
+tipo: definicion
+definicion:
+  es: "Qué parte de sus tipos son interfaces o clases abstractas."
+  en: "What share of its types are interfaces or abstract classes."
+formula: "A = \\frac{\\text{abstractos}}{\\text{total}} || A = \\frac{\\text{abstract}}{\\text{total}}"
+relacionados: [distancia-al-equilibrio]

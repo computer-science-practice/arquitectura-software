@@ -1,0 +1,7 @@
+nombre: { es: "Lazos que se ven en el código", en: "Ties visible in the code" }
+tipo: definicion
+definicion:
+  es: "De débil a fuerte: nombre, tipo, significado, posición y algoritmo."
+  en: "From weak to strong: name, type, meaning, position and algorithm."
+alias: { es: ["Connascence estática"], en: ["Static connascence"] }
+relacionados: [cambiar-juntos, lazos-al-ejecutar]

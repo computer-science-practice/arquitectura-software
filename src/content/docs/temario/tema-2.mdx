@@ -1,0 +1,223 @@
+---
+title: 'Tema 2. Módulos, acoplamiento y cohesión'
+description: 'Cómo saber si un sistema está bien repartido: contar dependencias, medir la cohesión y ver qué partes tienen que cambiar juntas.'
+sidebar:
+  label: '2. Módulos, acoplamiento y cohesión'
+  order: 2
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+El programa de Vencejo lleva un año funcionando. Un lunes piden un cambio pequeño: que el correo de los retrasos diga también el andén. Iván calcula una hora y tarda tres días. Ha tenido que tocar los viajes, los billetes y hasta los pagos.
+
+El programa tiene módulos, pero están **mal separados**. Que un sistema sea fácil de cambiar depende mucho de esto. En este tema verás cómo medirlo, para no discutir de memoria.
+
+## Módulos
+
+<Explica concepto="modulo">
+
+Un **módulo** es un grupo de código relacionado, con un nombre y un límite: en Java, un paquete o un conjunto de paquetes. Es una división **lógica**: dice qué va con qué, no dónde se ejecuta.
+
+</Explica>
+
+<Explica concepto="modularidad">
+
+La **modularidad** es lo bien repartido que está un sistema en módulos. Casi nadie la pide, porque el usuario no la ve, pero sin ella todo lo demás cuesta más: cambiar, probar y repartir el trabajo.
+
+</Explica>
+
+Un sistema no se estropea de golpe. Se estropea con pequeños atajos: una clase que mira donde no debe, un dato copiado. Si nadie lo vigila, la modularidad **siempre empeora**.
+
+Dos ideas de [Diseño de Software](https://computer-science-practice.github.io/diseno-software/temario/tema-1/) sirven de recordatorio:
+
+- **Cohesión**: lo que hay dentro de un módulo va junto por una razón. Mejor alta.
+- **Acoplamiento**: cuánto depende un módulo de otros. Mejor bajo.
+
+Aquí damos un paso más: ponerles números.
+
+## Contar flechas
+
+<Diagrama nombre="tema-2/modulos" />
+
+Una flecha dice "necesita a": Billetes usa Viajes.
+
+<Explica concepto="acoplamiento-entrante-y-saliente">
+
+El acoplamiento **entrante** de un módulo es cuántos módulos lo usan a él: las flechas que le llegan. El **saliente** es cuántos usa él: las que salen.
+
+</Explica>
+
+Con mucho entrante, un módulo es **delicado**: si cambia, puede romper a muchos. Con mucho saliente, es **frágil**: cualquiera de los otros puede romperlo a él.
+
+<Explica concepto="inestabilidad">
+
+La **inestabilidad** junta las dos cuentas en un número entre 0 y 1:
+
+$$
+I = \frac{\text{salientes}}{\text{entrantes} + \text{salientes}}
+$$
+
+Con 0, nadie de fuera le obliga a cambiar y otros dependen de él: es **estable**. Con 1, depende de otros y nadie depende de él: es **inestable**.
+
+</Explica>
+
+| Módulo | Entrantes | Salientes | $I$ |
+|---|---|---|---|
+| Billetes | 0 | 2 | $\frac{2}{2} = 1$ |
+| Viajes | 1 | 1 | $\frac{1}{2} = 0{,}5$ |
+| Pagos | 1 | 1 | $0{,}5$ |
+| Avisos | 2 | 0 | $\frac{0}{2} = 0$ |
+
+"Inestable" no es un insulto. Significa **fácil de cambiar**, porque nadie se entera. Las pantallas deben ser inestables: cambian todas las semanas.
+
+<Explica concepto="depender-de-lo-estable">
+
+Las flechas deben ir **hacia lo más estable**. Si un módulo que casi no puede cambiar depende de otro que cambia mucho, los cambios del segundo lo sacuden.
+
+</Explica>
+
+En el dibujo se cumple: de 1 a 0,5 y de 0,5 a 0. Si Avisos pasara a usar Billetes, la flecha iría al revés y además habría un círculo.
+
+## Ni piedra ni humo
+
+Avisos es estable, porque dos módulos lo usan. Pero la empresa quiere cambiarlo a menudo: hoy correo, mañana SMS. ¿Cómo se puede ser estable y a la vez cambiar? Con **interfaces**: los demás dependen de la interfaz `Aviso`, y lo de dentro se cambia sin que lo noten.
+
+<Explica concepto="abstraccion-de-un-modulo">
+
+La **abstracción** de un módulo es qué parte de sus tipos son interfaces o clases abstractas:
+
+$$
+A = \frac{\text{interfaces y clases abstractas}}{\text{total de clases e interfaces}}
+$$
+
+Con 0, todo es código concreto. Con 1, todo son interfaces.
+
+</Explica>
+
+<Explica concepto="distancia-al-equilibrio">
+
+Lo que se busca es que las dos cosas se compensen: $A + I = 1$. Un módulo muy usado debería ser abstracto, y uno que nadie usa, concreto. La **distancia** dice cuánto se aleja:
+
+$$
+D = \lvert A + I - 1 \rvert
+$$
+
+Cerca de 0 va bien. Cerca de 1, hay que mirarlo.
+
+</Explica>
+
+Hay dos esquinas malas:
+
+<Explica concepto="zona-de-dolor">
+
+En la **zona de dolor** están los módulos muy usados y nada abstractos ($A$ e $I$ cerca de 0). Cambiarlos rompe a muchos.
+
+</Explica>
+
+<Explica concepto="zona-de-inutilidad">
+
+En la **zona de inutilidad** están los que son todo interfaces y nadie usa ($A$ e $I$ cerca de 1). Mucha abstracción para nada.
+
+</Explica>
+
+Avisos tiene cuatro clases y ninguna interfaz: $A = 0$, $I = 0$ y $D = \lvert 0 + 0 - 1 \rvert = 1$. Está de lleno en la zona de dolor. Por eso el cambio del andén ha costado tres días. Si se añaden interfaces hasta tener tres de cada cuatro tipos abstractos, $D = \lvert 0{,}75 + 0 - 1 \rvert = 0{,}25$.
+
+Los números **avisan**, no mandan. Una clase como `String` está en la zona de dolor y no pasa nada, porque casi nunca cambia.
+
+## Medir la cohesión
+
+¿Se nota con números si una clase hace dos trabajos? Se puede mirar qué métodos usan qué datos.
+
+<Explica concepto="falta-de-cohesion">
+
+La **falta de cohesión** de una clase se ve uniendo los métodos que comparten algún atributo o se llaman entre ellos. Si al final queda **un grupo**, está cohesionada. Si quedan **varios grupos sueltos**, ahí hay varias clases metidas en una.
+
+</Explica>
+
+```java
+class Viaje {
+    private String origen, destino;
+    private double precio, descuento;
+
+    String recorrido() { return origen + " - " + destino; }
+    boolean saleDe(String ciudad) { return origen.equals(ciudad); }
+    double total() { return precio - descuento; }
+    void rebajar(double cuanto) { descuento += cuanto; }
+}
+```
+
+`recorrido` y `saleDe` comparten `origen`. `total` y `rebajar` comparten `descuento`. Entre los dos grupos no hay nada en común: **dos grupos**, o sea, dos clases: `Viaje` y `Tarifa`.
+
+La medida solo ve la estructura. Que dos métodos no compartan datos es una pista. La decisión depende de si tiene sentido que vayan juntos.
+
+## Lo que tiene que cambiar a la vez
+
+Las flechas dicen que dos partes dependen una de otra, pero no **cómo**. Y no todas las formas son igual de malas.
+
+<Explica concepto="cambiar-juntos">
+
+Dos partes **cambian juntas** (*connascence*) si al cambiar una hay que cambiar la otra para que el sistema siga bien. Cuanto más fuerte es el lazo, más difícil es darse cuenta de que falta un cambio.
+
+</Explica>
+
+Las que se ven **leyendo el código**, de más débil a más fuerte:
+
+<Explica concepto="lazos-del-codigo">
+
+| Hay que ponerse de acuerdo en… | Ejemplo |
+|---|---|
+| el **nombre** | un método se llama `cobrar` |
+| el **tipo** | espera un `int` |
+| el **significado** | el estado `3` quiere decir "anulado" |
+| la **posición** | `reservar("Soria", "Teruel")`: primero origen, luego destino |
+| el **algoritmo** | la web y el servidor cifran la clave igual |
+
+</Explica>
+
+Las que solo se ven **al ejecutar**, que son más fuertes todavía:
+
+<Explica concepto="lazos-al-ejecutar">
+
+| Hay que ponerse de acuerdo en… | Ejemplo |
+|---|---|
+| el **orden** | hay que abrir la conexión antes de enviar |
+| el **momento** | algo falla si dos cosas pasan a la vez |
+| los **valores** | si se vende un asiento, las plazas libres bajan en uno |
+| la **identidad** | los dos tienen que usar el mismo objeto, no uno igual |
+
+</Explica>
+
+Un nombre equivocado lo descubre el compilador. Un significado equivocado, nadie: `if (estado == 3)` compila igual aunque el 3 ya signifique otra cosa.
+
+<Explica concepto="aflojar-lazos">
+
+Tres reglas para mejorar:
+
+1. **Aflojar**: cambiar un lazo fuerte por uno más débil. Con `Estado.ANULADO`, el significado pasa a ser un nombre.
+2. **Acercar**: los lazos fuertes, solo dentro de un mismo módulo. Entre módulos, los débiles.
+3. **Reducir**: cuantas menos partes compartan el lazo, mejor.
+
+</Explica>
+
+```java
+int estado = 3;
+if (estado == 3) { /* ¿qué era el 3? */ }
+
+Estado ahora = Estado.ANULADO;
+if (ahora == Estado.ANULADO) { /* se entiende solo */ }
+```
+
+## Qué le pasaba al correo
+
+Con lo visto, Iván ya puede explicar los tres días:
+
+- Avisos no tenía interfaces y lo usaban dos módulos: **zona de dolor**.
+- El correo recibía cinco textos seguidos, y al añadir el andén hubo que cambiar el orden en todos los sitios: lazo de **posición** entre módulos distintos.
+- "Retrasado" se escribía con un `2` en Viajes y en Avisos: lazo de **significado**.
+
+El arreglo: una interfaz `Aviso`, un objeto `Retraso` con sus campos en vez de cinco textos, y un `enum` para los estados. El próximo cambio sí costará una hora.
+
+## Para practicar
+
+En los ejercicios contarás flechas, calcularás $I$, $A$ y $D$, buscarás grupos sueltos en una clase y distinguirás los lazos por su fuerza.

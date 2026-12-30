@@ -1,0 +1,7 @@
+nombre: { es: "Lazos que se ven al ejecutar", en: "Ties visible when running" }
+tipo: definicion
+definicion:
+  es: "De débil a fuerte: orden, momento, valores e identidad. Son más fuertes que los del código."
+  en: "From weak to strong: order, timing, values and identity. They are stronger than the ones in the code."
+alias: { es: ["Connascence dinámica"], en: ["Dynamic connascence"] }
+relacionados: [cambiar-juntos, lazos-del-codigo]

@@ -1,0 +1,10 @@
+nombre: { es: "Inestabilidad", en: "Instability" }
+tipo: definicion
+definicion:
+  es: "Salientes entre el total de dependencias. 0 es estable; 1, inestable."
+  en: "Outgoing over total dependencies. 0 is stable; 1, unstable."
+formula: "I = \\frac{\\text{salientes}}{\\text{entrantes} + \\text{salientes}} || I = \\frac{\\text{outgoing}}{\\text{incoming} + \\text{outgoing}}"
+relacionados: [acoplamiento-entrante-y-saliente, depender-de-lo-estable, distancia-al-equilibrio]
+errores:
+  - es: "Creer que inestable es malo: quiere decir fácil de cambiar."
+    en: "Believing that unstable is bad: it means easy to change."
