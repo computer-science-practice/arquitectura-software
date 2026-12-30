@@ -1,0 +1,9 @@
+nombre: { es: "Cola de apartados", en: "Dead letter queue" }
+tipo: metodo
+definicion:
+  es: "Donde van los mensajes que fallan tras unos pocos intentos, para que alguien los mire."
+  en: "Where messages go when they fail after a few attempts, so that someone looks at them."
+relacionados: [mensaje-envenenado]
+errores:
+  - es: "Tenerla y no mirarla nunca."
+    en: "Having one and never looking at it."

@@ -1,0 +1,9 @@
+nombre: { es: "Cola o registro", en: "Queue or log" }
+tipo: regla
+definicion:
+  es: "En una cola, lo confirmado se borra; en un registro se queda, y cada receptor apunta por dónde va."
+  en: "In a queue, what is confirmed is deleted; in a log it stays, and each receiver notes how far it has got."
+ejemplo:
+  es: "Kafka es un registro."
+  en: "Kafka is a log."
+relacionados: [cola-o-tema]

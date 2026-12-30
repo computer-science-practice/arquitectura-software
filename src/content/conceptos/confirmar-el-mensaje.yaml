@@ -1,0 +1,10 @@
+nombre: { es: "Confirmar un mensaje", en: "Confirming a message" }
+tipo: metodo
+definicion:
+  es: "Decir a la cola que el trabajo está hecho; si no llega, lo entrega otra vez."
+  en: "Telling the queue that the work is done; if that does not arrive, it delivers it again."
+alias: { es: ["Ack"], en: ["Ack"] }
+relacionados: [al-menos-una-vez]
+errores:
+  - es: "Confirmar al recibir: si se cae, el mensaje se pierde."
+    en: "Confirming on receiving: if it goes down, the message is lost."

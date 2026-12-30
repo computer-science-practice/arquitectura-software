@@ -1,0 +1,7 @@
+nombre: { es: "Repartir una cola", en: "Sharing out a queue" }
+tipo: metodo
+definicion:
+  es: "Varias copias de un receptor cogen mensajes de la misma cola; cada mensaje, una."
+  en: "Several copies of a receiver take messages from the same queue; each message goes to one."
+alias: { es: ["Consumidores que compiten"], en: ["Competing consumers"] }
+relacionados: [cola-o-tema, cola-que-crece]

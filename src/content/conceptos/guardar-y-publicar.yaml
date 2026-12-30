@@ -1,0 +1,6 @@
+nombre: { es: "Guardar y publicar", en: "Storing and publishing" }
+tipo: definicion
+definicion:
+  es: "Dos sistemas distintos: ninguna transacción de la base de datos abarca los dos, y puede faltar lo segundo."
+  en: "Two different systems: no database transaction covers both, and the second may be missing."
+relacionados: [bandeja-de-salida, fallo-parcial]

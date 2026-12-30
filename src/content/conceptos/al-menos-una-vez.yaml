@@ -1,0 +1,6 @@
+nombre: { es: "Al menos una vez", en: "At least once" }
+tipo: regla
+definicion:
+  es: "Si se confirma al terminar, no se pierde pero puede repetirse; si se confirma al recibir, al revés."
+  en: "Confirming on finishing, it is not lost but may repeat; confirming on receiving, the other way round."
+relacionados: [confirmar-el-mensaje, receptor-que-reconoce]

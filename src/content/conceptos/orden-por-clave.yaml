@@ -1,0 +1,6 @@
+nombre: { es: "Orden por clave", en: "Order by key" }
+tipo: metodo
+definicion:
+  es: "Los mensajes con la misma clave van al mismo receptor, de uno en uno; los demás se tratan a la vez."
+  en: "Messages with the same key go to the same receiver, one at a time; the rest are handled at once."
+relacionados: [repartir-el-trabajo]

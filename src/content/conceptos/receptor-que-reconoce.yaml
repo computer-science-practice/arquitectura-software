@@ -1,0 +1,6 @@
+nombre: { es: "Receptor que reconoce repetidos", en: "Receiver that recognises repeats" }
+tipo: metodo
+definicion:
+  es: "Apunta el identificador de cada mensaje tratado, en la misma transacción que el cambio; si vuelve, no hace nada."
+  en: "It notes the identifier of each handled message, in the same transaction as the change; if it comes back, it does nothing."
+relacionados: [al-menos-una-vez, operacion-repetible]

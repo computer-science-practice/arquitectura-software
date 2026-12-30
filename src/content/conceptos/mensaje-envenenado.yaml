@@ -1,0 +1,6 @@
+nombre: { es: "Mensaje envenenado", en: "Poison message" }
+tipo: definicion
+definicion:
+  es: "Un mensaje que falla siempre y puede parar a los que esperan detrás."
+  en: "A message that always fails and can hold up those behind."
+relacionados: [cola-de-apartados, evento-que-falla]

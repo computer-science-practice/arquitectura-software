@@ -1,0 +1,61 @@
+tipo: arquitectura
+piezas:
+  b:
+    nombre: Billetes|Tickets
+    en:
+    - 0.0
+    - 1.0
+  t:
+    tipo: cola
+    nombre: 'Tema: billete vendido|Topic: ticket sold'
+    en:
+    - 1.6
+    - 1.0
+  q:
+    tipo: cola
+    nombre: Cola de Avisos|Notices queue
+    en:
+    - 3.2
+    - 0.4
+  r:
+    tipo: cola
+    nombre: Cola de Informes|Reports queue
+    en:
+    - 3.2
+    - 1.6
+  a1:
+    nombre: Avisos, copia 1|Notices, copy 1
+    en:
+    - 4.8
+    - 0.0
+  a2:
+    nombre: Avisos, copia 2|Notices, copy 2
+    en:
+    - 4.8
+    - 0.8
+  i:
+    nombre: Informes|Reports
+    en:
+    - 4.8
+    - 1.6
+llamadas:
+- de: b
+  a: t
+  tipo: mensaje
+- de: t
+  a: q
+  tipo: mensaje
+- de: t
+  a: r
+  tipo: mensaje
+- de: q
+  a: a1
+  tipo: mensaje
+- de: q
+  a: a2
+  tipo: mensaje
+- de: r
+  a: i
+  tipo: mensaje
+descripcion: Un tema reparte una copia a la cola de Avisos, que atienden dos copias, y otra a la de Informes.|A
+  topic gives one copy to the Notices queue, served by two copies, and another to the Reports queue.

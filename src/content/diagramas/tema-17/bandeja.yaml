@@ -1,0 +1,50 @@
+tipo: arquitectura
+piezas:
+  b:
+    nombre: Billetes|Tickets
+    en:
+    - 0.0
+    - 0.5
+  v:
+    tipo: base
+    nombre: Ventas|Sales
+    en:
+    - 1.7
+    - 0.0
+  o:
+    tipo: base
+    nombre: Bandeja de salida|Outbox
+    en:
+    - 1.7
+    - 1.0
+  p:
+    nombre: Publicador|Publisher
+    en:
+    - 3.3
+    - 1.0
+  c:
+    tipo: cola
+    nombre: Billete vendido|Ticket sold
+    en:
+    - 4.8
+    - 1.0
+areas:
+- nombre: Una transacción|One transaction
+  piezas:
+  - v
+  - o
+llamadas:
+- de: b
+  a: v
+- de: b
+  a: o
+- de: p
+  a: o
+  texto: lee|reads
+- de: p
+  a: c
+  texto: publica|publishes
+  tipo: mensaje
+descripcion: Billetes guarda la venta y el evento en la misma transacción; un publicador lee la bandeja
+  y envía a la cola.|Tickets stores the sale and the event in the same transaction; a publisher reads
+  the outbox and sends to the queue.

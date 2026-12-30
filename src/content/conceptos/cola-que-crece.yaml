@@ -1,0 +1,6 @@
+nombre: { es: "Cola que crece", en: "Growing queue" }
+tipo: metodo
+definicion:
+  es: "Llegan más mensajes de los que se tratan; se vigila cuántos hay y cuánto espera el más antiguo."
+  en: "More messages arrive than are handled; you watch how many there are and how long the oldest has waited."
+relacionados: [repartir-el-trabajo, escalabilidad]

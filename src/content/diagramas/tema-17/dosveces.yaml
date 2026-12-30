@@ -1,0 +1,29 @@
+tipo: secuencia
+participantes:
+  q: Cola|Queue
+  a: Avisos|Notices
+  p: Correo|Email
+mensajes:
+- de: q
+  a: a
+  texto: billete 88 vendido|ticket 88 sold
+  tipo: asincrono
+- de: a
+  a: p
+  texto: manda el correo|sends the email
+- de: a
+  a: q
+  texto: confirmado|confirmed
+  tipo: asincrono
+  pierde: true
+- de: q
+  a: a
+  texto: billete 88 vendido|ticket 88 sold
+  tipo: asincrono
+- de: a
+  a: p
+  texto: manda el correo|sends the email
+- de: a
+  a: q
+  texto: confirmado|confirmed
+  tipo: asincrono

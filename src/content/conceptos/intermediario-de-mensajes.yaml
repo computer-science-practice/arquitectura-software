@@ -1,0 +1,10 @@
+nombre: { es: "Intermediario de mensajes", en: "Message broker" }
+tipo: definicion
+definicion:
+  es: "El programa que recibe los mensajes, los guarda y los entrega."
+  en: "The program that receives messages, keeps them and delivers them."
+ejemplo:
+  es: "RabbitMQ, Kafka"
+  en: "RabbitMQ, Kafka"
+alias: { es: ["Broker"], en: ["Broker"] }
+relacionados: [cola-o-tema, bus-de-servicios]

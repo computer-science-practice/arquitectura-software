@@ -1,0 +1,6 @@
+nombre: { es: "Bandeja de salida", en: "Outbox" }
+tipo: metodo
+definicion:
+  es: "El evento se guarda en la misma transacción que el dato, y otro proceso lo publica después."
+  en: "The event is stored in the same transaction as the data, and another process publishes it later."
+relacionados: [guardar-y-publicar, al-menos-una-vez]

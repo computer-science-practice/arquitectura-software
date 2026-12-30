@@ -1,0 +1,173 @@
+---
+title: 'Tema 17. Mensajes y colas'
+description: 'Cómo funciona de verdad una cola: quién guarda los mensajes, por qué a veces llegan dos veces o desordenados, qué hacer con los que fallan y cómo no perder un aviso.'
+sidebar:
+  label: '17. Mensajes y colas'
+  order: 17
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Billetes publica "billete vendido" y Avisos manda el correo con el billete. Un lunes, 140 personas reciben el correo **dos veces**. El martes, otras 30 no lo reciben. Y el miércoles, Avisos se queda parado con el mismo mensaje toda la mañana.
+
+El código que manda correos no ha cambiado. Lo que falta es saber qué promete una cola, y qué no.
+
+## Quién guarda los mensajes
+
+<Explica concepto="intermediario-de-mensajes">
+
+El **intermediario de mensajes** (*broker*) es el programa que recibe los mensajes, los guarda y los entrega. Quien envía y quien recibe no tienen que estar encendidos a la vez.
+
+</Explica>
+
+RabbitMQ y Kafka son dos muy usados. Si Avisos se reinicia, los mensajes esperan. Cuando vuelve, sigue por donde iba.
+
+<Explica concepto="cola-o-tema">
+
+En una **cola**, cada mensaje lo trata **un solo** receptor. En un **tema** (*topic*), **cada receptor apuntado** recibe su copia.
+
+</Explica>
+
+<Diagrama nombre="tema-17/colatema" />
+
+Lo normal es juntar los dos: el tema da una copia a cada servicio, y dentro de cada servicio hay una cola.
+
+<Explica concepto="repartir-el-trabajo">
+
+Varias copias de un receptor **se reparten** los mensajes de su cola. Si hay mucho trabajo, se añaden copias; quien envía no se entera.
+
+</Explica>
+
+## Entregar una vez, o más
+
+¿Cuándo borra la cola un mensaje? Cuando el receptor le dice que ha terminado.
+
+<Explica concepto="confirmar-el-mensaje">
+
+El receptor **confirma** el mensaje (*ack*) cuando **ya ha hecho** el trabajo. Si se cae antes de confirmar, la cola lo entrega otra vez.
+
+</Explica>
+
+<Diagrama nombre="tema-17/dosveces" />
+
+Ahí está el lunes. Avisos confirmaba los mensajes por lotes: mandó 140 correos y se reinició antes de confirmarlos.
+
+<Explica concepto="al-menos-una-vez">
+
+| Entrega | Cuándo se confirma | Qué puede pasar |
+|---|---|---|
+| **Como mucho una vez** | Al recibirlo | Que se pierda |
+| **Al menos una vez** | Al terminar | Que se repita |
+
+</Explica>
+
+¿Y **exactamente una**? Entre dos programas que se pueden caer, la cola sola no lo puede prometer. Algunas lo ofrecen, pero solo mientras todo ocurre dentro de ellas: un correo enviado ya está fuera. Lo habitual es elegir "al menos una vez" y preparar el receptor.
+
+<Explica concepto="receptor-que-reconoce">
+
+Un **receptor que reconoce repetidos** apunta el identificador de cada mensaje que ya ha tratado. Si vuelve, lo confirma y no hace nada.
+
+</Explica>
+
+```java
+class ReceptorInformes {
+    private final Tratados tratados;
+    private final Informe informe;
+
+    ReceptorInformes(Tratados tratados, Informe informe) {
+        this.tratados = tratados;
+        this.informe = informe;
+    }
+
+    @RabbitListener(queues = "informes")
+    @Transactional
+    void recibe(BilleteVendido mensaje) {
+        if (tratados.apuntaSiEsNuevo(mensaje.idMensaje())) {
+            informe.sumaVenta();
+        }
+    }
+}
+```
+
+Spring confirma el mensaje cuando el método termina sin error. El apunte y la suma van en **la misma transacción**: o quedan los dos, o ninguno. Con un correo no se puede, porque no cabe en la transacción. Se apunta después de enviarlo, y se acepta que muy de vez en cuando salga dos veces.
+
+## El orden
+
+"Billete vendido" y "billete anulado" salen en ese orden. Con dos copias de Avisos, una coge el primero y otra el segundo. Si la primera va lenta, el viajero lee que se anula un billete que aún no conoce.
+
+<Explica concepto="orden-por-clave">
+
+Se puede mantener **el orden de lo que va junto**, y no el de todo: los mensajes con la misma **clave** (el número de billete) van siempre al mismo receptor, de uno en uno.
+
+</Explica>
+
+Mantener el orden de **todo** obliga a tratar los mensajes en fila, con un solo receptor. Es lento, y casi nunca hace falta: el billete 88 no tiene nada que ver con el 91.
+
+## Los que fallan siempre
+
+El miércoles llegó un mensaje sin correo electrónico. Avisos fallaba, no confirmaba, y la cola se lo volvía a dar. Y otra vez.
+
+<Explica concepto="mensaje-envenenado">
+
+Un **mensaje envenenado** falla siempre, por mucho que se repita, y puede parar a los que esperan detrás.
+
+</Explica>
+
+<Explica concepto="cola-de-apartados">
+
+Tras unos pocos intentos, el mensaje va a una **cola de apartados** (*dead letter queue*). El resto sigue. Una persona mira los apartados, arregla la causa y los vuelve a enviar.
+
+</Explica>
+
+Una cola de apartados que **nadie mira** es una manera elegante de perder mensajes. Tiene que avisar cuando entra uno.
+
+## Guardar y avisar: el hueco
+
+Falta el martes. Billetes guardaba la venta en su base de datos y después publicaba el evento. Durante un minuto no pudo conectar con la cola: 30 billetes vendidos y ningún aviso. También se pierde si se reinicia justo **entre las dos cosas**.
+
+Cambiar el orden no lo arregla. Si primero publica y luego falla al guardar, avisa de una venta que no existe.
+
+<Explica concepto="guardar-y-publicar">
+
+**Guardar y publicar** son dos sistemas distintos, y una transacción de la base de datos no abarca la cola. Hagas lo que hagas primero, puede faltar lo segundo.
+
+</Explica>
+
+<Explica concepto="bandeja-de-salida">
+
+En la **bandeja de salida** (*outbox*), el evento se guarda como una fila más, **en la misma transacción** que el dato. Después, otro proceso lee las filas pendientes, las publica y las marca.
+
+</Explica>
+
+<Diagrama nombre="tema-17/bandeja" />
+
+Si el publicador se cae después de publicar y antes de marcar, publicará otra vez. No pasa nada: es "al menos una vez", y los receptores reconocen los repetidos.
+
+## Cuando entran más de los que salen
+
+<Explica concepto="cola-que-crece">
+
+Si llegan más mensajes de los que se tratan, **la cola crece**. Se vigila **cuántos hay** y **cuánto lleva esperando el más antiguo**.
+
+</Explica>
+
+Una cola aguanta un pico: a las nueve entran muchos y a las diez ya está vacía. No arregla una falta constante. Si cada minuto entran 100 y salen 80, en una hora hay 1200 esperando, y mañana serán más.
+
+## Cola o registro
+
+<Explica concepto="cola-o-registro">
+
+En una **cola**, el mensaje confirmado **se borra**. En un **registro de mensajes** (como Kafka), **se queda** un tiempo, y cada receptor apunta por dónde va. Uno nuevo puede leer desde el principio.
+
+</Explica>
+
+Para repartir trabajo, basta una cola. Un registro compensa si hay muchos receptores, muchísimos mensajes o hace falta volver a leerlos.
+
+## Lo que hace Vencejo
+
+Nora elige una cola, porque nadie necesita leer lo antiguo. Billetes estrena bandeja de salida, los receptores reconocen los repetidos y, al tercer intento, el mensaje se aparta y avisa a Iván. El siguiente que llega sin correo electrónico se arregla en diez minutos, y nadie más lo nota.
+
+## Para practicar
+
+En los ejercicios elegirás entre cola y tema, buscarás dónde se pierde o se repite un mensaje, contarás los que esperan y pondrás bandejas de salida y de apartados donde hacen falta.

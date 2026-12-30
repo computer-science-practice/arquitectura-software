@@ -1,0 +1,173 @@
+---
+title: 'Topic 17. Messages and queues'
+description: 'How a queue really works: who keeps the messages, why they sometimes arrive twice or out of order, what to do with those that fail and how not to lose a notice.'
+sidebar:
+  label: '17. Messages and queues'
+  order: 17
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Tickets publishes "ticket sold" and Notices sends the email with the ticket. One Monday, 140 people get the email **twice**. On Tuesday, another 30 do not get it. And on Wednesday, Notices is stuck on the same message all morning.
+
+The code that sends emails has not changed. What is missing is knowing what a queue promises, and what it does not.
+
+## Who keeps the messages
+
+<Explica concepto="intermediario-de-mensajes">
+
+The **message broker** is the program that receives messages, keeps them and delivers them. Sender and receiver do not have to be running at the same time.
+
+</Explica>
+
+RabbitMQ and Kafka are two widely used ones. If Notices restarts, the messages wait. When it comes back, it carries on where it was.
+
+<Explica concepto="cola-o-tema">
+
+In a **queue**, each message is handled by **only one** receiver. In a **topic**, **each subscribed receiver** gets its own copy.
+
+</Explica>
+
+<Diagrama nombre="tema-17/colatema" />
+
+It is usual to combine both: the topic gives a copy to each service, and inside each service there is a queue.
+
+<Explica concepto="repartir-el-trabajo">
+
+Several copies of a receiver **share out** the messages in their queue. If there is a lot of work, copies are added; the sender does not notice.
+
+</Explica>
+
+## Delivering once, or more
+
+When does the queue delete a message? When the receiver tells it that it has finished.
+
+<Explica concepto="confirmar-el-mensaje">
+
+The receiver **confirms** the message (*ack*) when it has **already done** the work. If it goes down before confirming, the queue delivers it again.
+
+</Explica>
+
+<Diagrama nombre="tema-17/dosveces" />
+
+That is Monday. Notices confirmed messages in batches: it sent 140 emails and restarted before confirming them.
+
+<Explica concepto="al-menos-una-vez">
+
+| Delivery | When it is confirmed | What may happen |
+|---|---|---|
+| **At most once** | On receiving it | It gets lost |
+| **At least once** | On finishing | It is repeated |
+
+</Explica>
+
+And **exactly once**? Between two programs that can go down, the queue alone cannot promise it. Some offer it, but only while everything happens inside them: an email already sent is outside. The usual choice is "at least once", with a receiver that is ready for it.
+
+<Explica concepto="receptor-que-reconoce">
+
+A **receiver that recognises repeats** notes the identifier of each message it has handled. If one comes back, it confirms it and does nothing.
+
+</Explica>
+
+```java
+class ReportsReceiver {
+    private final Handled handled;
+    private final Report report;
+
+    ReportsReceiver(Handled handled, Report report) {
+        this.handled = handled;
+        this.report = report;
+    }
+
+    @RabbitListener(queues = "reports")
+    @Transactional
+    void receive(TicketSold message) {
+        if (handled.noteIfNew(message.messageId())) {
+            report.addSale();
+        }
+    }
+}
+```
+
+Spring confirms the message when the method finishes without an error. The note and the addition go in **the same transaction**: either both stay, or neither. With an email that is not possible, because it does not fit in the transaction. It is noted after sending, and we accept that once in a long while it goes out twice.
+
+## The order
+
+"Ticket sold" and "ticket cancelled" go out in that order. With two copies of Notices, one takes the first and the other the second. If the first is slow, the passenger reads about the cancellation of a ticket they do not know yet.
+
+<Explica concepto="orden-por-clave">
+
+You can keep **the order of what belongs together**, not of everything: messages with the same **key** (the ticket number) always go to the same receiver, one at a time.
+
+</Explica>
+
+Keeping the order of **everything** forces you to handle messages in a line, with a single receiver. It is slow, and hardly ever needed: ticket 88 has nothing to do with 91.
+
+## Those that always fail
+
+On Wednesday a message arrived without an email address. Notices failed, did not confirm, and the queue handed it over again. And again.
+
+<Explica concepto="mensaje-envenenado">
+
+A **poison message** always fails, however often it is repeated, and it can hold up those waiting behind.
+
+</Explica>
+
+<Explica concepto="cola-de-apartados">
+
+After a few attempts, the message goes to a **dead letter queue**. The rest carry on. A person looks at the ones set aside, fixes the cause and sends them again.
+
+</Explica>
+
+A dead letter queue that **nobody looks at** is an elegant way of losing messages. It has to raise an alert when one comes in.
+
+## Storing and telling: the gap
+
+Tuesday is still missing. Tickets stored the sale in its database and then published the event. For a minute it could not reach the queue: 30 tickets sold and no notice. One is also lost if it restarts right **between the two**.
+
+Swapping the order does not fix it. If it publishes first and then fails to store, it announces a sale that does not exist.
+
+<Explica concepto="guardar-y-publicar">
+
+**Storing and publishing** are two different systems, and a database transaction does not cover the queue. Whichever you do first, the second may be missing.
+
+</Explica>
+
+<Explica concepto="bandeja-de-salida">
+
+In the **outbox**, the event is stored as one more row, **in the same transaction** as the data. Later, another process reads the pending rows, publishes them and marks them.
+
+</Explica>
+
+<Diagrama nombre="tema-17/bandeja" />
+
+If the publisher goes down after publishing and before marking, it will publish again. That is fine: it is "at least once", and the receivers recognise repeats.
+
+## When more come in than go out
+
+<Explica concepto="cola-que-crece">
+
+If more messages arrive than are handled, **the queue grows**. You watch **how many there are** and **how long the oldest has been waiting**.
+
+</Explica>
+
+A queue absorbs a peak: many come in at nine and by ten it is empty. It does not fix a constant shortage. If 100 come in each minute and 80 go out, in an hour there are 1200 waiting, and tomorrow there will be more.
+
+## Queue or log
+
+<Explica concepto="cola-o-registro">
+
+In a **queue**, a confirmed message **is deleted**. In a **message log** (such as Kafka), it **stays** for a while, and each receiver notes how far it has got. A new one can read from the beginning.
+
+</Explica>
+
+To share out work, a queue is enough. A log is worth it if there are many receivers, a huge number of messages or a need to read them again.
+
+## What Vencejo does
+
+Nora chooses a queue, because nobody needs to read the old messages. Tickets gets an outbox, the receivers recognise repeats and, on the third attempt, the message is set aside and Iván is alerted. The next one to arrive without an email address is fixed in ten minutes, and nobody else notices.
+
+## Practice
+
+In the exercises you will choose between queue and topic, find where a message is lost or repeated, count those waiting and put outboxes and dead letter queues where they are needed.

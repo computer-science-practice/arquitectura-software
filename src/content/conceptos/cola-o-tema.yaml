@@ -1,0 +1,7 @@
+nombre: { es: "Cola o tema", en: "Queue or topic" }
+tipo: regla
+definicion:
+  es: "En una cola, cada mensaje lo trata un receptor; en un tema, cada apuntado recibe su copia."
+  en: "In a queue, one receiver handles each message; in a topic, each subscriber gets its copy."
+alias: { es: ["Publicar y suscribir"], en: ["Publish and subscribe"] }
+relacionados: [repartir-el-trabajo, emisor-y-receptor]
