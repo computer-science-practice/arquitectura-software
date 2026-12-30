@@ -1,0 +1,24 @@
+tipo: ordenar
+dificultad: baja
+conceptos:
+- por-pasos
+enunciado:
+  es: Para encontrar componentes, sigues un pedido de una pizzería. Ordena los pasos.
+  en: To find components, you follow an order at a pizzeria. Put the steps in order.
+pasos:
+- es: Elegir las pizzas de la carta
+  en: Choose the pizzas from the menu
+- es: Pagar
+  en: Pay
+- es: Preparar el pedido en la cocina
+  en: Prepare the order in the kitchen
+- es: Repartirlo en moto, ya hecho
+  en: Deliver it by motorbike, once made
+- es: Pedir una opinión sobre la cena
+  en: Ask for an opinion about the dinner
+pistas:
+- es: La cocina no empieza hasta cobrar.
+  en: The kitchen does not start until it is paid.
+explicacion:
+  es: 'Cada paso señala una pieza: Carta, Pagos, Cocina, Reparto y Opiniones.'
+  en: 'Each step points to a piece: Menu, Payments, Kitchen, Delivery and Reviews.'

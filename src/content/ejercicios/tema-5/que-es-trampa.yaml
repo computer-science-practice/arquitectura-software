@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- trampa-de-la-entidad
+enunciado:
+  es: ¿Qué es la trampa de la entidad?
+  en: What is the entity trap?
+opciones:
+- texto:
+    es: Poner a un componente el nombre de una persona
+    en: Naming a component after a person
+  porque:
+    es: Sería raro, pero no es esto.
+    en: It would be odd, but it is not this.
+- texto:
+    es: Usar un componente que ha escrito otra empresa
+    en: Using a component written by another company
+  porque:
+    es: Eso puede estar muy bien.
+    en: That can be perfectly fine.
+- texto:
+    es: Hacer un solo componente para todo el sistema
+    en: Making a single component for the whole system
+  porque:
+    es: Es un componente demasiado grande.
+    en: That is a component that is too big.
+- texto:
+    es: Hacer un componente por cada tabla de datos
+    en: Making one component for each data table
+  correcta: true
+  porque:
+    es: Solo guardan y leen; el trabajo queda sin dueño.
+    en: They only save and read; the work has no owner.
+pistas:
+- es: '"Gestor de clientes", "gestor de asientos"…'
+  en: '"Customer manager", "seat manager"…'
+explicacion:
+  es: Los nombres vagos la delatan.
+  en: Vague names give it away.

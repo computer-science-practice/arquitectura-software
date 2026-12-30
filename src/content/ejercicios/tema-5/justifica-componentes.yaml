@@ -1,0 +1,76 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- ciclo-de-componentes
+- por-actores-y-acciones
+- caracteristicas-por-quantum
+enunciado:
+  es: Un festival de música necesita un sistema. El público compra entradas (todas en la primera hora)
+    y mira horarios. Los grupos envían lo que necesitan en el escenario. El personal controla la puerta,
+    sin poder pararse aunque falle la conexión. La oficina paga a los grupos. Propón los componentes,
+    di a cuál va cada acción y señala cuáles necesitan características distintas.
+  en: A music festival needs a system. The public buys tickets (all in the first hour) and checks timetables.
+    Bands send what they need on stage. Staff check the gate, and must not stop even if the connection
+    fails. The office pays the bands. Propose the components, say where each action goes and point out
+    which need different characteristics.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 100
+  max: 200
+criterios:
+- es: Propone entre cuatro y seis componentes con nombre de trabajo
+  en: It proposes between four and six components named after jobs
+- es: Todas las acciones tienen sitio
+  en: Every action has a place
+- es: Señala que la venta necesita elasticidad
+  en: It points out that sales needs elasticity
+- es: Señala que la puerta tiene que seguir sin conexión
+  en: It points out that the gate must work without a connection
+- es: Dice qué partes pueden ir juntas en un programa
+  en: It says which parts can go together in one program
+ejemplo:
+  es: 'Propongo cinco componentes: Venta, Programa, Escenario, Puerta y Pagos a grupos.
+
+
+    Venta vende las entradas. Programa enseña los horarios. Escenario recoge lo que pide cada grupo. Puerta
+    comprueba las entradas al llegar. Pagos a grupos lo usa la oficina.
+
+
+    No todos necesitan lo mismo. Venta recibe a casi todo el público en una hora, así que necesita elasticidad.
+    Puerta tiene que seguir aunque no haya conexión: cada aparato llevaría una copia de las entradas vendidas
+    y la pondría al día cuando pudiera. Por eso separaría Venta y Puerta del resto.
+
+
+    Programa, Escenario y Pagos a grupos los usa poca gente y sin prisa. Irían en un solo programa, bien
+    divididos por dentro. Programa quizá haya que separarlo si todo el mundo mira los horarios a la vez
+    durante el festival.
+
+
+    Es una primera propuesta. Antes de programar, la repasaría con la gente de la puerta y de la oficina.'
+  en: 'I propose five components: Sales, Programme, Stage, Gate and Band payments.
+
+
+    Sales sells the tickets. Programme shows the timetables. Stage collects what each band asks for. Gate
+    checks the tickets on arrival. Band payments is used by the office.
+
+
+    Not all of them need the same. Sales gets almost the whole public in one hour, so it needs elasticity.
+    Gate has to carry on even without a connection: each device would hold a copy of the tickets sold
+    and update it when it could. That is why I would separate Sales and Gate from the rest.
+
+
+    Programme, Stage and Band payments are used by few people and in no hurry. They would go in a single
+    program, well divided inside. Programme may have to be separated if everyone checks the timetables
+    at once during the festival.
+
+
+    It is a first proposal. Before programming, I would go over it with the gate staff and the office.'
+pistas:
+- es: Empieza por quién hace qué; luego busca qué parte sufre más.
+  en: Start with who does what; then look for the part under most strain.
+explicacion:
+  es: No hay una sola solución. Se valora que ninguna acción quede sin dueño y que las diferencias tengan
+    un motivo.
+  en: There is no single solution. What counts is that no action is left without an owner and that differences
+    have a reason.

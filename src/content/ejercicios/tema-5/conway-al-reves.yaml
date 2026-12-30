@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- ley-de-conway
+- division-por-dominio
+enunciado:
+  es: Una empresa quiere pasar a la división por dominio. Tiene un equipo de pantallas, uno de servidor
+    y uno de datos. ¿Qué cambio ayuda más?
+  en: A company wants to move to division by domain. It has a screens team, a server team and a data team.
+    Which change helps most?
+opciones:
+- texto:
+    es: Los mismos equipos, pero en la misma sala
+    en: The same teams, but in the same room
+  porque:
+    es: Cada uno seguiría con su capa.
+    en: Each would still have its layer.
+- texto:
+    es: Equipos por parte del negocio, con gente de los tres
+    en: Teams by business part, with people from all three
+  correcta: true
+  porque:
+    es: El sistema tiende a copiar a los equipos.
+    en: The system tends to copy the teams.
+- texto:
+    es: Más reuniones entre los tres equipos de siempre
+    en: More meetings between the three usual teams
+  porque:
+    es: Los límites seguirían siendo los mismos.
+    en: The boundaries would remain the same.
+- texto:
+    es: Un cuarto equipo que apruebe todos los cambios
+    en: A fourth team that approves every change
+  porque:
+    es: Añade otra espera.
+    en: It adds another wait.
+pistas:
+- es: Conway, leído al revés.
+  en: Conway, read backwards.
+explicacion:
+  es: Se cambia la forma de la organización para conseguir la del sistema.
+  en: You change the organisation's shape to get the system's.

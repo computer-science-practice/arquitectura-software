@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tamano-de-un-componente
+- disponibilidad-de-varias-piezas
+enunciado:
+  es: Un equipo parte Pedidos en cinco servicios. Para crear un pedido hay que llamarlos a todos, uno
+    tras otro, y cada uno está disponible el 99 % del tiempo. ¿Qué dice esto del corte?
+  en: A team splits Orders into five services. To create an order all of them must be called, one after
+    another, and each is available 99% of the time. What does this say about the cut?
+opciones:
+- texto:
+    es: 'Es bueno: cinco piezas fallan menos que una'
+    en: 'It is good: five pieces fail less than one'
+  porque:
+    es: 'Hacen falta todas: fallan más.'
+    en: 'All are needed: they fail more.'
+- texto:
+    es: 'Era demasiado fino: cerca del 95 % y más lento'
+    en: 'It was too fine: about 95% and slower'
+  correcta: true
+  porque:
+    es: 0,99 cinco veces es 0,951.
+    en: 0,99 five times is 0,951.
+- texto:
+    es: 'Es bueno: cada servicio tiene un solo trabajo'
+    en: 'It is good: each service has a single job'
+  porque:
+    es: Ninguno termina nada útil solo.
+    en: None finishes anything useful alone.
+- texto:
+    es: Es malo solo si los cinco los lleva un equipo
+    en: It is bad only if one team runs all five
+  porque:
+    es: Las esperas y los fallos son los mismos.
+    en: The waits and failures are the same.
+pistas:
+- es: ¿Puede alguno terminar un pedido sin los demás?
+  en: Can any finish an order without the others?
+explicacion:
+  es: Que cada pieza sea pequeña no la hace útil.
+  en: A piece being small does not make it useful.

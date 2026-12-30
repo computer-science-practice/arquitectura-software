@@ -1,0 +1,83 @@
+tipo: test
+dificultad: media
+conceptos:
+- division-por-dominio
+- acoplamiento-entrante-y-saliente
+enunciado:
+  es: Después de dividir por dominio, sale este dibujo. ¿Cuál es el componente que más conviene revisar?
+  en: After dividing by domain, this drawing comes out. Which component most needs a review?
+figura:
+  diagrama:
+    tipo: arquitectura
+    piezas:
+      a:
+        tipo: modulo
+        nombre: Reservas|Bookings
+        en:
+        - 0.0
+        - 0.0
+      c:
+        tipo: modulo
+        nombre: Clientes|Customers
+        en:
+        - 2.8
+        - 0.0
+      v:
+        tipo: modulo
+        nombre: Varios|Miscellaneous
+        en:
+        - 1.4
+        - 1.2
+      m:
+        tipo: modulo
+        nombre: Menús|Menus
+        en:
+        - 0.0
+        - 2.4
+      p:
+        tipo: modulo
+        nombre: Proveedores|Suppliers
+        en:
+        - 2.8
+        - 2.4
+    llamadas:
+    - de: a
+      a: v
+    - de: c
+      a: v
+    - de: m
+      a: v
+    - de: p
+      a: v
+opciones:
+- texto:
+    es: 'Menús: solo depende de un componente'
+    en: 'Menus: it depends on only one component'
+  porque:
+    es: Eso es bueno.
+    en: That is good.
+- texto:
+    es: 'Varios: todos lo usan y su nombre no dice nada'
+    en: 'Miscellaneous: everyone uses it and its name says nothing'
+  correcta: true
+  porque:
+    es: Reúne restos de los demás.
+    en: It gathers leftovers from the others.
+- texto:
+    es: 'Proveedores: ningún otro componente lo usa'
+    en: 'Suppliers: no other component uses it'
+  porque:
+    es: Es fácil de cambiar.
+    en: It is easy to change.
+- texto:
+    es: 'Reservas: es el primero al que llega un cliente'
+    en: 'Bookings: it is the first one a customer reaches'
+  porque:
+    es: No hay nada raro en él.
+    en: There is nothing odd about it.
+pistas:
+- es: ¿Qué nombre no explica un trabajo?
+  en: Which name does not explain a job?
+explicacion:
+  es: 'Mucho acoplamiento entrante y poca cohesión: cualquier cambio en él puede romper a todos.'
+  en: 'High incoming coupling and little cohesion: any change in it can break everyone.'

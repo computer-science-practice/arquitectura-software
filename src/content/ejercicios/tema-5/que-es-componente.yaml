@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- componente-de-arquitectura
+enunciado:
+  es: ¿Qué es un componente en una arquitectura?
+  en: What is a component in an architecture?
+opciones:
+- texto:
+    es: Una pantalla de las que ve el usuario al comprar
+    en: One of the screens users see when buying
+  porque:
+    es: Puede no tener pantallas.
+    en: It may have no screens.
+- texto:
+    es: Una tabla de la base de datos con todas sus columnas
+    en: A database table with all its columns
+  porque:
+    es: Hacer uno por tabla es una trampa.
+    en: Making one per table is a trap.
+- texto:
+    es: Una pieza con una tarea clara y una entrada conocida
+    en: A piece with a clear job and a known entrance
+  correcta: true
+  porque:
+    es: Es la caja con la que se dibuja el sistema.
+    en: It is the box used to draw the system.
+- texto:
+    es: Una persona del equipo que se encarga de una parte
+    en: A team member who looks after one part
+  porque:
+    es: Es una pieza del sistema, no del equipo.
+    en: It is a piece of the system, not of the team.
+pistas:
+- es: Es la caja del dibujo.
+  en: It is the box in the drawing.
+explicacion:
+  es: Puede ser un paquete, una biblioteca o un servicio.
+  en: It can be a package, a library or a service.

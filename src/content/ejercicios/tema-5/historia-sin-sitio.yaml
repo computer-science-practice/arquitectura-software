@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- ciclo-de-componentes
+enunciado:
+  es: Un gimnasio tiene Clases, Socios y Cobros. Llega "como directora, quiero ver qué horas están más
+    llenas cada mes, en un gráfico". ¿Qué señal es?
+  en: A gym has Classes, Members and Charges. In comes "as the director, I want to see which hours are
+    fullest each month, in a graph". What does it show?
+opciones:
+- texto:
+    es: Que hay que volver a la división por capas
+    en: That you must go back to division by layers
+  porque:
+    es: No tiene que ver con eso.
+    en: It has nothing to do with that.
+- texto:
+    es: Que puede faltar un componente, Informes
+    en: That a component may be missing, Reports
+  correcta: true
+  porque:
+    es: Ninguno de los tres tiene ese trabajo.
+    en: None of the three has that job.
+- texto:
+    es: Que Clases y Socios deberían ser uno solo
+    en: That Classes and Members should be one
+  porque:
+    es: Juntarlos no da sitio al gráfico.
+    en: Joining them gives the graph no place.
+- texto:
+    es: Que la historia está mal y hay que quitarla
+    en: That the story is wrong and must be removed
+  porque:
+    es: La historia es razonable.
+    en: The story is reasonable.
+pistas:
+- es: ¿Quién hace gráficos en ese gimnasio?
+  en: Who makes graphs in that gym?
+explicacion:
+  es: 'Repartir historias sirve para eso: enseña los huecos.'
+  en: 'That is what sharing out stories is for: it shows the gaps.'

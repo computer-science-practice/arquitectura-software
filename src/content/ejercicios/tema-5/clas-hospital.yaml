@@ -1,0 +1,74 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- por-actores-y-acciones
+- division-por-dominio
+enunciado:
+  es: Un hospital tiene Citas, Urgencias, Farmacia y Facturación. ¿Quién es el **dueño** de cada regla?
+  en: A hospital has Appointments, Emergencies, Pharmacy and Billing. Who **owns** each rule?
+grupos:
+- id: cit
+  nombre:
+    es: Citas
+    en: Appointments
+- id: urg
+  nombre:
+    es: Urgencias
+    en: Emergencies
+- id: far
+  nombre:
+    es: Farmacia
+    en: Pharmacy
+- id: fac
+  nombre:
+    es: Facturación
+    en: Billing
+elementos:
+- texto:
+    es: Un paciente grave pasa delante aunque llegue después
+    en: A serious patient goes first even if they arrive later
+  grupo: urg
+  porque:
+    es: Es el orden de urgencias.
+    en: It is the emergency order.
+- texto:
+    es: Una revisión no se puede pedir antes de seis meses
+    en: A check-up cannot be booked before six months
+  grupo: cit
+  porque:
+    es: Decide qué citas se dan.
+    en: It decides which appointments are given.
+- texto:
+    es: No se dan dos horas iguales con la misma doctora
+    en: The same doctor is not given two equal times
+  grupo: cit
+  porque:
+    es: Es la agenda.
+    en: It is the diary.
+- texto:
+    es: No se entrega un medicamento caducado
+    en: An expired medicine is not handed out
+  grupo: far
+  porque:
+    es: Es el control de los medicamentos.
+    en: It is control over medicines.
+- texto:
+    es: Una visita anulada con un día de aviso no se cobra
+    en: A visit cancelled a day ahead is not charged
+  grupo: fac
+  porque:
+    es: Decide qué se cobra; Citas solo dice cuándo se anuló.
+    en: It decides what is charged; Appointments only says when it was cancelled.
+- texto:
+    es: Los medicamentos dados en urgencias van en la misma factura
+    en: Medicines given in emergencies go on the same bill
+  grupo: fac
+  porque:
+    es: Es cómo se cobra.
+    en: It is how charging works.
+pistas:
+- es: Pregunta quién cambiaría la regla, no qué palabras lleva.
+  en: Ask who would change the rule, not which words it uses.
+explicacion:
+  es: '"Cita" sale en una regla que es de Facturación.'
+  en: A cancelled appointment shows up in a rule that belongs to Billing.

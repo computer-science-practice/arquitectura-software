@@ -1,0 +1,25 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- ciclo-de-componentes
+- ley-de-conway
+enunciado:
+  es: Una empresa quiere pasar de capas a dominio **sin parar de trabajar**. Ordena los pasos.
+  en: A company wants to go from layers to domain **without stopping work**. Put the steps in order.
+pasos:
+- es: Encontrar los trabajos del negocio con la gente que los hace
+  en: Find the jobs of the business with the people who do them
+- es: Elegir uno pequeño y poco enredado para empezar
+  en: Choose a small, not very tangled one to start with
+- es: Juntar en una pieza sus pantallas, reglas y datos
+  en: Gather its screens, rules and data in one piece
+- es: Darle un equipo que la lleve entera
+  en: Give it a team that handles it whole
+- es: Mirar qué ha ido mal y seguir con el siguiente trabajo
+  en: See what went wrong and go on with the next job
+pistas:
+- es: Se empieza por entender y se cambia de uno en uno.
+  en: You start by understanding and change one at a time.
+explicacion:
+  es: Cambiarlo todo de golpe pararía a la empresa.
+  en: Changing everything at once would stop the company.

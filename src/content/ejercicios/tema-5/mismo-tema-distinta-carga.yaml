@@ -1,0 +1,37 @@
+tipo: test
+dificultad: media
+conceptos:
+- ciclo-de-componentes
+- caracteristicas-por-quantum
+enunciado:
+  es: En una web de recetas, "leer una receta" y "corregir una receta" están en el mismo componente. Leen
+    medio millón de personas al día; corrigen tres. ¿En qué paso del ciclo se ve que quizá convenga separarlas?
+  en: On a recipe website, "read a recipe" and "edit a recipe" are in the same component. Half a million
+    people read each day; three edit. At which step of the cycle do you see that it may be worth separating
+    them?
+opciones:
+- texto:
+    es: Al repartir las historias
+    en: When sharing out the stories
+  porque:
+    es: 'Las dos tratan de recetas: parecen lo mismo.'
+    en: 'Both are about recipes: they look the same.'
+- texto:
+    es: Al proponer los primeros
+    en: When proposing the first ones
+  porque:
+    es: Aún no se ha mirado nada.
+    en: Nothing has been looked at yet.
+- texto:
+    es: Al mirar las características
+    en: When looking at the characteristics
+  correcta: true
+  porque:
+    es: Una necesita aguantar mucha gente y la otra no.
+    en: One must cope with many people and the other not.
+pistas:
+- es: No se distinguen por el tema, sino por…
+  en: They do not differ in subject, but in…
+explicacion:
+  es: Sin ese paso, las dos seguirían juntas por hablar de lo mismo.
+  en: Without that step, both would stay together for being about the same thing.

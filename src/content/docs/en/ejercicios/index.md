@@ -18,3 +18,4 @@ At the end of each topic there are a few to justify a decision in writing, which
 2. [Modules, coupling and cohesion](tema-2/) · [exam](tema-2/examen/)
 3. [Which characteristics a system needs](tema-3/) · [exam](tema-3/examen/)
 4. [Measuring and guarding the characteristics](tema-4/) · [exam](tema-4/examen/)
+5. [Dividing a system into components](tema-5/) · [exam](tema-5/examen/)

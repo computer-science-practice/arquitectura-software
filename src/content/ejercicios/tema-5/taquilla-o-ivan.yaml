@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- division-tecnica
+- division-por-dominio
+- ley-de-conway
+enunciado:
+  es: Una empresa de cinco personas hace un programa pequeño que se usará dos meses, en una feria. Todas
+    conocen la división por capas. ¿Qué división eliges?
+  en: A company of five makes a small program that will be used for two months, at a fair. They all know
+    division by layers. Which division do you choose?
+opciones:
+- texto:
+    es: 'La de dominio: siempre es la mejor de las dos'
+    en: 'By domain: it is always the better of the two'
+  porque:
+    es: Su ventaja son los cambios, y aquí no habrá.
+    en: Its advantage is changes, and here there will be none.
+- texto:
+    es: 'La técnica: es conocida y se monta enseguida'
+    en: 'The technical one: it is well known and quick to set up'
+  correcta: true
+  porque:
+    es: Casi no habrá cambios que la castiguen.
+    en: There will be hardly any changes to punish it.
+- texto:
+    es: Un servicio por persona, para no estorbarse
+    en: One service per person, so as not to get in the way
+  porque:
+    es: Más trabajo que el propio programa.
+    en: More work than the program itself.
+- texto:
+    es: 'Ninguna: en dos meses no da tiempo a dividir'
+    en: 'Neither: two months is not enough to divide'
+  porque:
+    es: Dividir por capas cuesta poco.
+    en: Dividing by layers costs little.
+pistas:
+- es: ¿Qué ventaja de la de dominio se aprovecharía?
+  en: Which advantage of the domain one would be used?
+explicacion:
+  es: El dato que decide es que dura dos meses.
+  en: The deciding fact is that it lasts two months.

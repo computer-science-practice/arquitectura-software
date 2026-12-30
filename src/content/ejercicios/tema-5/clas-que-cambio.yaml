@@ -1,0 +1,59 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- division-tecnica
+- division-por-dominio
+enunciado:
+  es: El sistema está dividido **por dominio**. ¿Cuánto toca cada cambio?
+  en: The system is divided **by domain**. How much does each change touch?
+grupos:
+- id: uno
+  nombre:
+    es: Un componente
+    en: One component
+- id: tod
+  nombre:
+    es: Todos o casi todos
+    en: All or almost all
+elementos:
+- texto:
+    es: Cambiar la biblioteca con la que se hacen las pantallas
+    en: Changing the library used to make the screens
+  grupo: tod
+  porque:
+    es: Todos tienen pantallas.
+    en: They all have screens.
+- texto:
+    es: Los envíos a islas cuestan el doble
+    en: Deliveries to islands cost double
+  grupo: uno
+  porque:
+    es: Solo cambia Envíos.
+    en: Only Deliveries changes.
+- texto:
+    es: Cambiar de base de datos
+    en: Changing database
+  grupo: tod
+  porque:
+    es: Cada componente guarda sus datos.
+    en: Each component stores its data.
+- texto:
+    es: Las devoluciones pasan a 30 días
+    en: Returns go to 30 days
+  grupo: uno
+  porque:
+    es: Es una regla de una parte.
+    en: It is a rule of one part.
+- texto:
+    es: Un cupón solo vale una vez
+    en: A coupon is only valid once
+  grupo: uno
+  porque:
+    es: Es de Ofertas.
+    en: It belongs to Offers.
+pistas:
+- es: ¿Es un cambio del negocio o de la tecnología?
+  en: Is it a business change or a technology change?
+explicacion:
+  es: Con la división técnica saldría al revés.
+  en: With technical division it would be the other way round.

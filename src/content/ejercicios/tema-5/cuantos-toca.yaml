@@ -1,0 +1,47 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- division-tecnica
+enunciado:
+  es: 'En este sistema, el negocio decide que las ofertas lleven fecha de fin: se escribe en un formulario,
+    se comprueba y se guarda. ¿Cuántos componentes hay que tocar?'
+  en: 'In this system, the business decides that offers have an end date: it is typed in a form, checked
+    and stored. How many components must be touched?'
+figura:
+  diagrama:
+    tipo: arquitectura
+    piezas:
+      p:
+        tipo: modulo
+        nombre: Pantallas|Screens
+        en:
+        - 0.0
+        - 0.0
+      r:
+        tipo: modulo
+        nombre: Reglas|Rules
+        en:
+        - 1.5
+        - 0.0
+      d:
+        tipo: modulo
+        nombre: Datos|Data
+        en:
+        - 3.0
+        - 0.0
+    llamadas:
+    - de: p
+      a: r
+    - de: r
+      a: d
+respuestas:
+  es:
+  - '3'
+  en:
+  - '3'
+pistas:
+- es: Sigue la fecha desde que se escribe hasta que se guarda.
+  en: Follow the date from being typed to being stored.
+explicacion:
+  es: Los tres. Con un componente Ofertas, sería uno.
+  en: All three. With an Offers component, it would be one.

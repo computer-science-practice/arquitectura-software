@@ -1,0 +1,24 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- por-sucesos
+enunciado:
+  es: Ordena una sesión de *event storming*.
+  en: Put an event storming session in order.
+pasos:
+- es: Reunir a programadores y a gente del negocio
+  en: Bring together programmers and business people
+- es: Apuntar sueltos los sucesos, en pasado
+  en: Write down loose events, in the past tense
+- es: Colocarlos en el orden en que pasan
+  en: Place them in the order they happen
+- es: Rodear los que forman un mismo trabajo
+  en: Circle those that form the same job
+- es: 'Poner nombre a cada grupo: es un componente'
+  en: 'Name each group: it is a component'
+pistas:
+- es: Primero se apunta sin ordenar.
+  en: First you write without ordering.
+explicacion:
+  es: Los componentes salen al final, no al principio.
+  en: Components come out at the end, not at the beginning.

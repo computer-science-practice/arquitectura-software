@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ley-de-conway
+enunciado:
+  es: ¿Qué dice la ley de Conway?
+  en: What does Conway's law say?
+opciones:
+- texto:
+    es: El sistema acaba teniendo la forma de la organización
+    en: The system ends up shaped like the organisation
+  correcta: true
+  porque:
+    es: Se parece a cómo se comunica la gente.
+    en: It looks like how people communicate.
+- texto:
+    es: Añadir gente a un proyecto atrasado lo retrasa más
+    en: Adding people to a late project makes it later
+  porque:
+    es: Es otra ley, la de Brooks.
+    en: That is another law, Brooks's.
+- texto:
+    es: El sistema dobla su velocidad más o menos cada dos años
+    en: The system roughly doubles its speed every two years
+  porque:
+    es: Eso recuerda a otra ley, la de los procesadores.
+    en: That recalls another law, about processors.
+- texto:
+    es: Un componente no puede tener más de siete partes
+    en: A component cannot have more than seven parts
+  porque:
+    es: No da ningún límite.
+    en: It gives no limit.
+pistas:
+- es: Relaciona equipos y sistemas.
+  en: It relates teams and systems.
+explicacion:
+  es: Tres equipos por tecnología suelen dar tres capas.
+  en: Three teams by technology usually give three layers.

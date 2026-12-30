@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ley-de-conway
+- tamano-de-un-componente
+enunciado:
+  es: Una tienda bien dividida en seis componentes la llevan dos personas. Contratan a veinte y las reparten
+    en diez equipos. ¿Qué riesgo hay para la división?
+  en: A shop well divided into six components is run by two people. They hire twenty and share them among
+    ten teams. What is the risk for the division?
+opciones:
+- texto:
+    es: Que haya que pasar a la división técnica
+    en: Having to move to technical division
+  porque:
+    es: Los equipos no son por tecnología.
+    en: The teams are not by technology.
+- texto:
+    es: Que salgan diez trozos, algunos sin sentido
+    en: Ten pieces coming out, some meaningless
+  correcta: true
+  porque:
+    es: Diez equipos tienden a dar diez piezas.
+    en: Ten teams tend to give ten pieces.
+- texto:
+    es: 'Ninguno: los componentes no tienen que ver'
+    en: 'None: components have nothing to do with it'
+  porque:
+    es: La ley de Conway dice que sí.
+    en: Conway's law says they do.
+- texto:
+    es: Que los seis se junten en uno muy grande
+    en: The six joining into a very big one
+  porque:
+    es: Más equipos empujan a partir, no a juntar.
+    en: More teams push towards splitting, not joining.
+pistas:
+- es: Diez equipos y seis trabajos.
+  en: Ten teams and six jobs.
+explicacion:
+  es: Habría que formar equipos alrededor de los seis componentes, no al revés.
+  en: Teams should be formed around the six components, not the other way round.

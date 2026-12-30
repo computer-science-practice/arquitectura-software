@@ -1,0 +1,24 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- por-pasos
+enunciado:
+  es: Un taller quiere encontrar sus componentes siguiendo un arreglo. Ordena lo que pasa.
+  en: A garage wants to find its components by following a repair. Put what happens in order.
+pasos:
+- es: La clienta pide cita
+  en: The customer books an appointment
+- es: El mecánico mira el coche y hace un presupuesto
+  en: The mechanic checks the car and makes an estimate
+- es: La clienta acepta el precio
+  en: The customer accepts the price
+- es: Se piden las piezas y se cambian
+  en: The parts are ordered and fitted
+- es: Se cobra la factura final
+  en: The final bill is charged
+pistas:
+- es: No se piden piezas sin permiso.
+  en: Parts are not ordered without permission.
+explicacion:
+  es: Salen Citas, Presupuestos, Recambios y Cobros.
+  en: Out come Appointments, Estimates, Spare parts and Charges.

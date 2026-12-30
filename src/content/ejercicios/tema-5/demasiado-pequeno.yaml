@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tamano-de-un-componente
+enunciado:
+  es: ¿Qué señal indica que un componente es demasiado **pequeño**?
+  en: Which sign shows that a component is too **small**?
+opciones:
+- texto:
+    es: Hace un solo trabajo, entero y sin ayuda
+    en: It does a single job, whole and without help
+  porque:
+    es: Eso es lo que se busca.
+    en: That is what you want.
+- texto:
+    es: Lo tocan todos los equipos en todos los cambios
+    en: Every team touches it in every change
+  porque:
+    es: Es señal de demasiado grande.
+    en: That is a sign of being too big.
+- texto:
+    es: Llama a otros cinco para acabar cualquier trabajo
+    en: It calls five others to finish any job
+  correcta: true
+  porque:
+    es: No puede hacer nada completo.
+    en: It cannot do anything complete.
+- texto:
+    es: Su nombre necesita varias "y" para explicarse
+    en: Its name needs several "and"s to be explained
+  porque:
+    es: Es señal de demasiado grande.
+    en: That is a sign of being too big.
+pistas:
+- es: Si es muy pequeño, ¿qué le falta?
+  en: If it is very small, what does it lack?
+explicacion:
+  es: Hace falta que pueda terminar algo útil.
+  en: It must be able to finish something useful.

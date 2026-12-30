@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- por-sucesos
+enunciado:
+  es: ¿Cuál es un **suceso**, tal como se apunta en una nota de *event storming*?
+  en: Which one is an **event**, as written on an event storming note?
+opciones:
+- texto:
+    es: Gestor de asientos
+    en: Seat manager
+  porque:
+    es: Es un componente, y vago.
+    en: It is a component, and a vague one.
+- texto:
+    es: Reservar un asiento
+    en: Book a seat
+  porque:
+    es: Es una acción que se pide.
+    en: It is an action being requested.
+- texto:
+    es: ¿Hay asientos libres?
+    en: Are there free seats?
+  porque:
+    es: Es una pregunta.
+    en: It is a question.
+- texto:
+    es: Asiento reservado
+    en: Seat booked
+  correcta: true
+  porque:
+    es: Algo que ya ha pasado.
+    en: Something that has already happened.
+pistas:
+- es: Se escriben en pasado.
+  en: They are written in the past tense.
+explicacion:
+  es: Después se juntan los que van unidos.
+  en: Then the ones that go together are grouped.

@@ -1,0 +1,62 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- componente-de-arquitectura
+enunciado:
+  es: ¿Qué forma conviene a cada componente? Se elige la más sencilla que cumpla.
+  en: Which form suits each component? Choose the simplest one that works.
+grupos:
+- id: paq
+  nombre:
+    es: Paquete del programa
+    en: Package in the program
+- id: bib
+  nombre:
+    es: Biblioteca
+    en: Library
+- id: ser
+  nombre:
+    es: Servicio
+    en: Service
+elementos:
+- texto:
+    es: Calcula turnos, y solo lo usa este programa
+    en: It works out shifts, and only this program uses it
+  grupo: paq
+  porque:
+    es: Lo más sencillo basta.
+    en: The simplest is enough.
+- texto:
+    es: Imprime el recibo de este mismo programa
+    en: It prints this same program's receipt
+  grupo: paq
+  porque:
+    es: Nadie más lo necesita.
+    en: Nobody else needs it.
+- texto:
+    es: Lo usan programas escritos en lenguajes distintos y guarda datos comunes
+    en: Programs written in different languages use it and it keeps shared data
+  grupo: ser
+  porque:
+    es: Por la red, el lenguaje da igual.
+    en: Over the network, the language does not matter.
+- texto:
+    es: Lee fechas en cualquier formato y lo usan seis programas
+    en: It reads dates in any format and six programs use it
+  grupo: bib
+  porque:
+    es: Código que se comparte y va dentro de cada uno.
+    en: Shared code that goes inside each one.
+- texto:
+    es: Hace cálculos de horas, en máquinas con más potencia que el resto
+    en: It does calculations lasting hours, on more powerful machines than the rest
+  grupo: ser
+  porque:
+    es: Tiene que ir aparte.
+    en: It has to be separate.
+pistas:
+- es: ¿Lo usa alguien más? ¿Tiene que funcionar aparte?
+  en: Does anyone else use it? Must it run separately?
+explicacion:
+  es: La tarea es la misma; cambia la forma.
+  en: The job is the same; the form changes.

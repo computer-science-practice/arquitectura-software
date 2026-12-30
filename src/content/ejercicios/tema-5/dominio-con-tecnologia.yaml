@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- division-por-dominio
+- division-tecnica
+- motivos-del-negocio
+enunciado:
+  es: 'La dirección dice: "En tres años venderemos la parte de apuestas a otra empresa". Hoy el sistema
+    está dividido en pantallas, reglas y datos. ¿Qué arquitectura prepara mejor la venta?'
+  en: 'Management says: "In three years we will sell the betting part to another company". Today the system
+    is divided into screens, rules and data. Which architecture best prepares the sale?'
+opciones:
+- texto:
+    es: Por capas, pero con cada capa en un servicio
+    en: By layers, but with each layer in a service
+  porque:
+    es: Apuestas seguiría repartida.
+    en: Betting would still be spread out.
+- texto:
+    es: La actual, porque ya se conoce y funciona
+    en: The current one, because it is known and works
+  porque:
+    es: Apuestas está repartida por las tres cajas.
+    en: Betting is spread over the three boxes.
+- texto:
+    es: Por tablas, para poder venderlas de una en una
+    en: By tables, so as to sell them one by one
+  porque:
+    es: Se vende un negocio, no tablas.
+    en: A business is sold, not tables.
+- texto:
+    es: Por dominio, con Apuestas entera en una pieza
+    en: By domain, with Betting whole in one piece
+  correcta: true
+  porque:
+    es: Se podrá separar sin deshacer el resto.
+    en: It can be separated without undoing the rest.
+pistas:
+- es: ¿Qué habría que arrancar del programa ese día?
+  en: What would have to be pulled out of the program that day?
+explicacion:
+  es: Un motivo del negocio decide la división.
+  en: A business reason decides the division.

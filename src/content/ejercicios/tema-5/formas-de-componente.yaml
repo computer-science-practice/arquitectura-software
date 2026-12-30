@@ -1,0 +1,33 @@
+tipo: test
+dificultad: baja
+conceptos:
+- componente-de-arquitectura
+enunciado:
+  es: ¿Cuál de estos componentes se usa **por la red**?
+  en: Which of these components is used **over the network**?
+opciones:
+- texto:
+    es: Un servicio que cobra con tarjeta
+    en: A service that charges cards
+  correcta: true
+  porque:
+    es: Funciona aparte y se le llama por la red.
+    en: It runs separately and is called over the network.
+- texto:
+    es: Una biblioteca que dibuja códigos QR
+    en: A library that draws QR codes
+  porque:
+    es: Va dentro del programa que la usa.
+    en: It goes inside the program that uses it.
+- texto:
+    es: Un paquete del mismo programa
+    en: A package in the same program
+  porque:
+    es: Se llama a un método.
+    en: You call a method.
+pistas:
+- es: ¿Cuál funciona aparte?
+  en: Which one runs separately?
+explicacion:
+  es: Los otros dos se usan llamando a un método.
+  en: The other two are used by calling a method.

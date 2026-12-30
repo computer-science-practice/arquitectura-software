@@ -1,0 +1,73 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- por-actores-y-acciones
+enunciado:
+  es: Una escuela de música tiene cuatro componentes. ¿A cuál va cada historia?
+  en: A music school has four components. Where does each story go?
+grupos:
+- id: cla
+  nombre:
+    es: Clases
+    en: Lessons
+- id: ins
+  nombre:
+    es: Instrumentos
+    en: Instruments
+- id: cob
+  nombre:
+    es: Cobros
+    en: Charges
+- id: avi
+  nombre:
+    es: Avisos
+    en: Notices
+elementos:
+- texto:
+    es: Apuntar a una alumna nueva a piano
+    en: Sign a new student up for piano
+  grupo: cla
+  porque:
+    es: Ocupa una plaza en una clase.
+    en: It takes a place in a lesson.
+- texto:
+    es: Apuntar que un piano está en reparación
+    en: Note that a piano is being repaired
+  grupo: ins
+  porque:
+    es: Es el estado de un instrumento.
+    en: It is the state of an instrument.
+- texto:
+    es: Cambiar el violín del martes al jueves
+    en: Move violin from Tuesday to Thursday
+  grupo: cla
+  porque:
+    es: Cambia una clase, no un instrumento.
+    en: It changes a lesson, not an instrument.
+- texto:
+    es: Enviar un correo si el profesor se pone enfermo
+    en: Send an email if the teacher falls ill
+  grupo: avi
+  porque:
+    es: El trabajo es avisar.
+    en: The job is telling people.
+- texto:
+    es: Devolver media cuota por una baja
+    en: Refund half a fee for leaving
+  grupo: cob
+  porque:
+    es: Mueve dinero.
+    en: It moves money.
+- texto:
+    es: Prestar una guitarra durante el verano
+    en: Lend a guitar for the summer
+  grupo: ins
+  porque:
+    es: El préstamo es del instrumento.
+    en: The loan is of the instrument.
+pistas:
+- es: Fíjate en el trabajo, no en la palabra que sale.
+  en: Look at the job, not at the word that appears.
+explicacion:
+  es: '"Violín" y "piano" no llevan siempre a Instrumentos.'
+  en: '"Violin" and "piano" do not always lead to Instruments.'

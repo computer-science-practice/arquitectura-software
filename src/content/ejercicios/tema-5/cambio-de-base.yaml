@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- division-tecnica
+- division-por-dominio
+enunciado:
+  es: Una empresa cambia de base de datos cada año, y las reglas del negocio no cambian nunca. ¿Qué división
+    le da menos trabajo?
+  en: A company changes database every year, and the business rules never change. Which division gives
+    it less work?
+opciones:
+- texto:
+    es: 'La de dominio: cada parte cambia por su cuenta'
+    en: 'By domain: each part changes on its own'
+  porque:
+    es: Habría que tocarlas todas.
+    en: All of them would have to be touched.
+- texto:
+    es: 'La técnica: solo se toca el componente de datos'
+    en: 'The technical one: only the data component is touched'
+  correcta: true
+  porque:
+    es: El cambio cae en una sola caja.
+    en: The change falls in a single box.
+- texto:
+    es: 'Es igual: en las dos se toca todo el programa'
+    en: 'It is the same: both touch the whole program'
+  porque:
+    es: En la técnica, no.
+    en: In the technical one, it does not.
+pistas:
+- es: ¿Qué caja contiene todo lo que cambia?
+  en: Which box holds everything that changes?
+explicacion:
+  es: 'Es un caso raro: lo normal es que cambie el negocio.'
+  en: 'It is a rare case: normally it is the business that changes.'

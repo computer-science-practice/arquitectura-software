@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- componente-de-arquitectura
+- caracteristicas-por-quantum
+enunciado:
+  es: 'Tienes los componentes de un sistema pequeño: todos necesitan las mismas características y hay
+    dos programadoras. ¿Cómo los montas?'
+  en: 'You have the components of a small system: all need the same characteristics and there are two
+    programmers. How do you set them up?'
+opciones:
+- texto:
+    es: Como paquetes de un mismo programa
+    en: As packages of one program
+  correcta: true
+  porque:
+    es: No hay motivo para pagar por varios servicios.
+    en: There is no reason to pay for several services.
+- texto:
+    es: Sin separarlos, todos en una sola clase
+    en: Without separating them, all in one class
+  porque:
+    es: Se perdería la división.
+    en: The division would be lost.
+- texto:
+    es: Como un servicio para cada componente
+    en: As one service for each component
+  porque:
+    es: Más piezas que cuidar, sin ganar nada.
+    en: More pieces to look after, with nothing gained.
+pistas:
+- es: ¿Alguno necesita algo distinto?
+  en: Does any need something different?
+explicacion:
+  es: Estar bien dividido y estar en varios servicios son cosas distintas.
+  en: Being well divided and being in several services are different things.

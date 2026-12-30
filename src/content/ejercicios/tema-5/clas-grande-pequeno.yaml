@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- tamano-de-un-componente
+enunciado:
+  es: ¿De qué es señal cada cosa?
+  en: What is each thing a sign of?
+grupos:
+- id: gra
+  nombre:
+    es: Demasiado grande
+    en: Too big
+- id: peq
+  nombre:
+    es: Demasiado pequeño
+    en: Too small
+elementos:
+- texto:
+    es: No hace nada sin llamar a otros cuatro
+    en: It does nothing without calling four others
+  grupo: peq
+  porque:
+    es: No termina ningún trabajo.
+    en: It finishes no job.
+- texto:
+    es: Vende, envía correos y calcula nóminas
+    en: It sells, sends emails and works out payrolls
+  grupo: gra
+  porque:
+    es: Son tres trabajos.
+    en: That is three jobs.
+- texto:
+    es: Tres equipos lo cambian la misma semana
+    en: Three teams change it in the same week
+  grupo: gra
+  porque:
+    es: Reúne trabajos distintos.
+    en: It gathers different jobs.
+- texto:
+    es: Tiene un solo método, que siempre se usa junto con otro componente
+    en: It has a single method, always used along with another component
+  grupo: peq
+  porque:
+    es: Podrían ser uno.
+    en: They could be one.
+- texto:
+    es: Todas las historias acaban en él
+    en: Every story ends up in it
+  grupo: gra
+  porque:
+    es: Hace de todo.
+    en: It does everything.
+pistas:
+- es: ¿Le sobra o le falta trabajo?
+  en: Does it have too much or too little work?
+explicacion:
+  es: Los dos extremos salen caros.
+  en: Both extremes are expensive.

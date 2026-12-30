@@ -1,0 +1,59 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- ciclo-de-componentes
+- caracteristicas-por-quantum
+enunciado:
+  es: ¿Dos componentes o uno?
+  en: Two components or one?
+grupos:
+- id: dos
+  nombre:
+    es: Dos
+    en: Two
+- id: uno
+  nombre:
+    es: Uno
+    en: One
+elementos:
+- texto:
+    es: Facturas de enero y facturas de febrero
+    en: January's invoices and February's invoices
+  grupo: uno
+  porque:
+    es: No cambia nada más que el dato.
+    en: Nothing changes but the data.
+- texto:
+    es: Buscar vuelos (millones al día) y crear vuelos (diez al día)
+    en: Searching for flights (millions a day) and creating flights (ten a day)
+  grupo: dos
+  porque:
+    es: Mismo tema, distinta carga.
+    en: Same subject, different load.
+- texto:
+    es: Pedir una cita por la web y pedirla por teléfono
+    en: Booking an appointment on the website and by phone
+  grupo: uno
+  porque:
+    es: Cambia la entrada, no el trabajo.
+    en: The entrance changes, not the job.
+- texto:
+    es: Emitir un partido en directo y vender entradas
+    en: Broadcasting a match live and selling tickets
+  grupo: dos
+  porque:
+    es: Trabajos y características distintos.
+    en: Different jobs and characteristics.
+- texto:
+    es: Sumar puntos y restar puntos de una tarjeta
+    en: Adding points to and taking points from a card
+  grupo: uno
+  porque:
+    es: Mismo trabajo, mismas reglas.
+    en: Same job, same rules.
+pistas:
+- es: ¿Distinto trabajo o distintas características?
+  en: A different job or different characteristics?
+explicacion:
+  es: Basta una de las dos razones para separarlos.
+  en: Either reason is enough to separate them.

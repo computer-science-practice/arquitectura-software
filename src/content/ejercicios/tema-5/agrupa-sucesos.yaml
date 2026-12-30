@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- por-sucesos
+enunciado:
+  es: 'En una pizarra: "oferta publicada", "candidata inscrita", "entrevista fijada", "nómina pagada",
+    "vacaciones aprobadas". ¿Qué dos componentes se ven?'
+  en: 'On a whiteboard: "offer published", "candidate registered", "interview arranged", "payroll paid",
+    "holidays approved". Which two components can be seen?'
+opciones:
+- texto:
+    es: Contratar gente y atender a la plantilla
+    en: Hiring people and looking after the staff
+  correcta: true
+  porque:
+    es: Los tres primeros van de contratar; los otros dos, de quien ya trabaja.
+    en: The first three are about hiring; the other two, about those already working.
+- texto:
+    es: Pantallas de la web y tablas de la base de datos
+    en: Website screens and database tables
+  porque:
+    es: Es una división técnica.
+    en: That is a technical division.
+- texto:
+    es: Sucesos del lunes y sucesos del resto de la semana
+    en: Monday's events and the rest of the week's
+  porque:
+    es: El día no une trabajos.
+    en: The day does not link jobs.
+- texto:
+    es: Personas y fechas, los datos que más se repiten
+    en: People and dates, the data most repeated
+  porque:
+    es: Son datos, no trabajos.
+    en: They are data, not jobs.
+pistas:
+- es: ¿Quién aparece ya contratado?
+  en: Who is already hired?
+explicacion:
+  es: Se agrupan por el trabajo que forman juntos.
+  en: They are grouped by the job they form together.

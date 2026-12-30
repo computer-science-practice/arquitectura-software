@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- trampa-de-la-entidad
+enunciado:
+  es: ¿El nombre dice qué trabajo hace o es vago?
+  en: Does the name say what job it does or is it vague?
+grupos:
+- id: cla
+  nombre:
+    es: Dice su trabajo
+    en: Says its job
+- id: vag
+  nombre:
+    es: Es vago
+    en: Is vague
+elementos:
+- texto:
+    es: Utilidades
+    en: Utilities
+  grupo: vag
+  porque:
+    es: Acabará lleno de cosas sueltas.
+    en: It will end up full of odds and ends.
+- texto:
+    es: Repartir los turnos de la semana
+    en: Share out the week's shifts
+  grupo: cla
+  porque:
+    es: Tiene un trabajo claro.
+    en: It has a clear job.
+- texto:
+    es: Controlador de clientes
+    en: Customer controller
+  grupo: vag
+  porque:
+    es: No dice qué hace con ellos.
+    en: It does not say what it does with them.
+- texto:
+    es: Calcular el precio del envío
+    en: Work out the delivery price
+  grupo: cla
+  porque:
+    es: Se sabe qué entra y qué sale.
+    en: You know what goes in and what comes out.
+- texto:
+    es: Gestor de pedidos
+    en: Order manager
+  grupo: vag
+  porque:
+    es: '¿Gestiona qué: cobrar, enviar, anular?'
+    en: 'Manages what: charging, sending, cancelling?'
+pistas:
+- es: ¿Podrías decir qué **no** va dentro?
+  en: Could you say what does **not** go inside?
+explicacion:
+  es: Un buen nombre también deja cosas fuera.
+  en: A good name also leaves things out.

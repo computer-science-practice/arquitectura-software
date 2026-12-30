@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- por-actores-y-acciones
+- trampa-de-la-entidad
+- tamano-de-un-componente
+enunciado:
+  es: Una perrera recibe animales, los cura, los da en adopción y sigue cómo les va. ¿Qué propuesta de
+    partida es mejor?
+  en: An animal shelter takes in animals, treats them, gives them for adoption and follows how they get
+    on. Which starting proposal is best?
+opciones:
+- texto:
+    es: Pantallas, Reglas, Datos, Correo, Seguridad
+    en: Screens, Rules, Data, Email, Security
+  porque:
+    es: 'Es técnica: vale para cualquier empresa.'
+    en: 'It is technical: it fits any company.'
+- texto:
+    es: Gestor de animales y gestor de todo lo demás
+    en: Animal manager and manager of everything else
+  porque:
+    es: Dos cajas vagas y enormes.
+    en: Two vague and huge boxes.
+- texto:
+    es: Animales, Personas, Vacunas, Direcciones, Fotos
+    en: Animals, People, Vaccines, Addresses, Photos
+  porque:
+    es: Son tablas.
+    en: They are tables.
+- texto:
+    es: Acogida, Veterinaria, Adopciones, Seguimiento
+    en: Intake, Vet care, Adoptions, Follow-up
+  correcta: true
+  porque:
+    es: Cada uno es un trabajo de la perrera.
+    en: Each is a job the shelter does.
+pistas:
+- es: Compara cada lista con los verbos del enunciado.
+  en: Compare each list with the verbs in the text.
+explicacion:
+  es: 'Las cajas salen de los verbos: recibir, curar, dar, seguir.'
+  en: 'The boxes come from the verbs: take in, treat, give, follow.'

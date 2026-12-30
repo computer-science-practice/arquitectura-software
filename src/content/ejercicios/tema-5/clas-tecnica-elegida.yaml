@@ -1,0 +1,64 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- por-actores-y-acciones
+- por-pasos
+- por-sucesos
+enunciado:
+  es: ¿Qué manera de encontrar componentes se está usando?
+  en: Which way of finding components is being used?
+grupos:
+- id: act
+  nombre:
+    es: Actores y acciones
+    en: Actors and actions
+- id: pas
+  nombre:
+    es: Pasos del trabajo
+    en: Steps of the work
+- id: suc
+  nombre:
+    es: Sucesos
+    en: Events
+elementos:
+- texto:
+    es: '"El portero abre la sala; la socia la reserva"'
+    en: '"The caretaker opens the room; the member books it"'
+  grupo: act
+  porque:
+    es: Cada persona con su acción.
+    en: Each person with an action.
+- texto:
+    es: '"Primero se pesa, luego se paga y luego se envía"'
+    en: '"First it is weighed, then paid for and then sent"'
+  grupo: pas
+  porque:
+    es: Un caso de principio a fin.
+    en: A case from start to finish.
+- texto:
+    es: '"Luz encendida, puerta abierta"'
+    en: '"Light turned on, door opened"'
+  grupo: suc
+  porque:
+    es: Hechos en pasado.
+    en: Facts in the past tense.
+- texto:
+    es: '"Paquete recogido, paquete perdido, paquete entregado"'
+    en: '"Parcel collected, parcel lost, parcel delivered"'
+  grupo: suc
+  porque:
+    es: Lo que ha pasado.
+    en: What has happened.
+- texto:
+    es: '"La vendedora pone precios; el cliente compara"'
+    en: '"The seller sets prices; the customer compares"'
+  grupo: act
+  porque:
+    es: Quién y qué hace.
+    en: Who and what they do.
+pistas:
+- es: ¿Personas, orden o hechos?
+  en: People, order or facts?
+explicacion:
+  es: Se pueden combinar.
+  en: They can be combined.

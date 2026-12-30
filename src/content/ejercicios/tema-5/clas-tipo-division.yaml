@@ -1,0 +1,66 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- division-tecnica
+- division-por-dominio
+enunciado:
+  es: ¿De qué división es cada componente?
+  en: Which division does each component belong to?
+grupos:
+- id: tec
+  nombre:
+    es: Técnica
+    en: Technical
+- id: dom
+  nombre:
+    es: Por dominio
+    en: By domain
+elementos:
+- texto:
+    es: Pantallas
+    en: Screens
+  grupo: tec
+  porque:
+    es: Junta código del mismo tipo.
+    en: It groups code of the same kind.
+- texto:
+    es: Comedor
+    en: Canteen
+  grupo: dom
+  porque:
+    es: Es una parte de la escuela.
+    en: It is a part of the school.
+- texto:
+    es: Validaciones
+    en: Validations
+  grupo: tec
+  porque:
+    es: Junta comprobaciones de todas las partes.
+    en: It groups checks from every part.
+- texto:
+    es: Biblioteca de la escuela
+    en: School library
+  grupo: dom
+  porque:
+    es: La conoce quien trabaja allí.
+    en: People who work there know it.
+- texto:
+    es: Acceso a datos
+    en: Data access
+  grupo: tec
+  porque:
+    es: Es una tarea de programación.
+    en: It is a programming task.
+- texto:
+    es: Matrículas
+    en: Enrolments
+  grupo: dom
+  porque:
+    es: Es una parte del negocio.
+    en: It is a part of the business.
+pistas:
+- es: ¿Lo entendería la directora de la escuela?
+  en: Would the head of the school understand it?
+explicacion:
+  es: Si el nombre vale para cualquier empresa, la división es técnica.
+  en: If the name fits any company, the division is technical.

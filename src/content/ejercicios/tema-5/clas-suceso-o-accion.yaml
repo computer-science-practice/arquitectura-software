@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- por-sucesos
+enunciado:
+  es: ¿Es un suceso o una acción que alguien pide?
+  en: Is it an event or an action someone requests?
+grupos:
+- id: suc
+  nombre:
+    es: Suceso
+    en: Event
+- id: acc
+  nombre:
+    es: Acción
+    en: Action
+elementos:
+- texto:
+    es: Factura cobrada
+    en: Invoice paid
+  grupo: suc
+  porque:
+    es: Ya ha pasado.
+    en: It has already happened.
+- texto:
+    es: Mesa asignada
+    en: Table assigned
+  grupo: suc
+  porque:
+    es: Ya ha pasado.
+    en: It has already happened.
+- texto:
+    es: Pedido enviado
+    en: Order sent
+  grupo: suc
+  porque:
+    es: Ya ha pasado.
+    en: It has already happened.
+- texto:
+    es: Anular la reserva
+    en: Cancel the booking
+  grupo: acc
+  porque:
+    es: Todavía no ha pasado.
+    en: It has not happened yet.
+- texto:
+    es: Enviar el pedido
+    en: Send the order
+  grupo: acc
+  porque:
+    es: Alguien lo pide.
+    en: Someone requests it.
+pistas:
+- es: Los sucesos se escriben en pasado.
+  en: Events are written in the past tense.
+explicacion:
+  es: Una acción puede fallar; un suceso ya es un hecho.
+  en: An action can fail; an event is already a fact.

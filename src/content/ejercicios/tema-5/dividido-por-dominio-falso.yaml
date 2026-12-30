@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- division-por-dominio
+- trampa-de-la-entidad
+enunciado:
+  es: 'Un equipo enseña su división "por dominio": Alumno, Profesor, Aula y Nota. Para cerrar un curso
+    hay que cambiar código en los cuatro. ¿Cuál es el fallo?'
+  en: 'A team shows its division "by domain": Student, Teacher, Classroom and Mark. To close a school
+    year, code must be changed in all four. What is wrong?'
+opciones:
+- texto:
+    es: 'Ninguno: un cambio del negocio siempre toca todo'
+    en: 'Nothing: a business change always touches everything'
+  porque:
+    es: Bien dividido, toca uno casi siempre.
+    en: Well divided, it almost always touches one.
+- texto:
+    es: Es una división técnica, por tipo de código
+    en: It is a technical division, by kind of code
+  porque:
+    es: Los nombres sí son del negocio.
+    en: The names do come from the business.
+- texto:
+    es: Son tablas con nombre del negocio, no trabajos
+    en: They are tables with business names, not jobs
+  correcta: true
+  porque:
+    es: Cerrar el curso no tiene dueño.
+    en: Closing the year has no owner.
+- texto:
+    es: 'Son pocos: cerrar el curso pide un quinto'
+    en: 'They are too few: closing the year needs a fifth'
+  porque:
+    es: Tapa este caso y deja los demás.
+    en: It covers this case and leaves the rest.
+pistas:
+- es: Las palabras son del negocio. ¿Y los trabajos?
+  en: The words come from the business. What about the jobs?
+explicacion:
+  es: 'Que el nombre sea del negocio no basta: tiene que decir qué se hace, como Matrícula o Evaluación.'
+  en: 'A business name is not enough: it must say what is done, like Enrolment or Assessment.'

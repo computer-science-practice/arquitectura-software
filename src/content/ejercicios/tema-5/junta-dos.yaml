@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- tamano-de-un-componente
+enunciado:
+  es: Cada vez que se usa "Calcular descuento" se llama también a "Comprobar cupón", y siempre se cambian
+    los dos juntos. ¿Qué indica?
+  en: Every time "Work out discount" is used, "Check coupon" is called too, and both are always changed
+    together. What does it suggest?
+opciones:
+- texto:
+    es: Que uno de los dos no sirve para nada
+    en: That one of the two is useless
+  porque:
+    es: Los dos hacen algo.
+    en: Both do something.
+- texto:
+    es: Que falta un tercero entre los dos
+    en: That a third one is missing between them
+  porque:
+    es: Añadiría otra pieza que cambiar.
+    en: It would add another piece to change.
+- texto:
+    es: Que hay que ponerlos en dos servicios
+    en: That they must go in two services
+  porque:
+    es: Se llamarían por la red a cada momento.
+    en: They would call each other over the network all the time.
+- texto:
+    es: Que podrían ser un solo componente
+    en: That they could be a single component
+  correcta: true
+  porque:
+    es: 'Son demasiado pequeños: ninguno vale solo.'
+    en: 'They are too small: neither is any use alone.'
+pistas:
+- es: ¿Se usa alguno sin el otro?
+  en: Is either used without the other?
+explicacion:
+  es: Lo que siempre cambia junto, mejor junto.
+  en: What always changes together is better together.

@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ciclo-de-componentes
+- caracteristicas-por-quantum
+- quantum-de-arquitectura
+enunciado:
+  es: Se separa Resultados (un millón de lecturas en noche electoral) de Escrutinio (doscientas personas
+    que escriben votos). Los dos siguen usando la misma base de datos. Llega la noche electoral y Escrutinio
+    va lentísimo. ¿Por qué?
+  en: Results (a million reads on election night) is separated from Counting (two hundred people entering
+    votes). Both still use the same database. Election night comes and Counting is extremely slow. Why?
+opciones:
+- texto:
+    es: 'Se partieron mal: los dos tratan de votos'
+    en: 'They were split badly: both are about votes'
+  porque:
+    es: 'Necesitan características distintas: el corte es bueno.'
+    en: 'They need different characteristics: the cut is good.'
+- texto:
+    es: Faltaba un tercer componente para los gráficos
+    en: A third component for the graphs was missing
+  porque:
+    es: No aliviaría la base de datos.
+    en: It would not relieve the database.
+- texto:
+    es: Doscientas personas escribiendo son demasiadas
+    en: Two hundred people writing are too many
+  porque:
+    es: Son pocas para una base de datos.
+    en: They are few for a database.
+- texto:
+    es: Son dos componentes, pero un solo *quantum*
+    en: They are two components, but a single quantum
+  correcta: true
+  porque:
+    es: Las lecturas ahogan la base de datos común.
+    en: The reads choke the shared database.
+pistas:
+- es: ¿Qué comparten todavía?
+  en: What do they still share?
+explicacion:
+  es: Partir el código fue la mitad del trabajo; faltaba darle a cada uno sus datos.
+  en: Splitting the code was half the job; giving each one its data was missing.

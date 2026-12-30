@@ -1,0 +1,35 @@
+tipo: test
+dificultad: baja
+conceptos:
+- division-por-dominio
+enunciado:
+  es: Una clínica tiene los componentes Citas, Historiales y Facturas, cada uno con sus pantallas y sus
+    datos. ¿Qué división es?
+  en: A clinic has the components Appointments, Records and Invoices, each with its own screens and data.
+    Which division is it?
+opciones:
+- texto:
+    es: Técnica
+    en: Technical
+  porque:
+    es: No junta pantallas con pantallas.
+    en: It does not group screens with screens.
+- texto:
+    es: Por tablas
+    en: By tables
+  porque:
+    es: Cada pieza lleva también pantallas y reglas.
+    en: Each piece also has screens and rules.
+- texto:
+    es: Por dominio
+    en: By domain
+  correcta: true
+  porque:
+    es: Cada pieza es una parte del negocio.
+    en: Each piece is a part of the business.
+pistas:
+- es: '¿Quién usaría esas palabras: una programadora o una médica?'
+  en: 'Who would use those words: a programmer or a doctor?'
+explicacion:
+  es: Las reconoce quien trabaja allí.
+  en: People who work there recognise them.

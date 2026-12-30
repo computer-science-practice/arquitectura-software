@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- trampa-de-la-entidad
+- ciclo-de-componentes
+enunciado:
+  es: Un equipo lee sobre la trampa de la entidad y cambia "gestor de vuelos" por "Operaciones de vuelo",
+    sin tocar nada más. Dentro solo hay guardar, leer y borrar. ¿Ha salido de la trampa?
+  en: A team reads about the entity trap and changes "flight manager" to "Flight operations", touching
+    nothing else. Inside there is only save, read and delete. Is it out of the trap?
+opciones:
+- texto:
+    es: 'No: el trabajo de verdad sigue sin dueño'
+    en: 'No: the real work still has no owner'
+  correcta: true
+  porque:
+    es: El nombre era la pista, no el problema.
+    en: The name was the clue, not the problem.
+- texto:
+    es: 'Sí: el nombre ya no contiene la palabra "gestor"'
+    en: 'Yes: the name no longer contains the word "manager"'
+  porque:
+    es: Dentro hay lo mismo.
+    en: Inside there is the same.
+- texto:
+    es: Sí, siempre que cambien también los otros nombres
+    en: Yes, as long as the other names change too
+  porque:
+    es: Tampoco cambiaría lo que hacen.
+    en: That would not change what they do either.
+- texto:
+    es: 'No: para salir hay que juntar todas las tablas'
+    en: 'No: to get out you must join all the tables'
+  porque:
+    es: El fallo no está en las tablas.
+    en: The fault is not in the tables.
+pistas:
+- es: ¿Qué hay dentro de la caja?
+  en: What is inside the box?
+explicacion:
+  es: 'Hay que llevar dentro el trabajo: retrasar un vuelo, cambiar de avión, reubicar pasajeros.'
+  en: 'The work must move inside: delaying a flight, changing plane, rebooking passengers.'

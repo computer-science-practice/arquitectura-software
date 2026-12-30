@@ -1,0 +1,24 @@
+tipo: ordenar
+dificultad: baja
+conceptos:
+- ciclo-de-componentes
+enunciado:
+  es: Ordena el ciclo para encontrar componentes.
+  en: Put the cycle for finding components in order.
+pasos:
+- es: Proponer unos componentes de partida
+  en: Propose some starting components
+- es: Repartir las historias entre ellos
+  en: Share out the stories among them
+- es: Mirar si alguno hace demasiado
+  en: See whether any does too much
+- es: Mirar si alguna parte necesita otras características
+  en: See whether any part needs other characteristics
+- es: Reorganizar y volver a empezar
+  en: Reorganise and start again
+pistas:
+- es: Primero hace falta algo que repartir.
+  en: First you need something to share out.
+explicacion:
+  es: 'Nadie acierta a la primera: es un ciclo.'
+  en: 'Nobody gets it right first time: it is a cycle.'

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- trampa-de-la-entidad
+enunciado:
+  es: Un club quiere un programa para apuntar y consultar los trofeos de su vitrina. No hay reglas ni
+    cálculos. ¿Qué conviene?
+  en: A club wants a program to record and look up the trophies in its cabinet. There are no rules or
+    calculations. What is best?
+opciones:
+- texto:
+    es: 'Dos servicios: uno para guardar y otro para ver'
+    en: 'Two services: one to save and one to view'
+  porque:
+    es: Es pagar por nada.
+    en: That is paying for nothing.
+- texto:
+    es: Un componente por cada deporte del club
+    en: One component for each of the club's sports
+  porque:
+    es: Todos harían lo mismo.
+    en: They would all do the same.
+- texto:
+    es: Buscar los componentes con *event storming*
+    en: Finding the components with event storming
+  porque:
+    es: No pasa casi nada que estudiar.
+    en: Hardly anything happens there to study.
+- texto:
+    es: Una herramienta que haga las pantallas sola
+    en: A tool that makes the screens by itself
+  correcta: true
+  porque:
+    es: Solo hay que guardar y enseñar datos.
+    en: Only saving and showing data is needed.
+pistas:
+- es: ¿Hay algún trabajo aparte de guardar?
+  en: Is there any job other than saving?
+explicacion:
+  es: Sin reglas de negocio, no hace falta más arquitectura.
+  en: Without business rules, no more architecture is needed.

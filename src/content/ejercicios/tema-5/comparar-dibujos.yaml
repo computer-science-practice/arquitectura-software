@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ciclo-de-componentes
+- acoplamiento-entrante-y-saliente
+enunciado:
+  es: Dos propuestas reparten las mismas historias. En la A hay cinco componentes y cuatro flechas. En
+    la B, cinco componentes y catorce flechas. Todas las historias caben en las dos. ¿Qué se puede decir?
+  en: Two proposals share out the same stories. A has five components and four arrows. B has five components
+    and fourteen arrows. Every story fits in both. What can be said?
+opciones:
+- texto:
+    es: La B es mejor, porque los componentes colaboran
+    en: B is better, because the components cooperate
+  porque:
+    es: Tanta flecha son cambios que se contagian.
+    en: So many arrows are changes that spread.
+- texto:
+    es: 'Son iguales: tienen los mismos componentes'
+    en: 'They are equal: they have the same components'
+  porque:
+    es: El mismo número no es la misma división.
+    en: The same number is not the same division.
+- texto:
+    es: 'La A está mal: le faltan diez llamadas'
+    en: 'A is wrong: ten calls are missing'
+  porque:
+    es: Todas las historias caben.
+    en: Every story fits.
+- texto:
+    es: En la A, los cortes separan mejor los trabajos
+    en: In A, the cuts separate the jobs better
+  correcta: true
+  porque:
+    es: Cada componente se basta casi solo.
+    en: Each component almost manages alone.
+pistas:
+- es: ¿Qué pasa en cada una al cambiar un componente?
+  en: What happens in each when a component changes?
+explicacion:
+  es: Un buen corte pasa por donde hay pocas dependencias.
+  en: A good cut goes where there are few dependencies.

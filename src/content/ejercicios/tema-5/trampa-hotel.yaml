@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- trampa-de-la-entidad
+enunciado:
+  es: Un hotel tiene "gestor de habitaciones", "gestor de clientes" y "gestor de tarifas". Nadie sabe
+    dónde programar "cambiar de habitación a un cliente a mitad de la estancia y cobrarle la diferencia".
+    ¿Qué propones?
+  en: A hotel has a "room manager", a "customer manager" and a "rate manager". Nobody knows where to program
+    "move a guest to another room halfway through the stay and charge the difference". What do you propose?
+opciones:
+- texto:
+    es: Repartirlo a partes iguales entre los tres
+    en: Splitting it equally among the three
+  porque:
+    es: Para cada cambio habría que tocar los tres.
+    en: Every change would touch all three.
+- texto:
+    es: Ponerlo en el de habitaciones, porque sale primero
+    en: Putting it in the room one, because it comes first
+  porque:
+    es: Acabaría sabiendo también de clientes y tarifas.
+    en: It would end up knowing about guests and rates too.
+- texto:
+    es: Componentes por trabajo, como Estancias
+    en: Components by job, such as Stays
+  correcta: true
+  porque:
+    es: El cambio de habitación es parte de una estancia.
+    en: Changing room is part of a stay.
+- texto:
+    es: Un cuarto gestor, "gestor de cambios de habitación"
+    en: A fourth manager, "room change manager"
+  porque:
+    es: Mañana haría falta un quinto.
+    en: Tomorrow a fifth would be needed.
+pistas:
+- es: ¿Qué trabajo hace la recepción?
+  en: What job does reception do?
+explicacion:
+  es: Los componentes salían de las tablas y no de lo que hace la gente.
+  en: The components came from the tables, not from what people do.

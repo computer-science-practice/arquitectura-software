@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ley-de-conway
+- division-por-dominio
+- tamano-de-un-componente
+enunciado:
+  es: 'Una empresa dibuja ocho componentes por dominio, pero mantiene dos equipos: "web" y "base de datos".
+    Un año después, casi todo el código está en dos bloques. ¿Qué explica mejor lo que ha pasado?'
+  en: 'A company draws eight components by domain, but keeps two teams: "web" and "database". A year later,
+    almost all the code is in two blocks. What best explains what happened?'
+opciones:
+- texto:
+    es: El dibujo era malo, porque no incluía las tablas
+    en: The drawing was bad, because it left out the tables
+  porque:
+    es: No hacen falta en ese dibujo.
+    en: They are not needed in that drawing.
+- texto:
+    es: La división por dominio siempre acaba en capas
+    en: Division by domain always ends up as layers
+  porque:
+    es: No, si los equipos la acompañan.
+    en: Not if the teams go along with it.
+- texto:
+    es: Ocho componentes eran demasiados para programarlos
+    en: Eight components were too many to program
+  porque:
+    es: Un número así es normal.
+    en: That number is normal.
+- texto:
+    es: El sistema ha copiado a los equipos, no al dibujo
+    en: The system copied the teams, not the drawing
+  correcta: true
+  porque:
+    es: Cada equipo ha trabajado en su bloque.
+    en: Each team worked in its own block.
+pistas:
+- es: ¿Dónde estaba la frontera entre las personas?
+  en: Where was the boundary between people?
+explicacion:
+  es: Un dibujo que va contra los equipos suele perder.
+  en: A drawing that goes against the teams usually loses.

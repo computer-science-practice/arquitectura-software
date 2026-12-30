@@ -1,0 +1,43 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- trampa-de-la-entidad
+- componente-de-arquitectura
+enunciado:
+  es: Una academia de idiomas tiene un componente llamado "Gestor de alumnos". Explica qué problema puede
+    tener ese nombre y propón dos componentes mejores, diciendo qué hace cada uno.
+  en: A language school has a component called "Student manager". Explain what problem that name may have
+    and propose two better components, saying what each does.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 50
+  max: 100
+criterios:
+- es: Dice que el nombre no explica qué trabajo hace
+  en: It says that the name does not explain what job it does
+- es: Propone dos nombres que dicen un trabajo
+  en: It proposes two names that say a job
+- es: Explica qué hace cada uno
+  en: It explains what each does
+ejemplo:
+  es: '"Gestor de alumnos" no dice qué hace con ellos. Ahí cabe todo: apuntarlos, cobrarles, ponerles
+    nota. Acabará muy grande, o solo guardará datos y el trabajo quedará en otra parte.
+
+
+    Propondría Matrículas, que apunta a un alumno a un grupo y comprueba que haya plaza, y Evaluación,
+    que guarda los exámenes y decide si pasa de nivel. Con estos nombres, cualquiera sabe dónde mirar.'
+  en: '"Student manager" does not say what it does with them. Anything fits there: signing them up, charging
+    them, giving them marks. It will end up very big, or it will only store data and the work will be
+    somewhere else.
+
+
+    I would propose Enrolment, which signs a student up for a group and checks that there is a place,
+    and Assessment, which keeps the exams and decides whether they move up a level. With these names,
+    anyone knows where to look.'
+pistas:
+- es: ¿Qué hace la gente de la academia con los alumnos?
+  en: What do the people at the school do with students?
+explicacion:
+  es: 'Cualquier par de trabajos claros vale: también Cobros o Asistencia.'
+  en: 'Any pair of clear jobs works: Charges or Attendance too.'

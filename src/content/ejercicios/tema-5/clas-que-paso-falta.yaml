@@ -1,0 +1,62 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- ciclo-de-componentes
+enunciado:
+  es: Un equipo se saltó un paso del ciclo. ¿Cuál?
+  en: A team skipped a step of the cycle. Which one?
+grupos:
+- id: his
+  nombre:
+    es: Repartir las historias
+    en: Sharing out the stories
+- id: res
+  nombre:
+    es: Mirar quién hace qué
+    en: Looking at who does what
+- id: car
+  nombre:
+    es: Mirar las características
+    en: Looking at the characteristics
+elementos:
+- texto:
+    es: Hubo que pagar máquinas enormes para todo, solo por los vídeos
+    en: Huge machines had to be paid for everything, just because of the videos
+  grupo: car
+  porque:
+    es: Los vídeos merecían ir aparte.
+    en: The videos deserved to be separate.
+- texto:
+    es: En la entrega nadie había programado las anulaciones
+    en: On delivery nobody had programmed cancellations
+  grupo: his
+  porque:
+    es: Una historia se quedó sin dueño.
+    en: A story was left without an owner.
+- texto:
+    es: Hay un componente al que no llega ninguna historia
+    en: There is a component no story reaches
+  grupo: res
+  porque:
+    es: Sobra, y nadie lo miró.
+    en: It is not needed, and nobody looked.
+- texto:
+    es: El chat se cae cada vez que se sacan los informes
+    en: Chat goes down whenever reports are produced
+  grupo: car
+  porque:
+    es: Necesitan cosas distintas y van juntos.
+    en: They need different things and are together.
+- texto:
+    es: 'Todas las historias tienen dueño: siempre el mismo'
+    en: 'Every story has an owner: always the same one'
+  grupo: res
+  porque:
+    es: Uno hace demasiado.
+    en: One does too much.
+pistas:
+- es: ¿Falta un dueño, sobra trabajo o molestan las necesidades?
+  en: Is an owner missing, is there too much work or do the needs clash?
+explicacion:
+  es: Cada paso encuentra un tipo de fallo.
+  en: Each step finds one kind of fault.

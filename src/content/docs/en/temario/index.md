@@ -14,7 +14,7 @@ A full explanation of each topic in the subject.
 2. [Modules, coupling and cohesion](tema-2/)
 3. [Which characteristics a system needs](tema-3/)
 4. [Measuring and guarding the characteristics](tema-4/)
-5. Dividing a system into components
+5. [Dividing a system into components](tema-5/)
 6. Deciding, documenting and assessing risks
 
 ## Styles

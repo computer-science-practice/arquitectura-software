@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- por-sucesos
+- ciclo-de-componentes
+enunciado:
+  es: En la pizarra de una mensajería sale "paquete devuelto al remitente" y nadie del equipo de programación
+    sabe qué se hace después. ¿Qué es lo mejor?
+  en: On a courier company's whiteboard "parcel returned to sender" comes up and nobody in the programming
+    team knows what is done next. What is best?
+opciones:
+- texto:
+    es: Preguntar a quien atiende las devoluciones
+    en: Asking whoever handles returns
+  correcta: true
+  porque:
+    es: Para eso está la gente del negocio en la sala.
+    en: That is why business people are in the room.
+- texto:
+    es: Meterlo en Envíos, que es lo que más se parece
+    en: Putting it in Deliveries, the closest thing
+  porque:
+    es: Es adivinar.
+    en: That is guessing.
+- texto:
+    es: Quitar la nota, porque pasa muy pocas veces
+    en: Removing the note, because it happens rarely
+  porque:
+    es: Un caso raro también tiene que funcionar.
+    en: A rare case has to work too.
+- texto:
+    es: Crear ya un componente llamado Devoluciones
+    en: Creating a Returns component right away
+  porque:
+    es: Quizá haga falta, pero aún no se sabe.
+    en: It may be needed, but you do not know yet.
+pistas:
+- es: ¿Quién lo sabe?
+  en: Who knows?
+explicacion:
+  es: Un hueco en la pizarra vale más que una suposición en el código.
+  en: A gap on the whiteboard is worth more than a guess in the code.

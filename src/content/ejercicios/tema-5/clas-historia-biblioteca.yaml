@@ -1,0 +1,69 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- por-actores-y-acciones
+enunciado:
+  es: Una biblioteca tiene tres componentes. ¿A cuál va cada historia?
+  en: A library has three components. Where does each story go?
+grupos:
+- id: cat
+  nombre:
+    es: Catálogo
+    en: Catalogue
+- id: pre
+  nombre:
+    es: Préstamos
+    en: Loans
+- id: soc
+  nombre:
+    es: Socios
+    en: Members
+elementos:
+- texto:
+    es: Dar de alta un libro recién comprado
+    en: Add a newly bought book
+  grupo: cat
+  porque:
+    es: Entra un libro nuevo.
+    en: A new book comes in.
+- texto:
+    es: Cambiar la dirección de una lectora
+    en: Change a reader's address
+  grupo: soc
+  porque:
+    es: Son datos de una persona.
+    en: It is a person's data.
+- texto:
+    es: Apuntar que alguien se lleva dos libros
+    en: Note that someone is taking two books
+  grupo: pre
+  porque:
+    es: Empieza un préstamo.
+    en: A loan starts.
+- texto:
+    es: Alargar una semana la devolución
+    en: Extend the return by a week
+  grupo: pre
+  porque:
+    es: Cambia un préstamo.
+    en: It changes a loan.
+- texto:
+    es: Buscar un libro por su autora
+    en: Search for a book by its author
+  grupo: cat
+  porque:
+    es: Trata de los libros que hay.
+    en: It is about which books there are.
+- texto:
+    es: Renovar un carné caducado
+    en: Renew an expired card
+  grupo: soc
+  porque:
+    es: El carné es de la persona.
+    en: The card belongs to the person.
+pistas:
+- es: ¿Trata de un libro, de un préstamo o de una persona?
+  en: Is it about a book, a loan or a person?
+explicacion:
+  es: 'Cada historia encuentra sitio: es buena señal.'
+  en: 'Every story finds a place: a good sign.'

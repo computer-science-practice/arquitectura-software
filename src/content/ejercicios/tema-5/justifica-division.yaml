@@ -1,0 +1,61 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- division-por-dominio
+- division-tecnica
+enunciado:
+  es: 'Un ayuntamiento tiene un programa dividido en Pantallas, Reglas y Datos. Cada mes cambian las normas
+    de un trámite: becas, licencias o multas. Cada cambio necesita a los tres equipos y tarda semanas.
+    ¿Qué división propondrías y qué se pierde con ella?'
+  en: 'A town council has a program divided into Screens, Rules and Data. Every month the regulations
+    of some procedure change: grants, licences or fines. Each change needs all three teams and takes weeks.
+    Which division would you propose and what is lost with it?'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 80
+  max: 150
+criterios:
+- es: Propone dividir por dominio y nombra los componentes
+  en: It proposes dividing by domain and names the components
+- es: Lo relaciona con lo que cambia cada mes
+  en: It links it to what changes every month
+- es: Habla de los equipos
+  en: It talks about the teams
+- es: Reconoce alguna pérdida
+  en: It admits some loss
+ejemplo:
+  es: 'Propondría dividirlo por trámites: Becas, Licencias y Multas. Cada componente tendría sus pantallas,
+    sus reglas y sus datos.
+
+
+    Lo que cambia cada mes son las normas de un trámite, no la tecnología. Ahora un cambio en las becas
+    pasa por las tres cajas. Con la división nueva solo tocaría Becas.
+
+
+    También cambiaría los equipos: uno por trámite, con alguien que sepa de pantallas y alguien que sepa
+    de datos. Si siguen los tres equipos de ahora, el programa acabaría otra vez en capas.
+
+
+    Se pierde algo. Cambiar de base de datos o de aspecto obligará a tocar los tres componentes. Pero
+    eso pasa cada muchos años, y las normas cambian cada mes.'
+  en: 'I would propose dividing it by procedure: Grants, Licences and Fines. Each component would have
+    its own screens, rules and data.
+
+
+    What changes every month is the regulations of a procedure, not the technology. Now a change in grants
+    goes through all three boxes. With the new division it would only touch Grants.
+
+
+    I would also change the teams: one per procedure, with someone who knows about screens and someone
+    who knows about data. If the three current teams stay, the program would end up in layers again.
+
+
+    Something is lost. Changing database or appearance will mean touching all three components. But that
+    happens once in many years, and regulations change every month.'
+pistas:
+- es: ¿Qué cambia más a menudo? Haz que caiga en una sola caja.
+  en: What changes most often? Make it fall in a single box.
+explicacion:
+  es: Se elige la división que hace barato el cambio más frecuente.
+  en: You choose the division that makes the most frequent change cheap.

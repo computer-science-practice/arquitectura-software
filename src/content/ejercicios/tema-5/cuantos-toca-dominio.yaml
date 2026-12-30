@@ -1,0 +1,22 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- division-por-dominio
+enunciado:
+  es: Una tienda tiene los componentes Catálogo, Ofertas, Pedidos y Pagos, cada uno con sus pantallas,
+    reglas y datos. Las ofertas pasan a llevar fecha de fin, y solo Ofertas sabe si una está activa. ¿Cuántos
+    componentes se tocan?
+  en: A shop has the components Catalogue, Offers, Orders and Payments, each with its own screens, rules
+    and data. Offers get an end date, and only Offers knows whether one is active. How many components
+    are touched?
+respuestas:
+  es:
+  - '1'
+  en:
+  - '1'
+pistas:
+- es: ¿Quién más necesita saber la fecha?
+  en: Who else needs to know the date?
+explicacion:
+  es: Los demás preguntan si la oferta está activa, y eso no cambia.
+  en: The others ask whether the offer is active, and that does not change.

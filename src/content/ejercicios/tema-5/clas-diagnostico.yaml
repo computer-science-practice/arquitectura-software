@@ -1,0 +1,68 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- tamano-de-un-componente
+- trampa-de-la-entidad
+- ley-de-conway
+enunciado:
+  es: ¿Cuál es el problema en cada caso?
+  en: What is the problem in each case?
+grupos:
+- id: tra
+  nombre:
+    es: Trampa de la entidad
+    en: Entity trap
+- id: gra
+  nombre:
+    es: Demasiado grande
+    en: Too big
+- id: peq
+  nombre:
+    es: Demasiado pequeño
+    en: Too small
+- id: con
+  nombre:
+    es: Los equipos van por otro lado
+    en: The teams go another way
+elementos:
+- texto:
+    es: '"Gestor de facturas" guarda facturas, pero nadie sabe quién calcula el IVA'
+    en: '"Invoice manager" stores invoices, but nobody knows who works out the VAT'
+  grupo: tra
+  porque:
+    es: El trabajo no tiene dueño.
+    en: The job has no owner.
+- texto:
+    es: Reservas es un solo componente, pero lo tocan tres equipos, uno por tecnología
+    en: Bookings is a single component, but three teams touch it, one per technology
+  grupo: con
+  porque:
+    es: Cada cambio pide coordinar a tres.
+    en: Each change needs three to coordinate.
+- texto:
+    es: Tienda vende, factura, reparte y contrata
+    en: Shop sells, invoices, delivers and hires
+  grupo: gra
+  porque:
+    es: Son cuatro trabajos.
+    en: That is four jobs.
+- texto:
+    es: '"Redondear importe" es un servicio que llaman todos en cada operación'
+    en: '"Round amount" is a service everyone calls in every operation'
+  grupo: peq
+  porque:
+    es: Bastaba con un método.
+    en: A method was enough.
+- texto:
+    es: Los cuatro componentes solo tienen crear, leer, cambiar y borrar
+    en: All four components only have create, read, update and delete
+  grupo: tra
+  porque:
+    es: No hay ningún trabajo.
+    en: There is no job.
+pistas:
+- es: ¿Falla el tamaño, el trabajo o la gente?
+  en: Is it the size, the job or the people?
+explicacion:
+  es: El mismo síntoma, "cuesta cambiarlo", puede tener causas distintas.
+  en: The same symptom, "it is hard to change", can have different causes.

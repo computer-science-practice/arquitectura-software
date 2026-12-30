@@ -1,0 +1,35 @@
+tipo: test
+dificultad: baja
+conceptos:
+- por-actores-y-acciones
+enunciado:
+  es: 'Componentes: Rutas, Billetes y Taller. "Como mecánica, quiero apuntar que he cambiado las ruedas."
+    ¿A cuál va?'
+  en: 'Components: Routes, Tickets and Workshop. "As a mechanic, I want to note that I have changed the
+    wheels." Where does it go?'
+opciones:
+- texto:
+    es: Billetes
+    en: Tickets
+  porque:
+    es: No vende nada.
+    en: It sells nothing.
+- texto:
+    es: Taller
+    en: Workshop
+  correcta: true
+  porque:
+    es: Trata del arreglo de los autobuses.
+    en: It is about repairing buses.
+- texto:
+    es: Rutas
+    en: Routes
+  porque:
+    es: No cambia ningún recorrido.
+    en: It changes no route.
+pistas:
+- es: Quién lo hace y de qué trata.
+  en: Who does it and what it is about.
+explicacion:
+  es: Las acciones que tratan de lo mismo van juntas.
+  en: Actions about the same thing go together.

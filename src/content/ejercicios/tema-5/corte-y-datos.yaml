@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- division-por-dominio
+- cambiar-juntos
+enunciado:
+  es: Dos componentes, Precios y Carrito, calculan cada uno por su lado el precio con descuento. El mes
+    pasado se cambió la regla en uno solo. ¿Cuál es el arreglo de fondo?
+  en: Two components, Prices and Basket, each work out the discounted price on their own. Last month the
+    rule was changed in only one. What is the root fix?
+opciones:
+- texto:
+    es: Una prueba que compare los dos cálculos cada noche
+    en: A test comparing the two calculations every night
+  porque:
+    es: Avisa, pero sigue habiendo dos.
+    en: It warns, but there are still two.
+- texto:
+    es: Que solo Precios lo calcule y Carrito se lo pida
+    en: Only Prices working it out and Basket asking for it
+  correcta: true
+  porque:
+    es: La regla queda con un solo dueño.
+    en: The rule is left with a single owner.
+- texto:
+    es: Avisar al otro equipo cada vez que cambie la regla
+    en: Telling the other team whenever the rule changes
+  porque:
+    es: Alguien se olvidará.
+    en: Someone will forget.
+- texto:
+    es: Juntar los dos componentes en uno llamado Tienda
+    en: Joining both components into one called Shop
+  porque:
+    es: Son trabajos distintos.
+    en: They are different jobs.
+pistas:
+- es: ¿De quién es el trabajo de poner precios?
+  en: Whose job is it to set prices?
+explicacion:
+  es: Dos dueños para una regla es un lazo de algoritmo entre componentes.
+  en: Two owners for one rule is an algorithm tie between components.

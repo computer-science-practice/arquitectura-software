@@ -1,0 +1,25 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- division-tecnica
+- ley-de-conway
+enunciado:
+  es: Con tres equipos por capas, llega "añadir el teléfono del acompañante". Cada equipo usa lo que ofrece
+    la capa de debajo, y el cambio se hace **sin que nada deje de funcionar**. Ordena.
+  en: With three teams by layers, "add the companion's phone number" comes in. Each team uses what the
+    layer below offers, and the change is made **without anything breaking**. Put it in order.
+pasos:
+- es: Los tres equipos se reúnen y acuerdan el campo
+  en: The three teams meet and agree on the field
+- es: El equipo de datos añade la columna, que puede ir vacía
+  en: The data team adds the column, which may be empty
+- es: El equipo de reglas comprueba el teléfono y lo guarda
+  en: The rules team checks the phone and stores it
+- es: El equipo de pantallas pone la casilla
+  en: The screens team adds the box
+pistas:
+- es: La casilla no puede salir antes de que alguien guarde el dato.
+  en: The box cannot come out before someone stores the data.
+explicacion:
+  es: 'Cuatro pasos y tres equipos para una casilla: es el precio de la división técnica.'
+  en: 'Four steps and three teams for one box: that is the price of technical division.'

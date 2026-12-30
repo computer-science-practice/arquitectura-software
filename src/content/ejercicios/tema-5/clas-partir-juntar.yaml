@@ -1,0 +1,63 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- ciclo-de-componentes
+- tamano-de-un-componente
+enunciado:
+  es: Después de repartir las historias, ¿qué haces en cada caso?
+  en: After sharing out the stories, what do you do in each case?
+grupos:
+- id: par
+  nombre:
+    es: Partir
+    en: Split
+- id: jun
+  nombre:
+    es: Juntar
+    en: Join
+- id: dej
+  nombre:
+    es: Dejar igual
+    en: Leave as is
+elementos:
+- texto:
+    es: La mitad de un componente recibe el 99 % de las visitas
+    en: Half of a component gets 99% of the visits
+  grupo: par
+  porque:
+    es: Necesita otras características.
+    en: It needs different characteristics.
+- texto:
+    es: Un componente tiene 12 historias, todas de facturar
+    en: A component has 12 stories, all about invoicing
+  grupo: dej
+  porque:
+    es: Son muchas, pero de un solo trabajo.
+    en: There are many, but about a single job.
+- texto:
+    es: Un componente tiene 30 historias de tres trabajos distintos
+    en: One component has 30 stories about three different jobs
+  grupo: par
+  porque:
+    es: Hay tres dentro.
+    en: There are three inside.
+- texto:
+    es: Un componente tiene 2 historias y las termina sin ayuda
+    en: A component has 2 stories and finishes them without help
+  grupo: dej
+  porque:
+    es: Pequeño, pero completo.
+    en: Small, but complete.
+- texto:
+    es: Dos componentes tienen una historia cada uno y siempre cambian a la vez
+    en: Two components have one story each and always change at once
+  grupo: jun
+  porque:
+    es: No valen por separado.
+    en: They are no use apart.
+pistas:
+- es: 'No cuentes historias: mira si son de un mismo trabajo.'
+  en: 'Do not count stories: see whether they are about the same job.'
+explicacion:
+  es: El número por sí solo no decide.
+  en: The number alone does not decide.

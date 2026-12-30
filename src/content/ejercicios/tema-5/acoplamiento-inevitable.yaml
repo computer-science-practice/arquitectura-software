@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- division-por-dominio
+- aflojar-lazos
+enunciado:
+  es: Matrículas necesita saber si una alumna debe dinero. Hoy lee directamente las tablas de Cobros.
+    ¿Qué cambio respeta mejor la división por dominio?
+  en: Enrolments needs to know whether a student owes money. Today it reads Charges' tables directly.
+    Which change best respects the division by domain?
+opciones:
+- texto:
+    es: Que Cobros ofrezca "¿está al corriente?"
+    en: Charges offering "is she up to date?"
+  correcta: true
+  porque:
+    es: Cobros sigue decidiendo qué es deber dinero.
+    en: Charges still decides what owing money means.
+- texto:
+    es: Que Matrículas y Cobros sean uno solo
+    en: Enrolments and Charges becoming one
+  porque:
+    es: Son dos trabajos distintos.
+    en: They are two different jobs.
+- texto:
+    es: Que Matrículas copie la regla de Cobros
+    en: Enrolments copying Charges' rule
+  porque:
+    es: El algoritmo quedaría en dos sitios.
+    en: The algorithm would be in two places.
+- texto:
+    es: Que las tablas pasen a un componente Datos
+    en: The tables moving to a Data component
+  porque:
+    es: Los dos dependerían de él y de sus columnas.
+    en: Both would depend on it and its columns.
+pistas:
+- es: ¿Quién debería saber qué cuenta como deuda?
+  en: Who should know what counts as a debt?
+explicacion:
+  es: Los componentes se necesitan; lo importante es que se usen por su entrada.
+  en: Components need each other; what matters is that they use each other's entrance.

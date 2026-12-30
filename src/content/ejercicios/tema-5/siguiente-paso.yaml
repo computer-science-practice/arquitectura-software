@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ciclo-de-componentes
+enunciado:
+  es: Acabas de proponer cinco componentes. Según el ciclo, ¿qué haces ahora?
+  en: You have just proposed five components. According to the cycle, what do you do now?
+opciones:
+- texto:
+    es: Partir cada uno en otros cinco más pequeños
+    en: Split each into five smaller ones
+  porque:
+    es: Sin mirar nada, no hay motivo.
+    en: Without looking at anything, there is no reason.
+- texto:
+    es: Empezar a programar los cinco a la vez
+    en: Start programming all five at once
+  porque:
+    es: Aún no se sabe si están bien.
+    en: You do not know yet whether they are right.
+- texto:
+    es: Crear una tabla para cada uno de ellos
+    en: Create a table for each of them
+  porque:
+    es: Los componentes no salen de las tablas.
+    en: Components do not come from tables.
+- texto:
+    es: Repartir las historias entre los cinco
+    en: Share out the stories among the five
+  correcta: true
+  porque:
+    es: Así se ve si alguna no cabe.
+    en: That shows whether any does not fit.
+pistas:
+- es: ¿Cómo se comprueba una propuesta?
+  en: How do you check a proposal?
+explicacion:
+  es: Las historias sin sitio enseñan lo que falta.
+  en: Stories without a place show what is missing.

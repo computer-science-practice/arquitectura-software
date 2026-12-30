@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ley-de-conway
+- quantum-de-arquitectura
+enunciado:
+  es: Tres equipos por dominio trabajan muy bien, cada uno en su componente. Los tres componentes van
+    en el mismo programa y se publican juntos los viernes. ¿Es un fallo de la arquitectura?
+  en: Three teams by domain work very well, each in its own component. The three components are in the
+    same program and are released together on Fridays. Is it a flaw in the architecture?
+opciones:
+- texto:
+    es: 'Sí: por dominio no se puede en un solo programa'
+    en: 'Yes: by domain is impossible in a single program'
+  porque:
+    es: Son paquetes bien separados.
+    en: They are well-separated packages.
+- texto:
+    es: No, mientras a los tres les baste publicar juntos
+    en: No, as long as releasing together is enough for all three
+  correcta: true
+  porque:
+    es: Dividir bien no obliga a separar en servicios.
+    en: Dividing well does not force you to separate into services.
+- texto:
+    es: 'Sí: cada equipo tiene que tener su propio servicio'
+    en: 'Yes: each team must have its own service'
+  porque:
+    es: Solo si necesita algo distinto.
+    en: Only if it needs something different.
+- texto:
+    es: No, porque un solo programa siempre es mejor
+    en: No, because a single program is always better
+  porque:
+    es: Depende de las características.
+    en: It depends on the characteristics.
+pistas:
+- es: Dividir y desplegar son dos decisiones.
+  en: Dividing and deploying are two decisions.
+explicacion:
+  es: Si un día uno necesita publicar a diario, el corte ya está hecho.
+  en: If one day one of them needs to release daily, the cut is already made.

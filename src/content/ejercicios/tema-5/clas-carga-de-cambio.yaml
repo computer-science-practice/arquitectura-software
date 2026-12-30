@@ -1,0 +1,65 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- division-por-dominio
+- division-tecnica
+enunciado:
+  es: Una tienda usa las capas Pantallas, Reglas y Datos. Se plantea pasar a Catálogo, Ventas y Envíos.
+    ¿Con qué división toca **menos** cajas cada cambio?
+  en: A shop uses the layers Screens, Rules and Data. It is thinking of moving to Catalogue, Sales and
+    Deliveries. With which division does each change touch **fewer** boxes?
+grupos:
+- id: act
+  nombre:
+    es: La actual, por capas
+    en: The current one, by layers
+- id: nue
+  nombre:
+    es: La nueva, por dominio
+    en: The new one, by domain
+- id: igu
+  nombre:
+    es: Las mismas
+    en: The same
+elementos:
+- texto:
+    es: Apuntar en cada envío quién lo recoge, y enseñarlo
+    en: Recording who collects each delivery, and showing it
+  grupo: nue
+  porque:
+    es: Tres capas o solo Envíos.
+    en: Three layers or only Deliveries.
+- texto:
+    es: Guardar los datos en otra base de datos
+    en: Storing the data in another database
+  grupo: act
+  porque:
+    es: Solo Datos o los tres.
+    en: Only Data or all three.
+- texto:
+    es: Un campo nuevo en los productos, que se escribe, se comprueba y se guarda
+    en: A new field in products, which is typed, checked and stored
+  grupo: nue
+  porque:
+    es: Tres capas o solo Catálogo.
+    en: Three layers or only Catalogue.
+- texto:
+    es: Corregir una cuenta mal hecha en el precio de un envío
+    en: Fixing a wrong sum in the price of a delivery
+  grupo: igu
+  porque:
+    es: Solo Reglas o solo Envíos.
+    en: Only Rules or only Deliveries.
+- texto:
+    es: Todas las pantallas pasan a tener modo oscuro
+    en: All screens get a dark mode
+  grupo: act
+  porque:
+    es: Solo Pantallas o los tres.
+    en: Only Screens or all three.
+pistas:
+- es: Cuenta las cajas de cada división, cambio a cambio.
+  en: Count the boxes of each division, change by change.
+explicacion:
+  es: Gana una u otra según qué cambios lleguen más a menudo.
+  en: One or the other wins depending on which changes come most often.

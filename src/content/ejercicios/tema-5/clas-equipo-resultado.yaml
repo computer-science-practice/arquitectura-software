@@ -1,0 +1,62 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- ley-de-conway
+enunciado:
+  es: Según la ley de Conway, ¿qué sistema saldrá?
+  en: According to Conway's law, which system will come out?
+grupos:
+- id: cap
+  nombre:
+    es: Dividido por capas
+    en: Divided by layers
+- id: dom
+  nombre:
+    es: Dividido por dominio
+    en: Divided by domain
+- id: blo
+  nombre:
+    es: Un bloque sin divisiones
+    en: One block without divisions
+elementos:
+- texto:
+    es: Cuatro personas en una mesa que lo hacen todo entre todas
+    en: Four people at a table who do everything together
+  grupo: blo
+  porque:
+    es: Nadie necesita poner límites.
+    en: Nobody needs to set boundaries.
+- texto:
+    es: Cada tienda del centro comercial tiene su propio equipo completo
+    en: Each shop in the centre has its own full team
+  grupo: dom
+  porque:
+    es: Una pieza por tienda.
+    en: One piece per shop.
+- texto:
+    es: Los de datos están en otra ciudad y se les piden cambios por correo
+    en: The data people are in another city and changes are requested by email
+  grupo: cap
+  porque:
+    es: Su parte quedará aparte.
+    en: Their part will end up apart.
+- texto:
+    es: Un grupo solo diseña pantallas y otro solo toca tablas
+    en: One group only designs screens and another only touches tables
+  grupo: cap
+  porque:
+    es: Copia los grupos.
+    en: It copies the groups.
+- texto:
+    es: Un grupo lleva las compras y otro las devoluciones, enteras
+    en: One group handles purchases and another returns, in full
+  grupo: dom
+  porque:
+    es: Cada grupo hace su parte completa.
+    en: Each group does its whole part.
+pistas:
+- es: ¿Dónde cuesta más hablar? Ahí saldrá un límite.
+  en: Where is talking hardest? A boundary will appear there.
+explicacion:
+  es: El límite del sistema aparece donde la comunicación se corta.
+  en: The system's boundary appears where communication breaks.

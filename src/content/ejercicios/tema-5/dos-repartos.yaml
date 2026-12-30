@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- tamano-de-un-componente
+- por-actores-y-acciones
+enunciado:
+  es: Un reparto deja a Pedidos con 26 historias, a Clientes con 2 y a Envíos con 3. Entre las de Pedidos
+    hay cobrar, preparar cajas y atender quejas. ¿Qué haces?
+  en: Sharing out leaves Orders with 26 stories, Customers with 2 and Deliveries with 3. Among those of
+    Orders are charging, packing boxes and handling complaints. What do you do?
+opciones:
+- texto:
+    es: Partir Pedidos en Cobros, Almacén y Quejas
+    en: Split Orders into Charges, Warehouse and Complaints
+  correcta: true
+  porque:
+    es: Hay varios trabajos en una caja.
+    en: There are several jobs in one box.
+- texto:
+    es: 'Dejarlo: siempre hay uno que hace casi todo'
+    en: 'Leave it: there is always one that does almost everything'
+  porque:
+    es: Todos los cambios caerían en él.
+    en: Every change would fall on it.
+- texto:
+    es: Juntar los tres, porque dos son muy pequeños
+    en: Join all three, because two are very small
+  porque:
+    es: Quedaría uno aún mayor.
+    en: That would leave an even bigger one.
+- texto:
+    es: Pasar historias a Clientes hasta igualar los tres
+    en: Move stories to Customers until all three are equal
+  porque:
+    es: Se reparte por trabajos, no por cantidad.
+    en: You share out by job, not by quantity.
+pistas:
+- es: ¿Cuántos trabajos distintos hace Pedidos?
+  en: How many different jobs does Orders do?
+explicacion:
+  es: 'Es el paso 3 del ciclo: mirar quién hace qué.'
+  en: 'It is step 3 of the cycle: looking at who does what.'

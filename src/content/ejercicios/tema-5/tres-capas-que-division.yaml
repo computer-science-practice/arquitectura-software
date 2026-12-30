@@ -1,0 +1,60 @@
+tipo: test
+dificultad: baja
+conceptos:
+- division-tecnica
+enunciado:
+  es: ¿Qué división es esta?
+  en: Which division is this?
+figura:
+  diagrama:
+    tipo: arquitectura
+    piezas:
+      p:
+        tipo: modulo
+        nombre: Formularios|Forms
+        en:
+        - 0.0
+        - 0.0
+      r:
+        tipo: modulo
+        nombre: Cálculos|Calculations
+        en:
+        - 1.6
+        - 0.0
+      d:
+        tipo: modulo
+        nombre: Tablas|Tables
+        en:
+        - 3.2
+        - 0.0
+    llamadas:
+    - de: p
+      a: r
+    - de: r
+      a: d
+opciones:
+- texto:
+    es: Técnica
+    en: Technical
+  correcta: true
+  porque:
+    es: Junta el código del mismo tipo.
+    en: It puts together code of the same kind.
+- texto:
+    es: Por sucesos
+    en: By events
+  porque:
+    es: No hay nada que haya pasado.
+    en: Nothing has happened in it.
+- texto:
+    es: Por dominio
+    en: By domain
+  porque:
+    es: No aparece ninguna parte del negocio.
+    en: No part of the business appears.
+pistas:
+- es: ¿Los nombres son del negocio o de la programación?
+  en: Are the names from the business or from programming?
+explicacion:
+  es: Con estos nombres no se sabe ni a qué se dedica la empresa.
+  en: From these names you cannot even tell what the company does.

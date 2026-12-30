@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- division-por-dominio
+- division-tecnica
+enunciado:
+  es: Dentro del componente Pagos, el equipo separa pantallas, reglas y datos. ¿Qué ha hecho?
+  en: Inside the Payments component, the team separates screens, rules and data. What has it done?
+opciones:
+- texto:
+    es: Volver a la división técnica en todo el sistema
+    en: Going back to technical division in the whole system
+  porque:
+    es: Por fuera sigue siendo por dominio.
+    en: Outside it is still by domain.
+- texto:
+    es: Convertir Pagos en tres servicios que se llaman
+    en: Turning Payments into three services that call each other
+  porque:
+    es: Siguen dentro del mismo componente.
+    en: They are still inside the same component.
+- texto:
+    es: 'Combinar: por dominio fuera y por capas dentro'
+    en: 'Combining: by domain outside and by layers inside'
+  correcta: true
+  porque:
+    es: Las dos divisiones caben a distinto nivel.
+    en: The two divisions fit at different levels.
+- texto:
+    es: 'Un error: hay que elegir una de las dos divisiones'
+    en: 'A mistake: you must choose one of the two divisions'
+  porque:
+    es: No se estorban.
+    en: They do not get in each other's way.
+pistas:
+- es: Mira el dibujo desde fuera y desde dentro.
+  en: Look at the drawing from outside and from inside.
+explicacion:
+  es: Un cambio en los pagos sigue sin salir de Pagos.
+  en: A change in payments still does not leave Payments.
