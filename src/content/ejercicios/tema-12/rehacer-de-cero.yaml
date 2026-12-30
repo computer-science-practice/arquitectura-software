@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- sustituir-poco-a-poco
+enunciado:
+  es: Un equipo quiere parar las novedades 18 meses y rehacer el monolito entero en microservicios. ¿Cuál
+    es el mayor riesgo?
+  en: A team wants to stop new features for 18 months and redo the whole monolith as microservices. What
+    is the biggest risk?
+opciones:
+- texto:
+    es: Que sobren bases de datos
+    en: That there are databases to spare
+  porque:
+    es: Es lo de menos.
+    en: That is the least of it.
+- texto:
+    es: Que el monolito mejore tanto que ya no haga falta
+    en: That the monolith improves so much it is no longer needed
+  porque:
+    es: Nadie lo tocaría.
+    en: Nobody would touch it.
+- texto:
+    es: No saber si funciona hasta el final
+    en: Not knowing if it works until the end
+  correcta: true
+  porque:
+    es: Todo el riesgo cae el mismo día.
+    en: All the risk falls on one day.
+- texto:
+    es: Que haya demasiadas novedades
+    en: That there are too many new features
+  porque:
+    es: Precisamente no habría ninguna.
+    en: There would be precisely none.
+pistas:
+- es: ¿Cuándo lo usa la gente por primera vez?
+  en: When do people first use it?
+explicacion:
+  es: Poco a poco, cada pieza se prueba de verdad en semanas.
+  en: Little by little, each piece is really tested within weeks.

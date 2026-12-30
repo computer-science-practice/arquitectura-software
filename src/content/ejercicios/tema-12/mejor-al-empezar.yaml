@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- microservicios-no
+- empezar-por-grandes
+enunciado:
+  es: Dos personas empiezan una aplicación y aún no saben qué querrán los clientes. ¿Qué les conviene?
+  en: Two people are starting an application and do not yet know what customers will want. What suits
+    them?
+opciones:
+- texto:
+    es: Un microservicio por cada pantalla
+    en: One microservice per screen
+  porque:
+    es: Mucha red para dos personas.
+    en: A lot of network for two people.
+- texto:
+    es: Un monolito bien ordenado
+    en: A tidy monolith
+  correcta: true
+  porque:
+    es: Cambiar de idea sale barato.
+    en: Changing your mind is cheap.
+- texto:
+    es: Un bus de servicios
+    en: A service bus
+  porque:
+    es: No hay nada que integrar.
+    en: There is nothing to integrate.
+- texto:
+    es: Quince microservicios, para no tener que cambiarlo nunca más
+    en: Fifteen microservices, so as never to have to change it again
+  porque:
+    es: Mover fronteras sería carísimo.
+    en: Moving boundaries would be very expensive.
+pistas:
+- es: Las fronteras aún se van a mover.
+  en: The boundaries are still going to move.
+explicacion:
+  es: Los microservicios llegan después del problema.
+  en: Microservices come after the problem.

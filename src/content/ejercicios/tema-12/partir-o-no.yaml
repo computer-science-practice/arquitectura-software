@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- motivos-para-dividir
+- motivos-para-juntar
+enunciado:
+  es: 'Reservas y Tarifas: Tarifas cambia a diario y Reservas, cada tres meses. Reservas pregunta la tarifa
+    **una vez** por reserva y se queda con el precio. No comparten transacción. Las llevan dos equipos.
+    ¿Qué decides?'
+  en: 'Bookings and Rates: Rates changes daily and Bookings, every three months. Bookings asks for the
+    rate **once** per booking and keeps the price. They share no transaction. Two teams look after them.
+    What do you decide?'
+opciones:
+- texto:
+    es: Juntarlos, porque Reservas depende de Tarifas
+    en: Join them, because Bookings depends on Rates
+  porque:
+    es: Depender un poco no obliga a juntar.
+    en: Depending a little does not force joining.
+- texto:
+    es: Separarlos y que Reservas lea la tabla de tarifas, así no hay llamada
+    en: Separate them, with Bookings reading the rates table, so there is no call
+  porque:
+    es: Quedarían atados por los datos.
+    en: They would be tied by the data.
+- texto:
+    es: Separarlos
+    en: Separate them
+  correcta: true
+  porque:
+    es: Ritmos y equipos distintos, y una sola llamada.
+    en: Different paces and teams, and a single call.
+- texto:
+    es: Juntarlos, porque hay una llamada por la red
+    en: Join them, because there is a network call
+  porque:
+    es: Una por reserva se puede pagar.
+    en: One per booking is affordable.
+pistas:
+- es: Pon en la balanza los motivos de cada lado.
+  en: Weigh up the reasons on each side.
+explicacion:
+  es: Los motivos para juntar casi no aparecen.
+  en: The reasons for joining hardly appear.

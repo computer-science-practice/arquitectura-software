@@ -1,0 +1,59 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- motivos-para-dividir
+- motivos-para-juntar
+enunciado:
+  es: Son parejas de partes de un hospital. ¿Separadas o en el mismo servicio?
+  en: These are pairs of parts of a hospital. Separate or in the same service?
+grupos:
+- id: sep
+  nombre:
+    es: Separadas
+    en: Separate
+- id: jun
+  nombre:
+    es: Juntas
+    en: Together
+elementos:
+- texto:
+    es: Historial médico y menú de la cafetería
+    en: Medical records and the cafeteria menu
+  grupo: sep
+  porque:
+    es: Nada que ver y distinta protección.
+    en: Unrelated and with different protection.
+- texto:
+    es: Urgencias, que no puede parar, y encuestas
+    en: Emergencies, which cannot stop, and surveys
+  grupo: sep
+  porque:
+    es: No deben caerse juntas.
+    en: They must not go down together.
+- texto:
+    es: 'Citas y huecos de la agenda: cada cita quita un hueco'
+    en: 'Appointments and diary slots: each appointment takes a slot'
+  grupo: jun
+  porque:
+    es: Cambian a la vez.
+    en: They change at once.
+- texto:
+    es: 'Camas libres e ingresos: ingresar ocupa una cama en ese instante'
+    en: 'Free beds and admissions: admitting takes a bed at that instant'
+  grupo: jun
+  porque:
+    es: Una transacción.
+    en: One transaction.
+- texto:
+    es: Imágenes, con muchísima carga, y teléfonos de contacto
+    en: Images, under huge load, and contact numbers
+  grupo: sep
+  porque:
+    es: Se amplían por separado.
+    en: They are enlarged separately.
+pistas:
+- es: Busca la transacción común.
+  en: Look for the shared transaction.
+explicacion:
+  es: Lo que se rompe si va a medias, va junto.
+  en: What breaks if left half done goes together.

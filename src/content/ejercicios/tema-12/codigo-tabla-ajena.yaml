@@ -1,0 +1,51 @@
+tipo: test
+dificultad: media
+conceptos:
+- datos-de-cada-servicio
+enunciado:
+  es: Este código está en el servicio Avisos. ¿Qué hay que cambiar?
+  en: This code is in the Notices service. What has to change?
+figura:
+  java:
+    es: "class Avisos {\n    private final Connection baseDePedidos;\n\n    Avisos(Connection baseDePedidos)\
+      \ { this.baseDePedidos = baseDePedidos; }\n\n    String correoDe(int pedido) throws SQLException\
+      \ {\n        var consulta = baseDePedidos.prepareStatement(\n            \"SELECT correo FROM pedido\
+      \ WHERE id = ?\");\n        consulta.setInt(1, pedido);\n        var fila = consulta.executeQuery();\n\
+      \        fila.next();\n        return fila.getString(1);\n    }\n}"
+    en: "class Notices {\n    private final Connection ordersDatabase;\n\n    Notices(Connection ordersDatabase)\
+      \ { this.ordersDatabase = ordersDatabase; }\n\n    String emailFor(int order) throws SQLException\
+      \ {\n        var query = ordersDatabase.prepareStatement(\n            \"SELECT email FROM orders\
+      \ WHERE id = ?\");\n        query.setInt(1, order);\n        var row = query.executeQuery();\n \
+      \       row.next();\n        return row.getString(1);\n    }\n}"
+opciones:
+- texto:
+    es: Pedir el correo al servicio Pedidos
+    en: Asking the Orders service for the email
+  correcta: true
+  porque:
+    es: Pedidos podrá cambiar sus tablas.
+    en: Orders will be able to change its tables.
+- texto:
+    es: Copiar esta clase en el servicio Pedidos
+    en: Copying this class into the Orders service
+  porque:
+    es: Avisos seguiría igual.
+    en: Notices would stay the same.
+- texto:
+    es: Hacer la consulta más rápida con un índice
+    en: Making the query faster with an index
+  porque:
+    es: El problema no es la velocidad.
+    en: Speed is not the problem.
+- texto:
+    es: Leer todos los pedidos de una vez
+    en: Reading all the orders at once
+  porque:
+    es: Seguiría dentro de su base.
+    en: It would still be inside its database.
+pistas:
+- es: ¿De quién es la base de datos?
+  en: Whose database is it?
+explicacion:
+  es: 'O mejor aún: que el correo venga en el evento.'
+  en: 'Or better still: have the email come in the event.'

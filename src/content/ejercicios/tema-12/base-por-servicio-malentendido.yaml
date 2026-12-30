@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- datos-de-cada-servicio
+enunciado:
+  es: '"Cada servicio, sus datos". Un equipo tiene ocho servicios y **un solo servidor** de bases de datos,
+    con ocho bases separadas y un usuario distinto para cada una. ¿Cumple la regla?'
+  en: '"Each service, its data". A team has eight services and **a single database server**, with eight
+    separate databases and a different user for each. Does it follow the rule?'
+opciones:
+- texto:
+    es: Sí, y además no pueden caerse juntos
+    en: Yes, and they also cannot go down together
+  porque:
+    es: Comparten el servidor.
+    en: They share the server.
+- texto:
+    es: 'No: hacen falta ocho servidores'
+    en: 'No: eight servers are needed'
+  porque:
+    es: La regla habla de quién entra, no de máquinas.
+    en: The rule is about who enters, not machines.
+- texto:
+    es: 'Sí: nadie puede entrar en los datos de otro'
+    en: 'Yes: nobody can enter another''s data'
+  correcta: true
+  porque:
+    es: Aunque si cae el servidor, caen todos.
+    en: Although if the server goes down, they all do.
+- texto:
+    es: No, si las ocho bases usan la misma marca
+    en: No, if all eight databases are the same make
+  porque:
+    es: La marca da igual.
+    en: The make does not matter.
+pistas:
+- es: ¿Puede uno leer la tabla de otro?
+  en: Can one read another's table?
+explicacion:
+  es: La independencia de los datos es una cosa y la de los fallos, otra.
+  en: Independence of data is one thing and of failures, another.

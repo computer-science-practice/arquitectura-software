@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- empezar-por-grandes
+enunciado:
+  es: No está claro si partir un servicio en dos. ¿Qué se hace?
+  en: It is not clear whether to split a service in two. What do you do?
+opciones:
+- texto:
+    es: Partirlo en cinco, por si acaso
+    en: Split it into five, just in case
+  porque:
+    es: Volver atrás sería muy caro.
+    en: Going back would be very expensive.
+- texto:
+    es: Partirlo y compartir la base de datos
+    en: Split it and share the database
+  porque:
+    es: Quedarían atados.
+    en: They would be tied.
+- texto:
+    es: Dejarlo entero de momento
+    en: Leave it whole for now
+  correcta: true
+  porque:
+    es: Partir después cuesta menos que juntar.
+    en: Splitting later costs less than joining.
+- texto:
+    es: Echarlo a suertes
+    en: Toss a coin
+  porque:
+    es: Hay un criterio.
+    en: There is a criterion.
+pistas:
+- es: ¿Qué error es más barato de arreglar?
+  en: Which mistake is cheaper to fix?
+explicacion:
+  es: En la duda, grande.
+  en: If in doubt, large.

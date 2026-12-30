@@ -1,0 +1,59 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- motivos-para-dividir
+- microservicios-no
+enunciado:
+  es: ¿Es un buen motivo para separar una parte?
+  en: Is it a good reason to separate a part?
+grupos:
+- id: si
+  nombre:
+    es: Sí
+    en: 'Yes'
+- id: 'no'
+  nombre:
+    es: 'No'
+    en: 'No'
+elementos:
+- texto:
+    es: '"Quiero probar un lenguaje nuevo"'
+    en: '"I want to try a new language"'
+  grupo: 'no'
+  porque:
+    es: No es un motivo del negocio.
+    en: It is not a business reason.
+- texto:
+    es: '"Tiene más de mil líneas"'
+    en: '"It has over a thousand lines"'
+  grupo: 'no'
+  porque:
+    es: El tamaño no decide.
+    en: Size does not decide.
+- texto:
+    es: '"Se cae una vez por semana y arrastra la venta"'
+    en: '"It goes down once a week and drags sales with it"'
+  grupo: si
+  porque:
+    es: No deben caerse juntas.
+    en: They must not go down together.
+- texto:
+    es: '"La van a usar otras tres empresas"'
+    en: '"Three other companies are going to use it"'
+  grupo: si
+  porque:
+    es: Necesita su propio ritmo.
+    en: It needs its own pace.
+- texto:
+    es: '"Queda mejor en el dibujo"'
+    en: '"It looks better in the drawing"'
+  grupo: 'no'
+  porque:
+    es: El dibujo no paga la red.
+    en: The drawing does not pay for the network.
+pistas:
+- es: ¿Quién gana algo con eso?
+  en: Who gains anything from it?
+explicacion:
+  es: Un buen motivo se puede escribir en el registro de decisiones.
+  en: A good reason can be written in the decision record.

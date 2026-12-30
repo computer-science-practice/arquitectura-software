@@ -24,7 +24,7 @@ A condensed version of each topic, for revision.
 9. [Distributed systems: what gets harder](tema-9/)
 10. [Service-based, SOA and space-based](tema-10/)
 11. [Event-driven architecture](tema-11/)
-12. Microservices
+12. [Microservices](tema-12/)
 13. Choosing a style
 
 ## Designing microservices

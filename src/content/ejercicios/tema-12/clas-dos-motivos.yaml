@@ -1,0 +1,59 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- motivos-para-dividir
+- motivos-para-juntar
+enunciado:
+  es: Pesa los motivos de cada pareja y decide.
+  en: Weigh up the reasons in each pair and decide.
+grupos:
+- id: div
+  nombre:
+    es: Dos servicios
+    en: Two services
+- id: uno
+  nombre:
+    es: Uno solo
+    en: Just one
+elementos:
+- texto:
+    es: Se llaman una vez al día, y uno lo usan otras empresas
+    en: They call each other once a day, and one is used by other companies
+  grupo: div
+  porque:
+    es: Casi no hay lazo.
+    en: There is hardly any tie.
+- texto:
+    es: Dos equipos, pero 9 de cada 10 cambios tocan los dos
+    en: Two teams, but 9 out of 10 changes touch both
+  grupo: uno
+  porque:
+    es: No serían independientes.
+    en: They would not be independent.
+- texto:
+    es: Se preguntan treinta veces por petición y los lleva un equipo
+    en: They ask each other thirty times per request and one team looks after them
+  grupo: uno
+  porque:
+    es: Demasiada red para nada.
+    en: Too much network for nothing.
+- texto:
+    es: Distinta carga, pero cada operación los cambia a la vez y no pueden descuadrar
+    en: Different load, but each operation changes both and they must not mismatch
+  grupo: uno
+  porque:
+    es: La transacción pesa más.
+    en: The transaction weighs more.
+- texto:
+    es: Comparten un dato que no cambia, y uno guarda datos médicos
+    en: They share data that does not change, and one stores medical data
+  grupo: div
+  porque:
+    es: Distinta protección y poco lazo.
+    en: Different protection and little tie.
+pistas:
+- es: ¿Qué motivo no tiene arreglo si te equivocas?
+  en: Which reason has no fix if you get it wrong?
+explicacion:
+  es: Transacción común y cambios juntos suelen ganar.
+  en: A shared transaction and joint changes usually win.

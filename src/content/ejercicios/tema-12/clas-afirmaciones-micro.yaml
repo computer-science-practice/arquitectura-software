@@ -1,0 +1,60 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- microservicio
+- datos-de-cada-servicio
+- microservicios-no
+enunciado:
+  es: ¿Es cierto?
+  en: Is it true?
+grupos:
+- id: cie
+  nombre:
+    es: Cierto
+    en: 'True'
+- id: fal
+  nombre:
+    es: Falso
+    en: 'False'
+elementos:
+- texto:
+    es: Un sistema puede tener un monolito y tres microservicios
+    en: A system can have a monolith and three microservices
+  grupo: cie
+  porque:
+    es: Es de lo más común.
+    en: It is very common.
+- texto:
+    es: Un monolito no puede tener las partes bien separadas
+    en: A monolith cannot have well-separated parts
+  grupo: fal
+  porque:
+    es: El modular las tiene.
+    en: The modular one does.
+- texto:
+    es: Cuanto más pequeño es un servicio, mejor
+    en: The smaller a service, the better
+  grupo: fal
+  porque:
+    es: Más pequeños, más red.
+    en: Smaller means more network.
+- texto:
+    es: Los microservicios hacen que cada petición sea más rápida
+    en: Microservices make each request faster
+  grupo: fal
+  porque:
+    es: La red suele alargarla.
+    en: The network usually lengthens it.
+- texto:
+    es: Un servicio puede guardar una copia de un dato de otro
+    en: A service can keep a copy of another's data
+  grupo: cie
+  porque:
+    es: Sin ser su dueño.
+    en: Without being its owner.
+pistas:
+- es: Cuidado con "cuanto más, mejor".
+  en: Beware of "the more, the better".
+explicacion:
+  es: Se gana independencia, no velocidad en cada petición.
+  en: You gain independence, not speed in each request.

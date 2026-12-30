@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- microservicios-no
+- microservicio
+enunciado:
+  es: Un monolito va rápido, lo llevan seis personas y se publica cada día sin problemas. La jefa quiere
+    microservicios "porque los usan las grandes empresas". ¿Qué contestas?
+  en: A monolith runs fast, six people look after it and it is released daily without trouble. The boss
+    wants microservices "because big companies use them". What do you answer?
+opciones:
+- texto:
+    es: Que resuelven problemas que no tenemos
+    en: That they solve problems we do not have
+  correcta: true
+  porque:
+    es: Se pagarían sin ganar nada.
+    en: We would pay without gaining anything.
+- texto:
+    es: Que sí, pero todos a la vez y cuanto antes mejor
+    en: Yes, but all at once and the sooner the better
+  porque:
+    es: No hay motivo.
+    en: There is no reason.
+- texto:
+    es: Que son siempre un error
+    en: That they are always a mistake
+  porque:
+    es: A veces compensan.
+    en: Sometimes they are worth it.
+- texto:
+    es: Que solo se pueden usar con más de mil servidores
+    en: That they can only be used with over a thousand servers
+  porque:
+    es: No existe esa regla.
+    en: There is no such rule.
+pistas:
+- es: ¿Qué mejoraría para esas seis personas?
+  en: What would improve for those six people?
+explicacion:
+  es: Las grandes empresas tienen problemas de grandes empresas.
+  en: Big companies have big-company problems.

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- antes-de-empezar
+enunciado:
+  es: ¿Qué hace falta **antes** de tener muchos microservicios?
+  en: What is needed **before** having many microservices?
+opciones:
+- texto:
+    es: Un director para toda la empresa
+    en: A director for the whole company
+  porque:
+    es: No hace falta.
+    en: It is not needed.
+- texto:
+    es: Publicar de forma automática
+    en: Releasing automatically
+  correcta: true
+  porque:
+    es: A mano, veinte servicios son un infierno.
+    en: By hand, twenty services are a nightmare.
+- texto:
+    es: Una sola base de datos muy grande
+    en: One very large database
+  porque:
+    es: Cada uno tiene la suya.
+    en: Each has its own.
+- texto:
+    es: Que todos usen el mismo lenguaje
+    en: Everyone using the same language
+  porque:
+    es: Pueden ser distintos.
+    en: They may differ.
+pistas:
+- es: Imagina publicar veinte programas a mano.
+  en: Imagine releasing twenty programs by hand.
+explicacion:
+  es: También ver qué pasa en cada uno y equipos que se ocupen.
+  en: Also seeing what happens in each, and teams to look after them.

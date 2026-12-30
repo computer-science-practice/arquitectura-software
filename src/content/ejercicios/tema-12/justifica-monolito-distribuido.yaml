@@ -1,0 +1,62 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- monolito-distribuido
+- datos-de-cada-servicio
+- motivos-para-juntar
+enunciado:
+  es: Una empresa presume de tener diez microservicios. Cada novedad obliga a publicar cuatro a la vez,
+    siete leen la misma base de datos y, cuando cae Tarifas, no se puede comprar nada. Explica qué tiene
+    en realidad y propón dos cambios concretos.
+  en: A company boasts of having ten microservices. Every new feature forces four to be released at once,
+    seven read the same database and, when Rates goes down, nothing can be bought. Explain what it really
+    has and propose two specific changes.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 70
+  max: 140
+criterios:
+- es: Dice que es un monolito distribuido
+  en: It says it is a distributed monolith
+- es: Lo apoya en al menos dos datos del enunciado
+  en: It supports it with at least two facts from the text
+- es: Propone un cambio para los datos comunes o para los que cambian juntos
+  en: It proposes a change for the shared data or for those that change together
+- es: Propone un cambio para la caída de Tarifas
+  en: It proposes a change for the fall of Rates
+ejemplo:
+  es: 'Lo que tiene es un monolito distribuido. Hay diez programas, pero no son independientes: cuatro
+    se publican juntos, siete están atados por la misma base de datos y uno solo puede pararlo todo. Paga
+    la red y no gana nada.
+
+
+    Primero miraría los cuatro que se publican a la vez. Si casi siempre cambian juntos, los uniría en
+    uno. Es la forma más rápida de quitar publicaciones en grupo.
+
+
+    Después iría a por Tarifas. Los precios cambian poco, así que Compras puede guardar una copia, que
+    se pone al día con eventos. Si Tarifas cae, se vende con los últimos precios conocidos.
+
+
+    Más adelante daría un dueño a cada tabla. Es lo más lento, y lo haría tabla a tabla.'
+  en: 'What it has is a distributed monolith. There are ten programs, but they are not independent: four
+    are released together, seven are tied by the same database and just one can stop everything. It pays
+    for the network and gains nothing.
+
+
+    First I would look at the four released at once. If they almost always change together, I would join
+    them into one. It is the fastest way of removing group releases.
+
+
+    Then I would go for Rates. Prices change little, so Purchases can keep a copy, brought up to date
+    with events. If Rates goes down, sales go on with the last known prices.
+
+
+    Later on I would give each table an owner. It is the slowest part, and I would do it table by table.'
+pistas:
+- es: ¿Qué lazo hay detrás de cada problema?
+  en: What tie is behind each problem?
+explicacion:
+  es: Diez programas no son diez servicios independientes.
+  en: Ten programs are not ten independent services.

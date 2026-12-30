@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- microservicio
+enunciado:
+  es: Con microservicios, ¿se gana o se paga?
+  en: With microservices, is it gained or paid?
+grupos:
+- id: gan
+  nombre:
+    es: Se gana
+    en: Gained
+- id: pag
+  nombre:
+    es: Se paga
+    en: Paid
+elementos:
+- texto:
+    es: Más programas que vigilar
+    en: More programs to watch
+  grupo: pag
+  porque:
+    es: Cada servicio es uno.
+    en: Each service is one.
+- texto:
+    es: Las llamadas pueden fallar por la red
+    en: Calls may fail because of the network
+  grupo: pag
+  porque:
+    es: Antes eran en memoria.
+    en: They used to be in memory.
+- texto:
+    es: Ampliar solo lo que tiene carga
+    en: Enlarging only what has load
+  grupo: gan
+  porque:
+    es: No hace falta copiarlo todo.
+    en: There is no need to copy everything.
+- texto:
+    es: Publicar una parte sin avisar al resto
+    en: Releasing one part without telling the rest
+  grupo: gan
+  porque:
+    es: Es la gran ventaja.
+    en: It is the great advantage.
+- texto:
+    es: Las transacciones que cruzan servicios desaparecen
+    en: Transactions across services disappear
+  grupo: pag
+  porque:
+    es: Cada uno tiene su base.
+    en: Each has its own database.
+pistas:
+- es: Compáralo con un solo programa.
+  en: Compare it with a single program.
+explicacion:
+  es: 'No es mejor ni peor: es un cambio de problemas.'
+  en: 'It is neither better nor worse: it swaps some problems for others.'

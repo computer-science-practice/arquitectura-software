@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- sustituir-poco-a-poco
+enunciado:
+  es: Para sacar funciones de un monolito poco a poco, ¿qué se pone delante?
+  en: To take functions out of a monolith little by little, what is put in front?
+opciones:
+- texto:
+    es: Otro monolito igual
+    en: Another identical monolith
+  porque:
+    es: No quita nada del primero.
+    en: It takes nothing from the first.
+- texto:
+    es: Una segunda base de datos, más rápida
+    en: A second, faster database
+  porque:
+    es: No quita funciones del monolito.
+    en: It does not take functions out of the monolith.
+- texto:
+    es: Un aviso de que la web va a cerrar durante dos años
+    en: A notice that the website is going to close for two years
+  porque:
+    es: Se trata de no parar.
+    en: The point is not to stop.
+- texto:
+    es: Una entrada que reparte las peticiones
+    en: An entrance that shares out the requests
+  correcta: true
+  porque:
+    es: Volver atrás es cambiar la entrada.
+    en: Going back means changing the entrance.
+pistas:
+- es: Es una puerta.
+  en: It is a door.
+explicacion:
+  es: La gente no nota quién le contesta.
+  en: People do not notice who answers.

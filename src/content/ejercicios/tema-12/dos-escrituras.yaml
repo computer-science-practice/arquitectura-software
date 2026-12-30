@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- sustituir-poco-a-poco
+- datos-de-cada-servicio
+enunciado:
+  es: Mientras se saca Direcciones, el servicio nuevo y el monolito escriben cada uno en su base de datos
+    según a quién le toque la petición. ¿Qué error hay?
+  en: While Addresses is being moved out, the new service and the monolith each write to their own database
+    depending on who gets the request. What is the mistake?
+opciones:
+- texto:
+    es: Hay dos dueños del mismo dato, y no coinciden
+    en: The same data has two owners, and they do not match
+  correcta: true
+  porque:
+    es: Quien lea verá una dirección u otra.
+    en: Readers will see one address or the other.
+- texto:
+    es: 'Ninguno: así hay copia de seguridad'
+    en: 'None: this way there is a backup'
+  porque:
+    es: Cada base tiene cambios distintos.
+    en: Each database has different changes.
+- texto:
+    es: Que el monolito debería estar ya apagado
+    en: That the monolith should already be off
+  porque:
+    es: Aún hace falta.
+    en: It is still needed.
+- texto:
+    es: Que la entrada reparte peticiones
+    en: That the entrance shares out requests
+  porque:
+    es: Es lo normal.
+    en: That is normal.
+pistas:
+- es: ¿Cuál de las dos es la buena?
+  en: Which of the two is the right one?
+explicacion:
+  es: Durante el paso, un solo dueño escribe y el otro recibe la copia.
+  en: During the move, one owner writes and the other receives the copy.

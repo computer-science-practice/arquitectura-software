@@ -1,0 +1,26 @@
+tipo: ordenar
+dificultad: baja
+conceptos:
+- sustituir-poco-a-poco
+enunciado:
+  es: Ordena los pasos para sacar Reseñas del monolito de una tienda.
+  en: Put the steps for moving Reviews out of a shop's monolith in order.
+pasos:
+- es: Separar Reseñas como módulo dentro del monolito
+  en: Separate Reviews as a module inside the monolith
+- es: Darle sus propias tablas
+  en: Give it its own tables
+- es: Sacarlo a un servicio
+  en: Move it to a service
+- es: Enviarle una parte de las peticiones
+  en: Send it part of the requests
+- es: Enviárselas todas
+  en: Send it all of them
+- es: Borrar el código viejo
+  en: Delete the old code
+pistas:
+- es: Primero se ordena la casa por dentro.
+  en: First you tidy the house inside.
+explicacion:
+  es: En casi todos los pasos se puede volver atrás.
+  en: At almost every step you can go back.

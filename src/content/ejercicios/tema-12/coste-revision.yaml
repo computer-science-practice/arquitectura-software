@@ -1,0 +1,20 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- motivos-para-dividir
+enunciado:
+  es: La revisión de seguridad cuesta 200 € por cada mil líneas. El servicio tiene 60 mil líneas y solo
+    5 mil tocan tarjetas. Si se separan las tarjetas, ¿cuántos euros se ahorran cada año?
+  en: The security check costs 200 € per thousand lines. The service has 60 thousand lines and only 5
+    thousand touch cards. If the cards are separated, how many euros are saved each year?
+respuestas:
+  es:
+  - '11000'
+  en:
+  - '11000'
+pistas:
+- es: Resta lo que ya no se revisa.
+  en: Subtract what is no longer checked.
+explicacion:
+  es: 'Quedan fuera 55 mil líneas: 55 · 200 = 11 000 €.'
+  en: '55 thousand lines are left out: 55 · 200 = 11 000 €.'

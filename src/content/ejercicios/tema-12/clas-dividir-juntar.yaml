@@ -1,0 +1,59 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- motivos-para-dividir
+- motivos-para-juntar
+enunciado:
+  es: ¿Es motivo para dividir o para juntar?
+  en: Is it a reason to divide or to join?
+grupos:
+- id: div
+  nombre:
+    es: Dividir
+    en: Divide
+- id: jun
+  nombre:
+    es: Juntar
+    en: Join
+elementos:
+- texto:
+    es: Una guarda tarjetas y la otra, recetas de cocina
+    en: One stores cards and the other, cooking recipes
+  grupo: div
+  porque:
+    es: Distinta protección.
+    en: Different protection.
+- texto:
+    es: Cada novedad toca los dos
+    en: Every novelty touches both
+  grupo: jun
+  porque:
+    es: Cambian juntos.
+    en: They change together.
+- texto:
+    es: Una parte cambia cada día y la otra, cada año
+    en: One part changes every day and the other, every year
+  grupo: div
+  porque:
+    es: Ritmos distintos.
+    en: Different paces.
+- texto:
+    es: Se llaman veinte veces en cada petición
+    en: They call each other twenty times per request
+  grupo: jun
+  porque:
+    es: Se hablan sin parar.
+    en: They talk non-stop.
+- texto:
+    es: Si se cae una, la otra tiene que seguir
+    en: If one goes down, the other must carry on
+  grupo: div
+  porque:
+    es: No deben caerse juntas.
+    en: They must not go down together.
+pistas:
+- es: ¿Van siempre de la mano?
+  en: Do they always go hand in hand?
+explicacion:
+  es: Lo que cambia junto, vive junto.
+  en: What changes together lives together.

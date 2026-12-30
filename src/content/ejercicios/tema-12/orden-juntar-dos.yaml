@@ -1,0 +1,26 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- motivos-para-juntar
+- datos-de-cada-servicio
+enunciado:
+  es: Los servicios A y B siempre cambian juntos y se decide unirlos sin parar la web. Ordena los pasos.
+  en: Services A and B always change together, and it is decided to join them without stopping the website.
+    Put the steps in order.
+pasos:
+- es: Llevar el código de B a un módulo dentro de A
+  en: Take B's code to a module inside A
+- es: Copiar los datos de B en la base de datos de A y mantenerlos al día
+  en: Copy B's data into A's database and keep it up to date
+- es: Mandar las peticiones de B al módulo nuevo
+  en: Send B's requests to the new module
+- es: Comprobar que ya nadie llama a B
+  en: Check that nobody calls B any more
+- es: Apagar B y borrar su base de datos
+  en: Switch off B and delete its database
+pistas:
+- es: Lo viejo se apaga cuando nadie lo usa.
+  en: The old is switched off when nobody uses it.
+explicacion:
+  es: 'Son más pasos que para partir: por eso, en la duda, grande.'
+  en: 'It takes more care than splitting: that is why, if in doubt, large.'

@@ -1,0 +1,21 @@
+tipo: ordenar
+dificultad: baja
+conceptos:
+- empezar-por-grandes
+- microservicios-no
+enunciado:
+  es: Ordena un camino prudente para una empresa que va creciendo.
+  en: Put in order a cautious path for a growing company.
+pasos:
+- es: Un monolito con las partes bien separadas
+  en: A monolith with well-separated parts
+- es: Unos pocos servicios grandes, cuando los equipos se estorban
+  en: A few large services, when teams get in each other's way
+- es: Algún microservicio, para la parte que lo pide
+  en: A microservice or two, for the part that asks for it
+pistas:
+- es: De menos piezas a más.
+  en: From fewer pieces to more.
+explicacion:
+  es: En cada paso se puede parar. Muchas empresas no pasan del primero.
+  en: You can stop at each step. Many companies never go past the first.

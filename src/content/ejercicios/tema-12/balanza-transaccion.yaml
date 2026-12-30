@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- motivos-para-juntar
+- motivos-para-dividir
+enunciado:
+  es: 'Saldo y Movimientos de un banco: Movimientos tiene diez veces más lecturas. Cada operación cambia
+    los dos, y **nunca** pueden dejar de cuadrar, ni un segundo. ¿Qué decides?'
+  en: 'A bank''s Balance and Transactions: Transactions has ten times more reads. Each operation changes
+    both, and they can **never** fail to match, not even for a second. What do you decide?'
+opciones:
+- texto:
+    es: Dos servicios, porque la carga de lecturas es muy distinta
+    en: Two services, because the read load is very different
+  porque:
+    es: Dejarían de cuadrar algún rato.
+    en: They would fail to match for a while.
+- texto:
+    es: Dos servicios que se avisan con eventos
+    en: Two services telling each other through events
+  porque:
+    es: Eso es coherencia final.
+    en: That is eventual consistency.
+- texto:
+    es: Dos servicios con la misma tabla
+    en: Two services with the same table
+  porque:
+    es: Ni separados ni juntos.
+    en: Neither separate nor together.
+- texto:
+    es: Un solo servicio; las lecturas se alivian con una copia
+    en: A single service; reads are relieved with a copy
+  correcta: true
+  porque:
+    es: La transacción manda, y la carga tiene otro arreglo.
+    en: The transaction rules, and the load has another fix.
+pistas:
+- es: ¿Qué motivo no tiene otro arreglo?
+  en: Which reason has no other fix?
+explicacion:
+  es: No todos los motivos pesan igual.
+  en: Not all reasons weigh the same.

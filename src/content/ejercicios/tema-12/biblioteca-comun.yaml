@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- monolito-distribuido
+- reutilizar-ata
+enunciado:
+  es: Doce servicios usan una biblioteca con la clase `Cliente` y sus reglas. Al cambiar una regla hay
+    que publicar los doce el mismo día. ¿Qué arreglo quita el problema de raíz?
+  en: Twelve services use a library with the `Customer` class and its rules. When a rule changes, all
+    twelve must be released the same day. Which fix removes the problem at its root?
+opciones:
+- texto:
+    es: Cambiar la regla solo una vez al año
+    en: Changing the rule only once a year
+  porque:
+    es: Frena al negocio.
+    en: It holds the business back.
+- texto:
+    es: Que la regla viva en un solo servicio, y cada uno tenga su `Cliente` sencillo
+    en: The rule living in one service, and each having its own simple `Customer`
+  correcta: true
+  porque:
+    es: Cambiarla solo toca a su dueño.
+    en: Changing it only touches its owner.
+- texto:
+    es: Automatizar la publicación de los doce para que salgan a la vez
+    en: Automating the release of all twelve so they come out together
+  porque:
+    es: Siguen atados, aunque duela menos.
+    en: They are still tied, though it hurts less.
+- texto:
+    es: Dividir la biblioteca en doce bibliotecas iguales
+    en: Dividing the library into twelve identical libraries
+  porque:
+    es: La regla estaría en doce sitios.
+    en: The rule would be in twelve places.
+pistas:
+- es: ¿Dónde debería vivir la regla?
+  en: Where should the rule live?
+explicacion:
+  es: Compartir reglas del negocio en una biblioteca ata tanto como compartir tablas.
+  en: Sharing business rules in a library ties as much as sharing tables.

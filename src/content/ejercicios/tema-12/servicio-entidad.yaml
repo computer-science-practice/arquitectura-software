@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- motivos-para-juntar
+- trampa-de-la-entidad
+enunciado:
+  es: 'Un equipo hace un servicio por tabla: Persona, Dirección, Teléfono, Pedido y Línea. Para crear
+    un pedido se llaman los cinco. ¿Qué error es?'
+  en: 'A team makes one service per table: Person, Address, Phone, Order and Line. Creating an order needs
+    all five. What mistake is it?'
+opciones:
+- texto:
+    es: Dividir por datos y no por tareas
+    en: Dividing by data and not by tasks
+  correcta: true
+  porque:
+    es: Cada tarea cruza todos los servicios.
+    en: Every task crosses all the services.
+- texto:
+    es: No usar un director
+    en: Not using a director
+  porque:
+    es: Solo ordenaría un mal reparto.
+    en: It would only organise a bad division.
+- texto:
+    es: Tener muy pocos servicios para tanto trabajo
+    en: Having too few services for so much work
+  porque:
+    es: Sobran, para lo que hacen.
+    en: There are too many for what they do.
+- texto:
+    es: Poner nombres en singular
+    en: Using singular names
+  porque:
+    es: El nombre es lo de menos.
+    en: The name is the least of it.
+pistas:
+- es: Es la trampa de la entidad, con red.
+  en: It is the entity trap, with a network.
+explicacion:
+  es: Mejor un servicio Pedidos que haga la tarea entera.
+  en: Better an Orders service doing the whole task.

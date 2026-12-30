@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- equipo-dueno
+- microservicio
+enunciado:
+  es: Un equipo de cuatro personas lleva doce microservicios. Pasan la semana actualizándolos y no hacen
+    nada nuevo. ¿Qué propones?
+  en: A team of four looks after twelve microservices. They spend the week updating them and do nothing
+    new. What do you propose?
+opciones:
+- texto:
+    es: Que cada servicio sea de todos los equipos
+    en: Every service belonging to all teams
+  porque:
+    es: Nadie se haría cargo.
+    en: Nobody would take charge.
+- texto:
+    es: No actualizarlos más
+    en: Stop updating them
+  porque:
+    es: Acaban con fallos de seguridad.
+    en: They end up with security flaws.
+- texto:
+    es: Partirlos más, para que cada uno tenga menos código
+    en: Splitting them further, so each has less code
+  porque:
+    es: Habría más que actualizar.
+    en: There would be more to update.
+- texto:
+    es: Juntar los que cambian juntos
+    en: Joining those that change together
+  correcta: true
+  porque:
+    es: Menos piezas que mantener.
+    en: Fewer pieces to maintain.
+pistas:
+- es: Cada servicio trae trabajo fijo.
+  en: Each service brings fixed work.
+explicacion:
+  es: Ser más pequeño no es ser mejor.
+  en: Being smaller is not being better.

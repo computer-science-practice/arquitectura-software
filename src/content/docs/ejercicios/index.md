@@ -28,3 +28,4 @@ Al final de cada tema hay unos pocos para justificar una decisión por escrito, 
 9. [Sistemas distribuidos: qué se complica](tema-9/) · [examen](tema-9/examen/)
 10. [Basados en servicios, SOA y basada en espacio](tema-10/) · [examen](tema-10/examen/)
 11. [Arquitectura dirigida por eventos](tema-11/) · [examen](tema-11/examen/)
+12. [Microservicios](tema-12/) · [examen](tema-12/examen/)

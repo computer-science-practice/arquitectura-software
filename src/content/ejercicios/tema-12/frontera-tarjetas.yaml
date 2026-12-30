@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- motivos-para-dividir
+enunciado:
+  es: Un servicio lleva la tienda y las tarjetas de crédito. La norma de seguridad obliga a revisar cada
+    año **todo el programa que toca tarjetas**, y cuesta 200 € por cada mil líneas. ¿Qué se gana al separar
+    las tarjetas?
+  en: A service runs the shop and the credit cards. The security standard requires a yearly check of **the
+    whole program that touches cards**, at 200 € per thousand lines. What is gained by separating the
+    cards?
+opciones:
+- texto:
+    es: Que ya no hace falta revisar nada
+    en: Nothing needs checking any more
+  porque:
+    es: Las tarjetas siguen ahí.
+    en: The cards are still there.
+- texto:
+    es: Que la tienda y las tarjetas van en una transacción
+    en: The shop and the cards share a transaction
+  porque:
+    es: Es justo lo que se pierde.
+    en: That is just what is lost.
+- texto:
+    es: Que la tienda funciona sin las tarjetas
+    en: The shop works without cards
+  porque:
+    es: Para cobrar siguen haciendo falta.
+    en: They are still needed to charge.
+- texto:
+    es: Se revisa un programa mucho más pequeño
+    en: A much smaller program is checked
+  correcta: true
+  porque:
+    es: La tienda queda fuera de la revisión.
+    en: The shop is left out of the check.
+pistas:
+- es: ¿Qué parte entra en la revisión?
+  en: Which part goes into the check?
+explicacion:
+  es: 'Distinta protección: un buen motivo para dividir.'
+  en: 'Different protection: a good reason to divide.'

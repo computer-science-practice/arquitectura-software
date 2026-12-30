@@ -1,0 +1,62 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- monolito-distribuido
+enunciado:
+  es: Relaciona cada problema de un monolito distribuido con su arreglo.
+  en: Match each problem of a distributed monolith with its fix.
+grupos:
+- id: jun
+  nombre:
+    es: Juntar servicios
+    en: Join services
+- id: eve
+  nombre:
+    es: Pasar a eventos
+    en: Move to events
+- id: dat
+  nombre:
+    es: Repartir los datos
+    en: Divide the data
+elementos:
+- texto:
+    es: Cuatro servicios escriben en la tabla `producto`
+    en: Four services write to the `product` table
+  grupo: dat
+  porque:
+    es: Falta un dueño.
+    en: An owner is missing.
+- texto:
+    es: Cada venta espera a que Estadísticas sume uno
+    en: Each sale waits for Statistics to add one
+  grupo: eve
+  porque:
+    es: Se puede sumar después.
+    en: It can be added later.
+- texto:
+    es: Impuestos y Totales cambian siempre a la vez, y los lleva un equipo
+    en: Taxes and Totals always change together, and one team looks after them
+  grupo: jun
+  porque:
+    es: La frontera sobra.
+    en: The boundary is unnecessary.
+- texto:
+    es: Informes lee las tablas de los otros seis
+    en: Reports reads the tables of the other six
+  grupo: dat
+  porque:
+    es: Nadie puede cambiar las suyas.
+    en: Nobody can change their own.
+- texto:
+    es: Si Encuestas cae, no se puede comprar
+    en: If Surveys goes down, nothing can be bought
+  grupo: eve
+  porque:
+    es: Comprar no necesita esa respuesta.
+    en: Buying does not need that answer.
+pistas:
+- es: ¿Tabla común, espera innecesaria o frontera de más?
+  en: Shared table, needless wait or an extra boundary?
+explicacion:
+  es: Cada lazo tiene su manera de soltarse.
+  en: Each tie has its own way of being loosened.

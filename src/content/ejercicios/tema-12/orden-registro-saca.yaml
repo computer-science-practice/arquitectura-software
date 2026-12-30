@@ -1,0 +1,26 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- sustituir-poco-a-poco
+- registro-de-decision
+enunciado:
+  es: Una empresa decidió hace años no separar Pagos. Ahora hay un motivo. Ordena lo que conviene hacer.
+  en: Years ago a company decided not to separate Payments. Now there is a reason. Put in order what should
+    be done.
+pasos:
+- es: Leer el registro antiguo y sus motivos
+  en: Read the old record and its reasons
+- es: Comprobar qué ha cambiado desde entonces
+  en: Check what has changed since then
+- es: Escribir un registro nuevo que sustituya al antiguo
+  en: Write a new record that replaces the old one
+- es: Marcar el antiguo como sustituido, sin borrarlo
+  en: Mark the old one as replaced, without deleting it
+- es: Empezar a separar Pagos dentro del monolito
+  en: Start separating Payments inside the monolith
+pistas:
+- es: Primero se entiende por qué se decidió que no.
+  en: First you understand why the answer was no.
+explicacion:
+  es: Cambiar de opinión cuando cambian los datos no es contradecirse.
+  en: Changing your mind when the facts change is not contradicting yourself.

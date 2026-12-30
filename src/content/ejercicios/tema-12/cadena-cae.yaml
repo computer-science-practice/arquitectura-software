@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- monolito-distribuido
+- disponibilidad-de-varias-piezas
+enunciado:
+  es: Para enseñar una página se llama a cinco servicios en cadena, y hacen falta los cinco. Cada uno
+    funciona el 99 % del tiempo, por separado. ¿Cómo queda la página?
+  en: To show a page, five services are called in a chain, and all five are needed. Each works 99% of
+    the time, independently. How does the page come out?
+opciones:
+- texto:
+    es: 'La mitad: un 50 %'
+    en: 'Half: 50%'
+  porque:
+    es: Baja, pero no tanto.
+    en: It drops, but not that much.
+- texto:
+    es: 'Peor que cualquiera de ellos: un 95 %'
+    en: 'Worse than any of them: 95%'
+  correcta: true
+  porque:
+    es: 0,99 multiplicado cinco veces es 0,951.
+    en: 0,99 multiplied five times is 0,951.
+- texto:
+    es: 'Mejor, porque hay cinco: un 99,99 %'
+    en: 'Better, as there are five: 99,99%'
+  porque:
+    es: No son copias; hacen falta todos.
+    en: They are not copies; all are needed.
+- texto:
+    es: 'Igual que cada uno: un 99 %'
+    en: 'Same as each one: 99%'
+  porque:
+    es: Tienen que funcionar los cinco.
+    en: All five have to work.
+pistas:
+- es: Cuando hacen falta todos, se multiplica.
+  en: When all are needed, you multiply.
+explicacion:
+  es: Repartir en cadena empeora la disponibilidad.
+  en: Spreading out in a chain makes availability worse.

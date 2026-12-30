@@ -1,0 +1,21 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- motivos-para-juntar
+- latencia-de-la-red
+enunciado:
+  es: Un servicio se partió en cuatro. Una petición pasa ahora por los cuatro, uno tras otro, con tres
+    saltos de red de 20 ms. Además, cada servicio trabaja 5 ms. ¿Cuántos milisegundos tarda?
+  en: A service was split into four. A request now goes through all four, one after another, with three
+    network hops of 20 ms. Each service also works for 5 ms. How many milliseconds does it take?
+respuestas:
+  es:
+  - '80'
+  en:
+  - '80'
+pistas:
+- es: Tres saltos más cuatro ratos de trabajo.
+  en: Three hops plus four spells of work.
+explicacion:
+  es: 3 · 20 + 4 · 5 = 80 ms. En un solo programa serían 20.
+  en: 3 · 20 + 4 · 5 = 80 ms. In a single program it would be 20.

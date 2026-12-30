@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- datos-de-cada-servicio
+- evento-con-datos
+enunciado:
+  es: Envíos necesita el nombre del cliente en cada etiqueta, y Clientes se cae a veces. El nombre cambia
+    poco. ¿Qué deja a Envíos trabajar siempre?
+  en: Shipping needs the customer's name on each label, and Customers sometimes goes down. The name changes
+    little. What lets Shipping always work?
+opciones:
+- texto:
+    es: Llamar a Clientes cada vez
+    en: Calling Customers every time
+  porque:
+    es: Se para cuando Clientes cae.
+    en: It stops when Customers goes down.
+- texto:
+    es: Pedir a cada cliente que escriba su nombre en cada envío
+    en: Asking each customer to type their name for each shipment
+  porque:
+    es: Lento y con errores.
+    en: Slow and error-prone.
+- texto:
+    es: Guardar una copia con los eventos de Clientes
+    en: Keeping a copy from the events of Customers
+  correcta: true
+  porque:
+    es: No pregunta en cada etiqueta.
+    en: It does not ask for each label.
+- texto:
+    es: Leer la base de datos de Clientes
+    en: Reading the Customers database
+  porque:
+    es: Rompe la regla principal.
+    en: It breaks the main rule.
+pistas:
+- es: Un dato que cambia poco se puede copiar.
+  en: Data that changes little can be copied.
+explicacion:
+  es: 'La copia no es para cambiarla: el dueño sigue siendo Clientes.'
+  en: 'The copy is not for changing: Customers is still the owner.'

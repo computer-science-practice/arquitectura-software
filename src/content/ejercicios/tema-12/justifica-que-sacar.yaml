@@ -1,0 +1,82 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- motivos-para-dividir
+- motivos-para-juntar
+- sustituir-poco-a-poco
+- antes-de-empezar
+enunciado:
+  es: 'Una cadena de cines tiene un monolito con publicación automática y seis equipos. Partes: **Venta**
+    (butacas y cobro, en una transacción), **Cartelera** (cambia los viernes), **Recomendaciones** (la
+    rehacen cada semana y a veces ahoga la máquina) y **Nóminas** (con datos muy delicados, cambia dos
+    veces al año). Quieren sacar **una** parte este trimestre. Di cuál, por qué, cuáles no tocarías y
+    cómo lo harías sin parar de vender.'
+  en: 'A cinema chain has a monolith with automatic releases and six teams. Parts: **Sales** (seats and
+    charging, in one transaction), **Listings** (changes on Fridays), **Recommendations** (redone every
+    week and sometimes chokes the machine) and **Payroll** (with very sensitive data, changes twice a
+    year). They want to move **one** part out this quarter. Say which, why, which you would not touch
+    and how you would do it without ever stopping sales.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 120
+  max: 220
+criterios:
+- es: Elige una parte con motivos del enunciado
+  en: It chooses a part with reasons from the text
+- es: Explica por qué Venta no se parte
+  en: It explains why Sales is not split
+- es: Dice algo razonado de otra parte
+  en: It says something reasoned about another part
+- es: Cuenta los pasos en un orden que permita volver atrás
+  en: It gives the steps in an order that allows going back
+- es: Dice qué pasa con la venta si falla el servicio nuevo
+  en: It says what happens to sales if the new service fails
+ejemplo:
+  es: 'Sacaría Recomendaciones. Cambia cada semana, cuando el resto casi no se mueve, y su carga ahoga
+    la máquina en la que se vende. Además, si se cae no pasa nada grave: es una buena parte para aprender.
+
+
+    Venta no la partiría. La butaca y el cobro van en una transacción, y separarlos traería butacas cobradas
+    y no reservadas. La Cartelera tampoco duele: cambia una vez por semana.
+
+
+    Con Nóminas sí dudaría. Sus datos piden otra protección, y sería la segunda. Pero no cambia ni estorba,
+    así que puede esperar.
+
+
+    Primero la separaría dentro del monolito, con su entrada y sus tablas. Necesita saber qué se ha vendido,
+    y eso se lo mandaría con eventos, para que no lea las tablas de Venta. Después la llevaría a un servicio
+    y le enviaría el 10 % de las visitas. Si va bien una semana, todas. Si no, la entrada vuelve a mandarlas
+    al monolito. Al final borraría el código viejo.
+
+
+    La página tendría un tiempo límite muy corto para las recomendaciones. Si no llegan, enseña las películas
+    más vistas y se sigue vendiendo.'
+  en: 'I would move out Recommendations. It changes every week, when the rest hardly moves, and its load
+    chokes the machine that sells. Besides, if it goes down nothing serious happens: it is a good part
+    for learning.
+
+
+    I would not split Sales. The seat and the charge go in one transaction, and separating them would
+    bring seats charged and not booked. Listings does not hurt either: it changes once a week.
+
+
+    I would hesitate over Payroll. Its data needs other protection, and it would be the second. But it
+    neither changes nor gets in the way, so it can wait.
+
+
+    First I would separate it inside the monolith, with its entrance and its tables. It needs to know
+    what has been sold, and I would send that with events, so it does not read the Sales tables. Then
+    I would take it to a service and send it 10% of the visits. If it goes well for a week, all of them.
+    If not, the entrance sends them to the monolith again. At the end I would delete the old code.
+
+
+    The page would have a very short timeout for the recommendations. If they do not arrive, it shows
+    the most watched films and sales go on.'
+pistas:
+- es: Dolor, enredo y qué pasa si se cae.
+  en: Pain, tangle and what happens if it goes down.
+explicacion:
+  es: También se podría defender Nóminas; lo importante es el razonamiento.
+  en: Payroll could be defended too; what matters is the reasoning.

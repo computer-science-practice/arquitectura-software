@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- datos-de-cada-servicio
+enunciado:
+  es: Un microservicio necesita un dato que tiene otro. ¿Qué hace?
+  en: A microservice needs data that another one has. What does it do?
+opciones:
+- texto:
+    es: Lee directamente su tabla
+    en: It reads its table directly
+  porque:
+    es: Los dejaría atados.
+    en: It would tie them.
+- texto:
+    es: Copia su base de datos cada noche y la modifica
+    en: It copies its database every night and changes it
+  porque:
+    es: Los datos son del otro.
+    en: The data belongs to the other.
+- texto:
+    es: Se lo pide o escucha sus eventos
+    en: It asks for it or listens to its events
+  correcta: true
+  porque:
+    es: Nunca entra en su base de datos.
+    en: It never enters its database.
+- texto:
+    es: Se une a él en un solo servicio
+    en: It joins it in a single service
+  porque:
+    es: Por un dato no hace falta.
+    en: One piece of data does not call for that.
+pistas:
+- es: Los datos tienen dueño.
+  en: The data has an owner.
+explicacion:
+  es: Es la regla que mantiene independientes a los servicios.
+  en: It is the rule that keeps services independent.

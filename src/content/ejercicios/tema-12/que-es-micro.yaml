@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- microservicio
+enunciado:
+  es: ¿Qué define a un **microservicio**?
+  en: What defines a **microservice**?
+opciones:
+- texto:
+    es: Está escrito en un lenguaje moderno
+    en: It is written in a modern language
+  porque:
+    es: Puede ser cualquiera.
+    en: It can be any.
+- texto:
+    es: Hace una función del negocio y tiene sus propios datos
+    en: It does one business function and has its own data
+  correcta: true
+  porque:
+    es: Y se publica sin coordinarse con nadie.
+    en: And it is released without coordinating with anyone.
+- texto:
+    es: Funciona sin conexión
+    en: It works offline
+  porque:
+    es: Se comunica por la red.
+    en: It communicates over the network.
+- texto:
+    es: Tiene menos de cien líneas de código y un solo archivo
+    en: It has fewer than a hundred lines of code and a single file
+  porque:
+    es: El tamaño no se mide en líneas.
+    en: Size is not measured in lines.
+pistas:
+- es: No se mide en líneas.
+  en: It is not measured in lines.
+explicacion:
+  es: Función, datos y publicación propias.
+  en: Its own function, data and release.

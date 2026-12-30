@@ -1,0 +1,51 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- sustituir-poco-a-poco
+enunciado:
+  es: Se saca Reseñas del monolito. ¿Es fácil volver atrás después de cada paso?
+  en: Reviews is being moved out of the monolith. Is it easy to go back after each step?
+grupos:
+- id: si
+  nombre:
+    es: Fácil
+    en: Easy
+- id: 'no'
+  nombre:
+    es: Difícil
+    en: Hard
+elementos:
+- texto:
+    es: Mandar el 10 % de las lecturas al servicio nuevo
+    en: Sending 10% of the reads to the new service
+  grupo: si
+  porque:
+    es: Basta con cambiar la entrada.
+    en: Changing the entrance is enough.
+- texto:
+    es: Borrar las tablas viejas
+    en: Deleting the old tables
+  grupo: 'no'
+  porque:
+    es: Los datos ya no están.
+    en: The data is gone.
+- texto:
+    es: Separarlo como módulo dentro del monolito
+    en: Separating it as a module inside the monolith
+  grupo: si
+  porque:
+    es: Es un cambio de código normal.
+    en: It is an ordinary code change.
+- texto:
+    es: Aceptar un mes de reseñas nuevas solo en el servicio nuevo
+    en: Accepting a month of new reviews only in the new service
+  grupo: 'no'
+  porque:
+    es: Habría que devolver esos datos.
+    en: That data would have to be moved back.
+pistas:
+- es: ¿Hay datos que solo estén en un sitio?
+  en: Is there data in only one place?
+explicacion:
+  es: Los pasos con datos son los que hay que pensar más.
+  en: The steps with data are the ones to think hardest about.

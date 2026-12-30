@@ -1,0 +1,25 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- sustituir-poco-a-poco
+- motivos-para-dividir
+enunciado:
+  es: 'Ordena estas partes de un monolito según cuál sacarías antes: primero la que más duele y menos
+    enredada está.'
+  en: 'Put these parts of a monolith in order of which you would move out first: first the one that hurts
+    most and is least tangled.'
+pasos:
+- es: 'Conversión de imágenes: ahoga la web y solo la llama una pantalla'
+  en: 'Image conversion: it chokes the website and only one screen calls it'
+- es: 'Buscador: va lento a veces y lo llaman tres módulos'
+  en: 'Search: slow at times, called by three modules'
+- es: 'Pedidos: dan problemas a veces y se llaman con otros nueve módulos'
+  en: 'Orders: troublesome at times and linked with nine other modules'
+- es: 'Ayuda: no da problemas nunca'
+  en: 'Help: never any trouble'
+pistas:
+- es: Compara dolor y enredo.
+  en: Compare pain and tangle.
+explicacion:
+  es: Lo que no duele va lo último, o no sale nunca.
+  en: What does not hurt goes last, or never leaves.

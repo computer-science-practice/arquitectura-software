@@ -1,0 +1,51 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- microservicios-no
+enunciado:
+  es: ¿Tienen sentido los microservicios?
+  en: Do microservices make sense?
+grupos:
+- id: si
+  nombre:
+    es: Pueden tener sentido
+    en: They may make sense
+- id: 'no'
+  nombre:
+    es: No, de momento
+    en: Not for now
+elementos:
+- texto:
+    es: Quince equipos que se estorban, con publicación automática
+    en: Fifteen teams in each other's way, with automatic releases
+  grupo: si
+  porque:
+    es: Hay problema y hay base.
+    en: There is a problem and a foundation.
+- texto:
+    es: Una empresa que publica a mano copiando archivos
+    en: A company that releases by hand, copying files
+  grupo: 'no'
+  porque:
+    es: Primero, automatizar.
+    en: Automate first.
+- texto:
+    es: Tres amigos con una idea nueva
+    en: Three friends with a new idea
+  grupo: 'no'
+  porque:
+    es: Poca gente y negocio sin forma.
+    en: Few people and a shapeless business.
+- texto:
+    es: Una web de un club con cien visitas al día
+    en: A club website with a hundred visits a day
+  grupo: 'no'
+  porque:
+    es: No hay nada que resolver.
+    en: There is nothing to solve.
+pistas:
+- es: ¿Hay un problema que solo se arregle así?
+  en: Is there a problem that only this can fix?
+explicacion:
+  es: La mayoría de las aplicaciones no los necesita.
+  en: Most applications do not need them.

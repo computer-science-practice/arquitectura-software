@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- monolito-distribuido
+enunciado:
+  es: ¿Es señal de un monolito distribuido?
+  en: Is it a sign of a distributed monolith?
+grupos:
+- id: si
+  nombre:
+    es: Sí
+    en: 'Yes'
+- id: 'no'
+  nombre:
+    es: 'No'
+    en: 'No'
+elementos:
+- texto:
+    es: Seis servicios escriben en la misma tabla
+    en: Six services write to the same table
+  grupo: si
+  porque:
+    es: Los ata.
+    en: It ties them.
+- texto:
+    es: Cada servicio tiene su base de datos
+    en: Each service has its database
+  grupo: 'no'
+  porque:
+    es: Eso es bueno.
+    en: That is good.
+- texto:
+    es: Los equipos publican en días distintos
+    en: Teams release on different days
+  grupo: 'no'
+  porque:
+    es: Son independientes.
+    en: They are independent.
+- texto:
+    es: Hay un orden fijo para publicar los servicios
+    en: There is a fixed order for releasing the services
+  grupo: si
+  porque:
+    es: No son independientes.
+    en: They are not independent.
+- texto:
+    es: Si cae uno, caen todos
+    en: If one goes down, they all do
+  grupo: si
+  porque:
+    es: Se llaman en cadena.
+    en: They call each other in a chain.
+pistas:
+- es: ¿Se nota que están atados?
+  en: Does it show that they are tied?
+explicacion:
+  es: Publicar en orden y tablas comunes son las pistas más claras.
+  en: Releasing in order and shared tables are the clearest clues.

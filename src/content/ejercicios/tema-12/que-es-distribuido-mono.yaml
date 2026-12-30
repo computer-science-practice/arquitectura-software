@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- monolito-distribuido
+enunciado:
+  es: Hay veinte servicios, pero siempre se publican todos la misma noche, porque si no fallan. ¿Qué es
+    esto?
+  en: There are twenty services, but they are always all released on the same night, because otherwise
+    they fail. What is this?
+opciones:
+- texto:
+    es: Una arquitectura basada en espacio
+    en: A space-based architecture
+  porque:
+    es: Esa trata de datos en memoria.
+    en: That one is about data in memory.
+- texto:
+    es: Microservicios bien hechos
+    en: Microservices done well
+  porque:
+    es: Se publicarían por separado.
+    en: They would be released separately.
+- texto:
+    es: Un monolito distribuido
+    en: A distributed monolith
+  correcta: true
+  porque:
+    es: Los costes de repartir, sin la ventaja.
+    en: The costs of spreading out without the advantage.
+- texto:
+    es: Un monolito modular
+    en: A modular monolith
+  porque:
+    es: Sería un solo programa.
+    en: It would be a single program.
+pistas:
+- es: ¿Son independientes de verdad?
+  en: Are they truly independent?
+explicacion:
+  es: Si no se publican por separado, no son microservicios.
+  en: If they are not released separately, they are not microservices.

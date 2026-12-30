@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- equipo-dueno
+- ley-de-conway
+enunciado:
+  es: 'Una empresa divide a su gente en "equipo de pantallas", "equipo de reglas" y "equipo de datos".
+    Quiere microservicios por negocio: Rutas, Cobros y Reclamaciones. ¿Qué pasará si no toca los equipos?'
+  en: 'A company divides its people into a "screens team", a "rules team" and a "data team". It wants
+    business microservices: Routes, Charges and Claims. What will happen if it does not touch the teams?'
+opciones:
+- texto:
+    es: Los servicios serán más rápidos
+    en: The services will be faster
+  porque:
+    es: No tiene que ver.
+    en: It is unrelated.
+- texto:
+    es: Cada cambio necesitará a los tres equipos
+    en: Each change will need all three teams
+  correcta: true
+  porque:
+    es: Ningún servicio tiene un dueño que lo haga entero.
+    en: No service has an owner that does it all.
+- texto:
+    es: 'Nada: los equipos y los servicios no tienen que ver'
+    en: 'Nothing: teams and services are unrelated'
+  porque:
+    es: La ley de Conway dice lo contrario.
+    en: Conway's law says the opposite.
+- texto:
+    es: Los equipos se adaptarán solos en unos días
+    en: The teams will adapt by themselves in a few days
+  porque:
+    es: La organización pesa más.
+    en: The organisation weighs more.
+pistas:
+- es: ¿Quién publica Rutas de principio a fin?
+  en: Who releases Routes from start to finish?
+explicacion:
+  es: Los servicios y los equipos se diseñan a la vez.
+  en: Services and teams are designed at the same time.

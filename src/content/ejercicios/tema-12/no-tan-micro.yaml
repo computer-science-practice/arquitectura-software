@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- empezar-por-grandes
+- motivos-para-juntar
+- monolito-distribuido
+enunciado:
+  es: Hace un año se partió Cursos en seis servicios. Se publican juntos, los lleva un equipo y una consulta
+    tarda 400 ms. El equipo propone cambiarlos a un lenguaje más rápido. ¿Qué harías?
+  en: A year ago Courses was split into six services. They are released together, one team looks after
+    them and a query takes 400 ms. The team proposes moving them to a faster language. What would you
+    do?
+opciones:
+- texto:
+    es: Partirlos en doce, para que cada uno sea más rápido
+    en: Split them into twelve, so each is faster
+  porque:
+    es: Habría más saltos.
+    en: There would be more hops.
+- texto:
+    es: Volver a juntarlos en uno o dos
+    en: Join them back into one or two
+  correcta: true
+  porque:
+    es: Quita los saltos de red y las publicaciones en grupo.
+    en: It removes the network hops and the group releases.
+- texto:
+    es: Lo que propone el equipo
+    en: What the team proposes
+  porque:
+    es: El tiempo se va en la red, no en el lenguaje.
+    en: The time goes on the network, not the language.
+- texto:
+    es: Darles más máquinas
+    en: Give them more machines
+  porque:
+    es: No acorta los viajes por la red.
+    en: It does not shorten the network trips.
+pistas:
+- es: ¿Qué ventaja está dando la división?
+  en: What advantage is the division giving?
+explicacion:
+  es: Deshacer una división también es una buena decisión, y se apunta.
+  en: Undoing a division is also a good decision, and it is recorded.

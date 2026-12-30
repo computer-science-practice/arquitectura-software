@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- empezar-por-grandes
+enunciado:
+  es: Un equipo duda entre dejar Inscripciones entero o partirlo en dos. Partirlo más tarde costaría 3
+    semanas. Volver a juntarlo, si se parte y era un error, 10 semanas. No hay ningún motivo claro. ¿Qué
+    eliges?
+  en: A team hesitates between leaving Registrations whole or splitting it in two. Splitting it later
+    would cost 3 weeks. Joining it again, if splitting was a mistake, 10 weeks. There is no clear reason
+    either way. What do you choose?
+opciones:
+- texto:
+    es: Dejarlo entero
+    en: Leaving it whole
+  correcta: true
+  porque:
+    es: Si es un error, arreglarlo cuesta menos.
+    en: If it is a mistake, fixing it costs less.
+- texto:
+    es: Partirlo a medias, con una sola base de datos
+    en: Half splitting it, with a single database
+  porque:
+    es: Tendría lo peor de cada opción.
+    en: It would have the worst of each option.
+- texto:
+    es: Partirlo ahora
+    en: Splitting it now
+  porque:
+    es: El error sería más caro de arreglar.
+    en: The mistake would cost more to fix.
+- texto:
+    es: Esperar tres semanas sin tocar nada
+    en: Waiting three weeks without touching anything
+  porque:
+    es: No aclara la duda.
+    en: It does not clear up the doubt.
+pistas:
+- es: Imagina que te equivocas en cada caso.
+  en: Imagine you are wrong in each case.
+explicacion:
+  es: Sin motivos, se elige el error más barato.
+  en: Without reasons, choose the cheapest mistake.

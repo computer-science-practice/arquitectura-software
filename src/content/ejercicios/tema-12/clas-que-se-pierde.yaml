@@ -1,0 +1,64 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- microservicio
+- precio-de-distribuir
+- coherencia-final
+enunciado:
+  es: Se separan Socios y Cuotas en dos microservicios. ¿Qué pasa con cada cosa?
+  en: Members and Fees are separated into two microservices. What happens to each thing?
+grupos:
+- id: igu
+  nombre:
+    es: Sigue igual
+    en: Stays the same
+- id: dif
+  nombre:
+    es: Se complica
+    en: Gets harder
+- id: fac
+  nombre:
+    es: Se facilita
+    en: Gets easier
+elementos:
+- texto:
+    es: La regla que calcula una cuota
+    en: The rule that works out a fee
+  grupo: igu
+  porque:
+    es: El negocio no cambia.
+    en: The business does not change.
+- texto:
+    es: Que el equipo de Cuotas publique cuando quiera
+    en: The Fees team releasing whenever it wants
+  grupo: fac
+  porque:
+    es: Ya no espera a nadie.
+    en: It no longer waits for anyone.
+- texto:
+    es: Dar de alta a un socio y crear su cuota, o ninguna de las dos cosas
+    en: Signing up a member and creating the fee, or neither
+  grupo: dif
+  porque:
+    es: Se pierde la transacción.
+    en: The transaction is lost.
+- texto:
+    es: Ampliar solo Cuotas a final de mes
+    en: Enlarging only Fees at the end of the month
+  grupo: fac
+  porque:
+    es: Tiene sus propias copias.
+    en: It has its own copies.
+- texto:
+    es: Un listado de socios con sus cuotas pendientes
+    en: A list of members with their pending fees
+  grupo: dif
+  porque:
+    es: Los datos están en dos bases.
+    en: The data is in two databases.
+pistas:
+- es: ¿Toca a los dos servicios, a uno o a ninguno?
+  en: Does it touch both services, one or neither?
+explicacion:
+  es: Lo que cruza la frontera se complica; lo que queda dentro, se aligera.
+  en: What crosses the boundary gets harder; what stays inside gets lighter.

@@ -1,0 +1,59 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- monolito-distribuido
+- microservicio
+enunciado:
+  es: ¿Se puede publicar este servicio sin coordinarse con nadie?
+  en: Can this service be released without coordinating with anyone?
+grupos:
+- id: si
+  nombre:
+    es: Sí
+    en: 'Yes'
+- id: 'no'
+  nombre:
+    es: 'No'
+    en: 'No'
+elementos:
+- texto:
+    es: Cambia por dentro cómo calcula, con la misma respuesta
+    en: It changes how it calculates inside, with the same answer
+  grupo: si
+  porque:
+    es: Nadie lo nota.
+    en: Nobody notices.
+- texto:
+    es: Añade un campo nuevo a un evento, y quien no lo conoce no le hace caso
+    en: It adds a new field to an event, and those who do not know it ignore it
+  grupo: si
+  porque:
+    es: No rompe a nadie.
+    en: It breaks nobody.
+- texto:
+    es: Usa una función de otro servicio que aún no está publicada
+    en: It uses another service's function that is not released yet
+  grupo: 'no'
+  porque:
+    es: Tiene que esperar.
+    en: It has to wait.
+- texto:
+    es: Cambia el nombre de un campo que otros leen en su respuesta
+    en: It renames a field others read in its answer
+  grupo: 'no'
+  porque:
+    es: Los rompe.
+    en: It breaks them.
+- texto:
+    es: Añade una columna a su propia base de datos
+    en: It adds a column to its own database
+  grupo: si
+  porque:
+    es: Es solo suya.
+    en: It belongs only to it.
+pistas:
+- es: ¿Alguien notaría el cambio?
+  en: Would anyone notice the change?
+explicacion:
+  es: La independencia se gana en cada cambio.
+  en: Independence is earned in each change.

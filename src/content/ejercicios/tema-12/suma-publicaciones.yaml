@@ -1,0 +1,21 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- antes-de-empezar
+- equipo-dueno
+enunciado:
+  es: Ocho servicios se publican cada uno 5 veces por semana. Publicar a mano lleva 30 minutos. ¿Cuántas
+    horas de trabajo se van cada semana?
+  en: Eight services are each released 5 times a week. Releasing by hand takes 30 minutes. How many hours
+    of work does it take each week?
+respuestas:
+  es:
+  - '20'
+  en:
+  - '20'
+pistas:
+- es: Cuenta las publicaciones y pásalo a horas.
+  en: Count the releases and turn it into hours.
+explicacion:
+  es: '8 · 5 = 40 publicaciones de media hora: 20 horas. Media persona solo para publicar.'
+  en: '8 · 5 = 40 releases of half an hour: 20 hours. Half a person just for releasing.'

@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- sustituir-poco-a-poco
+enunciado:
+  es: Todas las peticiones de facturas van ya al servicio nuevo, desde hace un mes y sin fallos. ¿Qué
+    falta?
+  en: All invoice requests have been going to the new service for a month without failures. What is left?
+opciones:
+- texto:
+    es: Borrar el código viejo del monolito
+    en: Deleting the old code from the monolith
+  correcta: true
+  porque:
+    es: Si no, quedan dos sistemas.
+    en: Otherwise two systems remain.
+- texto:
+    es: Volver a mandar la mitad al monolito, para que no se oxide
+    en: Sending half back to the monolith, so it does not get rusty
+  porque:
+    es: No aporta nada.
+    en: It adds nothing.
+- texto:
+    es: 'Nada: ya está'
+    en: 'Nothing: it is done'
+  porque:
+    es: Queda código muerto que confunde.
+    en: Dead code remains, which confuses.
+- texto:
+    es: Copiar el servicio nuevo dentro del monolito
+    en: Copying the new service into the monolith
+  porque:
+    es: Se volvería al principio.
+    en: That goes back to the start.
+pistas:
+- es: ¿Quién usa ya lo viejo?
+  en: Who still uses the old one?
+explicacion:
+  es: Es el paso que más se olvida.
+  en: It is the most forgotten step.

@@ -1,0 +1,59 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- microservicio
+- monolito-distribuido
+enunciado:
+  es: ¿Parece un microservicio de verdad?
+  en: Does it look like a real microservice?
+grupos:
+- id: si
+  nombre:
+    es: Sí
+    en: 'Yes'
+- id: 'no'
+  nombre:
+    es: 'No'
+    en: 'No'
+elementos:
+- texto:
+    es: Lee las tablas de otros tres
+    en: It reads the tables of three others
+  grupo: 'no'
+  porque:
+    es: Está atado a ellos.
+    en: It is tied to them.
+- texto:
+    es: Tiene su base de datos y se publica cuando su equipo quiere
+    en: It has its database and is released when its team wants
+  grupo: si
+  porque:
+    es: Es independiente.
+    en: It is independent.
+- texto:
+    es: Es de cuatro equipos
+    en: It belongs to four teams
+  grupo: 'no'
+  porque:
+    es: Tiene que tener un dueño.
+    en: It must have one owner.
+- texto:
+    es: Solo se puede publicar junto a Pedidos
+    en: It can only be released together with Orders
+  grupo: 'no'
+  porque:
+    es: No es independiente.
+    en: It is not independent.
+- texto:
+    es: Lleva los descuentos y nada más
+    en: It handles discounts and nothing else
+  grupo: si
+  porque:
+    es: Una función del negocio.
+    en: One business function.
+pistas:
+- es: Función, datos, publicación y dueño.
+  en: Function, data, release and owner.
+explicacion:
+  es: Con que falle una de las cuatro, ya hay problemas.
+  en: If just one of the four is missing, there is trouble.

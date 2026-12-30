@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- motivos-para-juntar
+enunciado:
+  es: Dos servicios tienen que cambiar siempre en la misma transacción. ¿Qué conviene?
+  en: Two services must always change in the same transaction. What is best?
+opciones:
+- texto:
+    es: Partirlos en cuatro
+    en: Splitting them into four
+  porque:
+    es: Habría más que coordinar.
+    en: There would be more to coordinate.
+- texto:
+    es: Darles nombres parecidos
+    en: Giving them similar names
+  porque:
+    es: No cambia nada.
+    en: It changes nothing.
+- texto:
+    es: Juntarlos en uno
+    en: Joining them into one
+  correcta: true
+  porque:
+    es: Dentro de un servicio, la transacción es normal.
+    en: Inside one service, the transaction is an ordinary one.
+- texto:
+    es: Ponerlos en dos ciudades
+    en: Putting them in two cities
+  porque:
+    es: La red estaría más lejos.
+    en: The network would be further away.
+pistas:
+- es: '"O todo o nada" es fácil dentro de un programa.'
+  en: '"All or nothing" is easy inside a program.'
+explicacion:
+  es: Es el motivo más fuerte para juntar.
+  en: It is the strongest reason to join.

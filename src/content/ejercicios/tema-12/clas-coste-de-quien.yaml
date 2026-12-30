@@ -1,0 +1,63 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- antes-de-empezar
+- equipo-dueno
+enunciado:
+  es: ¿Qué falta en cada empresa para que los microservicios vayan bien?
+  en: What does each company lack for microservices to go well?
+grupos:
+- id: aut
+  nombre:
+    es: Publicación automática
+    en: Automatic releases
+- id: ver
+  nombre:
+    es: Ver qué pasa
+    en: Seeing what happens
+- id: due
+  nombre:
+    es: Un dueño claro
+    en: A clear owner
+elementos:
+- texto:
+    es: Si Avisos se cae, cada equipo cree que es de otro
+    en: If Notices goes down, each team thinks it belongs to another
+  grupo: due
+  porque:
+    es: Nadie lo atiende.
+    en: Nobody looks after it.
+- texto:
+    es: Las pruebas las pasa una persona los viernes
+    en: One person runs the tests on Fridays
+  grupo: aut
+  porque:
+    es: Frena todas las publicaciones.
+    en: It holds back every release.
+- texto:
+    es: Cada versión se copia a mano a once máquinas
+    en: Each version is copied by hand to eleven machines
+  grupo: aut
+  porque:
+    es: Lento y con errores.
+    en: Slow and error-prone.
+- texto:
+    es: Los fallos se conocen cuando llama un cliente
+    en: Failures are known when a customer calls
+  grupo: ver
+  porque:
+    es: Falta vigilancia.
+    en: Monitoring is missing.
+- texto:
+    es: Nadie sabe en cuál de los nueve servicios se paran las compras
+    en: Nobody knows in which of the nine services purchases stop
+  grupo: ver
+  porque:
+    es: No hay cómo seguirlas.
+    en: There is no way to follow them.
+pistas:
+- es: Publicar, ver o cuidar.
+  en: Release, see or look after.
+explicacion:
+  es: Son las tres cosas de antes de empezar.
+  en: They are the three things needed before starting.

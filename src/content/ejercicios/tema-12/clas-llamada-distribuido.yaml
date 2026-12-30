@@ -1,0 +1,59 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- monolito-distribuido
+- datos-de-cada-servicio
+enunciado:
+  es: ¿Este cambio acerca a un monolito distribuido o aleja de él?
+  en: Does this change bring you closer to a distributed monolith or take you away from it?
+grupos:
+- id: ace
+  nombre:
+    es: Acerca
+    en: Closer
+- id: ale
+  nombre:
+    es: Aleja
+    en: Away
+elementos:
+- texto:
+    es: Cada servicio se queda con una copia del dato ajeno que necesita
+    en: Each service keeps a copy of the foreign data it needs
+  grupo: ale
+  porque:
+    es: No pregunta a cada momento.
+    en: It does not ask all the time.
+- texto:
+    es: Se fija el orden para publicar los servicios
+    en: An order for releasing the services is fixed
+  grupo: ace
+  porque:
+    es: Ya no son independientes.
+    en: They are no longer independent.
+- texto:
+    es: Un servicio nuevo escribe en la tabla de otro
+    en: A new service writes to another's table
+  grupo: ace
+  porque:
+    es: Quedan atados.
+    en: They become tied.
+- texto:
+    es: Dos servicios comparten una biblioteca con las clases del negocio
+    en: Two services share a library with the business classes
+  grupo: ace
+  porque:
+    es: Al cambiarla se publican los dos.
+    en: Changing it means releasing both.
+- texto:
+    es: Una llamada en cadena se cambia por un evento
+    en: A chained call is replaced by an event
+  grupo: ale
+  porque:
+    es: Si uno cae, el otro sigue.
+    en: If one goes down, the other carries on.
+pistas:
+- es: ¿Ata más o menos?
+  en: Does it tie more or less?
+explicacion:
+  es: Una biblioteca común de utilidades no ata tanto; una con el negocio dentro, sí.
+  en: A shared utility library ties less; one with the business inside does.

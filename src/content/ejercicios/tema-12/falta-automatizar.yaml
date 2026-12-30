@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- antes-de-empezar
+enunciado:
+  es: 'Una empresa publica su monolito a mano: tarda 3 horas. Quiere partirlo en 10 servicios. ¿Qué haces
+    primero?'
+  en: 'A company releases its monolith by hand: it takes 3 hours. It wants to split it into 10 services.
+    What do you do first?'
+opciones:
+- texto:
+    es: Contratar a diez personas que publiquen
+    en: Hire ten people to release
+  porque:
+    es: No quita el trabajo repetido.
+    en: It does not remove the repeated work.
+- texto:
+    es: Publicar una vez al año
+    en: Release once a year
+  porque:
+    es: Se pierde lo que se buscaba.
+    en: It loses what was wanted.
+- texto:
+    es: Automatizar la publicación del monolito
+    en: Automate the monolith's release
+  correcta: true
+  porque:
+    es: Sirve desde hoy y prepara lo demás.
+    en: It is useful from today and prepares the rest.
+- texto:
+    es: Partirlo ya y publicar los diez a mano, cada uno en su día
+    en: Split it now and release all ten by hand, each on its own day
+  porque:
+    es: Diez publicaciones a mano.
+    en: Ten manual releases.
+pistas:
+- es: ¿Qué cuesta 3 horas y se va a multiplicar?
+  en: What costs 3 hours and is about to multiply?
+explicacion:
+  es: Quizá después ya ni haga falta partirlo.
+  en: Perhaps afterwards there is no need to split it.

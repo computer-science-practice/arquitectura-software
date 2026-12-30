@@ -1,0 +1,18 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- equipo-dueno
+enunciado:
+  es: ¿Cuántos equipos deberían ser dueños de un mismo microservicio?
+  en: How many teams should own the same microservice?
+respuestas:
+  es:
+  - '1'
+  en:
+  - '1'
+pistas:
+- es: Si se cae de noche, ¿a quién se llama?
+  en: If it goes down at night, who gets the call?
+explicacion:
+  es: Uno. Un equipo sí puede tener varios servicios.
+  en: One. A team may well have several services.

@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- equipo-dueno
+enunciado:
+  es: El equipo de Envíos es dueño del servicio Envíos. ¿Le toca a él?
+  en: The Shipping team owns the Shipping service. Is it up to them?
+grupos:
+- id: si
+  nombre:
+    es: Sí
+    en: 'Yes'
+- id: 'no'
+  nombre:
+    es: 'No'
+    en: 'No'
+elementos:
+- texto:
+    es: Cambiar sus tablas
+    en: Changing its tables
+  grupo: si
+  porque:
+    es: Son solo suyas.
+    en: They belong only to it.
+- texto:
+    es: Arreglarlo si se cae un domingo
+    en: Fixing it if it goes down on a Sunday
+  grupo: si
+  porque:
+    es: Lo atiende hasta el final.
+    en: They look after it to the end.
+- texto:
+    es: Publicar el servicio Pagos
+    en: Releasing the Payments service
+  grupo: 'no'
+  porque:
+    es: Tiene otro dueño.
+    en: It has another owner.
+- texto:
+    es: Decidir cuándo sale una versión de Envíos
+    en: Deciding when a Shipping version comes out
+  grupo: si
+  porque:
+    es: Sin coordinarse.
+    en: Without coordinating.
+- texto:
+    es: Corregir una fila en la base de datos de Pagos
+    en: Correcting a row in the Payments database
+  grupo: 'no'
+  porque:
+    es: Nadie más entra ahí.
+    en: Nobody else goes in there.
+pistas:
+- es: Lo suyo, entero; lo de los demás, nada.
+  en: Their own, all of it; other people's, nothing.
+explicacion:
+  es: Escribir, publicar y atender van juntos.
+  en: Writing, releasing and looking after go together.

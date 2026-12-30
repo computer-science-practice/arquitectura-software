@@ -1,0 +1,49 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- microservicios-no
+- empezar-por-grandes
+enunciado:
+  es: Dos amigas van a hacer una aplicación para intercambiar plantas. Una quiere empezar con ocho microservicios
+    "para estar preparadas". Explícale por qué no lo harías y qué harías en su lugar.
+  en: Two friends are going to make an application for swapping plants. One wants to start with eight
+    microservices "to be ready". Explain why you would not do it and what you would do instead.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 40
+  max: 90
+criterios:
+- es: Da un motivo por el equipo o por el negocio nuevo
+  en: It gives a reason based on the team or the new business
+- es: Nombra un coste de los microservicios
+  en: It names a cost of microservices
+- es: Propone un monolito ordenado u otra opción sencilla
+  en: It proposes a tidy monolith or another simple option
+ejemplo:
+  es: 'No lo haría. Sois dos, y con ocho servicios habría ocho programas que publicar y vigilar. Además,
+    las llamadas por la red fallan, y habría que prepararse para eso.
+
+
+    Tampoco sabéis todavía qué querrá la gente. Seguro que las partes cambian, y mover algo de un servicio
+    a otro cuesta semanas.
+
+
+    Yo haría un solo programa con las partes bien separadas: plantas, mensajes y usuarios. Si un día una
+    de ellas necesita algo distinto, estará lista para salir.'
+  en: 'I would not do it. There are two of you, and with eight services there would be eight programs
+    to release and watch. Besides, network calls fail, and you would have to be prepared for that.
+
+
+    You do not yet know what people will want either. The parts will surely change, and moving something
+    from one service to another takes weeks.
+
+
+    I would make a single program with well-separated parts: plants, messages and users. If one of them
+    needs something different one day, it will be ready to leave.'
+pistas:
+- es: ¿Cuántas son y cuánto saben del negocio?
+  en: How many are they and how much do they know about the business?
+explicacion:
+  es: Un monolito ordenado también es estar preparadas.
+  en: A tidy monolith is also being ready.

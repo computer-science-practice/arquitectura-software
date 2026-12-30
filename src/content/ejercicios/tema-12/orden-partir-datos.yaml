@@ -1,0 +1,25 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- datos-de-cada-servicio
+- sustituir-poco-a-poco
+enunciado:
+  es: Un módulo comparte la tabla `cliente` con otros dos. Ordena cómo darle sus datos.
+  en: A module shares the `customer` table with two others. Put in order how to give it its own data.
+pasos:
+- es: Ver qué columnas usa cada módulo
+  en: See which columns each module uses
+- es: Decidir quién es el dueño de cada columna
+  en: Decide who owns each column
+- es: Hacer que los demás pidan esos datos al dueño
+  en: Make the others ask the owner for that data
+- es: Mover las columnas a tablas del dueño
+  en: Move the columns to the owner's tables
+- es: Llevar esas tablas a otra base de datos
+  en: Take those tables to another database
+pistas:
+- es: Antes de mover los datos, nadie debe leerlos por su cuenta.
+  en: Before moving the data, nobody should be reading it on their own.
+explicacion:
+  es: Los datos son la parte más lenta de separar.
+  en: The data is the slowest part to separate.

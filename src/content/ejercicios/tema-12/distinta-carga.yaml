@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- motivos-para-dividir
+enunciado:
+  es: En un servicio, la parte de subir vídeos necesita veinte máquinas y la de cambiar el perfil, una.
+    ¿Qué motivo hay para dividir?
+  en: In a service, the video upload part needs twenty machines and the profile part, one. What reason
+    is there to divide?
+opciones:
+- texto:
+    es: Las usa la misma persona
+    en: The same person uses them
+  porque:
+    es: No es un motivo.
+    en: That is not a reason.
+- texto:
+    es: Una tiene más líneas de código
+    en: One has more lines of code
+  porque:
+    es: Las líneas no deciden.
+    en: Lines do not decide.
+- texto:
+    es: Necesitan ampliarse por separado
+    en: They need to be enlarged separately
+  correcta: true
+  porque:
+    es: Si van juntas, se amplía todo.
+    en: If together, everything is enlarged.
+- texto:
+    es: Tienen que cambiar en una transacción
+    en: They have to change in one transaction
+  porque:
+    es: Eso sería motivo para juntar.
+    en: That would be a reason to join.
+pistas:
+- es: Veinte contra una.
+  en: Twenty versus one.
+explicacion:
+  es: La carga distinta es un buen motivo.
+  en: Different load is a good reason.

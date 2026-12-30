@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- sustituir-poco-a-poco
+- compromiso
+enunciado:
+  es: Del monolito de una editorial ya han salido las dos partes que dolían. Lo que queda va bien y casi
+    no cambia. Un equipo quiere seguir "hasta terminar". ¿Qué recomiendas?
+  en: The two painful parts of a publisher's monolith have been moved out. What remains works well and
+    hardly changes. A team wants to go on "until it is finished". What do you recommend?
+opciones:
+- texto:
+    es: Volver a meter las dos partes, para que todo sea igual
+    en: Putting the two parts back, so everything is the same
+  porque:
+    es: Se perdería lo ganado.
+    en: What was gained would be lost.
+- texto:
+    es: 'Parar: lo que queda no pide salir'
+    en: 'Stopping: what remains does not ask to leave'
+  correcta: true
+  porque:
+    es: El objetivo era quitar el dolor, no el monolito.
+    en: The goal was removing the pain, not the monolith.
+- texto:
+    es: Rehacer lo que queda en otro lenguaje
+    en: Redoing what remains in another language
+  porque:
+    es: No hay motivo.
+    en: There is no reason.
+- texto:
+    es: Seguir, porque un sistema a medias siempre está mal
+    en: Carrying on, because a half-done system is always wrong
+  porque:
+    es: Convivir es un final válido.
+    en: Living together is a valid ending.
+pistas:
+- es: ¿Qué problema se resuelve sacando lo demás?
+  en: Which problem is solved by moving the rest?
+explicacion:
+  es: Se termina cuando ya no compensa seguir.
+  en: You finish when it is no longer worth going on.

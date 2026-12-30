@@ -1,0 +1,64 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- microservicio
+- basada-en-servicios
+- monolito-modular
+enunciado:
+  es: ¿Qué estilo describe cada frase?
+  en: Which style does each sentence describe?
+grupos:
+- id: mon
+  nombre:
+    es: Monolito modular
+    en: Modular monolith
+- id: ser
+  nombre:
+    es: Basado en servicios
+    en: Service-based
+- id: mic
+  nombre:
+    es: Microservicios
+    en: Microservices
+elementos:
+- texto:
+    es: Cinco programas grandes y una base de datos
+    en: Five large programs and one database
+  grupo: ser
+  porque:
+    es: Pocos y comparten datos.
+    en: Few, and they share data.
+- texto:
+    es: Treinta programas, cada uno con su base de datos
+    en: Thirty programs, each with its database
+  grupo: mic
+  porque:
+    es: Datos propios.
+    en: Their own data.
+- texto:
+    es: Pagos y Pedidos no comparten transacción y hay que coordinarlos
+    en: Payments and Orders share no transaction and must be coordinated
+  grupo: mic
+  porque:
+    es: Cada uno con lo suyo.
+    en: Each with its own.
+- texto:
+    es: Un solo programa con partes que se hablan por su entrada
+    en: A single program with parts that talk through their entrance
+  grupo: mon
+  porque:
+    es: Se publica entero.
+    en: It is released whole.
+- texto:
+    es: Reservar y cobrar van en una transacción del servicio Venta
+    en: Booking and charging go in one transaction of the Sales service
+  grupo: ser
+  porque:
+    es: Un servicio grande.
+    en: A large service.
+pistas:
+- es: Cuenta programas y bases de datos.
+  en: Count programs and databases.
+explicacion:
+  es: La base de datos es la diferencia más clara.
+  en: The database is the clearest difference.

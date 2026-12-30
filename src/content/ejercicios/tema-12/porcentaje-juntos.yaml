@@ -1,0 +1,18 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- motivos-para-juntar
+enunciado:
+  es: De los últimos 40 cambios de dos servicios, 30 tocaron los dos. ¿Qué tanto por ciento es?
+  en: Of the last 40 changes to two services, 30 touched both. What percentage is that?
+respuestas:
+  es:
+  - '75'
+  en:
+  - '75'
+pistas:
+- es: 30 de cada 40.
+  en: 30 out of every 40.
+explicacion:
+  es: '30 / 40 = 0,75: el 75 %. Con esa cifra conviene pensar en juntarlos.'
+  en: '30 / 40 = 0,75: 75%. With that figure it is worth thinking of joining them.'

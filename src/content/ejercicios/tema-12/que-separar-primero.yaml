@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- sustituir-poco-a-poco
+enunciado:
+  es: Un monolito tiene cuatro partes. ¿Cuál sacarías **primero**?
+  en: A monolith has four parts. Which would you move out **first**?
+opciones:
+- texto:
+    es: 'Ayuda: tres páginas que no cambian nunca'
+    en: 'Help: three pages that never change'
+  porque:
+    es: 'No duele: no se gana nada.'
+    en: 'It does not hurt: nothing is gained.'
+- texto:
+    es: 'Valoraciones: con poca relación con el resto y mucha carga'
+    en: 'Ratings: loosely linked to the rest and under heavy load'
+  correcta: true
+  porque:
+    es: Duele y no está enredada.
+    en: It hurts and is not tangled.
+- texto:
+    es: 'Pedidos: la usan las otras tres y se llama con todas'
+    en: 'Orders: used by the other three, it calls them all'
+  porque:
+    es: Es la más enredada.
+    en: It is the most tangled.
+- texto:
+    es: Las cuatro a la vez
+    en: All four at once
+  porque:
+    es: No se sabría qué ha fallado.
+    en: You would not know what failed.
+pistas:
+- es: Que duela y que no esté enredada.
+  en: It should hurt and not be tangled.
+explicacion:
+  es: La primera también sirve para aprender.
+  en: The first is also for learning.

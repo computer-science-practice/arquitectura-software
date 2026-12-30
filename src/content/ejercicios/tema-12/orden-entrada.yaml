@@ -1,0 +1,26 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- sustituir-poco-a-poco
+enunciado:
+  es: Se está sacando Facturas del monolito, y el servicio nuevo calcula mal un impuesto. Ordena una buena
+    reacción.
+  en: Invoices is being moved out of the monolith, and the new service gets a tax wrong. Put a good reaction
+    in order.
+pasos:
+- es: Se ve que el 5 % de facturas del servicio nuevo no cuadra
+  en: It is seen that the 5% of invoices from the new service do not add up
+- es: La entrada vuelve a mandarlo todo al monolito
+  en: The entrance sends everything to the monolith again
+- es: Se corrigen las facturas mal hechas
+  en: The wrong invoices are corrected
+- es: Se arregla el servicio y se añade una prueba
+  en: The service is fixed and a test is added
+- es: Se le vuelve a mandar el 5 %
+  en: It is sent the 5% again
+pistas:
+- es: Primero, que deje de hacer daño.
+  en: First, stop the harm.
+explicacion:
+  es: Por eso se empieza con una parte pequeña.
+  en: That is why you start with a small part.

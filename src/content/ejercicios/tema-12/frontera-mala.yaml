@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- motivos-para-juntar
+- monolito-distribuido
+enunciado:
+  es: En los últimos 20 cambios, Carrito y Precios se han publicado juntos 17 veces. Los lleva el mismo
+    equipo y tienen carga parecida. ¿Qué indica?
+  en: In the last 20 changes, Cart and Prices were released together 17 times. The same team looks after
+    them and their load is similar. What does it suggest?
+opciones:
+- texto:
+    es: Que deberían ser un solo servicio
+    en: That they should be a single service
+  correcta: true
+  porque:
+    es: Cambian juntos y nada pide separarlos.
+    en: They change together and nothing calls for separating them.
+- texto:
+    es: Que todo va bien
+    en: That all is well
+  porque:
+    es: 17 de 20 es casi siempre.
+    en: 17 out of 20 is almost always.
+- texto:
+    es: Que falta un bus en medio
+    en: That a bus is missing between them
+  porque:
+    es: Seguirían cambiando a la vez.
+    en: They would still change together.
+- texto:
+    es: Que hay que partir los dos, para que toquen menos
+    en: That both must be split, so they touch less
+  porque:
+    es: Habría más publicaciones juntas.
+    en: There would be more joint releases.
+pistas:
+- es: ¿Para qué sirve publicar por separado?
+  en: What is separate release for?
+explicacion:
+  es: La frontera está puesta en mal sitio.
+  en: The boundary is in the wrong place.
