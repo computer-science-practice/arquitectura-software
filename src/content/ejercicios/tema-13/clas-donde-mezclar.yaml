@@ -1,0 +1,62 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- mezclar-estilos
+enunciado:
+  es: Una aseguradora ya tiene servicios grandes. ¿Qué le va bien **dentro** de cada parte?
+  en: An insurer already has large services. What suits the **inside** of each part?
+grupos:
+- id: nuc
+  nombre:
+    es: Micronúcleo
+    en: Microkernel
+- id: tub
+  nombre:
+    es: Tubería
+    en: Pipeline
+- id: cap
+  nombre:
+    es: Módulos sencillos
+    en: Simple modules
+elementos:
+- texto:
+    es: 'Cartas: leer, rellenar, pasar a PDF y enviar'
+    en: 'Letters: read, fill in, turn into PDF and send'
+  grupo: tub
+  porque:
+    es: Pasos en fila.
+    en: Steps in a row.
+- texto:
+    es: 'Oficinas: direcciones y teléfonos'
+    en: 'Offices: addresses and phone numbers'
+  grupo: cap
+  porque:
+    es: No hace falta más.
+    en: Nothing more is needed.
+- texto:
+    es: 'Partes: cada tipo de seguro añade sus preguntas'
+    en: 'Claims: each kind of insurance adds its questions'
+  grupo: nuc
+  porque:
+    es: Variantes sobre algo fijo.
+    en: Variants on something fixed.
+- texto:
+    es: 'Tarifas: 60 productos con reglas propias que cambian cada mes'
+    en: 'Rates: 60 products with their own rules, changing every month'
+  grupo: nuc
+  porque:
+    es: Variantes.
+    en: Variants.
+- texto:
+    es: 'Cada noche: validar los cobros, sumarlos y archivarlos'
+    en: 'Every night: validate charges, add them up and file them'
+  grupo: tub
+  porque:
+    es: Pasos en fila.
+    en: Steps in a row.
+pistas:
+- es: Variantes, pasos o nada especial.
+  en: Variants, steps or nothing special.
+explicacion:
+  es: El estilo del conjunto no obliga a nada por dentro.
+  en: The style of the whole imposes nothing inside.

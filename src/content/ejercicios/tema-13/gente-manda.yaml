@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- gente-y-dinero
+enunciado:
+  es: Un estilo encaja con lo que se necesita, pero nadie del equipo sabe llevarlo y hay que entregar
+    en dos meses. ¿Qué pesa?
+  en: A style fits what is needed, but nobody in the team knows how to run it and delivery is in two months.
+    What carries weight?
+opciones:
+- texto:
+    es: El color de la web
+    en: The colour of the website
+  porque:
+    es: No tiene que ver.
+    en: It is unrelated.
+- texto:
+    es: Que el dibujo quede claro
+    en: That the drawing is clear
+  porque:
+    es: No arregla el plazo.
+    en: It does not fix the deadline.
+- texto:
+    es: Que el equipo no pueda llevarlo
+    en: That the team cannot handle it
+  correcta: true
+  porque:
+    es: El mejor estilo es el que tu gente puede llevar.
+    en: The best style is the one your people can handle.
+- texto:
+    es: 'Nada: el estilo es el correcto y punto'
+    en: 'Nothing: the style is right and that is that'
+  porque:
+    es: En malas manos va peor que uno sencillo.
+    en: In the wrong hands it works worse than a simple one.
+pistas:
+- es: Piensa en quién lo cuida dentro de tres meses.
+  en: Think about who looks after it in three months.
+explicacion:
+  es: Gente, plazo y dinero también deciden.
+  en: People, deadline and money decide too.

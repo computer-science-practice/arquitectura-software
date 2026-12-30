@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- estilos-comparados
+enunciado:
+  es: Un programa de facturas tiene una parte fija y las reglas propias de 30 países, que van y vienen.
+    ¿Qué estilo brilla ahí?
+  en: An invoicing program has a fixed part and the specific rules of 30 countries, which come and go.
+    Which style shines there?
+opciones:
+- texto:
+    es: Micronúcleo
+    en: Microkernel
+  correcta: true
+  porque:
+    es: Lo fijo en el centro y cada país, un complemento.
+    en: The fixed part in the centre and each country a plug-in.
+- texto:
+    es: Basado en espacio
+    en: Space-based
+  porque:
+    es: No hay golpes de gente.
+    en: There are no crowds.
+- texto:
+    es: Un monolito en capas, con treinta condiciones
+    en: A layered monolith with thirty conditions
+  porque:
+    es: Es lo que se quiere evitar.
+    en: It is what we want to avoid.
+- texto:
+    es: Tuberías y filtros
+    en: Pipes and filters
+  porque:
+    es: 'No son pasos: son variantes.'
+    en: 'They are not steps: they are variants.'
+pistas:
+- es: Una parte fija y añadidos.
+  en: A fixed part and add-ons.
+explicacion:
+  es: Añadir un país no debería tocar los otros 29.
+  en: Adding a country should not touch the other 29.

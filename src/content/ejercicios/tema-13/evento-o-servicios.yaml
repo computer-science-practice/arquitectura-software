@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- estilos-comparados
+- como-se-hablan-las-partes
+enunciado:
+  es: 'Una web de becas: la persona rellena un formulario y tiene que saber **al momento** si cumple los
+    requisitos, que se comprueban en tres registros. ¿Por qué no encaja que esa parte sea dirigida por
+    eventos?'
+  en: 'A grants website: people fill in a form and must know **right away** whether they meet the requirements,
+    which are checked in three registers. Why does making that part event-driven not fit?'
+opciones:
+- texto:
+    es: Porque los eventos son más lentos que las llamadas
+    en: Because events are slower than calls
+  porque:
+    es: No es una regla.
+    en: That is not a rule.
+- texto:
+    es: Porque un formulario no puede publicar eventos
+    en: Because a form cannot publish events
+  porque:
+    es: Sí puede.
+    en: It can.
+- texto:
+    es: Porque son tres registros, y los eventos solo van a uno
+    en: Because there are three registers, and events only go to one
+  porque:
+    es: Pueden ir a muchos.
+    en: They can go to many.
+- texto:
+    es: Porque hace falta la respuesta para seguir
+    en: Because the answer is needed to go on
+  correcta: true
+  porque:
+    es: Con eventos habría que montar una espera.
+    en: With events you would have to build a wait.
+pistas:
+- es: ¿Qué mira la persona mientras tanto?
+  en: What does the person look at meanwhile?
+explicacion:
+  es: '"Beca concedida", en cambio, sería un buen evento.'
+  en: '"Grant awarded", on the other hand, would be a good event.'

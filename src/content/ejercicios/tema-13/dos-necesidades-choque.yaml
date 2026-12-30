@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- elegir-por-lo-que-necesita
+- compromiso
+enunciado:
+  es: Una casa de apuestas pide elasticidad enorme, coste mínimo y que el saldo cuadre siempre. No se
+    puede tener todo. ¿Qué haces **antes** de elegir estilo?
+  en: A betting company wants huge elasticity, minimal cost and a balance that always adds up. You cannot
+    have it all. What do you do **before** choosing a style?
+opciones:
+- texto:
+    es: Quitar el saldo de la lista, que es lo más difícil
+    en: Drop the balance from the list, as it is the hardest
+  porque:
+    es: No lo decides tú.
+    en: That is not yours to decide.
+- texto:
+    es: Que el negocio ordene las tres por importancia
+    en: Have the business rank the three by importance
+  correcta: true
+  porque:
+    es: El orden decide qué se sacrifica.
+    en: The ranking decides what is sacrificed.
+- texto:
+    es: Elegir el estilo que tenga un aprobado en las tres
+    en: Choose the style that scrapes through on all three
+  porque:
+    es: No es excelente en lo que importa.
+    en: It is not excellent at what matters.
+- texto:
+    es: Prometer las tres y ver luego
+    en: Promise all three and see later
+  porque:
+    es: Se paga más tarde y más caro.
+    en: You pay later and more.
+pistas:
+- es: ¿Quién sabe qué duele más?
+  en: Who knows what hurts most?
+explicacion:
+  es: Quien decide el estilo no decide lo que importa al negocio.
+  en: Whoever decides the style does not decide what matters to the business.

@@ -1,0 +1,23 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- gente-y-dinero
+- estilos-comparados
+enunciado:
+  es: Un sistema repartido cuesta 4000 € al mes y uno en un solo programa, 700 €. Repartirlo evita una
+    caída de dos horas al mes, y cada hora caída cuesta 1500 €. ¿Cuántos euros al mes se **pierden** al
+    repartirlo?
+  en: A distributed system costs 4000 € a month and a single program, 700 €. Spreading it out avoids a
+    two-hour outage a month, and each hour down costs 1500 €. How many euros a month are **lost** by spreading
+    it out?
+respuestas:
+  es:
+  - '300'
+  en:
+  - '300'
+pistas:
+- es: Compara lo que cuesta de más con lo que evita.
+  en: Compare the extra cost with what it avoids.
+explicacion:
+  es: 'Cuesta 3300 € más y evita 3000 €: se pierden 300 €. No compensa, por poco.'
+  en: 'It costs 3300 € more and avoids 3000 €: 300 € is lost. It is not worth it, only just.'

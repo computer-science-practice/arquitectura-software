@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- mezclar-estilos
+enunciado:
+  es: ¿Puede un sistema tener servicios grandes y, dentro de uno, un micronúcleo?
+  en: Can a system have large services and, inside one of them, a microkernel?
+opciones:
+- texto:
+    es: Solo si no hay base de datos
+    en: Only if there is no database
+  porque:
+    es: No tiene que ver.
+    en: It is unrelated.
+- texto:
+    es: 'No: hay que elegir uno para todo'
+    en: 'No: you must choose one for everything'
+  porque:
+    es: No existe esa regla.
+    en: There is no such rule.
+- texto:
+    es: Solo si lo escriben dos empresas
+    en: Only if two companies write it
+  porque:
+    es: No tiene que ver.
+    en: It is unrelated.
+- texto:
+    es: Sí, se pueden mezclar
+    en: Yes, they can be mixed
+  correcta: true
+  porque:
+    es: Es muy normal.
+    en: It is very common.
+pistas:
+- es: Mira a Vencejo.
+  en: Look at Vencejo.
+explicacion:
+  es: Cada pieza llega con su problema.
+  en: Each piece arrives with its problem.

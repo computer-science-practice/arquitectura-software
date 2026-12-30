@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- mezclar-estilos
+- estilos-comparados
+enunciado:
+  es: Una revista tiene un monolito modular que va bien. Ahora cada foto que llega hay que recortarla,
+    corregirla, comprimirla y etiquetarla, y los pasos cambian a menudo. ¿Qué haces?
+  en: A magazine has a modular monolith that works well. Now each photo that arrives has to be cropped,
+    corrected, compressed and labelled, and the steps change often. What do you do?
+opciones:
+- texto:
+    es: Pasar toda la revista a tuberías y filtros
+    en: Moving the whole magazine to pipes and filters
+  porque:
+    es: Lo demás no son pasos en fila.
+    en: The rest is not steps in a row.
+- texto:
+    es: Cuatro microservicios, uno por paso
+    en: Four microservices, one per step
+  porque:
+    es: Mucha red para una sola tarea.
+    en: A lot of network for a single task.
+- texto:
+    es: Una tubería dentro del módulo de fotos
+    en: A pipeline inside the photos module
+  correcta: true
+  porque:
+    es: Cada paso es un filtro que se quita o se pone.
+    en: Each step is a filter that is added or removed.
+- texto:
+    es: Un micronúcleo con la revista en el centro
+    en: A microkernel with the magazine in the centre
+  porque:
+    es: 'No son variantes: son pasos.'
+    en: 'They are not variants: they are steps.'
+pistas:
+- es: El problema es de un solo módulo.
+  en: The problem belongs to a single module.
+explicacion:
+  es: El estilo nuevo se queda donde hace falta.
+  en: The new style stays where it is needed.

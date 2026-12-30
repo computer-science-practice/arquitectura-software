@@ -1,0 +1,25 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- elegir-por-lo-que-necesita
+- registro-de-decision
+enunciado:
+  es: Llegas a una empresa que quiere "una arquitectura moderna". Ordena lo que haces.
+  en: You arrive at a company that wants "a modern architecture". Put what you do in order.
+pasos:
+- es: Preguntar qué problema tienen hoy
+  en: Ask what problem they have today
+- es: Quedarse con las tres o cuatro características que más importan
+  en: Keep the three or four characteristics that matter most
+- es: Descartar los estilos que cojean en ellas
+  en: Rule out the styles that limp at those
+- es: Comparar los que quedan, con su coste
+  en: Compare the remaining ones, with their cost
+- es: Escribir el registro, con lo descartado
+  en: Write the record, with what was ruled out
+pistas:
+- es: Del problema a la decisión.
+  en: From the problem to the decision.
+explicacion:
+  es: '"Moderna" no es una característica: hay que averiguar qué hay detrás.'
+  en: '"Modern" is not a characteristic: you must find out what lies behind it.'

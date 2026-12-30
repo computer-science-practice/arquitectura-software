@@ -1,0 +1,24 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- estilos-comparados
+- pregunta-de-los-quanta
+enunciado:
+  es: Ordena estas empresas de la que **menos** motivos tiene para repartir su sistema a la que **más**.
+  en: Put these companies in order from the one with **fewest** reasons to spread out its system to the
+    one with **most**.
+pasos:
+- es: Un equipo, carga baja y todo necesita lo mismo
+  en: One team, low load and everything needs the same
+- es: Un equipo, y una parte con mucha más carga
+  en: One team, and one part with far more load
+- es: Cuatro equipos que se estorban y una parte con mucha más carga
+  en: Four teams in each other's way and one part with far more load
+- es: Veinte equipos que se estorban, partes con cargas y protección distintas
+  en: Twenty teams in each other's way, parts with different load and protection
+pistas:
+- es: Cuenta las diferencias.
+  en: Count the differences.
+explicacion:
+  es: Cada diferencia es un motivo; sin ninguna, un monolito.
+  en: Each difference is a reason; with none, a monolith.

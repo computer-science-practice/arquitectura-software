@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- donde-viven-los-datos
+- como-se-hablan-las-partes
+enunciado:
+  es: 'Se reparte una empresa de energía. Contratos y Contadores usan la dirección de la vivienda: Contratos
+    la cambia y Contadores solo la **lee**, miles de veces por hora. ¿Qué reparto es mejor?'
+  en: 'An energy company is being spread out. Contracts and Meters use the home address: Contracts changes
+    it and Meters only **reads** it, thousands of times an hour. Which division is better?'
+opciones:
+- texto:
+    es: La dirección es de Contratos; Contadores guarda una copia con eventos
+    en: The address belongs to Contracts; Meters keeps a copy through events
+  correcta: true
+  porque:
+    es: Un dueño, y sin miles de llamadas.
+    en: One owner, and no thousands of calls.
+- texto:
+    es: La dirección es de Contadores, que es quien más la usa
+    en: The address belongs to Meters, which uses it most
+  porque:
+    es: El dueño es quien la cambia.
+    en: The owner is the one who changes it.
+- texto:
+    es: Contadores llama a Contratos en cada lectura
+    en: Meters calls Contracts on every reading
+  porque:
+    es: Miles de llamadas por un dato que casi no cambia.
+    en: Thousands of calls for data that hardly changes.
+- texto:
+    es: Los dos la cambian en una tabla común
+    en: Both change it in a shared table
+  porque:
+    es: Quedarían atados.
+    en: They would be tied.
+pistas:
+- es: Uno cambia y otro lee.
+  en: One changes and the other reads.
+explicacion:
+  es: Usar mucho un dato no te hace su dueño.
+  en: Using data a lot does not make you its owner.

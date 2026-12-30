@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- pregunta-de-los-quanta
+- elegir-por-lo-que-necesita
+enunciado:
+  es: Una revista digital. ¿Cuál de estos datos es el que más inclina a **repartir** el sistema?
+  en: A digital magazine. Which of these facts leans most towards **spreading out** the system?
+opciones:
+- texto:
+    es: Tiene noticias, fotos y agenda
+    en: It has news, photos and a calendar
+  porque:
+    es: Pueden ser módulos.
+    en: They can be modules.
+- texto:
+    es: La redacción quiere cambiar los colores cada mes
+    en: The newsroom wants to change the colours every month
+  porque:
+    es: Eso se hace igual en un monolito.
+    en: A monolith does that just as well.
+- texto:
+    es: Se publican 30 artículos al día
+    en: 30 articles a day are published
+  porque:
+    es: Es muy poca carga.
+    en: That is very little load.
+- texto:
+    es: La web no puede parar; el panel interno, sí
+    en: The website cannot stop; the internal panel can
+  correcta: true
+  porque:
+    es: Dos partes con necesidades distintas.
+    en: Two parts with different needs.
+pistas:
+- es: Busca una diferencia entre partes.
+  en: Look for a difference between parts.
+explicacion:
+  es: Tener varias partes no basta; tienen que necesitar cosas distintas.
+  en: Having several parts is not enough; they must need different things.

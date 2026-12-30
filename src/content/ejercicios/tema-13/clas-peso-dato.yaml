@@ -1,0 +1,59 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- elegir-por-lo-que-necesita
+- trampas-al-elegir
+enunciado:
+  es: Vas a elegir el estilo de una web de citas médicas. ¿Pesa este dato?
+  en: You are going to choose the style of a medical appointments website. Does this fact carry weight?
+grupos:
+- id: si
+  nombre:
+    es: Pesa
+    en: 'Yes'
+- id: 'no'
+  nombre:
+    es: No debería
+    en: It should not
+elementos:
+- texto:
+    es: Otra clínica usa microservicios
+    en: Another clinic uses microservices
+  grupo: 'no'
+  porque:
+    es: Es la moda.
+    en: That is fashion.
+- texto:
+    es: Solo hay dos personas para mantenerla
+    en: Only two people maintain it
+  grupo: si
+  porque:
+    es: La gente cuenta.
+    en: People count.
+- texto:
+    es: La ley pide guardar los historiales aparte
+    en: The law requires records to be kept apart
+  grupo: si
+  porque:
+    es: Una necesidad distinta.
+    en: A different need.
+- texto:
+    es: Una programadora quiere practicar eventos
+    en: One programmer wants to practise events
+  grupo: 'no'
+  porque:
+    es: Es el currículo.
+    en: That is the CV.
+- texto:
+    es: El 1 de septiembre se piden 20 veces más citas
+    en: On 1 September 20 times more appointments are requested
+  grupo: si
+  porque:
+    es: Hay un golpe.
+    en: There is a wave.
+pistas:
+- es: ¿Habla del sistema o de otra cosa?
+  en: Is it about the system or something else?
+explicacion:
+  es: Un dato pesa si cambia lo que el sistema necesita o puede pagar.
+  en: A fact counts if it changes what the system needs or can afford.

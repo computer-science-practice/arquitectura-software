@@ -1,0 +1,27 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- elegir-por-lo-que-necesita
+- empezar-por-lo-sencillo
+enunciado:
+  es: 'Una agencia necesita: 1.º no parar, 2.º coste bajo. Hay cuatro opciones que cumplen lo primero.
+    Ordena la elección.'
+  en: 'An agency needs: 1st no stopping, 2nd low cost. Four options meet the first. Put the choice in
+    order.'
+pasos:
+- es: Quitar las que no aseguran que no pare
+  en: Remove those that do not ensure no stopping
+- es: Calcular el coste de cada una de las que quedan
+  en: Work out the cost of each remaining one
+- es: Quitar las que no puede llevar el equipo
+  en: Remove those the team cannot run
+- es: De las que cuestan parecido, quedarse con la más sencilla
+  en: Among those of similar cost, keep the simplest
+- es: Apuntar qué haría cambiar de idea
+  en: Note what would change our mind
+pistas:
+- es: Primero lo que más importa y al final el desempate.
+  en: First what matters most, the tie-break at the end.
+explicacion:
+  es: La sencillez desempata, pero no salva a una opción que no cumple.
+  en: Simplicity breaks ties, but does not save an option that falls short.

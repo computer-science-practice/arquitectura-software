@@ -1,0 +1,70 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- pregunta-de-los-quanta
+- mezclar-estilos
+- basada-en-espacio
+enunciado:
+  es: 'Un festival de cine tiene una web con dos partes. La **programación** la edita una persona y se
+    lee todo el año. Las **entradas** salen a la venta un día: 60 000 personas en cinco minutos. El equipo
+    es de cinco y publica de forma automática. Elige el estilo del conjunto y qué harías con las entradas.
+    Explica qué descartas.'
+  en: 'A film festival has a website with two parts. The **programme** is edited by one person and read
+    all year. **Tickets** go on sale one day: 60,000 people in five minutes. The team has five people
+    and releases automatically. Choose the style of the whole and what you would do with the tickets.
+    Explain what you rule out.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 80
+  max: 150
+criterios:
+- es: Ve que hay dos partes con necesidades distintas
+  en: It sees two parts with different needs
+- es: Elige un estilo para el conjunto y lo justifica
+  en: It chooses a style for the whole and justifies it
+- es: Propone algo para el golpe de las entradas
+  en: It proposes something for the ticket wave
+- es: Descarta al menos una opción, con su motivo
+  en: It rules out at least one option, with its reason
+ejemplo:
+  es: 'Las dos partes necesitan cosas distintas. La programación pide sencillez. Las entradas, aguantar
+    un golpe enorme durante cinco minutos. Por eso no lo haría todo en un monolito: al vender, la programación
+    también se caería.
+
+
+    Haría dos servicios: Programación y Entradas, cada uno con sus datos. Son cinco personas, así que
+    dos piezas se pueden llevar.
+
+
+    En Entradas trabajaría en memoria. Las plazas irían en una memoria común, para no vender una butaca
+    dos veces, y los cambios pasarían por una cola a la base de datos. El día de la venta encendería muchas
+    copias, y al terminar las apagaría.
+
+
+    Descarto los microservicios: no hay equipos que se estorben ni más partes con necesidades distintas.
+    También descarto hacer toda la web en memoria, porque sería pagar por algo que la programación no
+    necesita.'
+  en: 'The two parts need different things. The programme asks for simplicity. Tickets, for withstanding
+    a huge wave for five minutes. That is why I would not put it all in a monolith: when selling, the
+    programme would go down too.
+
+
+    I would make two services: Programme and Tickets, each with its data. There are five people, so two
+    pieces can be handled.
+
+
+    In Tickets I would work in memory. The seats would go in a shared memory, so as not to sell one twice,
+    and changes would go through a queue to the database. On sale day I would switch on many copies, and
+    switch them off afterwards.
+
+
+    I rule out microservices: there are no teams in each other''s way nor more parts with different needs.
+    I also rule out doing the whole website in memory, because it would mean paying for something the
+    programme does not need.'
+pistas:
+- es: ¿Necesitan lo mismo las dos partes?
+  en: Do both parts need the same?
+explicacion:
+  es: Otra solución bien razonada también vale.
+  en: Another well-reasoned solution is also valid.

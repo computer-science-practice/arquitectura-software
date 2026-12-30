@@ -1,0 +1,59 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- senales-de-cambio
+- empezar-por-lo-sencillo
+enunciado:
+  es: Una empresa de mudanzas tiene un monolito modular. Un equipo de seis publica dos veces por semana
+    sin problemas. Desde hace un mes, el cálculo de rutas va lento por las mañanas. La dirección pregunta
+    si "hay que cambiar de arquitectura". Contesta y di en qué caso cambiarías de opinión.
+  en: A removals company has a modular monolith. A team of six releases twice a week without trouble.
+    For a month, route calculation has been slow in the mornings. Management asks whether "the architecture
+    must change". Answer and say when you would change your mind.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 70
+  max: 150
+criterios:
+- es: Contesta que no hace falta cambiar de estilo
+  en: It answers that the style need not change
+- es: 'Lo apoya en datos: publican bien, un solo equipo, una sola señal'
+  en: 'It supports it with facts: good releases, one team, a single sign'
+- es: Propone qué hacer con las rutas
+  en: It proposes what to do with the routes
+- es: Da una condición concreta para revisar la decisión
+  en: It gives a specific condition for reviewing the decision
+ejemplo:
+  es: 'No hay que cambiar de arquitectura. El sistema va bien: publicamos dos veces por semana, somos
+    un solo equipo y nadie espera a nadie. Solo hay una señal, y está en una parte.
+
+
+    Primero mediría el cálculo de rutas, para saber si lo lento es el cálculo o una consulta. Después
+    probaría lo más barato: guardar las rutas que se repiten o calcularlas de madrugada, porque los encargos
+    se conocen el día antes. Si aun así no basta, sacaría Rutas a un servicio y pondría más copias solo
+    por las mañanas. El resto se quedaría como está.
+
+
+    Cambiaría de opinión si apareciera otra parte con necesidades distintas, o si creciéramos hasta tres
+    equipos y empezáramos a esperarnos para publicar. Lo dejaría escrito en el registro, y lo miraría
+    dentro de seis meses.'
+  en: 'The architecture does not have to change. The system works well: we release twice a week, we are
+    a single team and nobody waits for anybody. There is only one sign, and it is in one part.
+
+
+    First I would measure route calculation, to know whether the slow thing is the calculation or a query.
+    Then I would try the cheapest thing: keeping repeated routes or calculating them overnight, because
+    the jobs are known the day before. If that is still not enough, I would move Routes to a service and
+    add copies only in the mornings. The rest would stay as it is.
+
+
+    I would change my mind if another part with different needs appeared, or if we grew to three teams
+    and began waiting for each other to release. I would write it in the record, and look at it in six
+    months.'
+pistas:
+- es: ¿Cuántas señales hay y dónde?
+  en: How many signs are there and where?
+explicacion:
+  es: Decir "no" con datos y con una condición es una decisión completa.
+  en: Saying "no" with facts and a condition is a complete decision.

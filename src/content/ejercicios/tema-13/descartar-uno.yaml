@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- elegir-por-lo-que-necesita
+- estilos-comparados
+enunciado:
+  es: Un hospital pide, sobre todo, poder saber **qué pasó exactamente** con cada receta, paso a paso.
+    ¿Qué estilo exige más trabajo añadido para lograrlo?
+  en: A hospital asks, above all, to be able to know **exactly what happened** to each prescription, step
+    by step. Which style needs the most extra work to achieve it?
+opciones:
+- texto:
+    es: Tuberías y filtros en fila
+    en: Pipes and filters in a row
+  porque:
+    es: El orden de los pasos es fijo.
+    en: The order of the steps is fixed.
+- texto:
+    es: Monolito modular con registro
+    en: Modular monolith with a log
+  porque:
+    es: Todo está en un programa.
+    en: Everything is in one program.
+- texto:
+    es: Eventos sin director
+    en: Events without a director
+  correcta: true
+  porque:
+    es: Nadie tiene el recorrido completo.
+    en: Nobody has the whole route.
+- texto:
+    es: Monolito en capas
+    en: Layered monolith
+  porque:
+    es: Se sigue en un solo registro.
+    en: It can be followed in a single log.
+pistas:
+- es: ¿Dónde cuesta más ver el recorrido?
+  en: Where is it hardest to see the route?
+explicacion:
+  es: No está prohibido, pero hay que añadir el seguimiento.
+  en: It is not forbidden, but tracking must be added.

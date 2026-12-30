@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- estilos-comparados
+enunciado:
+  es: ¿Cuál es el mejor estilo de arquitectura?
+  en: Which is the best architecture style?
+opciones:
+- texto:
+    es: Depende de lo que necesite el sistema
+    en: It depends on what the system needs
+  correcta: true
+  porque:
+    es: Cada uno es bueno en algo.
+    en: Each is good at something.
+- texto:
+    es: Los microservicios, porque son los más modernos
+    en: Microservices, because they are the most modern
+  porque:
+    es: Moderno no quiere decir adecuado.
+    en: Modern does not mean suitable.
+- texto:
+    es: El monolito en capas, porque es el más antiguo y probado
+    en: The layered monolith, because it is the oldest and most proven
+  porque:
+    es: Cojea si hay que crecer mucho.
+    en: It limps if you need to grow a lot.
+- texto:
+    es: El que ya conozca quien dirige
+    en: Whichever the boss already knows
+  porque:
+    es: 'Eso es una trampa: el martillo.'
+    en: 'That is a trap: the hammer.'
+pistas:
+- es: ¿Mejor para qué?
+  en: Best for what?
+explicacion:
+  es: La pregunta sin el "para qué" no tiene respuesta.
+  en: Without "for what", the question has no answer.

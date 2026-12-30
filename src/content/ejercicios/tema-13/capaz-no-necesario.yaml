@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- gente-y-dinero
+- elegir-por-lo-que-necesita
+enunciado:
+  es: Un equipo de 40 personas muy expertas en microservicios va a hacer un programa interno para que
+    15 empleados pidan vacaciones. Uno solo de ellos lo mantendrá. ¿Qué estilo?
+  en: A team of 40 people, very experienced in microservices, is going to make an internal program for
+    15 employees to request holidays. Just one of them will maintain it. Which style?
+opciones:
+- texto:
+    es: Basado en espacio
+    en: Space-based
+  porque:
+    es: Son quince personas.
+    en: There are fifteen people.
+- texto:
+    es: Uno distinto en cada módulo, para practicar
+    en: A different one in each module, for practice
+  porque:
+    es: Es la trampa del currículo.
+    en: It is the CV trap.
+- texto:
+    es: Un monolito sencillo
+    en: A simple monolith
+  correcta: true
+  porque:
+    es: Saber hacer algo no lo hace necesario.
+    en: Knowing how to do something does not make it necessary.
+- texto:
+    es: Microservicios, porque la gente ya sabe
+    en: Microservices, because the people already know how
+  porque:
+    es: Es la trampa del martillo.
+    en: It is the hammer trap.
+pistas:
+- es: ¿Qué necesita el sistema?
+  en: What does the system need?
+explicacion:
+  es: La gente pone el límite de arriba, no el de abajo.
+  en: People set the upper limit, not the lower one.

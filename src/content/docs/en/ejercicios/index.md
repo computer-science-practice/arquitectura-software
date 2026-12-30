@@ -29,3 +29,4 @@ At the end of each topic there are a few to justify a decision in writing, which
 10. [Service-based, SOA and space-based](tema-10/) · [exam](tema-10/examen/)
 11. [Event-driven architecture](tema-11/) · [exam](tema-11/examen/)
 12. [Microservices](tema-12/) · [exam](tema-12/examen/)
+13. [Choosing a style](tema-13/) · [exam](tema-13/examen/)

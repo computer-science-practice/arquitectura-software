@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- elegir-por-lo-que-necesita
+enunciado:
+  es: ¿Por dónde se empieza a elegir un estilo?
+  en: Where do you start when choosing a style?
+opciones:
+- texto:
+    es: Por el dibujo
+    en: With the drawing
+  porque:
+    es: El dibujo viene después.
+    en: The drawing comes later.
+- texto:
+    es: Por las tres o cuatro cosas que más importan
+    en: With the three or four things that matter most
+  correcta: true
+  porque:
+    es: Con ellas se descartan estilos.
+    en: They are used to rule out styles.
+- texto:
+    es: Por lo que usa otra empresa
+    en: With what another company uses
+  porque:
+    es: Tendrá otras necesidades.
+    en: It will have other needs.
+- texto:
+    es: Por el lenguaje de programación que más le gusta al equipo
+    en: With the programming language the team likes most
+  porque:
+    es: Casi cualquier lenguaje vale para casi todos.
+    en: Almost any language works for almost all of them.
+pistas:
+- es: Primero, qué se necesita.
+  en: First, what is needed.
+explicacion:
+  es: Las características van antes que el estilo.
+  en: Characteristics come before the style.

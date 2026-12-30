@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- empezar-por-lo-sencillo
+enunciado:
+  es: Dos estilos sirven para tu sistema. ¿Con cuál te quedas?
+  en: Two styles would do for your system. Which do you keep?
+opciones:
+- texto:
+    es: Con los dos, por duplicado
+    en: Both, in duplicate
+  porque:
+    es: Doble trabajo.
+    en: Twice the work.
+- texto:
+    es: Con el más sencillo
+    en: The simplest
+  correcta: true
+  porque:
+    es: Lo complicado tiene que demostrar que hace falta.
+    en: The complicated one has to prove it is needed.
+- texto:
+    es: Con el que tenga más piezas, por si acaso
+    en: The one with more pieces, just in case
+  porque:
+    es: Se paga desde hoy por algo que quizá no llegue.
+    en: You pay from today for something that may never come.
+- texto:
+    es: Con el más nuevo
+    en: The newest
+  porque:
+    es: Eso es la moda.
+    en: That is fashion.
+pistas:
+- es: ¿Cuál cuesta menos llevar?
+  en: Which costs less to run?
+explicacion:
+  es: Siempre se puede complicar más tarde.
+  en: You can always complicate it later.

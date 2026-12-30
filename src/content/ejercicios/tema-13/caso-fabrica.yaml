@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- estilos-comparados
+- mezclar-estilos
+enunciado:
+  es: Una fábrica recibe medidas de 8000 máquinas. Las usan Mantenimiento, Calidad, Energía y el panel,
+    y se espera a más interesados. Nadie contesta a las máquinas. ¿Qué estilo encaja?
+  en: A factory receives readings from 8000 machines. They are used by Maintenance, Quality, Energy and
+    the panel, and more interested parties are expected. Nobody answers the machines. Which style fits?
+opciones:
+- texto:
+    es: Dirigido por eventos
+    en: Event-driven
+  correcta: true
+  porque:
+    es: Un hecho, muchos interesados y ninguna respuesta.
+    en: One fact, many interested parties and no answer.
+- texto:
+    es: Micronúcleo
+    en: Microkernel
+  porque:
+    es: No son variantes de lo mismo.
+    en: They are not variants of the same thing.
+- texto:
+    es: Monolito en capas
+    en: Layered monolith
+  porque:
+    es: Cada interesado nuevo lo tocaría.
+    en: Each new interested party would touch it.
+- texto:
+    es: SOA, para que el bus decida a quién va cada medida
+    en: SOA, so the bus decides who gets each reading
+  porque:
+    es: El centro volvería a mandar.
+    en: The centre would rule again.
+pistas:
+- es: ¿Quién tiene que enterarse?
+  en: Who has to find out?
+explicacion:
+  es: Un interesado nuevo se apunta sin tocar nada.
+  en: A new interested party signs up without touching anything.

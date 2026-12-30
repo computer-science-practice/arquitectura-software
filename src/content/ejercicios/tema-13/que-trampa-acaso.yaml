@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- trampas-al-elegir
+enunciado:
+  es: '"Hoy tenemos 40 clientes, pero hagámoslo para diez millones". ¿Qué trampa es?'
+  en: '"We have 40 customers today, but let''s build it for ten million". Which trap is it?'
+opciones:
+- texto:
+    es: El martillo
+    en: The hammer
+  porque:
+    es: No dice que lo hagan siempre.
+    en: It does not say they always do it.
+- texto:
+    es: 'Ninguna: es prudente'
+    en: 'None: it is prudent'
+  porque:
+    es: Es la trampa más cara.
+    en: It is the most expensive trap.
+- texto:
+    es: El por si acaso
+    en: Just in case
+  correcta: true
+  porque:
+    es: Se paga hoy por algo que quizá no llegue.
+    en: You pay today for something that may never come.
+- texto:
+    es: La moda
+    en: Fashion
+  porque:
+    es: Nadie habla de lo que hacen otros.
+    en: Nobody mentions what others do.
+pistas:
+- es: ¿Existe ya ese problema?
+  en: Does that problem exist yet?
+explicacion:
+  es: 'Basta con dejar la puerta abierta: módulos bien separados.'
+  en: 'It is enough to leave the door open: well-separated modules.'

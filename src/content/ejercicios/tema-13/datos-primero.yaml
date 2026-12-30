@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- donde-viven-los-datos
+enunciado:
+  es: Antes de repartir un sistema en servicios, ¿qué hay que decidir sobre los datos?
+  en: Before spreading a system over services, what must be decided about the data?
+opciones:
+- texto:
+    es: El color de cada tabla
+    en: The colour of each table
+  porque:
+    es: No tiene que ver.
+    en: It is unrelated.
+- texto:
+    es: De quién es cada dato
+    en: Whose each piece of data is
+  correcta: true
+  porque:
+    es: Y qué tiene que cambiar en una transacción.
+    en: And what has to change in one transaction.
+- texto:
+    es: 'Nada: ya se verá'
+    en: 'Nothing: we will see'
+  porque:
+    es: Es lo más difícil de cambiar luego.
+    en: It is the hardest thing to change later.
+- texto:
+    es: Cuántas copias de seguridad habrá dentro de diez años
+    en: How many backups there will be in ten years
+  porque:
+    es: No decide el reparto.
+    en: It does not decide the division.
+pistas:
+- es: Cada dato, un dueño.
+  en: Each piece of data, one owner.
+explicacion:
+  es: Lo que va en una transacción vive junto.
+  en: What goes in one transaction lives together.

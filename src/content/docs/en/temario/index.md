@@ -25,7 +25,7 @@ A full explanation of each topic in the subject.
 10. [Service-based, SOA and space-based](tema-10/)
 11. [Event-driven architecture](tema-11/)
 12. [Microservices](tema-12/)
-13. Choosing a style
+13. [Choosing a style](tema-13/)
 
 ## Designing microservices
 

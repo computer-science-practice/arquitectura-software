@@ -1,0 +1,64 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- elegir-por-lo-que-necesita
+- estilos-comparados
+- empezar-por-lo-sencillo
+enunciado:
+  es: Elige lo más sencillo que cubra cada caso.
+  en: Choose the simplest option that covers each case.
+grupos:
+- id: mon
+  nombre:
+    es: Monolito modular
+    en: Modular monolith
+- id: ser
+  nombre:
+    es: Basado en servicios
+    en: Service-based
+- id: mic
+  nombre:
+    es: Microservicios
+    en: Microservices
+elementos:
+- texto:
+    es: Mucha gente leyendo lo mismo, que cambia una vez al día
+    en: Many people reading the same thing, which changes once a day
+  grupo: mon
+  porque:
+    es: Basta con guardarlo en memoria.
+    en: Keeping it in memory is enough.
+- texto:
+    es: Diez módulos, dos equipos que publican juntos sin problema y carga pareja
+    en: Ten modules, two teams that release together without trouble and even load
+  grupo: mon
+  porque:
+    es: Muchos módulos no son un motivo.
+    en: Many modules are not a reason.
+- texto:
+    es: Tres áreas con ritmos distintos que comparten muchos datos
+    en: Three areas with different paces sharing a lot of data
+  grupo: ser
+  porque:
+    es: Publican aparte sin partir la base.
+    en: They release separately without splitting the database.
+- texto:
+    es: Treinta equipos, publicación automática, datos separados y partes con carga muy distinta
+    en: Thirty teams, automatic releases, separate data and parts with very different loads
+  grupo: mic
+  porque:
+    es: Hay motivos y base.
+    en: There are reasons and a foundation.
+- texto:
+    es: Una parte que se cae y arrastra a otras dos, con un equipo de seis
+    en: One part that goes down and drags two others along, with a team of six
+  grupo: ser
+  porque:
+    es: Se aísla con pocas piezas.
+    en: It is isolated with few pieces.
+pistas:
+- es: ¿Hay diferencias? ¿Bastan pocas piezas?
+  en: Are there differences? Are a few pieces enough?
+explicacion:
+  es: Sube solo los escalones que el caso pide.
+  en: Go up only the steps the case asks for.

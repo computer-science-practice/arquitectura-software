@@ -46,7 +46,7 @@ Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
 10. [Basados en servicios, SOA y basada en espacio](temario/tema-10/) · [resumen](resumen/tema-10/) · [ejercicios](ejercicios/tema-10/) · [examen](ejercicios/tema-10/examen/)
 11. [Arquitectura dirigida por eventos](temario/tema-11/) · [resumen](resumen/tema-11/) · [ejercicios](ejercicios/tema-11/) · [examen](ejercicios/tema-11/examen/)
 12. [Microservicios](temario/tema-12/) · [resumen](resumen/tema-12/) · [ejercicios](ejercicios/tema-12/) · [examen](ejercicios/tema-12/examen/)
-13. Elegir un estilo
+13. [Elegir un estilo](temario/tema-13/) · [resumen](resumen/tema-13/) · [ejercicios](ejercicios/tema-13/) · [examen](ejercicios/tema-13/examen/)
 
 ### Diseñar microservicios
 

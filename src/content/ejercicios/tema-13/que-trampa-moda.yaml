@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- trampas-al-elegir
+enunciado:
+  es: '"Usemos microservicios: los usa todo el mundo". ¿Qué trampa es?'
+  en: '"Let''s use microservices: everyone does". Which trap is it?'
+opciones:
+- texto:
+    es: La moda
+    en: Fashion
+  correcta: true
+  porque:
+    es: Lo de los demás no es una necesidad nuestra.
+    en: What others do is not a need of ours.
+- texto:
+    es: El martillo
+    en: The hammer
+  porque:
+    es: Eso es repetir lo de siempre.
+    en: That is repeating what you always do.
+- texto:
+    es: El currículo
+    en: The CV
+  porque:
+    es: Eso es querer aprenderlo.
+    en: That is wanting to learn it.
+- texto:
+    es: El por si acaso
+    en: Just in case
+  porque:
+    es: Eso es preparar un futuro que quizá no llegue.
+    en: That is preparing for a future that may not come.
+pistas:
+- es: ¿A quién se está mirando?
+  en: Who is being looked at?
+explicacion:
+  es: Un motivo del negocio nunca empieza por "todo el mundo".
+  en: A business reason never starts with "everyone".

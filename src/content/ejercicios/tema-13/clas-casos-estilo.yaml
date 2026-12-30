@@ -1,0 +1,63 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- elegir-por-lo-que-necesita
+- estilos-comparados
+enunciado:
+  es: ¿Qué estilo encaja mejor con el conjunto de cada sistema?
+  en: Which style best fits the whole of each system?
+grupos:
+- id: mon
+  nombre:
+    es: Monolito modular
+    en: Modular monolith
+- id: ser
+  nombre:
+    es: Basado en servicios
+    en: Service-based
+- id: tub
+  nombre:
+    es: Tuberías y filtros
+    en: Pipes and filters
+elementos:
+- texto:
+    es: Un programa que cada noche limpia, une y resume los datos del tiempo
+    en: A program that cleans, joins and summarises weather data every night
+  grupo: tub
+  porque:
+    es: Pasos en fila.
+    en: Steps in a row.
+- texto:
+    es: Un ayuntamiento con cuatro áreas y un equipo en cada una, sin picos
+    en: A town council with four areas and a team in each, no peaks
+  grupo: ser
+  porque:
+    es: Publicar por áreas.
+    en: Releasing by areas.
+- texto:
+    es: Las fichas de los animales de un refugio con dos voluntarios
+    en: The records of the animals in a shelter with two volunteers
+  grupo: mon
+  porque:
+    es: Poco y todo igual.
+    en: Small and all alike.
+- texto:
+    es: Un conversor que recorta, corrige el color y comprime fotos
+    en: A converter that crops, corrects colour and compresses photos
+  grupo: tub
+  porque:
+    es: Pasos en fila.
+    en: Steps in a row.
+- texto:
+    es: 'Un puerto: las grúas no pueden parar y las oficinas sí, y son dos equipos'
+    en: 'A port: the cranes cannot stop, the offices can, and there are two teams'
+  grupo: ser
+  porque:
+    es: Dos necesidades y pocas partes.
+    en: Two needs and few parts.
+pistas:
+- es: ¿Pasos, sencillez o áreas?
+  en: Steps, simplicity or areas?
+explicacion:
+  es: Con un par de datos ya se descarta casi todo.
+  en: With a couple of facts you can already rule out almost everything.

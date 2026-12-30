@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- estilos-comparados
+enunciado:
+  es: ¿Qué estilo brilla al limpiar, traducir y resumir un archivo por pasos?
+  en: Which style shines at cleaning, translating and summarising a file in steps?
+opciones:
+- texto:
+    es: Basado en espacio
+    en: Space-based
+  porque:
+    es: Ese es para golpes de gente.
+    en: That one is for crowds.
+- texto:
+    es: Micronúcleo
+    en: Microkernel
+  porque:
+    es: Ese es para variantes.
+    en: That one is for variants.
+- texto:
+    es: SOA
+    en: SOA
+  porque:
+    es: Ese unía programas de una empresa.
+    en: That one joined a company's programs.
+- texto:
+    es: Tuberías y filtros
+    en: Pipes and filters
+  correcta: true
+  porque:
+    es: Cada paso es un filtro.
+    en: Each step is a filter.
+pistas:
+- es: Un paso detrás de otro.
+  en: One step after another.
+explicacion:
+  es: Datos que entran por un lado y salen cambiados por el otro.
+  en: Data that goes in one side and comes out changed on the other.

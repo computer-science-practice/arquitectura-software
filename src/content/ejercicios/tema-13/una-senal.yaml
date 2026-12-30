@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- senales-de-cambio
+enunciado:
+  es: Un monolito va bien, salvo el buscador, que ahoga la máquina los lunes. Alguien propone cambiar
+    de estilo. ¿Qué haces?
+  en: A monolith works well, except the search, which chokes the machine on Mondays. Someone proposes
+    changing style. What do you do?
+opciones:
+- texto:
+    es: Arreglar el buscador, sacándolo si hace falta
+    en: Fix the search, moving it out if necessary
+  correcta: true
+  porque:
+    es: Es una señal suelta.
+    en: It is a single sign.
+- texto:
+    es: No hacer nada, porque es un solo día por semana
+    en: Do nothing, because it is only one day a week
+  porque:
+    es: El problema es real.
+    en: The problem is real.
+- texto:
+    es: Pasar todo a microservicios este verano
+    en: Move everything to microservices this summer
+  porque:
+    es: El resto va bien.
+    en: The rest works well.
+- texto:
+    es: Cerrar la web los lunes
+    en: Close the website on Mondays
+  porque:
+    es: No es una solución.
+    en: That is not a solution.
+pistas:
+- es: ¿Cuántas partes duelen?
+  en: How many parts hurt?
+explicacion:
+  es: El arreglo tiene que ser del tamaño del problema.
+  en: The fix has to be the size of the problem.

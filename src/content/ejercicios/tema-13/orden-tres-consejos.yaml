@@ -1,0 +1,28 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- gente-y-dinero
+- antes-de-empezar
+- sustituir-poco-a-poco
+enunciado:
+  es: Una empresa publica a mano, tiene un monolito enredado y sí tiene motivos para acabar con microservicios.
+    Ordena el camino.
+  en: A company releases by hand, has a tangled monolith and does have reasons to end up with microservices.
+    Put the path in order.
+pasos:
+- es: Automatizar las pruebas y la publicación
+  en: Automate tests and releases
+- es: Separar el monolito por dentro en módulos
+  en: Separate the monolith into modules inside
+- es: Dar a cada módulo sus tablas
+  en: Give each module its own tables
+- es: Sacar una parte que duela y no esté enredada
+  en: Move out a part that hurts and is not tangled
+- es: Decidir con esa experiencia si se saca otra
+  en: Decide with that experience whether to move another
+pistas:
+- es: Primero lo que sirve aunque luego se pare.
+  en: First what is useful even if you stop later.
+explicacion:
+  es: Los tres primeros pasos mejoran la empresa aunque no salga ningún servicio.
+  en: The first three steps improve the company even if no service ever comes out.

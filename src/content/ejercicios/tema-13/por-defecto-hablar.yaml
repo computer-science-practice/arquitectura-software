@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- como-se-hablan-las-partes
+enunciado:
+  es: ¿Cómo se hablan las partes, mientras no haya un motivo para otra cosa?
+  en: How do the parts talk, unless there is a reason for something else?
+opciones:
+- texto:
+    es: Con eventos
+    en: With events
+  porque:
+    es: Se usan donde ayudan.
+    en: They are used where they help.
+- texto:
+    es: Con llamadas
+    en: With calls
+  correcta: true
+  porque:
+    es: Son más fáciles de entender.
+    en: They are easier to understand.
+- texto:
+    es: Leyendo las tablas de las demás
+    en: By reading the others' tables
+  porque:
+    es: Las ata.
+    en: It ties them.
+- texto:
+    es: Con archivos por correo
+    en: With files by email
+  porque:
+    es: Nadie los seguiría.
+    en: Nobody could follow them.
+pistas:
+- es: Lo más fácil de seguir.
+  en: The easiest to follow.
+explicacion:
+  es: Los mensajes ganan cuando nadie espera la respuesta.
+  en: Messages win when nobody awaits the answer.

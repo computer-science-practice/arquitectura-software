@@ -25,7 +25,7 @@ Versión condensada de cada tema, pensada para repasar.
 10. [Basados en servicios, SOA y basada en espacio](tema-10/)
 11. [Arquitectura dirigida por eventos](tema-11/)
 12. [Microservicios](tema-12/)
-13. Elegir un estilo
+13. [Elegir un estilo](tema-13/)
 
 ## Diseñar microservicios
 

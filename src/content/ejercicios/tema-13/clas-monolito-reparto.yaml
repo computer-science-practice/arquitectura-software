@@ -1,0 +1,52 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- pregunta-de-los-quanta
+- empezar-por-lo-sencillo
+enunciado:
+  es: ¿Monolito o repartir?
+  en: Monolith or spread out?
+grupos:
+- id: mon
+  nombre:
+    es: Monolito
+    en: Monolith
+- id: rep
+  nombre:
+    es: Repartir
+    en: Spread out
+elementos:
+- texto:
+    es: La web de una panadería, con un programador
+    en: A bakery's website, with one programmer
+  grupo: mon
+  porque:
+    es: Todo necesita lo mismo.
+    en: Everything needs the same.
+- texto:
+    es: Una parte tiene mil veces más carga que las demás
+    en: One part has a thousand times more load than the rest
+  grupo: rep
+  porque:
+    es: Hay que ampliarla sola.
+    en: It must be enlarged alone.
+- texto:
+    es: Un programa interno para diez personas
+    en: An internal program for ten people
+  grupo: mon
+  porque:
+    es: Poca carga y pocas partes.
+    en: Little load and few parts.
+- texto:
+    es: Una parte no puede parar nunca y las otras paran cada noche
+    en: One part can never stop and the others stop every night
+  grupo: rep
+  porque:
+    es: Necesidades distintas.
+    en: Different needs.
+pistas:
+- es: ¿Todas las partes necesitan lo mismo?
+  en: Do all the parts need the same?
+explicacion:
+  es: Se reparte por diferencias, no por tamaño.
+  en: You spread out because of differences, not size.

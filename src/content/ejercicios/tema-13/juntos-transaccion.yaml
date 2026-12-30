@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- donde-viven-los-datos
+enunciado:
+  es: 'Una subasta: al adjudicar un lote, hay que cerrar el lote y crear la deuda del ganador, **a la
+    vez o nada**. Se va a repartir en servicios. ¿Qué haces con Lotes y Deudas?'
+  en: 'An auction: when a lot is awarded, the lot must be closed and the winner''s debt created, **both
+    at once or neither**. It is going to be spread over services. What do you do with Lots and Debts?'
+opciones:
+- texto:
+    es: Decidirlo después de repartir
+    en: Decide after spreading out
+  porque:
+    es: Los datos se deciden antes.
+    en: Data is decided first.
+- texto:
+    es: Uno en cada servicio, y que se avisen por mensajes al adjudicar
+    en: One in each service, telling each other by messages on awarding
+  porque:
+    es: Durante un rato no cuadrarían.
+    en: They would not match for a while.
+- texto:
+    es: Dejarlos en el mismo servicio
+    en: Keep them in the same service
+  correcta: true
+  porque:
+    es: Una transacción normal basta.
+    en: An ordinary transaction is enough.
+- texto:
+    es: Uno en cada servicio, con una base de datos en común
+    en: One in each service, with a shared database
+  porque:
+    es: Quedan atados por los datos.
+    en: They are tied by the data.
+pistas:
+- es: ¿Qué va en una transacción?
+  en: What goes in one transaction?
+explicacion:
+  es: Los datos marcan dónde se puede cortar.
+  en: The data shows where you can cut.

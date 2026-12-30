@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- senales-de-cambio
+enunciado:
+  es: ¿Es señal de que el estilo se queda corto?
+  en: Is it a sign that the style is falling short?
+grupos:
+- id: si
+  nombre:
+    es: Sí
+    en: 'Yes'
+- id: 'no'
+  nombre:
+    es: 'No'
+    en: 'No'
+elementos:
+- texto:
+    es: Los equipos se esperan para publicar, mes tras mes
+    en: Teams wait for each other to release, month after month
+  grupo: si
+  porque:
+    es: Se estorban.
+    en: They get in each other's way.
+- texto:
+    es: A alguien nuevo no le gusta el nombre de una clase
+    en: Someone new does not like a class name
+  grupo: 'no'
+  porque:
+    es: Se cambia el nombre.
+    en: Change the name.
+- texto:
+    es: Un día se fue la luz
+    en: There was a power cut one day
+  grupo: 'no'
+  porque:
+    es: No es del estilo.
+    en: It is not the style's fault.
+- texto:
+    es: Los cambios pequeños tocan todo el sistema
+    en: Small changes touch the whole system
+  grupo: si
+  porque:
+    es: Las partes no son partes.
+    en: The parts are not parts.
+- texto:
+    es: Una parte ahoga a las demás en cada pico
+    en: One part chokes the others at every peak
+  grupo: si
+  porque:
+    es: Piden cosas distintas.
+    en: They ask for different things.
+pistas:
+- es: ¿Se repite y es de la estructura?
+  en: Does it recur and come from the structure?
+explicacion:
+  es: Una señal suelta se arregla en su sitio; varias, durante meses, no.
+  en: A single sign is fixed on the spot; several, for months, are not.

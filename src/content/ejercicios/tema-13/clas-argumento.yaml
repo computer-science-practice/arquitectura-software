@@ -1,0 +1,59 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- trampas-al-elegir
+- gente-y-dinero
+enunciado:
+  es: ¿Es un buen argumento para quedarse con un estilo sencillo, o es una excusa?
+  en: Is it a good argument for keeping a simple style, or an excuse?
+grupos:
+- id: bue
+  nombre:
+    es: Buen argumento
+    en: Good argument
+- id: exc
+  nombre:
+    es: Excusa
+    en: Excuse
+elementos:
+- texto:
+    es: '"El arreglo barato quita el 90 % del problema"'
+    en: '"The cheap fix removes 90% of the problem"'
+  grupo: bue
+  porque:
+    es: Tiene un dato.
+    en: It has a fact.
+- texto:
+    es: '"Siempre hemos usado capas", y cada cambio tarda un mes'
+    en: '"We have always used layers", and each change takes a month'
+  grupo: exc
+  porque:
+    es: Es el martillo, y hay una señal clara.
+    en: It is the hammer, and there is a clear sign.
+- texto:
+    es: '"Ya lo miraremos", y la web se cae en todos los picos desde hace un año'
+    en: '"We will look at it", and the website has gone down at every peak for a year'
+  grupo: exc
+  porque:
+    es: La señal dura demasiado.
+    en: The sign has lasted too long.
+- texto:
+    es: '"Todas las partes necesitan lo mismo; lo hemos medido"'
+    en: '"All parts need the same; we have measured it"'
+  grupo: bue
+  porque:
+    es: Es la segunda pregunta.
+    en: It is the second question.
+- texto:
+    es: '"Somos tres y nadie ha llevado una cola de mensajes"'
+    en: '"There are three of us and nobody has run a message queue"'
+  grupo: bue
+  porque:
+    es: La gente cuenta.
+    en: People count.
+pistas:
+- es: ¿Hay un dato detrás?
+  en: Is there a fact behind it?
+explicacion:
+  es: Las trampas también sirven para no moverse.
+  en: Traps are also used for not moving.

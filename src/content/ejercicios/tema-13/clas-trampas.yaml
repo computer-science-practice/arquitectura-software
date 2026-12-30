@@ -1,0 +1,59 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- trampas-al-elegir
+enunciado:
+  es: ¿Qué trampa hay detrás de cada frase?
+  en: Which trap is behind each sentence?
+grupos:
+- id: mod
+  nombre:
+    es: La moda
+    en: Fashion
+- id: cur
+  nombre:
+    es: El currículo
+    en: The CV
+- id: mar
+  nombre:
+    es: El martillo
+    en: The hammer
+- id: aca
+  nombre:
+    es: El por si acaso
+    en: Just in case
+elementos:
+- texto:
+    es: '"Algún día venderemos en cien países"'
+    en: '"One day we will sell in a hundred countries"'
+  grupo: aca
+  porque:
+    es: Aún no pasa.
+    en: It is not happening yet.
+- texto:
+    es: '"Me vendría bien para encontrar otro trabajo"'
+    en: '"It would help me find another job"'
+  grupo: cur
+  porque:
+    es: Piensa en sí, no en el sistema.
+    en: Thinking of oneself, not of the system.
+- texto:
+    es: '"Salió en la charla más vista del año"'
+    en: '"It was in the most watched talk of the year"'
+  grupo: mod
+  porque:
+    es: Famoso no es necesario.
+    en: Famous is not necessary.
+- texto:
+    es: '"Siempre lo hemos hecho así"'
+    en: '"We have always done it this way"'
+  grupo: mar
+  porque:
+    es: Se repite sin mirar.
+    en: Repeating without looking.
+pistas:
+- es: ¿A quién ayuda ese motivo?
+  en: Whom does that reason help?
+explicacion:
+  es: Ninguna habla de lo que necesita el sistema.
+  en: None speaks of what the system needs.

@@ -1,0 +1,55 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- como-se-hablan-las-partes
+enunciado:
+  es: En una aplicación de reparto de comida, ¿qué usas y por qué?
+  en: In a food delivery application, what do you use and why?
+grupos:
+- id: lla
+  nombre:
+    es: 'Llamada: hace falta la respuesta'
+    en: 'Call: the answer is needed'
+- id: eve
+  nombre:
+    es: 'Evento: interesa a varios'
+    en: 'Event: it interests several'
+- id: col
+  nombre:
+    es: 'Mensaje en cola: hay que aguantar un golpe'
+    en: 'Message in a queue: a wave must be withstood'
+elementos:
+- texto:
+    es: Calcular el precio con el descuento
+    en: Working out the price with the discount
+  grupo: lla
+  porque:
+    es: Se enseña al momento.
+    en: It is shown right away.
+- texto:
+    es: Imprimir los 900 recibos que llegan de golpe a las 21:00, sin prisa
+    en: Printing the 900 receipts that arrive at once at 21:00, with no hurry
+  grupo: col
+  porque:
+    es: Se van haciendo.
+    en: They get done gradually.
+- texto:
+    es: 'Pedido entregado: puntos, encuesta y estadísticas'
+    en: 'Order delivered: points, survey and statistics'
+  grupo: eve
+  porque:
+    es: Tres interesados.
+    en: Three interested parties.
+- texto:
+    es: Mirar si el restaurante está abierto antes de pagar
+    en: Checking the restaurant is open before paying
+  grupo: lla
+  porque:
+    es: Sin eso no se sigue.
+    en: You cannot go on without it.
+pistas:
+- es: Respuesta, interesados o golpe.
+  en: Answer, interested parties or wave.
+explicacion:
+  es: Tres motivos distintos, tres formas de hablar.
+  en: Three different reasons, three ways of talking.

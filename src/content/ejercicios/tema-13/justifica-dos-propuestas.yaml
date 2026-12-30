@@ -1,0 +1,81 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- estilos-comparados
+- gente-y-dinero
+- senales-de-cambio
+- registro-de-decision
+enunciado:
+  es: 'Una tienda de muebles con 8 programadores tiene un monolito en capas. Datos: el 80 % de los cambios
+    son de negocio ("montaje a domicilio", "pagar a plazos") y tocan todas las capas; publican una vez
+    al mes; la carga es baja y pareja. **Propuesta A**: monolito modular, cuatro meses poco a poco. **Propuesta
+    B**: quince microservicios, un año sin novedades. Elige una y escribe el texto del registro: contexto,
+    decisión, lo que se descarta y qué haría revisarla.'
+  en: 'A furniture shop with 8 programmers has a layered monolith. Facts: 80% of the changes are business
+    ones ("home assembly", "paying in instalments") and touch all the layers; they release once a month;
+    the load is low and even. **Proposal A**: modular monolith, four months, little by little. **Proposal
+    B**: fifteen microservices, a year with nothing new. Choose one and write the text of the record:
+    context, decision, what is ruled out and what would make you review it.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 120
+  max: 220
+criterios:
+- es: Pone el contexto con los datos que deciden
+  en: It sets the context with the facts that decide
+- es: Elige la A y explica cómo resuelve los cambios que tocan todo
+  en: It chooses A and explains how it solves the changes that touch everything
+- es: Descarta la B con motivos de este caso
+  en: It rules out B with reasons from this case
+- es: Reconoce algo que se pierde o un riesgo
+  en: It admits something lost or a risk
+- es: Pone una condición que se pueda comprobar para revisarla
+  en: It gives a checkable condition for reviewing it
+ejemplo:
+  es: '**Contexto.** Somos 8 y publicamos una vez al mes. El 80 % de los cambios son de negocio, y cada
+    uno toca pantalla, reglas y datos. La carga es baja y ninguna parte necesita algo distinto.
+
+
+    **Decisión.** Pasaremos a un monolito modular, con módulos por negocio: Catálogo, Ventas, Entregas
+    y Pagos. "Montaje a domicilio" tocará solo Entregas. Lo haremos en cuatro meses, un módulo cada vez,
+    empezando por Entregas, y seguiremos sacando novedades.
+
+
+    **Lo que descartamos.** Quince microservicios resolverían lo mismo, pero con quince programas para
+    ocho personas y un año sin novedades. Además, repartir sirve para partes con necesidades distintas,
+    y aquí no las hay. Dejar las capas como están tampoco vale: el problema seguiría.
+
+
+    **Consecuencias.** Durante cuatro meses convivirán las dos formas de organizar el código, y habrá
+    que vigilar que nadie vuelva a mezclar. Se seguirá publicando todo junto.
+
+
+    **Revisión.** Volveremos a mirarlo si hay más de tres equipos, si una parte tiene diez veces más carga
+    que las demás o si, dentro de seis meses, más de la mitad de los cambios siguen tocando varios módulos.'
+  en: '**Context.** There are 8 of us and we release once a month. 80% of the changes are business ones,
+    and each touches screen, rules and data. The load is low and no part needs anything different.
+
+
+    **Decision.** We will move to a modular monolith, with modules by business: Catalogue, Sales, Deliveries
+    and Payments. "Home assembly" will touch only Deliveries. We will do it in four months, one module
+    at a time, starting with Deliveries, and will keep bringing out new features.
+
+
+    **What we rule out.** Fifteen microservices would solve the same, but with fifteen programs for eight
+    people and a year with nothing new. Besides, spreading out is for parts with different needs, and
+    there are none here. Leaving the layers as they are will not do either: the problem would remain.
+
+
+    **Consequences.** For four months both ways of organising the code will live together, and we must
+    make sure nobody mixes them again. Everything will still be released together.
+
+
+    **Review.** We will look at it again if there are more than three teams, if one part has ten times
+    more load than the rest or if, in six months, more than half of the changes still touch several modules.'
+pistas:
+- es: ¿Qué dato señala el problema de verdad?
+  en: Which fact points to the real problem?
+explicacion:
+  es: El problema es cómo está repartido el código, no cuántos programas hay.
+  en: The problem is how the code is divided, not how many programs there are.

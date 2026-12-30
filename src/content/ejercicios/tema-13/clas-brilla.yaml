@@ -1,0 +1,66 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- estilos-comparados
+enunciado:
+  es: ¿Qué estilo brilla en cada cosa?
+  en: Which style shines at each thing?
+grupos:
+- id: mod
+  nombre:
+    es: Monolito modular
+    en: Modular monolith
+- id: esp
+  nombre:
+    es: Basado en espacio
+    en: Space-based
+- id: eve
+  nombre:
+    es: Dirigido por eventos
+    en: Event-driven
+- id: mic
+  nombre:
+    es: Microservicios
+    en: Microservices
+elementos:
+- texto:
+    es: Que veinte equipos publiquen sin esperarse
+    en: Twenty teams releasing without waiting for each other
+  grupo: mic
+  porque:
+    es: Partes independientes.
+    en: Independent parts.
+- texto:
+    es: Aguantar a un millón de personas en minutos
+    en: Coping with a million people within minutes
+  grupo: esp
+  porque:
+    es: Trabaja en memoria.
+    en: It works in memory.
+- texto:
+    es: Que se enteren muchos sin tocar a quien avisa
+    en: Many finding out without touching the one who tells
+  grupo: eve
+  porque:
+    es: Se apuntan solos.
+    en: They sign up themselves.
+- texto:
+    es: Sencillez, con las partes ordenadas
+    en: Simplicity, with tidy parts
+  grupo: mod
+  porque:
+    es: Un solo programa.
+    en: A single program.
+- texto:
+    es: Reaccionar a las medidas de miles de sensores
+    en: Reacting to the readings of thousands of sensors
+  grupo: eve
+  porque:
+    es: Un hecho tras otro.
+    en: One fact after another.
+pistas:
+- es: Sencillez, golpes, avisos o equipos.
+  en: Simplicity, crowds, notices or teams.
+explicacion:
+  es: Nadie brilla en todo.
+  en: None shines at everything.

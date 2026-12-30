@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- gente-y-dinero
+- empezar-por-lo-sencillo
+enunciado:
+  es: Una inmobiliaria con tres programadores duda entre un monolito modular y seis servicios. Los dos
+    cubren lo que necesita. Publican a mano y nadie ha llevado nunca un sistema repartido. ¿Qué decide?
+  en: An estate agency with three programmers hesitates between a modular monolith and six services. Both
+    cover what it needs. They release by hand and nobody has ever run a distributed system. What decides?
+opciones:
+- texto:
+    es: 'El equipo: monolito modular'
+    en: 'The team: modular monolith'
+  correcta: true
+  porque:
+    es: Es lo que pueden llevar hoy.
+    en: It is what they can handle today.
+- texto:
+    es: 'El dibujo: el que quede más claro'
+    en: 'The drawing: whichever looks clearer'
+  porque:
+    es: No es un criterio.
+    en: That is not a criterion.
+- texto:
+    es: 'El futuro: seis servicios'
+    en: 'The future: six services'
+  porque:
+    es: Hoy no hay motivo.
+    en: There is no reason today.
+- texto:
+    es: La suerte
+    en: Luck
+  porque:
+    es: Hay datos que deciden.
+    en: There are facts that decide.
+pistas:
+- es: ¿Quién publicaría los seis?
+  en: Who would release the six?
+explicacion:
+  es: A igualdad de méritos, deciden la gente y la sencillez.
+  en: On equal merits, people and simplicity decide.

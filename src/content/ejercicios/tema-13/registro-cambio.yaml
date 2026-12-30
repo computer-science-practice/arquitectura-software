@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- senales-de-cambio
+- registro-de-decision
+enunciado:
+  es: Al elegir un monolito modular, ¿qué frase del registro ayuda más a quien lo lea dentro de dos años?
+  en: When choosing a modular monolith, which sentence in the record helps most whoever reads it two years
+    on?
+opciones:
+- texto:
+    es: '"No se puede cambiar nunca"'
+    en: '"It can never be changed"'
+  porque:
+    es: Todo se puede revisar.
+    en: Everything can be reviewed.
+- texto:
+    es: '"Es la mejor arquitectura que existe hoy en día"'
+    en: '"It is the best architecture there is nowadays"'
+  porque:
+    es: No es verdad ni ayuda.
+    en: It is neither true nor helpful.
+- texto:
+    es: '"Lo decidió Pablo un martes por la tarde"'
+    en: '"Pablo decided it one Tuesday afternoon"'
+  porque:
+    es: Falta el motivo.
+    en: The reason is missing.
+- texto:
+    es: '"Se revisará si dos equipos se esperan más de un mes"'
+    en: '"To be reviewed if two teams wait for each other for over a month"'
+  correcta: true
+  porque:
+    es: Dice qué haría cambiar de idea.
+    en: It says what would change our mind.
+pistas:
+- es: ¿Cuándo dejaría de valer la decisión?
+  en: When would the decision stop being valid?
+explicacion:
+  es: Así, volver a elegir no es una discusión, sino comprobar un dato.
+  en: That way, choosing again is not an argument but a check of a fact.

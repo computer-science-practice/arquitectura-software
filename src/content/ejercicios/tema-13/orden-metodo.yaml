@@ -1,0 +1,25 @@
+tipo: ordenar
+dificultad: baja
+conceptos:
+- elegir-por-lo-que-necesita
+- gente-y-dinero
+enunciado:
+  es: Ordena las preguntas del método.
+  en: Put the questions of the method in order.
+pasos:
+- es: ¿Qué tres o cuatro cosas necesita?
+  en: Which three or four things does it need?
+- es: ¿Todas las partes necesitan lo mismo?
+  en: Do all the parts need the same?
+- es: ¿Dónde viven los datos?
+  en: Where does the data live?
+- es: ¿Cómo se hablan las partes?
+  en: How do the parts talk?
+- es: ¿Con quién y con cuánto?
+  en: With whom and with how much?
+pistas:
+- es: De lo que hace falta a quién lo hará.
+  en: From what is needed to who will do it.
+explicacion:
+  es: 'La última puede hacer volver a la primera: si no hay dinero, hay que pedir menos.'
+  en: 'The last may send you back to the first: without money, you must ask for less.'

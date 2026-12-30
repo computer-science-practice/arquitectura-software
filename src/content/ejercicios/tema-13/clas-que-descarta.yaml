@@ -1,0 +1,63 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- elegir-por-lo-que-necesita
+- estilos-comparados
+enunciado:
+  es: ¿Qué estilo descarta antes cada necesidad?
+  en: Which style does each need rule out first?
+grupos:
+- id: mic
+  nombre:
+    es: Microservicios
+    en: Microservices
+- id: cap
+  nombre:
+    es: Monolito en capas
+    en: Layered monolith
+- id: eve
+  nombre:
+    es: Dirigido por eventos
+    en: Event-driven
+elementos:
+- texto:
+    es: '"Solo una parte necesita cien copias"'
+    en: '"Only one part needs a hundred copies"'
+  grupo: cap
+  porque:
+    es: Habría que copiarlo todo.
+    en: Everything would have to be copied.
+- texto:
+    es: '"El presupuesto es de 50 € al mes"'
+    en: '"The budget is 50 € a month"'
+  grupo: mic
+  porque:
+    es: Muchos programas cuestan más.
+    en: Many programs cost more.
+- texto:
+    es: '"Hay que publicar Pagos sin tocar ni parar Catálogo"'
+    en: '"Payments must be released without touching or stopping Catalogue"'
+  grupo: cap
+  porque:
+    es: Se publica todo junto.
+    en: Everything is released together.
+- texto:
+    es: '"Todo lo que hace el sistema va en una sola transacción"'
+    en: '"Everything the system does goes in a single transaction"'
+  grupo: mic
+  porque:
+    es: Los datos no se pueden partir.
+    en: The data cannot be split.
+- texto:
+    es: '"Cada pantalla pregunta algo y enseña la respuesta, sin más"'
+    en: '"Each screen asks something and shows the answer, nothing else"'
+  grupo: eve
+  porque:
+    es: No hay hechos que contar.
+    en: There are no facts to tell.
+pistas:
+- es: ¿En qué cojea cada uno?
+  en: Where does each one limp?
+explicacion:
+  es: Descartar es más fácil que elegir, y deja pocas opciones.
+  en: Ruling out is easier than choosing, and leaves few options.

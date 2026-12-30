@@ -1,0 +1,51 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- senales-de-cambio
+enunciado:
+  es: ¿Se arregla en su sitio o hay que revisar el estilo?
+  en: Is it fixed on the spot or does the style need reviewing?
+grupos:
+- id: sit
+  nombre:
+    es: En su sitio
+    en: On the spot
+- id: est
+  nombre:
+    es: Revisar el estilo
+    en: Review the style
+elementos:
+- texto:
+    es: Desde hace un año, los seis equipos publican el mismo día y con miedo
+    en: For a year, all six teams have released on the same day, in fear
+  grupo: est
+  porque:
+    es: Es la estructura.
+    en: It is the structure.
+- texto:
+    es: Cada campo nuevo toca nueve partes, siempre
+    en: Every new field touches nine parts, always
+  grupo: est
+  porque:
+    es: El reparto está mal hecho.
+    en: The division is wrong.
+- texto:
+    es: Un módulo tiene muchos fallos
+    en: One module has many bugs
+  grupo: sit
+  porque:
+    es: Se arregla ese módulo.
+    en: Fix that module.
+- texto:
+    es: Una consulta tarda 8 segundos porque le falta un índice
+    en: A query takes 8 seconds because it lacks an index
+  grupo: sit
+  porque:
+    es: Un índice basta.
+    en: An index is enough.
+pistas:
+- es: ¿Es un caso o es siempre?
+  en: Is it one case or always?
+explicacion:
+  es: 'Cambiar de estilo es caro: antes, lo pequeño.'
+  en: 'Changing style is expensive: small things first.'

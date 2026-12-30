@@ -1,0 +1,23 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- trampas-al-elegir
+- empezar-por-lo-sencillo
+enunciado:
+  es: Prepararse hoy para un millón de clientes cuesta 90 000 €. Hacerlo cuando lleguen costaría 120 000
+    €. Se calcula que hay 1 posibilidad entre 10 de que lleguen. ¿Cuántos euros cuesta, **de media**,
+    esperar?
+  en: Getting ready today for a million customers costs 90,000 €. Doing it when they arrive would cost
+    120,000 €. There is an estimated 1 in 10 chance that they do. How many euros does waiting cost, **on
+    average**?
+respuestas:
+  es:
+  - '12000'
+  en:
+  - '12000'
+pistas:
+- es: Solo se paga 1 de cada 10 veces.
+  en: You only pay 1 time out of 10.
+explicacion:
+  es: 120 000 / 10 = 12 000 €, contra 90 000 € seguros.
+  en: 120 000 / 10 = 12 000 €, versus a certain 90 000 €.

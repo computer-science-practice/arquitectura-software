@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- pregunta-de-los-quanta
+- empezar-por-lo-sencillo
+enunciado:
+  es: 'Una academia de música: 300 alumnos, un programador, matrículas y horarios. Va a crecer a dos sedes.
+    ¿Qué estilo?'
+  en: 'A music school: 300 students, one programmer, enrolments and timetables. It will grow to two sites.
+    Which style?'
+opciones:
+- texto:
+    es: Basado en servicios, uno por sede
+    en: Service-based, one per site
+  porque:
+    es: Las dos sedes hacen lo mismo.
+    en: Both sites do the same.
+- texto:
+    es: Dirigido por eventos
+    en: Event-driven
+  porque:
+    es: No hay hechos que interesen a muchos.
+    en: There are no facts that interest many.
+- texto:
+    es: Microservicios
+    en: Microservices
+  porque:
+    es: Una persona no puede llevarlos.
+    en: One person cannot run them.
+- texto:
+    es: Monolito modular
+    en: Modular monolith
+  correcta: true
+  porque:
+    es: Todo necesita lo mismo y hay una persona.
+    en: Everything needs the same and there is one person.
+pistas:
+- es: ¿Qué dato pide algo más complicado?
+  en: Which fact asks for something more complicated?
+explicacion:
+  es: Dos sedes son más datos, no otra arquitectura.
+  en: Two sites mean more data, not another architecture.

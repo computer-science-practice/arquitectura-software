@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- estilos-comparados
+- elegir-por-lo-que-necesita
+enunciado:
+  es: 'Una web de carreras populares abre inscripciones una vez al año: 200 000 personas en diez minutos
+    por 5000 dorsales. La base de datos se hunde. El resto del año, casi nada. Hay presupuesto. ¿Qué se
+    añade para ese día?'
+  en: 'A running race website opens registration once a year: 200,000 people in ten minutes for 5000 bibs.
+    The database collapses. The rest of the year, almost nothing. There is a budget. What is added for
+    that day?'
+opciones:
+- texto:
+    es: Un micronúcleo para los tipos de carrera
+    en: A microkernel for the kinds of race
+  porque:
+    es: No es un problema de variantes.
+    en: It is not a variants problem.
+- texto:
+    es: Un bus que ordene las peticiones
+    en: A bus that orders the requests
+  porque:
+    es: Sería otro atasco.
+    en: It would be another bottleneck.
+- texto:
+    es: Un servicio para cada carrera
+    en: One service per race
+  porque:
+    es: Todas irían a la misma base.
+    en: They would all go to the same database.
+- texto:
+    es: Unidades en memoria para las inscripciones
+    en: In-memory units for registrations
+  correcta: true
+  porque:
+    es: El golpe no llega a la base de datos.
+    en: The wave does not reach the database.
+pistas:
+- es: ¿Qué se hunde?
+  en: What collapses?
+explicacion:
+  es: Los dorsales irían en una memoria común, para no repartirlos dos veces.
+  en: The bibs would go in a shared memory, so as not to hand them out twice.

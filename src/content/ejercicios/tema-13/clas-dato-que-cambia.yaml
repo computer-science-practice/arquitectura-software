@@ -1,0 +1,59 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- pregunta-de-los-quanta
+- senales-de-cambio
+enunciado:
+  es: Un gimnasio tiene un monolito modular que va bien. ¿Este dato nuevo cambia la decisión?
+  en: A gym has a modular monolith that works well. Does this new fact change the decision?
+grupos:
+- id: 'no'
+  nombre:
+    es: Sigue valiendo
+    en: Still valid
+- id: si
+  nombre:
+    es: Hay que revisarla
+    en: To be reviewed
+elementos:
+- texto:
+    es: Los tornos de la puerta usarán el sistema y no pueden parar cuando se publica
+    en: The entrance turnstiles will use the system and cannot stop during releases
+  grupo: si
+  porque:
+    es: Una parte con otra necesidad.
+    en: A part with another need.
+- texto:
+    es: Vende el programa a 200 gimnasios, cada uno con sus reglas
+    en: It sells the program to 200 gyms, each with its rules
+  grupo: si
+  porque:
+    es: Aparecen variantes y mucha más carga.
+    en: Variants and much more load appear.
+- texto:
+    es: Añade una sección de nutrición
+    en: It adds a nutrition section
+  grupo: 'no'
+  porque:
+    es: Es un módulo más.
+    en: It is one more module.
+- texto:
+    es: Cambia de marca y de colores
+    en: It changes brand and colours
+  grupo: 'no'
+  porque:
+    es: No es estructura.
+    en: It is not structure.
+- texto:
+    es: Pasa de 500 a 900 socios
+    en: It goes from 500 to 900 members
+  grupo: 'no'
+  porque:
+    es: Es poca carga.
+    en: That is little load.
+pistas:
+- es: ¿Aparece una necesidad nueva, o más de lo mismo?
+  en: Does a new need appear, or more of the same?
+explicacion:
+  es: Crecer no siempre pide otra arquitectura; necesitar algo distinto, sí.
+  en: Growing does not always call for another architecture; needing something different does.

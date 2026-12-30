@@ -1,0 +1,51 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- como-se-hablan-las-partes
+enunciado:
+  es: En una tienda, ¿llamada o evento?
+  en: In a shop, call or event?
+grupos:
+- id: lla
+  nombre:
+    es: Llamada
+    en: Call
+- id: eve
+  nombre:
+    es: Evento
+    en: Event
+elementos:
+- texto:
+    es: ¿Queda este zapato en el 40?
+    en: Is this shoe left in size 40?
+  grupo: lla
+  porque:
+    es: Hace falta la respuesta.
+    en: The answer is needed.
+- texto:
+    es: ¿Cuánto cuesta el envío a Ceuta?
+    en: How much is shipping to Ceuta?
+  grupo: lla
+  porque:
+    es: Sin eso no se puede cobrar.
+    en: You cannot charge without it.
+- texto:
+    es: Se ha vendido el último
+    en: The last one has been sold
+  grupo: eve
+  porque:
+    es: Interesa a varios.
+    en: It interests several.
+- texto:
+    es: Ha llegado un camión al almacén
+    en: A lorry has reached the warehouse
+  grupo: eve
+  porque:
+    es: Que reaccione quien quiera.
+    en: Whoever wants to can react.
+pistas:
+- es: ¿Pregunta o anuncio?
+  en: Question or announcement?
+explicacion:
+  es: Las dos formas conviven.
+  en: Both ways live together.

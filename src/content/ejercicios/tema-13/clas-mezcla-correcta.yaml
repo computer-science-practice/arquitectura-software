@@ -1,0 +1,60 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- mezclar-estilos
+- como-se-hablan-las-partes
+- donde-viven-los-datos
+enunciado:
+  es: ¿Es una mezcla sana?
+  en: Is it a healthy mix?
+grupos:
+- id: san
+  nombre:
+    es: Sana
+    en: Healthy
+- id: pro
+  nombre:
+    es: Traerá problemas
+    en: Will bring trouble
+elementos:
+- texto:
+    es: Un servicio con un micronúcleo dentro para las tarifas
+    en: A service with a microkernel inside for rates
+  grupo: san
+  porque:
+    es: El interior es cosa suya.
+    en: The inside is its own business.
+- texto:
+    es: Un monolito que guarda en memoria lo que más se lee
+    en: A monolith that keeps what is read most in memory
+  grupo: san
+  porque:
+    es: Toma una idea sin el estilo entero.
+    en: It takes an idea without the whole style.
+- texto:
+    es: Eventos para reservar un asiento y seguir solo cuando contesten
+    en: Events to book a seat, going on only when answered
+  grupo: pro
+  porque:
+    es: Es una llamada con rodeos.
+    en: It is a roundabout call.
+- texto:
+    es: Microservicios con una tabla en la que escriben todos
+    en: Microservices with a table everyone writes to
+  grupo: pro
+  porque:
+    es: Quedan atados.
+    en: They are tied.
+- texto:
+    es: Servicios grandes que se avisan con eventos
+    en: Large services that tell each other through events
+  grupo: san
+  porque:
+    es: Cada cosa en su sitio.
+    en: Each thing in its place.
+pistas:
+- es: ¿Se estropea la ventaja de alguno?
+  en: Is one's advantage spoiled?
+explicacion:
+  es: Mezclar vale si cada estilo hace lo que sabe.
+  en: Mixing works if each style does what it is good at.

@@ -1,0 +1,48 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- empezar-por-lo-sencillo
+- gente-y-dinero
+enunciado:
+  es: Una asociación de vecinos quiere una web para prestarse herramientas. La hará una persona en sus
+    ratos libres y la usarán unas cien. Elige un estilo y explica por qué, y por qué no uno más complicado.
+  en: A neighbourhood association wants a website for lending each other tools. One person will make it
+    in their spare time and about a hundred will use it. Choose a style and explain why, and why not a
+    more complicated one.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 40
+  max: 90
+criterios:
+- es: Elige un estilo sencillo y lo nombra
+  en: It chooses a simple style and names it
+- es: Usa un dato del enunciado
+  en: It uses a fact from the text
+- es: Dice qué costaría de más uno complicado
+  en: It says what extra a complicated one would cost
+ejemplo:
+  es: 'Un monolito modular. Lo hace una sola persona, en ratos libres, y lo van a usar cien vecinos. Un
+    solo programa con una base de datos es fácil de publicar y de arreglar.
+
+
+    Lo separaría por dentro en herramientas, préstamos y vecinos, para que no se enrede.
+
+
+    Con varios servicios habría más programas que vigilar y llamadas que pueden fallar. Todo eso lo tendría
+    que atender la misma persona, y no se ganaría nada: ninguna parte necesita algo distinto.'
+  en: 'A modular monolith. One person makes it, in their spare time, and a hundred neighbours will use
+    it. A single program with one database is easy to release and fix.
+
+
+    I would separate it inside into tools, loans and neighbours, so it does not get tangled.
+
+
+    With several services there would be more programs to watch and calls that may fail. The same person
+    would have to deal with all that, and nothing would be gained: no part needs anything different.'
+pistas:
+- es: ¿Cuánta gente la hace y cuánta la usa?
+  en: How many people make it and how many use it?
+explicacion:
+  es: Lo sencillo también se justifica.
+  en: Simple choices are justified too.

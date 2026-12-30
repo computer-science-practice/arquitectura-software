@@ -1,0 +1,21 @@
+tipo: ordenar
+dificultad: baja
+conceptos:
+- empezar-por-lo-sencillo
+- estilos-comparados
+enunciado:
+  es: Ordena de lo más sencillo a lo más complicado de llevar.
+  en: Put in order from the simplest to the most complicated to run.
+pasos:
+- es: Un monolito modular
+  en: A modular monolith
+- es: Cinco servicios grandes con una base de datos
+  en: Five large services with one database
+- es: Cuarenta microservicios, cada uno con sus datos
+  en: Forty microservices, each with its data
+pistas:
+- es: Cuenta programas y bases de datos.
+  en: Count programs and databases.
+explicacion:
+  es: Se sube un escalón solo si hay un motivo.
+  en: You go up a step only if there is a reason.

@@ -1,0 +1,22 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- pregunta-de-los-quanta
+enunciado:
+  es: 'Un banco: la aplicación móvil no puede parar; los pagos tampoco, y piden la máxima seguridad; el
+    blog y las ofertas de empleo pueden parar y tienen poca carga. ¿Cuántos grupos de partes con **necesidades
+    distintas** hay?'
+  en: 'A bank: the mobile app cannot stop; nor can payments, which also need the highest security; the
+    blog and the job offers can stop and have little load. How many groups of parts with **different needs**
+    are there?'
+respuestas:
+  es:
+  - '3'
+  en:
+  - '3'
+pistas:
+- es: Junta las que necesitan exactamente lo mismo.
+  en: Join those that need exactly the same.
+explicacion:
+  es: Móvil (no parar), pagos (no parar y seguridad), y blog con empleo (ninguna de las dos).
+  en: Mobile (no stopping), payments (no stopping and security), and blog with jobs (neither).

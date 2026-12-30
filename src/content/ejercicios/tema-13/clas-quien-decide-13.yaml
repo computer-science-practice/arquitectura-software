@@ -1,0 +1,63 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- elegir-por-lo-que-necesita
+- gente-y-dinero
+enunciado:
+  es: Al elegir el estilo, ¿quién debe contestar?
+  en: When choosing the style, who must answer?
+grupos:
+- id: neg
+  nombre:
+    es: El negocio
+    en: The business
+- id: arq
+  nombre:
+    es: La arquitecta
+    en: The architect
+- id: equ
+  nombre:
+    es: El equipo
+    en: The team
+elementos:
+- texto:
+    es: '"¿Qué hemos llevado ya, y qué nos costaría aprender?"'
+    en: '"What have we run already, and what would be hard to learn?"'
+  grupo: equ
+  porque:
+    es: Lo saben ellos.
+    en: They know it.
+- texto:
+    es: '"¿Qué estilos cojean en lo que más importa?"'
+    en: '"Which styles limp at what matters most?"'
+  grupo: arq
+  porque:
+    es: Es su oficio.
+    en: It is her craft.
+- texto:
+    es: '"¿Cuánta gente esperamos el año que viene?"'
+    en: '"How many people do we expect next year?"'
+  grupo: neg
+  porque:
+    es: Son sus planes.
+    en: Those are their plans.
+- texto:
+    es: '"¿Qué duele más: una hora caídos o que falle un cobro?"'
+    en: '"What hurts more: an hour down or a failed charge?"'
+  grupo: neg
+  porque:
+    es: Es su dinero.
+    en: It is their money.
+- texto:
+    es: '"¿Dónde se puede cortar sin romper una transacción?"'
+    en: '"Where can we cut without breaking a transaction?"'
+  grupo: arq
+  porque:
+    es: Es estructura.
+    en: It is structure.
+pistas:
+- es: ¿Quién tiene ese dato?
+  en: Who has that information?
+explicacion:
+  es: Elegir solo suele acabar en elegir mal.
+  en: Choosing alone often ends in choosing badly.

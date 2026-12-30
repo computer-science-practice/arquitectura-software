@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- senales-de-cambio
+- trampas-al-elegir
+enunciado:
+  es: Un equipo dice que su monolito "ya no da más" porque publicar tarda 2 horas. Al mirar, 1 h 50 min
+    son unas pruebas que se pasan una a una. ¿Qué propones?
+  en: A team says its monolith "can't take any more" because releasing takes 2 hours. On inspection, 1
+    h 50 min is some tests run one by one. What do you propose?
+opciones:
+- texto:
+    es: Quitar las pruebas
+    en: Remove the tests
+  porque:
+    es: Se publicaría a ciegas.
+    en: You would release blindly.
+- texto:
+    es: Partir el monolito, para que cada parte tenga menos pruebas
+    en: Split the monolith, so each part has fewer tests
+  porque:
+    es: Es un remedio enorme para algo pequeño.
+    en: It is a huge remedy for something small.
+- texto:
+    es: Pasar las pruebas a la vez y volver a medir
+    en: Run the tests at once and measure again
+  correcta: true
+  porque:
+    es: El problema no es el estilo.
+    en: The problem is not the style.
+- texto:
+    es: Publicar una vez al mes
+    en: Release once a month
+  porque:
+    es: Junta más riesgo en cada vez.
+    en: It gathers more risk each time.
+pistas:
+- es: ¿Dónde se van las 2 horas?
+  en: Where do the 2 hours go?
+explicacion:
+  es: Antes de cambiar de estilo, mide de qué te quejas.
+  en: Before changing style, measure what you are complaining about.

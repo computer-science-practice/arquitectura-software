@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- empezar-por-lo-sencillo
+- pregunta-de-los-quanta
+enunciado:
+  es: 'Un colegio: Notas, Comedor y Transporte. Un equipo de cuatro, carga baja, publican cada jueves
+    sin problemas. Transporte lo usará **además** otra empresa, desde su propio programa y a todas horas,
+    mientras el colegio apaga todo por la noche. ¿Qué eliges?'
+  en: 'A school: Marks, Canteen and Transport. A team of four, low load, releasing every Thursday without
+    trouble. Transport will **also** be used by another company, from its own program and at all hours,
+    while the school switches everything off at night. What do you choose?'
+opciones:
+- texto:
+    es: Monolito modular con todo dentro
+    en: Modular monolith with everything inside
+  porque:
+    es: Transporte se apagaría de noche.
+    en: Transport would be switched off at night.
+- texto:
+    es: Monolito modular y Transporte aparte
+    en: Modular monolith, Transport apart
+  correcta: true
+  porque:
+    es: Es la única parte que necesita algo distinto.
+    en: It is the only part that needs something different.
+- texto:
+    es: Tres servicios, uno para cada parte
+    en: Three services, one for each part
+  porque:
+    es: Notas y Comedor necesitan lo mismo.
+    en: Marks and Canteen need the same.
+- texto:
+    es: Dirigido por eventos
+    en: Event-driven
+  porque:
+    es: No hay un hecho que interese a varios.
+    en: There is no fact that interests several.
+pistas:
+- es: ¿Cuántas partes tienen una necesidad distinta?
+  en: How many parts have a different need?
+explicacion:
+  es: Repartir no es todo o nada.
+  en: Spreading out is not all or nothing.

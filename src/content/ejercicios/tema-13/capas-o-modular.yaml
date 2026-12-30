@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- estilos-comparados
+enunciado:
+  es: Dos monolitos posibles. Los cambios que se esperan son del tipo "añadir descuentos para familias"
+    o "cobrar por meses". ¿En capas o modular?
+  en: Two possible monoliths. The changes expected are like "add family discounts" or "charge monthly".
+    Layered or modular?
+opciones:
+- texto:
+    es: 'Modular: cada cambio cae en una parte del negocio'
+    en: 'Modular: each change falls in one part of the business'
+  correcta: true
+  porque:
+    es: En capas tocaría todas.
+    en: In layers it would touch them all.
+- texto:
+    es: 'Ninguno: hacen falta servicios'
+    en: 'Neither: services are needed'
+  porque:
+    es: Ningún dato lo pide.
+    en: No fact calls for it.
+- texto:
+    es: 'Da igual: los dos son un solo programa'
+    en: 'Either: both are a single program'
+  porque:
+    es: El reparto interior cambia mucho.
+    en: The inner division matters a lot.
+- texto:
+    es: 'En capas: cada cambio es de una sola capa'
+    en: 'Layered: each change belongs to a single layer'
+  porque:
+    es: Un descuento toca pantalla, reglas y datos.
+    en: A discount touches screen, rules and data.
+pistas:
+- es: ¿Qué toca "añadir descuentos para familias"?
+  en: What does "add family discounts" touch?
+explicacion:
+  es: En capas iría mejor si los cambios fueran técnicos, como cambiar de base de datos.
+  en: Layers would do better if the changes were technical, such as changing the database.

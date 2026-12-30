@@ -1,0 +1,85 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- pregunta-de-los-quanta
+- como-se-hablan-las-partes
+- donde-viven-los-datos
+- gente-y-dinero
+enunciado:
+  es: 'Un servicio de ambulancias quiere un sistema nuevo. **Emergencias** recibe llamadas y asigna ambulancias:
+    no puede parar nunca. **Posiciones** recibe dónde está cada una, cada cinco segundos. **Traslados**
+    programa viajes al hospital y puede parar de noche. **Facturación** cobra a fin de mes. Hay dos equipos,
+    de cinco personas cada uno, y publicación automática. Una empresa propone doce microservicios. Elige
+    un estilo, reparte las partes, di cómo se hablan y qué contestas a la propuesta.'
+  en: 'An ambulance service wants a new system. **Emergencies** takes calls and assigns ambulances: it
+    can never stop. **Positions** receives where each one is, every five seconds. **Transfers** schedules
+    trips to hospital and can stop at night. **Billing** charges at the end of the month. There are two
+    teams of five people each, and automatic releases. A company proposes twelve microservices. Choose
+    a style, divide the parts, say how they talk and what you answer to the proposal.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 120
+  max: 220
+criterios:
+- es: Agrupa las partes por lo que necesitan
+  en: It groups the parts by what they need
+- es: Elige pocas piezas y lo relaciona con los dos equipos
+  en: It chooses few pieces and links it to the two teams
+- es: Dice qué va por mensajes o eventos y qué por llamada, con motivo
+  en: It says what goes by messages or events and what by call, with a reason
+- es: Explica qué hace Emergencias si otra parte se cae
+  en: It explains what Emergencies does if another part goes down
+- es: Contesta a la propuesta con un argumento
+  en: It answers the proposal with an argument
+ejemplo:
+  es: 'Las partes no necesitan lo mismo. Emergencias no puede parar. Posiciones recibe mensajes sin descanso.
+    Traslados y Facturación son tranquilas y pueden parar.
+
+
+    Haría tres servicios. Emergencias, solo, con su base de datos y dos copias siempre encendidas. Posiciones,
+    aparte, para que su carga no frene a nadie. Y Gestión, con Traslados y Facturación como módulos. Un
+    equipo llevaría los dos primeros y el otro, Gestión.
+
+
+    Las posiciones llegarían por mensajes. Emergencias escucharía esos eventos y guardaría la última posición
+    de cada ambulancia. Así, si Posiciones cae, asigna con la última conocida, y avisa de que es antigua.
+    Asignar una ambulancia iría en una transacción, dentro de Emergencias, para no enviar la misma a dos
+    sitios.
+
+
+    Cuando termina un servicio, publicaría "servicio terminado", y Facturación lo apuntaría para fin de
+    mes. Nadie espera por eso.
+
+
+    A la propuesta le diría que no. Doce servicios para diez personas es más de uno por cabeza. En una
+    emergencia, cada llamada de más por la red es algo que puede fallar. Si dentro de un año una parte
+    de Gestión pide algo distinto, la separamos entonces.'
+  en: 'The parts do not need the same. Emergencies cannot stop. Positions receives messages without a
+    break. Transfers and Billing are quiet and can stop.
+
+
+    I would make three services. Emergencies, on its own, with its database and two copies always on.
+    Positions, apart, so its load does not slow anyone. And Management, with Transfers and Billing as
+    modules. One team would look after the first two and the other, Management.
+
+
+    Positions would arrive as messages. Emergencies would listen to those events and keep each ambulance''s
+    last position. That way, if Positions goes down, it assigns with the last known one, and warns that
+    it is old. Assigning an ambulance would go in one transaction, inside Emergencies, so as not to send
+    the same one to two places.
+
+
+    When a job ends, it would publish "job finished", and Billing would note it for the end of the month.
+    Nobody waits for that.
+
+
+    I would say no to the proposal. Twelve services for ten people is more than one each. In an emergency,
+    each extra network call is something that may fail. If in a year a part of Management asks for something
+    different, we separate it then.'
+pistas:
+- es: Empieza por lo que no puede parar.
+  en: Start with what cannot stop.
+explicacion:
+  es: 'Se puntúa el razonamiento: hay más de un reparto bueno.'
+  en: 'The reasoning is what counts: there is more than one good division.'

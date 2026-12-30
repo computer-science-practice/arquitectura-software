@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- trampas-al-elegir
+- gente-y-dinero
+enunciado:
+  es: Una empresa de vídeo con 3000 ingenieros cuenta que tiene mil servicios. Tu empresa tiene 12. ¿Qué
+    te enseña ese caso?
+  en: A video company with 3000 engineers says it has a thousand services. Yours has 12 engineers. What
+    does that case teach you?
+opciones:
+- texto:
+    es: Que mil servicios son mejor que un programa
+    en: That a thousand services are better than one program
+  porque:
+    es: Para ellos, quizá.
+    en: For them, perhaps.
+- texto:
+    es: Que necesitas cuatro servicios, en proporción
+    en: That you need four services, in proportion
+  porque:
+    es: No va por proporciones.
+    en: It does not go by proportions.
+- texto:
+    es: Que te faltan 2988 ingenieros
+    en: That you are 2988 engineers short
+  porque:
+    es: No es el objetivo.
+    en: That is not the goal.
+- texto:
+    es: Qué problemas tienen ellos, para saber si son los tuyos
+    en: Which problems they have, to see whether they are yours
+  correcta: true
+  porque:
+    es: Se mira el motivo, no el resultado.
+    en: You look at the reason, not the result.
+pistas:
+- es: Lee el "por qué" y no solo el "qué".
+  en: Read the "why" and not only the "what".
+explicacion:
+  es: Copiar una solución sin su problema es la moda.
+  en: Copying a solution without its problem is fashion.

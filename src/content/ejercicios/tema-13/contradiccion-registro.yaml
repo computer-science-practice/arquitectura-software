@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- registro-de-decision
+- senales-de-cambio
+enunciado:
+  es: 'Un registro dice: "Monolito modular. Se revisará si hay **más de tres equipos** o si una parte
+    necesita **ampliarse sola**". Hoy hay tres equipos, y en cada pico se copia todo el programa solo
+    por el buscador. ¿Toca revisarlo?'
+  en: 'A record says: "Modular monolith. To be reviewed if there are **more than three teams** or if a
+    part needs **to be enlarged on its own**". Today there are three teams, and at each peak the whole
+    program is copied just because of search. Is it time to review?'
+opciones:
+- texto:
+    es: 'No: solo hay tres equipos'
+    en: 'No: there are only three teams'
+  porque:
+    es: Basta con una de las dos.
+    en: Either of the two is enough.
+- texto:
+    es: 'No: hacen falta las dos condiciones'
+    en: 'No: both conditions are needed'
+  porque:
+    es: El registro dice "o".
+    en: The record says "or".
+- texto:
+    es: 'Sí: se cumple la segunda condición'
+    en: 'Yes: the second condition is met'
+  correcta: true
+  porque:
+    es: El buscador pide ampliarse solo.
+    en: Search asks to be enlarged on its own.
+- texto:
+    es: Sí, y hay que pasar a microservicios
+    en: Yes, and it must become microservices
+  porque:
+    es: Revisar no es cambiarlo todo.
+    en: Reviewing is not changing everything.
+pistas:
+- es: Lee bien la "o".
+  en: Read the "or" carefully.
+explicacion:
+  es: Una condición escrita evita discutir si toca o no.
+  en: A written condition avoids arguing about whether it is time.

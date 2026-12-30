@@ -1,0 +1,45 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- trampas-al-elegir
+- elegir-por-lo-que-necesita
+enunciado:
+  es: 'Un compañero escribe: "Propongo microservicios para la web del club de ajedrez. Los usan las empresas
+    más grandes y así aprendemos". Di qué trampas ves y qué le preguntarías antes de decidir.'
+  en: 'A colleague writes: "I propose microservices for the chess club''s website. The biggest companies
+    use them and we would learn". Say which traps you see and what you would ask before deciding.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 40
+  max: 90
+criterios:
+- es: Nombra la moda, con el trozo de la frase que lo muestra
+  en: It names fashion, with the bit of the sentence that shows it
+- es: Nombra el currículo
+  en: It names the CV
+- es: Propone al menos una pregunta sobre lo que necesita el club
+  en: It proposes at least one question about what the club needs
+ejemplo:
+  es: 'Veo dos trampas. La primera es la moda: "los usan las empresas más grandes". Sus problemas no son
+    los de un club de ajedrez. La segunda es el currículo: "así aprendemos". Aprender está bien, pero
+    no es un motivo para que el club lo pague.
+
+
+    Yo le preguntaría cuánta gente entra al día, quién va a mantener la web y qué parte necesita algo
+    distinto de las demás. Si las respuestas son "poca", "nosotros dos" y "ninguna", basta con un monolito
+    ordenado.'
+  en: 'I see two traps. The first is fashion: "the biggest companies use them". Their problems are not
+    those of a chess club. The second is the CV: "we would learn". Learning is fine, but it is not a reason
+    for the club to pay for it.
+
+
+    I would ask how many people visit each day, who will maintain the website and which part needs something
+    different from the rest. If the answers are "few", "the two of us" and "none", a tidy monolith is
+    enough.'
+pistas:
+- es: Separa los motivos del club de los del compañero.
+  en: Separate the club's reasons from the colleague's.
+explicacion:
+  es: Una buena pregunta convence más que un "no".
+  en: A good question convinces more than a "no".

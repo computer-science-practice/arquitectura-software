@@ -1,0 +1,23 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- senales-de-cambio
+- empezar-por-lo-sencillo
+enunciado:
+  es: Una empresa crece. Ordena sus decisiones, de cuando era pequeña a hoy.
+  en: A company grows. Put its decisions in order, from when it was small to today.
+pasos:
+- es: 'Dos personas: un monolito modular'
+  en: 'Two people: a modular monolith'
+- es: 'El informe nocturno se complica: una tubería dentro'
+  en: 'The nightly report gets complicated: a pipeline inside'
+- es: 'Cuatro equipos se estorban: servicios grandes'
+  en: 'Four teams get in each other''s way: large services'
+- es: 'Los pagos piden una auditoría propia: se separan con sus datos'
+  en: 'Payments need their own audit: they are separated with their data'
+pistas:
+- es: Cada cambio llega con su problema.
+  en: Each change arrives with its problem.
+explicacion:
+  es: Ningún paso se dio "por si acaso".
+  en: No step was taken "just in case".

@@ -1,0 +1,64 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- elegir-por-lo-que-necesita
+- donde-viven-los-datos
+- gente-y-dinero
+enunciado:
+  es: Cada empresa se saltó una pregunta del método. ¿Cuál?
+  en: Each company skipped one question of the method. Which one?
+grupos:
+- id: nec
+  nombre:
+    es: ¿Qué necesita?
+    en: What does it need?
+- id: dat
+  nombre:
+    es: ¿Dónde viven los datos?
+    en: Where does the data live?
+- id: gen
+  nombre:
+    es: ¿Con quién y con cuánto?
+    en: With whom and with how much?
+elementos:
+- texto:
+    es: Cobro y reserva quedaron en dos servicios y a veces no cuadran
+    en: Charging and booking ended up in two services and sometimes do not match
+  grupo: dat
+  porque:
+    es: Iban en una transacción.
+    en: They belonged in one transaction.
+- texto:
+    es: Hizo ocho servicios y, al final, los ocho escriben en la misma tabla
+    en: It made eight services and, in the end, all eight write to the same table
+  grupo: dat
+  porque:
+    es: Nadie decidió el dueño.
+    en: Nobody decided the owner.
+- texto:
+    es: Montó algo que solo entendía una consultora que ya se ha ido
+    en: It set up something only a consultancy that has left understood
+  grupo: gen
+  porque:
+    es: Nadie puede llevarlo.
+    en: Nobody can run it.
+- texto:
+    es: El sistema gasta en máquinas el triple de lo que ingresa
+    en: The system spends three times its income on machines
+  grupo: gen
+  porque:
+    es: Nadie miró el dinero.
+    en: Nobody looked at the money.
+- texto:
+    es: Aguanta un millón de visitas y recibe treinta
+    en: It can cope with a million visits and gets thirty
+  grupo: nec
+  porque:
+    es: Nadie preguntó cuántas.
+    en: Nobody asked how many.
+pistas:
+- es: ¿Qué se habría evitado con una pregunta?
+  en: What would one question have avoided?
+explicacion:
+  es: Las cinco preguntas cuestan una tarde.
+  en: The five questions cost an afternoon.

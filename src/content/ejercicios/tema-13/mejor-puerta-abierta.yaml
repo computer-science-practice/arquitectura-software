@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- empezar-por-lo-sencillo
+- trampas-al-elegir
+enunciado:
+  es: Quizá dentro de dos años haya que separar Pagos. ¿Qué puedes hacer **hoy** que cueste poco y ayude
+    ese día?
+  en: In two years Payments may have to be separated. What can you do **today** that costs little and
+    helps then?
+opciones:
+- texto:
+    es: Sacarlo ya a un servicio, aunque nadie lo necesite
+    en: Move it to a service now, even if nobody needs it
+  porque:
+    es: Se paga dos años de más.
+    en: Two extra years are paid for.
+- texto:
+    es: Repartir su código por las capas
+    en: Spread its code over the layers
+  porque:
+    es: Lo enreda.
+    en: It tangles it.
+- texto:
+    es: Que Pagos sea un módulo con su entrada y sus tablas
+    en: Make Payments a module with its entrance and its tables
+  correcta: true
+  porque:
+    es: Sirve ya, y saldrá con poco trabajo.
+    en: It is useful now, and will come out easily.
+- texto:
+    es: 'Nada: ya se verá'
+    en: 'Nothing: we will see'
+  porque:
+    es: Podría estar enredado para entonces.
+    en: It might be tangled by then.
+pistas:
+- es: Algo que merezca la pena aunque ese día no llegue.
+  en: Something worthwhile even if that day never comes.
+explicacion:
+  es: Dejar la puerta abierta no es construir la casa entera.
+  en: Leaving the door open is not building the whole house.

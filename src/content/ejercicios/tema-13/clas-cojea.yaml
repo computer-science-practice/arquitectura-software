@@ -1,0 +1,62 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- estilos-comparados
+enunciado:
+  es: ¿En qué cojea cada estilo? Pon cada problema con el suyo.
+  en: Where does each style limp? Put each problem with its own.
+grupos:
+- id: cap
+  nombre:
+    es: Monolito en capas
+    en: Layered monolith
+- id: eve
+  nombre:
+    es: Dirigido por eventos
+    en: Event-driven
+- id: mic
+  nombre:
+    es: Microservicios
+    en: Microservices
+elementos:
+- texto:
+    es: Nadie sabe decir qué pasa después
+    en: Nobody can say what happens next
+  grupo: eve
+  porque:
+    es: No se ve el recorrido.
+    en: The route cannot be seen.
+- texto:
+    es: No se puede ampliar solo una parte
+    en: You cannot enlarge just one part
+  grupo: cap
+  porque:
+    es: Es un solo programa.
+    en: It is a single program.
+- texto:
+    es: Treinta programas que vigilar
+    en: Thirty programs to watch
+  grupo: mic
+  porque:
+    es: Cuesta dinero y gente.
+    en: It costs money and people.
+- texto:
+    es: Las transacciones que cruzan dos partes desaparecen
+    en: Transactions crossing two parts disappear
+  grupo: mic
+  porque:
+    es: Cada uno tiene sus datos.
+    en: Each has its data.
+- texto:
+    es: Añadir un campo toca todas las capas
+    en: Adding a field touches every layer
+  grupo: cap
+  porque:
+    es: Está dividido por técnica.
+    en: It is divided by technique.
+pistas:
+- es: Piensa en lo que se paga.
+  en: Think about what is paid.
+explicacion:
+  es: Quien solo cuenta ventajas está vendiendo.
+  en: Whoever tells only advantages is selling.
