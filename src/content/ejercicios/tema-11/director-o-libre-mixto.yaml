@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- con-director
+- sin-director
+- eventos-donde-hacen-falta
+enunciado:
+  es: Comprar una entrada tiene tres pasos que se deshacen si algo falla. Además, cinco equipos quieren
+    saber cuándo se ha vendido una. ¿Qué diseño encaja mejor?
+  en: Buying a ticket has three steps that are undone if something fails. Also, five teams want to know
+    when one has been sold. Which design fits best?
+opciones:
+- texto:
+    es: Todo sin director, con ocho servicios que reaccionan
+    en: Everything without a director, with eight services reacting
+  porque:
+    es: Deshacer los pasos sería muy difícil.
+    en: Undoing the steps would be very hard.
+- texto:
+    es: Un director que haga la compra y mande además una orden a cada uno de los cinco
+    en: A director that runs the purchase and also sends a command to each of the five
+  porque:
+    es: Habría que tocarlo con cada interesado.
+    en: It would have to change with each interested party.
+- texto:
+    es: Que los cinco pregunten cada segundo si hay ventas
+    en: The five asking every second whether there are sales
+  porque:
+    es: Muchas llamadas para nada.
+    en: Many calls for nothing.
+- texto:
+    es: Un director para la compra, que al final publica "entrada vendida"
+    en: A director for the purchase, which finally publishes "ticket sold"
+  correcta: true
+  porque:
+    es: Control donde hace falta y libertad donde no.
+    en: Control where it is needed and freedom where it is not.
+pistas:
+- es: Hay dos necesidades distintas.
+  en: There are two different needs.
+explicacion:
+  es: No hay que elegir uno para todo.
+  en: You do not have to choose one for everything.

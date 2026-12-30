@@ -1,0 +1,83 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- eventos-donde-hacen-falta
+- evento-con-datos
+- no-se-ve-el-recorrido
+enunciado:
+  es: 'Un hospital tiene un servicio de Análisis. Cuando hay un resultado, hoy llama y espera a cuatro:
+    Historial, Avisos al paciente, Facturas y Estadísticas. Si cae Estadísticas, los médicos no ven los
+    resultados. Un arquitecto quiere que **todo** el hospital funcione por eventos, incluida la búsqueda
+    de un historial. Di qué pasarías a eventos y qué no, qué datos pondrías en el evento y cómo te enterarías
+    de los fallos.'
+  en: 'A hospital has a Tests service. When there is a result, today it calls and waits for four: Records,
+    Patient notices, Invoices and Statistics. If Statistics goes down, doctors cannot see the results.
+    An architect wants the **whole** hospital to run on events, including looking up a record. Say what
+    you would move to events and what not, which data you would put in the event and how you would find
+    out about failures.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 120
+  max: 220
+criterios:
+- es: Publica un hecho como "resultado listo" y lo justifica
+  en: It publishes a fact such as "result ready" and justifies it
+- es: Deja la búsqueda del historial como llamada, con su razón
+  en: It leaves record lookup as a call, with its reason
+- es: Decide los datos del evento y protege los médicos
+  en: It decides the event's data and protects the medical ones
+- es: Explica cómo se detecta un receptor que falla
+  en: It explains how a failing receiver is detected
+- es: Nombra un precio que se paga
+  en: It names a price that is paid
+ejemplo:
+  es: 'Publicaría un evento, "ResultadoListo", y los cuatro servicios se apuntarían. El resultado interesa
+    a varios y Análisis no necesita que le contesten. Si cae Estadísticas, su evento espera en la cola
+    y los médicos ven los resultados igual.
+
+
+    La búsqueda de un historial no la pasaría a eventos. Un médico pregunta y necesita la respuesta en
+    ese momento, así que es una llamada. Convertirla en dos eventos daría la misma espera y sería más
+    difícil de seguir.
+
+
+    En el evento pondría el número de la prueba, el del paciente y la fecha. El resultado no: es un dato
+    médico y lo leerían también Facturas y Estadísticas. Historial, que sí tiene permiso, lo pediría con
+    una llamada.
+
+
+    Para los fallos, cada receptor reintentaría unas veces. Si sigue fallando, el evento se aparta y salta
+    un aviso. También vigilaría cuántos eventos lleva cada uno sin leer. Historial sería el más urgente,
+    porque de él depende un tratamiento.
+
+
+    El precio es que ya no habrá un sitio donde leer todo lo que pasa con un resultado. Lo apuntaría en
+    un dibujo, y cada evento llevaría un identificador para seguirlo.'
+  en: 'I would publish an event, "ResultReady", and the four services would sign up. The result interests
+    several and Tests does not need an answer. If Statistics goes down, its event waits in the queue and
+    doctors still see the results.
+
+
+    I would not move record lookup to events. A doctor asks and needs the answer right then, so it is
+    a call. Turning it into two events would give the same wait and be harder to follow.
+
+
+    In the event I would put the test number, the patient number and the date. Not the result: it is medical
+    data and Invoices and Statistics would read it too. Records, which does have permission, would request
+    it with a call.
+
+
+    For failures, each receiver would retry a few times. If it keeps failing, the event is put aside and
+    an alert goes off. I would also watch how many unread events each one has. Records would be the most
+    urgent, because a treatment depends on it.
+
+
+    The price is that there will no longer be one place to read everything that happens with a result.
+    I would note it in a drawing, and each event would carry an identifier to follow it.'
+pistas:
+- es: Separa lo que se cuenta de lo que se pregunta.
+  en: Separate what is told from what is asked.
+explicacion:
+  es: Los eventos quitan esperas que sobraban, no las que hacen falta.
+  en: Events remove the waits that were not needed, not the ones that are.

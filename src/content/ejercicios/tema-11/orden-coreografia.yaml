@@ -1,0 +1,22 @@
+tipo: ordenar
+dificultad: baja
+conceptos:
+- sin-director
+enunciado:
+  es: Una floristería trabaja sin director. Ordena los eventos de un ramo.
+  en: A florist works without a director. Put the events for a bouquet in order.
+pasos:
+- es: Ramo pagado
+  en: Bouquet paid for
+- es: Ramo preparado
+  en: Bouquet prepared
+- es: Ramo recogido por el repartidor
+  en: Bouquet collected by the courier
+- es: Ramo entregado
+  en: Bouquet delivered
+pistas:
+- es: Cada parte reacciona al hecho anterior.
+  en: Each part reacts to the previous fact.
+explicacion:
+  es: 'Nadie tiene escrita esta lista entera: sale de las reacciones.'
+  en: 'Nobody has this whole list written down: it comes from the reactions.'

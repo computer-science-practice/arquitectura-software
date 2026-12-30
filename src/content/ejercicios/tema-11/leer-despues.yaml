@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- coherencia-final
+- evento
+enunciado:
+  es: Borras una foto y se publica "foto borrada". El buscador reacciona dos segundos después. Buscas
+    al momento y aún sale. ¿Qué es?
+  en: You delete a photo and "photo deleted" is published. The search engine reacts two seconds later.
+    You search right away and it still shows. What is it?
+opciones:
+- texto:
+    es: 'Coherencia final: lo normal en este estilo'
+    en: 'Eventual consistency: normal in this style'
+  correcta: true
+  porque:
+    es: El buscador se pondrá al día.
+    en: The search engine will catch up.
+- texto:
+    es: Un evento perdido, que hay que volver a publicar
+    en: A lost event, which must be published again
+  porque:
+    es: Llega dos segundos después.
+    en: It arrives two seconds later.
+- texto:
+    es: Una cadena sin fin
+    en: An endless chain
+  porque:
+    es: No vuelve al principio.
+    en: It does not go back to the start.
+- texto:
+    es: Que falta un director
+    en: That a director is missing
+  porque:
+    es: Con él también tardaría.
+    en: It would take time with one too.
+pistas:
+- es: ¿Se arregla solo?
+  en: Does it fix itself?
+explicacion:
+  es: Hay que decidir si ese rato molesta.
+  en: You have to decide whether that while is a nuisance.

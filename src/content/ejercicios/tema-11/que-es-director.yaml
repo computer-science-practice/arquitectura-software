@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- con-director
+enunciado:
+  es: ¿Qué hace el **director** de un proceso?
+  en: What does the **director** of a process do?
+opciones:
+- texto:
+    es: Hace él mismo todo el trabajo de las demás partes
+    en: It does all the other parts' work itself
+  porque:
+    es: El trabajo lo hacen las partes.
+    en: The parts do the work.
+- texto:
+    es: Conoce los pasos y manda cada orden
+    en: It knows the steps and sends each command
+  correcta: true
+  porque:
+    es: Espera la respuesta y decide el siguiente.
+    en: It waits for the answer and decides the next one.
+- texto:
+    es: Guarda los datos de todos los servicios
+    en: It stores all the services' data
+  porque:
+    es: Cada uno guarda los suyos.
+    en: Each stores its own.
+- texto:
+    es: Escucha eventos y no decide nada
+    en: It listens to events and decides nothing
+  porque:
+    es: Decidir es su trabajo.
+    en: Deciding is its job.
+pistas:
+- es: Como quien dirige una orquesta.
+  en: Like the conductor of an orchestra.
+explicacion:
+  es: También se le llama orquestación.
+  en: It is also called orchestration.

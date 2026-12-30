@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- evento-u-orden
+- llamada-que-espera
+enunciado:
+  es: Tienda publica "se necesita el precio del producto 5", se queda parada y espera otro evento con
+    el precio. ¿Qué ha conseguido?
+  en: Shop publishes "price of product 5 needed", stops and waits for another event with the price. What
+    has it achieved?
+opciones:
+- texto:
+    es: Evitar que falle
+    en: Preventing it from failing
+  porque:
+    es: Puede fallar igual.
+    en: It may fail just the same.
+- texto:
+    es: No depender de Precios, porque no la nombra
+    en: Not depending on Prices, because it does not name it
+  porque:
+    es: Si Precios cae, no avanza.
+    en: If Prices goes down, it does not move on.
+- texto:
+    es: Una llamada que espera, pero más difícil de seguir
+    en: A call that waits, but harder to follow
+  correcta: true
+  porque:
+    es: Sigue parada sin la respuesta.
+    en: It is still stopped without the answer.
+- texto:
+    es: Que sea más rápido, porque un evento nunca espera a nadie
+    en: Being faster, because an event never waits for anyone
+  porque:
+    es: Hay dos viajes y la misma espera.
+    en: There are two trips and the same wait.
+pistas:
+- es: ¿Puede seguir sin la respuesta?
+  en: Can it go on without the answer?
+explicacion:
+  es: Si hace falta la respuesta, se pregunta con una llamada.
+  en: If the answer is needed, you ask with a call.

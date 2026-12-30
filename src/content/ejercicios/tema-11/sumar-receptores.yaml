@@ -1,0 +1,23 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- emisor-y-receptor
+- eventos-donde-hacen-falta
+enunciado:
+  es: Al publicar un artículo, la web llama uno tras otro a cuatro servicios que tardan 100 ms cada uno,
+    y luego contesta. Se cambia por un evento, que tarda 5 ms en publicarse. ¿Cuántos milisegundos menos
+    espera quien escribe?
+  en: When an article is published, the website calls four services one after another, each taking 100
+    ms, and then answers. It is replaced by an event, which takes 5 ms to publish. How many fewer milliseconds
+    does the writer wait?
+respuestas:
+  es:
+  - '395'
+  en:
+  - '395'
+pistas:
+- es: Antes esperaba a los cuatro; ahora, solo a publicar.
+  en: Before, it waited for all four; now, only for publishing.
+explicacion:
+  es: 4 · 100 - 5 = 395 ms. El trabajo se hace igual, pero nadie lo espera.
+  en: 4 · 100 - 5 = 395 ms. The work is still done, but nobody waits for it.

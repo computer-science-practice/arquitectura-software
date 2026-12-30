@@ -1,0 +1,61 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- evento-con-datos
+- evento-con-identificador
+enunciado:
+  es: '"Pedido enviado" lo escuchan ocho servicios. Siete usan la ciudad y el peso. ¿Qué va dentro del
+    evento?'
+  en: '"Order shipped" is heard by eight services. Seven use the city and the weight. What goes inside
+    the event?'
+grupos:
+- id: den
+  nombre:
+    es: Dentro
+    en: Inside
+- id: fue
+  nombre:
+    es: Fuera, que lo pida quien lo necesite
+    en: Outside, for whoever needs it to ask
+elementos:
+- texto:
+    es: La ciudad
+    en: The city
+  grupo: den
+  porque:
+    es: La usan casi todos.
+    en: Almost all use it.
+- texto:
+    es: El peso
+    en: The weight
+  grupo: den
+  porque:
+    es: Lo usan casi todos.
+    en: Almost all use it.
+- texto:
+    es: Las doce fotos de cada producto
+    en: The twelve photos of each product
+  grupo: fue
+  porque:
+    es: Pesan mucho y casi nadie las pide.
+    en: They are heavy and hardly anyone wants them.
+- texto:
+    es: El número de tarjeta
+    en: The card number
+  grupo: fue
+  porque:
+    es: Nadie más debe verlo.
+    en: Nobody else should see it.
+- texto:
+    es: El número de pedido
+    en: The order number
+  grupo: den
+  porque:
+    es: Sin él no se sabe cuál es.
+    en: Without it you do not know which one.
+pistas:
+- es: Lo que casi todos necesitan y nada delicado.
+  en: What almost all need and nothing sensitive.
+explicacion:
+  es: Es el término medio entre los dos tipos de evento.
+  en: It is the middle ground between both kinds of event.

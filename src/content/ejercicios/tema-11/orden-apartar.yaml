@@ -1,0 +1,26 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- evento-que-falla
+enunciado:
+  es: Un evento falla siempre. Ordena lo que conviene que pase.
+  en: An event always fails. Put in order what should happen.
+pasos:
+- es: El receptor lo intenta y falla
+  en: The receiver tries it and fails
+- es: Lo reintenta unas pocas veces, cada vez con más espera
+  en: It retries a few times, waiting longer each time
+- es: Se aparta a una cola de fallidos
+  en: It is put aside in a queue of failed events
+- es: Salta un aviso para el equipo
+  en: An alert goes to the team
+- es: Alguien arregla la causa
+  en: Someone fixes the cause
+- es: Se vuelve a procesar el evento apartado
+  en: The event put aside is processed again
+pistas:
+- es: Primero se intenta, después se aparta.
+  en: First you try, then you put it aside.
+explicacion:
+  es: Mientras, los demás eventos siguen pasando.
+  en: Meanwhile, the other events keep going through.

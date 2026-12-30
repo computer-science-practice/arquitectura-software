@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- emisor-y-receptor
+enunciado:
+  es: ¿Qué sabe el **emisor** de quienes escuchan su evento?
+  en: What does the **sender** know about those listening to its event?
+opciones:
+- texto:
+    es: El resultado de lo que ha hecho cada uno
+    en: The result of what each one did
+  porque:
+    es: Sigue con lo suyo sin esperar.
+    en: It carries on without waiting.
+- texto:
+    es: La lista completa, con sus direcciones
+    en: The full list, with their addresses
+  porque:
+    es: Así tendría que cambiar con cada uno.
+    en: Then it would have to change with each one.
+- texto:
+    es: Que son exactamente tres
+    en: That there are exactly three
+  porque:
+    es: Puede haber ninguno o cien.
+    en: There may be none or a hundred.
+- texto:
+    es: 'Nada: ni quiénes son ni qué harán'
+    en: 'Nothing: neither who they are nor what they will do'
+  correcta: true
+  porque:
+    es: Por eso se pueden añadir sin tocarlo.
+    en: That is why they can be added without touching it.
+pistas:
+- es: Como un altavoz en una estación.
+  en: Like a loudspeaker in a station.
+explicacion:
+  es: El receptor es quien se apunta.
+  en: The receiver is the one who signs up.

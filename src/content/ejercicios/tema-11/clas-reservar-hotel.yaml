@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- eventos-donde-hacen-falta
+enunciado:
+  es: En un hotel, ¿evento o llamada que espera?
+  en: In a hotel, event or call that waits?
+grupos:
+- id: eve
+  nombre:
+    es: Evento
+    en: Event
+- id: lla
+  nombre:
+    es: Llamada
+    en: Call
+elementos:
+- texto:
+    es: Ofrecer una encuesta después de la salida
+    en: Offering a survey after check-out
+  grupo: eve
+  porque:
+    es: Puede llegar mañana.
+    en: It may arrive tomorrow.
+- texto:
+    es: Mirar si queda habitación antes de confirmar
+    en: Checking there is a room before confirming
+  grupo: lla
+  porque:
+    es: Hace falta el sí o el no.
+    en: The yes or no is needed.
+- texto:
+    es: Contar a Limpieza que una habitación ha quedado libre
+    en: Telling Cleaning that a room is now empty
+  grupo: eve
+  porque:
+    es: Que reaccione cuando pueda.
+    en: It can react when able.
+- texto:
+    es: Que Informes sume una noche más
+    en: Reports adding one more night
+  grupo: eve
+  porque:
+    es: Nadie espera por eso.
+    en: Nobody waits for that.
+- texto:
+    es: Comprobar que el código de descuento vale
+    en: Checking that the discount code is valid
+  grupo: lla
+  porque:
+    es: Cambia el precio que se cobra.
+    en: It changes the price charged.
+pistas:
+- es: ¿Se puede seguir sin saber la respuesta?
+  en: Can you go on without knowing the answer?
+explicacion:
+  es: Los dos caben en el mismo sistema.
+  en: Both fit in the same system.

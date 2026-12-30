@@ -1,0 +1,23 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- con-director
+- sin-director
+enunciado:
+  es: Un proceso tiene 4 pasos, cada uno en un servicio. Con director hay una orden y una respuesta por
+    paso. Sin director, empieza un evento y cada paso publica otro, menos el último. ¿Cuántos mensajes
+    **más** hay con director?
+  en: A process has 4 steps, each in a service. With a director there is a command and an answer per step.
+    Without one, an event starts it and each step publishes another, except the last. How many **more**
+    messages are there with a director?
+respuestas:
+  es:
+  - '4'
+  en:
+  - '4'
+pistas:
+- es: 'Cuenta 4 órdenes y 4 respuestas. Sin director: el del principio y los de tres pasos.'
+  en: 'Count 4 commands and 4 answers. Without a director: the first and those of three steps.'
+explicacion:
+  es: Con director, 8. Sin director, 1 + 3 = 4. La diferencia es 4.
+  en: With a director, 8. Without one, 1 + 3 = 4. The difference is 4.

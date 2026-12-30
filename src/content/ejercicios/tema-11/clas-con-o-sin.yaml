@@ -1,0 +1,59 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- con-director
+- sin-director
+enunciado:
+  es: ¿Con director o sin director?
+  en: With or without a director?
+grupos:
+- id: con
+  nombre:
+    es: Con director
+    en: With a director
+- id: sin
+  nombre:
+    es: Sin director
+    en: Without a director
+elementos:
+- texto:
+    es: Una temperatura que leen el panel, la alarma y el historial
+    en: A temperature read by the panel, the alarm and the history
+  grupo: sin
+  porque:
+    es: Son independientes.
+    en: They are independent.
+- texto:
+    es: Un préstamo con siete comprobaciones en orden
+    en: A loan with seven checks in order
+  grupo: con
+  porque:
+    es: Pasos y decisiones.
+    en: Steps and decisions.
+- texto:
+    es: Una mudanza que hay que anular si falla el camión
+    en: A removal that must be cancelled if the lorry fails
+  grupo: con
+  porque:
+    es: Hay vuelta atrás.
+    en: There is undoing.
+- texto:
+    es: Que varios se enteren de una nota nueva
+    en: Several finding out about a new mark
+  grupo: sin
+  porque:
+    es: Reaccionan por libre.
+    en: They react freely.
+- texto:
+    es: Un trámite del que la gente pregunta cómo va
+    en: A procedure people ask the progress of
+  grupo: con
+  porque:
+    es: Alguien lleva la cuenta.
+    en: Someone keeps track.
+pistas:
+- es: ¿Hay pasos, errores y vuelta atrás?
+  en: Are there steps, errors and undoing?
+explicacion:
+  es: Se elige proceso a proceso, no para todo el sistema.
+  en: You choose process by process, not for the whole system.

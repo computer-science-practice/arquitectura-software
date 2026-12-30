@@ -1,0 +1,59 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- evento-con-datos
+- evento-con-identificador
+enunciado:
+  es: ¿Qué clase de evento va mejor?
+  en: Which kind of event suits best?
+grupos:
+- id: dat
+  nombre:
+    es: Con datos
+    en: With data
+- id: ide
+  nombre:
+    es: Con identificador
+    en: With an identifier
+elementos:
+- texto:
+    es: La ficha pesa 30 MB y casi nadie la abre
+    en: The record weighs 30 MB and hardly anyone opens it
+  grupo: ide
+  porque:
+    es: Se pide si hace falta.
+    en: It is requested if needed.
+- texto:
+    es: Hay 500 receptores y todos usan los mismos dos campos
+    en: There are 500 receivers and all use the same two fields
+  grupo: dat
+  porque:
+    es: Serían 500 llamadas de vuelta.
+    en: There would be 500 calls back.
+- texto:
+    es: Hay que recordar el precio que se aceptó aquel día
+    en: The price accepted that day must be remembered
+  grupo: dat
+  porque:
+    es: Son los datos de entonces.
+    en: It is data from then.
+- texto:
+    es: Los receptores tienen que funcionar aunque el emisor esté caído
+    en: Receivers must work even if the sender is down
+  grupo: dat
+  porque:
+    es: No tienen que preguntar.
+    en: They do not have to ask.
+- texto:
+    es: Son datos médicos y solo uno de los diez receptores tiene permiso
+    en: It is medical data and only one of the ten receivers has permission
+  grupo: ide
+  porque:
+    es: Los demás no lo ven.
+    en: The others do not see it.
+pistas:
+- es: Piensa en las llamadas de vuelta, el tamaño y quién lo lee.
+  en: Think about calls back, size and who reads it.
+explicacion:
+  es: Se decide evento a evento.
+  en: You decide event by event.

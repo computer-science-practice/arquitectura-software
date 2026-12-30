@@ -1,0 +1,59 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- dirigida-por-eventos
+- no-se-ve-el-recorrido
+enunciado:
+  es: ¿Ventaja o problema de usar eventos?
+  en: Advantage or problem of using events?
+grupos:
+- id: ven
+  nombre:
+    es: Ventaja
+    en: Advantage
+- id: pro
+  nombre:
+    es: Problema
+    en: Problem
+elementos:
+- texto:
+    es: El emisor no se entera de que un receptor ha fallado
+    en: The sender does not find out a receiver has failed
+  grupo: pro
+  porque:
+    es: Nadie dice "hecho".
+    en: Nobody says "done".
+- texto:
+    es: Ningún código cuenta todo lo que pasa
+    en: No code tells everything that happens
+  grupo: pro
+  porque:
+    es: No se ve el recorrido.
+    en: The route cannot be seen.
+- texto:
+    es: Se añade un receptor sin tocar el emisor
+    en: A receiver is added without touching the sender
+  grupo: ven
+  porque:
+    es: No se conocen.
+    en: They do not know each other.
+- texto:
+    es: El emisor sigue aunque un receptor esté apagado
+    en: The sender carries on even if a receiver is off
+  grupo: ven
+  porque:
+    es: Los eventos esperan.
+    en: The events wait.
+- texto:
+    es: Hay muchos recorridos que probar
+    en: There are many routes to test
+  grupo: pro
+  porque:
+    es: Depende de quién escuche.
+    en: It depends on who is listening.
+pistas:
+- es: No saber quién escucha tiene dos caras.
+  en: Not knowing who is listening has two sides.
+explicacion:
+  es: La misma separación que da libertad quita visión.
+  en: The same separation that gives freedom takes away visibility.

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- cadena-sin-fin
+enunciado:
+  es: '"Precio cambiado" hace que se actualice el catálogo, y al actualizarse se vuelve a publicar "precio
+    cambiado". ¿Qué es esto?'
+  en: '"Price changed" makes the catalogue update, and when it updates "price changed" is published again.
+    What is this?'
+opciones:
+- texto:
+    es: Una transacción
+    en: A transaction
+  porque:
+    es: Eso es todo o nada en una base de datos.
+    en: That is all or nothing in a database.
+- texto:
+    es: Una cadena sin fin
+    en: An endless chain
+  correcta: true
+  porque:
+    es: El segundo provoca el primero.
+    en: The second causes the first.
+- texto:
+    es: Un tiempo límite
+    en: A timeout
+  porque:
+    es: Nadie espera.
+    en: Nobody is waiting.
+- texto:
+    es: Un proceso con director
+    en: A process with a director
+  porque:
+    es: Nadie dirige.
+    en: Nobody directs.
+pistas:
+- es: ¿Cuándo se para?
+  en: When does it stop?
+explicacion:
+  es: Se corta publicando solo si el precio es distinto.
+  en: It is cut by publishing only if the price is different.

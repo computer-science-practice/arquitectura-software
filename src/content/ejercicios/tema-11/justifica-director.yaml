@@ -1,0 +1,60 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- con-director
+- sin-director
+- evento-que-falla
+enunciado:
+  es: 'Una empresa instala placas solares. Cada instalación pasa por: pedir el permiso, reservar al equipo,
+    cobrar la mitad y comprar las placas. Si el permiso se niega o el cobro falla, hay que deshacer lo
+    hecho. Los clientes llaman para saber cómo va. ¿Con director o sin él? Justifícalo y di qué pasa si
+    falla el cobro.'
+  en: 'A company installs solar panels. Each installation goes through: requesting the permit, booking
+    the team, charging half and buying the panels. If the permit is refused or the charge fails, what
+    has been done must be undone. Customers call to ask how it is going. With a director or without? Justify
+    it and say what happens if the charge fails.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 70
+  max: 140
+criterios:
+- es: Elige con director y lo apoya en los pasos o la vuelta atrás
+  en: It chooses a director and supports it with the steps or the undoing
+- es: Usa el dato de que los clientes preguntan
+  en: It uses the fact that customers ask
+- es: Cuenta qué órdenes manda el director si falla el cobro
+  en: It says which commands the director sends if the charge fails
+- es: Reconoce un inconveniente del director
+  en: It admits a drawback of the director
+ejemplo:
+  es: 'Lo haría con director. Hay cuatro pasos en orden y, si uno falla, hay que deshacer los anteriores.
+    Alguien tiene que saber cuáles son. Además, los clientes preguntan cómo va lo suyo. El director lo
+    tiene apuntado; sin él, habría que mirar en cuatro servicios.
+
+
+    Si falla el cobro, el director recibe "rechazado". Entonces manda soltar al equipo reservado, cierra
+    el expediente del permiso y pide a Avisos que escriba al cliente. Las placas no se compran, porque
+    ese paso va después.
+
+
+    El inconveniente es que todo depende de esa pieza. Si se para, no avanza ninguna instalación. Guardaría
+    en una base de datos por qué paso va cada una, para que al volver siga donde estaba.'
+  en: 'I would use a director. There are four steps in order and, if one fails, the earlier ones must
+    be undone. Someone has to know which they are. Besides, customers ask how theirs is going. The director
+    has it noted; without it, four services would have to be checked.
+
+
+    If the charge fails, the director receives "rejected". It then sends a command to release the booked
+    team, closes the permit file and asks Notices to write to the customer. The panels are not bought,
+    because that step comes later.
+
+
+    The drawback is that everything depends on that piece. If it stops, no installation moves on. I would
+    store in a database which step each one is on, so that on returning it carries on where it was.'
+pistas:
+- es: ¿Quién sabría qué hay que deshacer?
+  en: Who would know what has to be undone?
+explicacion:
+  es: Pasos, errores y vuelta atrás piden que alguien lleve la cuenta.
+  en: Steps, errors and undoing call for someone to keep track.

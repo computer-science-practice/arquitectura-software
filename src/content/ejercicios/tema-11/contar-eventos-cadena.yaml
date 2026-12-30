@@ -1,0 +1,22 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- sin-director
+enunciado:
+  es: 'Sin director: "pedido creado" lo escuchan Almacén y Pagos. Cada uno publica un evento al terminar.
+    "Pago hecho" lo escuchan Facturas y Avisos, y "caja lista", solo Reparto. Ninguno de esos tres publica
+    nada. ¿Cuántas **entregas** a un receptor hay por pedido?'
+  en: 'Without a director: "order created" is heard by Warehouse and Payments. Each publishes an event
+    on finishing. "Payment made" is heard by Invoices and Notices, and "box ready" only by Delivery. None
+    of those three publishes anything. How many **deliveries** to a receiver are there per order?'
+respuestas:
+  es:
+  - '5'
+  en:
+  - '5'
+pistas:
+- es: Suma los receptores de cada evento.
+  en: Add up each event's receivers.
+explicacion:
+  es: '2 de "pedido creado", 2 de "pago hecho" y 1 de "caja lista": 5.'
+  en: '2 for "order created", 2 for "payment made" and 1 for "box ready": 5.'

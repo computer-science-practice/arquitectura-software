@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- evento-u-orden
+enunciado:
+  es: Un equipo publica el evento "TienesQueImprimirEtiqueta" y solo lo escucha Almacén. ¿Cuál es el problema?
+  en: A team publishes the event "YouMustPrintLabel" and only Warehouse listens. What is the problem?
+opciones:
+- texto:
+    es: Es una orden con forma de evento
+    en: It is a command in the shape of an event
+  correcta: true
+  porque:
+    es: El emisor ha decidido qué hace otro.
+    en: The sender has decided what another does.
+- texto:
+    es: El nombre es demasiado largo
+    en: The name is too long
+  porque:
+    es: No es cuestión de tamaño.
+    en: It is not a matter of length.
+- texto:
+    es: Falta el número de la etiqueta
+    en: The label number is missing
+  porque:
+    es: Aunque lo llevara, seguiría siendo una orden.
+    en: Even with it, it would still be a command.
+- texto:
+    es: Un evento tiene que tener por lo menos dos receptores
+    en: An event must have at least two receivers
+  porque:
+    es: Puede tener uno o ninguno.
+    en: It may have one or none.
+pistas:
+- es: ¿Cuenta un hecho?
+  en: Does it tell a fact?
+explicacion:
+  es: Mejor "PedidoPagado", y que Almacén decida; o una orden clara a Almacén.
+  en: Better "OrderPaid", letting Warehouse decide; or a clear command to Warehouse.

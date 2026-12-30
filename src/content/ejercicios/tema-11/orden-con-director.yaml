@@ -1,0 +1,27 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- con-director
+- evento-u-orden
+enunciado:
+  es: Un director organiza el alquiler de una furgoneta. La comprobación del carnet sale bien y el cobro
+    **falla**. Ordena los mensajes.
+  en: A director organises a van rental. The licence check goes well and the charge **fails**. Put the
+    messages in order.
+pasos:
+- es: El director manda "comprueba el carnet"
+  en: The director sends "check the licence"
+- es: Carnets contesta "es válido"
+  en: Licences answers "it is valid"
+- es: El director manda "cobra 90 €"
+  en: The director sends "charge 90 €"
+- es: Pagos contesta "rechazado"
+  en: Payments answers "rejected"
+- es: El director manda "avisa de que no se ha podido"
+  en: The director sends "say it could not be done"
+pistas:
+- es: Una orden, una respuesta, y el director decide.
+  en: A command, an answer, and the director decides.
+explicacion:
+  es: Ante el fallo, el director elige otro camino.
+  en: Faced with the failure, the director chooses another path.

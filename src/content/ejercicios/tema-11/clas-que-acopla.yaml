@@ -1,0 +1,60 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- evento-con-datos
+- emisor-y-receptor
+- lazos-del-codigo
+enunciado:
+  es: Tesorería escucha un evento de Matrículas. ¿La rompe cada cambio de Matrículas?
+  en: Treasury listens to an event from Enrolment. Does each change in Enrolment break it?
+grupos:
+- id: rom
+  nombre:
+    es: Puede romperla
+    en: May break it
+- id: 'no'
+  nombre:
+    es: No le afecta
+    en: Does not affect it
+elementos:
+- texto:
+    es: Reescribe por dentro cómo se calculan las plazas
+    en: It rewrites internally how places are worked out
+  grupo: 'no'
+  porque:
+    es: El evento es el mismo.
+    en: The event is the same.
+- texto:
+    es: Se muda a otra base de datos
+    en: It moves to another database
+  grupo: 'no'
+  porque:
+    es: Tesorería solo ve el evento.
+    en: Treasury only sees the event.
+- texto:
+    es: Añade al evento el campo `idioma`
+    en: It adds the `language` field to the event
+  grupo: 'no'
+  porque:
+    es: Tesorería no lo mira.
+    en: Treasury does not look at it.
+- texto:
+    es: Empieza a publicar el evento antes de confirmar la plaza
+    en: It starts publishing the event before confirming the place
+  grupo: rom
+  porque:
+    es: Ya no significa lo mismo.
+    en: It no longer means the same.
+- texto:
+    es: Quita del evento el campo `importe`, que Tesorería usa
+    en: It removes the `amount` field, which Treasury uses, from the event
+  grupo: rom
+  porque:
+    es: Le falta un dato.
+    en: It lacks data.
+pistas:
+- es: ¿Cambia lo que dice el evento o lo que significa?
+  en: Does what the event says, or means, change?
+explicacion:
+  es: Los eventos aflojan el lazo, pero no lo quitan.
+  en: Events loosen the tie but do not remove it.

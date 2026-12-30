@@ -1,0 +1,59 @@
+tipo: test
+dificultad: baja
+conceptos:
+- sin-director
+enunciado:
+  es: ¿Hay un director en este proceso?
+  en: Is there a director in this process?
+figura:
+  diagrama:
+    tipo: secuencia
+    participantes:
+      p: Pedidos|Orders
+      c: Cocina|Kitchen
+      r: Reparto|Delivery
+    mensajes:
+    - de: p
+      a: c
+      texto: pedido creado|order created
+      tipo: asincrono
+    - de: c
+      a: r
+      texto: comida lista|food ready
+      tipo: asincrono
+    - de: r
+      a: p
+      texto: pedido entregado|order delivered
+      tipo: asincrono
+opciones:
+- texto:
+    es: 'Sí: Reparto, porque termina'
+    en: 'Yes: Delivery, because it finishes'
+  porque:
+    es: Tampoco manda a nadie.
+    en: It does not command anybody either.
+- texto:
+    es: 'No: cada parte reacciona al evento anterior'
+    en: 'No: each part reacts to the previous event'
+  correcta: true
+  porque:
+    es: Es una coreografía.
+    en: It is a choreography.
+- texto:
+    es: 'Sí: es Pedidos'
+    en: 'Yes: it is Orders'
+  porque:
+    es: Solo cuenta un hecho; no manda.
+    en: It only tells a fact; it does not command.
+- texto:
+    es: 'Sí: es Cocina, porque está en medio'
+    en: 'Yes: it is Kitchen, because it is in the middle'
+  porque:
+    es: Estar en medio no es dirigir.
+    en: Being in the middle is not directing.
+pistas:
+- es: ¿Alguien manda órdenes?
+  en: Does anyone send commands?
+explicacion:
+  es: Los tres mensajes son hechos en pasado.
+  en: All three messages are facts in the past.

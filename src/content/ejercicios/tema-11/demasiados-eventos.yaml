@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- eventos-donde-hacen-falta
+- no-se-ve-el-recorrido
+enunciado:
+  es: Una web de fichas de animales tiene un equipo de tres. Guardar una ficha publica un evento que escucha
+    solo la parte que la guarda. Cada error cuesta un día de búsqueda. ¿Qué recomiendas?
+  en: An animal records website has a team of three. Saving a record publishes an event heard only by
+    the part that saves it. Every error takes a day to track down. What do you recommend?
+opciones:
+- texto:
+    es: Guardar con una llamada normal
+    en: Saving with an ordinary call
+  correcta: true
+  porque:
+    es: Solo hay un interesado, y se ve el recorrido.
+    en: There is only one interested party, and the route is visible.
+- texto:
+    es: Repartirlo en más servicios
+    en: Spreading it over more services
+  porque:
+    es: Costaría aún más seguirlo.
+    en: It would be even harder to follow.
+- texto:
+    es: Meter más datos en el evento
+    en: Putting more data in the event
+  porque:
+    es: El problema es seguir el recorrido.
+    en: The problem is following the route.
+- texto:
+    es: Poner además un director para cada ficha
+    en: Adding a director for each record too
+  porque:
+    es: Más piezas para lo mismo.
+    en: More pieces for the same thing.
+pistas:
+- es: ¿A cuántos les interesa el hecho?
+  en: How many are interested in the fact?
+explicacion:
+  es: Un evento con un solo interesado fijo suele ser una llamada con rodeos.
+  en: An event with a single fixed interested party is usually a roundabout call.

@@ -1,0 +1,59 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- sin-director
+- con-director
+enunciado:
+  es: ¿Con director o sin director?
+  en: With or without a director?
+grupos:
+- id: sin
+  nombre:
+    es: Sin director
+    en: Without a director
+- id: con
+  nombre:
+    es: Con director
+    en: With a director
+elementos:
+- texto:
+    es: Una pieza sabe por qué paso va cada pedido
+    en: One piece knows which step each order is on
+  grupo: con
+  porque:
+    es: Lleva la cuenta.
+    en: It keeps track.
+- texto:
+    es: Una pieza manda "cobra" y espera "cobrado"
+    en: One piece sends "charge" and waits for "charged"
+  grupo: con
+  porque:
+    es: Da órdenes.
+    en: It gives commands.
+- texto:
+    es: Nadie conoce el recorrido completo
+    en: Nobody knows the whole route
+  grupo: sin
+  porque:
+    es: Es la coreografía.
+    en: It is choreography.
+- texto:
+    es: Cada parte publica un evento al terminar y la siguiente reacciona
+    en: Each part publishes an event on finishing and the next reacts
+  grupo: sin
+  porque:
+    es: Nadie manda.
+    en: Nobody commands.
+- texto:
+    es: Se para una pieza y no avanza ningún proceso
+    en: One piece stops and no process moves on
+  grupo: con
+  porque:
+    es: Todo dependía de ella.
+    en: Everything depended on it.
+pistas:
+- es: ¿Hay alguien al mando?
+  en: Is anyone in charge?
+explicacion:
+  es: 'Director: control. Sin director: libertad.'
+  en: 'Director: control. No director: freedom.'

@@ -1,0 +1,65 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- evento-u-orden
+enunciado:
+  es: ¿Evento u orden?
+  en: Event or command?
+grupos:
+- id: eve
+  nombre:
+    es: Evento
+    en: Event
+- id: ord
+  nombre:
+    es: Orden
+    en: Command
+elementos:
+- texto:
+    es: Alarma apagada
+    en: Alarm switched off
+  grupo: eve
+  porque:
+    es: Es un hecho.
+    en: It is a fact.
+- texto:
+    es: Reserva la sala 4
+    en: Book room 4
+  grupo: ord
+  porque:
+    es: Puede salir que no.
+    en: The answer may be no.
+- texto:
+    es: Borra la cuenta
+    en: Delete the account
+  grupo: ord
+  porque:
+    es: Pide algo.
+    en: It asks for something.
+- texto:
+    es: Envía la factura
+    en: Send the invoice
+  grupo: ord
+  porque:
+    es: Pide algo.
+    en: It asks for something.
+- texto:
+    es: Alumno matriculado
+    en: Student enrolled
+  grupo: eve
+  porque:
+    es: Ya está hecho.
+    en: It is already done.
+- texto:
+    es: Factura pagada
+    en: Invoice paid
+  grupo: eve
+  porque:
+    es: Ya ha pasado.
+    en: It has already happened.
+pistas:
+- es: ¿Cuenta o pide?
+  en: Does it tell or ask?
+explicacion:
+  es: Los eventos van en pasado.
+  en: Events are in the past.

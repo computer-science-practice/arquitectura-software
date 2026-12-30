@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- cadena-sin-fin
+enunciado:
+  es: Agenda y Móvil se avisan de cada cambio de un contacto y copian el dato. Al cambiar un teléfono,
+    no paran de enviarse eventos. ¿Qué lo corta?
+  en: Diary and Phone tell each other about each change to a contact and copy the data. When a phone number
+    changes, they never stop sending events. What cuts it?
+opciones:
+- texto:
+    es: Enviar solo el identificador
+    en: Sending only the identifier
+  porque:
+    es: El bucle sería el mismo.
+    en: The loop would be the same.
+- texto:
+    es: Publicar solo si el dato guardado es distinto
+    en: Publishing only if the stored data is different
+  correcta: true
+  porque:
+    es: Al segundo aviso ya coincide y se para.
+    en: By the second notice it already matches and stops.
+- texto:
+    es: Que cada uno espere un minuto antes de publicar
+    en: Each waiting a minute before publishing
+  porque:
+    es: Seguiría sin fin, más despacio.
+    en: It would still be endless, only slower.
+- texto:
+    es: Añadir un tercer receptor
+    en: Adding a third receiver
+  porque:
+    es: Habría más eventos.
+    en: There would be more events.
+pistas:
+- es: ¿Ha cambiado algo la segunda vez?
+  en: Has anything changed the second time?
+explicacion:
+  es: Si no hay cambio, no hay hecho que contar.
+  en: With no change, there is no fact to tell.

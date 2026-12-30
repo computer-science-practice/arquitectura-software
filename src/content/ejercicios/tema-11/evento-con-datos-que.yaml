@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- evento-con-datos
+enunciado:
+  es: Un evento lleva el número de pedido, los productos, la dirección y el nombre. ¿De qué clase es?
+  en: An event carries the order number, the products, the address and the name. What kind is it?
+opciones:
+- texto:
+    es: Evento con datos
+    en: Event with data
+  correcta: true
+  porque:
+    es: El receptor no tiene que preguntar.
+    en: The receiver does not have to ask.
+- texto:
+    es: Evento con identificador
+    en: Event with an identifier
+  porque:
+    es: Solo llevaría el número.
+    en: It would carry only the number.
+- texto:
+    es: Cadena sin fin
+    en: Endless chain
+  porque:
+    es: Es un solo evento.
+    en: It is a single event.
+- texto:
+    es: Orden
+    en: Command
+  porque:
+    es: No pide nada.
+    en: It asks for nothing.
+pistas:
+- es: ¿Tiene que llamar alguien para saber más?
+  en: Does anybody have to call to know more?
+explicacion:
+  es: Lleva todo lo necesario.
+  en: It carries everything needed.

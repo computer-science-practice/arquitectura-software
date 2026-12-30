@@ -1,0 +1,27 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- dirigida-por-eventos
+- eventos-donde-hacen-falta
+enunciado:
+  es: Pedidos llama directamente a Puntos. Quieres pasarlo a eventos sin perder ni repetir puntos. Ordena
+    los pasos.
+  en: Orders calls Points directly. You want to move it to events without losing or repeating points.
+    Put the steps in order.
+pasos:
+- es: Pedidos empieza a publicar "pedido pagado" y sigue llamando a Puntos
+  en: Orders starts publishing "order paid" and keeps calling Points
+- es: Puntos escucha el evento y solo lo apunta, sin sumar
+  en: Points listens to the event and only notes it, without adding
+- es: Se comprueba que los eventos y las llamadas coinciden
+  en: Check that the events and the calls match
+- es: Puntos pasa a sumar con el evento y deja de hacer caso a la llamada
+  en: Points switches to adding on the event and ignores the call
+- es: Pedidos quita la llamada
+  en: Orders removes the call
+pistas:
+- es: Los dos caminos conviven un tiempo, pero solo uno suma.
+  en: Both paths live together for a while, but only one adds.
+explicacion:
+  es: En cada paso se puede volver atrás.
+  en: At every step you can go back.

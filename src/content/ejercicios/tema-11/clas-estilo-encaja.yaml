@@ -1,0 +1,59 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- dirigida-por-eventos
+- eventos-donde-hacen-falta
+enunciado:
+  es: ¿Encaja la arquitectura dirigida por eventos?
+  en: Does event-driven architecture fit?
+grupos:
+- id: si
+  nombre:
+    es: Encaja
+    en: Fits
+- id: 'no'
+  nombre:
+    es: No encaja
+    en: Does not fit
+elementos:
+- texto:
+    es: Un equipo de dos que hace su primera aplicación
+    en: A team of two making its first application
+  grupo: 'no'
+  porque:
+    es: Mucha dificultad para tan poco.
+    en: Too much difficulty for so little.
+- texto:
+    es: Una agenda donde se guardan y se leen contactos
+    en: A contacts book where contacts are saved and read
+  grupo: 'no'
+  porque:
+    es: Es leer y guardar fichas.
+    en: It is reading and saving records.
+- texto:
+    es: Un cálculo que se pide y se enseña al momento
+    en: A calculation requested and shown right away
+  grupo: 'no'
+  porque:
+    es: Hace falta la respuesta.
+    en: The answer is needed.
+- texto:
+    es: Miles de sensores cuyas medidas usan cinco sistemas distintos
+    en: Thousands of sensors whose readings are used by five different systems
+  grupo: si
+  porque:
+    es: Un hecho y muchos interesados.
+    en: One fact and many interested parties.
+- texto:
+    es: Un pedido que ponen en marcha almacén, facturas y avisos
+    en: An order that sets warehouse, invoices and notices going
+  grupo: si
+  porque:
+    es: Interesa a varios.
+    en: It interests several.
+pistas:
+- es: ¿Un hecho interesa a varios sin que nadie espere?
+  en: Does a fact interest several with nobody waiting?
+explicacion:
+  es: 'Se paga en sencillez: tiene que compensar.'
+  en: 'You pay in simplicity: it must be worth it.'

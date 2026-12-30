@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- sin-director
+- evento-que-falla
+enunciado:
+  es: Sin director, un curso se paga y se publica "curso pagado". Plazas reacciona y descubre que ya no
+    quedan. El dinero no se devuelve nunca. ¿Qué falta?
+  en: Without a director, a course is paid for and "course paid" is published. Places reacts and finds
+    there are none left. The money is never refunded. What is missing?
+opciones:
+- texto:
+    es: Que Plazas publique "sin plaza" y Pagos reaccione
+    en: Places publishing "no place" and Payments reacting
+  correcta: true
+  porque:
+    es: El fallo también es un hecho que hay que contar.
+    en: The failure is also a fact to be told.
+- texto:
+    es: Que Plazas vuelva a intentarlo cada minuto hasta que haya sitio
+    en: Places retrying every minute until there is room
+  porque:
+    es: Puede no haber nunca.
+    en: There may never be any.
+- texto:
+    es: Que el evento lleve más datos del alumno
+    en: The event carrying more student data
+  porque:
+    es: No resuelve la falta de plaza.
+    en: It does not solve the missing place.
+- texto:
+    es: Que Pagos espere un poco más antes de cobrar
+    en: Payments waiting a little longer before charging
+  porque:
+    es: No se enteraría igualmente.
+    en: It still would not find out.
+pistas:
+- es: ¿Se ha enterado Pagos?
+  en: Has Payments found out?
+explicacion:
+  es: En una coreografía, los caminos malos también necesitan sus eventos.
+  en: In a choreography, the bad paths need their events too.

@@ -1,0 +1,20 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- evento-con-identificador
+enunciado:
+  es: Un evento con identificador tiene 6 receptores, y todos preguntan los detalles. Se publican 50 eventos
+    por minuto. ¿Cuántas llamadas de vuelta por minuto recibe el emisor?
+  en: An event with an identifier has 6 receivers, and they all ask for the details. 50 events a minute
+    are published. How many calls back a minute does the sender get?
+respuestas:
+  es:
+  - '300'
+  en:
+  - '300'
+pistas:
+- es: Una llamada por receptor y por evento.
+  en: One call per receiver and per event.
+explicacion:
+  es: 50 · 6 = 300. Con los datos dentro serían 0.
+  en: 50 · 6 = 300. With the data inside, it would be 0.

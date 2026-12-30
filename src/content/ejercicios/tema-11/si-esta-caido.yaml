@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- dirigida-por-eventos
+- llamada-que-espera
+enunciado:
+  es: El receptor de un evento está apagado una hora. Los eventos esperan en una cola. ¿Qué hace mientras
+    tanto el emisor?
+  en: An event's receiver is switched off for an hour. The events wait in a queue. What does the sender
+    do meanwhile?
+opciones:
+- texto:
+    es: Borra los eventos
+    en: It deletes the events
+  porque:
+    es: Aguardan en la cola.
+    en: They wait in the queue.
+- texto:
+    es: Hace él el trabajo del receptor
+    en: It does the receiver's work
+  porque:
+    es: Ni sabe que existe.
+    en: It does not even know it exists.
+- texto:
+    es: Sigue trabajando
+    en: It carries on working
+  correcta: true
+  porque:
+    es: No espera a nadie.
+    en: It waits for nobody.
+- texto:
+    es: Se para hasta que vuelva
+    en: It stops until it comes back
+  porque:
+    es: Eso pasa con las llamadas que esperan.
+    en: That happens with calls that wait.
+pistas:
+- es: ¿Espera respuesta?
+  en: Does it expect an answer?
+explicacion:
+  es: Cuando el receptor vuelve, se pone al día.
+  en: When the receiver returns, it catches up.

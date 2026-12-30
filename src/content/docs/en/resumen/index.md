@@ -23,7 +23,7 @@ A condensed version of each topic, for revision.
 8. [Pipeline and microkernel](tema-8/)
 9. [Distributed systems: what gets harder](tema-9/)
 10. [Service-based, SOA and space-based](tema-10/)
-11. Event-driven architecture
+11. [Event-driven architecture](tema-11/)
 12. Microservices
 13. Choosing a style
 

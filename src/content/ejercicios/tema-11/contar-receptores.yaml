@@ -1,0 +1,20 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- emisor-y-receptor
+enunciado:
+  es: '"Libro devuelto" lo escuchan Estanterías, Avisos y Estadísticas. Se devuelven 4 libros. ¿Cuántas
+    entregas de eventos hay en total?'
+  en: '"Book returned" is listened to by Shelves, Notices and Statistics. 4 books are returned. How many
+    event deliveries are there in total?'
+respuestas:
+  es:
+  - '12'
+  en:
+  - '12'
+pistas:
+- es: Cada libro llega a cada uno.
+  en: Each book reaches each one.
+explicacion:
+  es: '4 eventos por 3 receptores: 12 entregas.'
+  en: '4 events times 3 receivers: 12 deliveries.'

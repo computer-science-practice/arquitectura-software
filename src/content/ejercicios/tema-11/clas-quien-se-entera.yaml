@@ -1,0 +1,57 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- evento-que-falla
+- con-director
+- sin-director
+enunciado:
+  es: Falla el paso "enviar factura". ¿Quién se entera primero, según el diseño?
+  en: The "send invoice" step fails. Who finds out first, depending on the design?
+grupos:
+- id: dir
+  nombre:
+    es: El director
+    en: The director
+- id: rec
+  nombre:
+    es: Solo el receptor
+    en: Only the receiver
+- id: lla
+  nombre:
+    es: Quien llamó
+    en: Whoever called
+elementos:
+- texto:
+    es: Pedidos llamó a Facturas y esperó
+    en: Orders called Invoices and waited
+  grupo: lla
+  porque:
+    es: Recibe el error.
+    en: It gets the error.
+- texto:
+    es: El paso lo pidió un director y esperaba respuesta
+    en: A director requested the step and was waiting for an answer
+  grupo: dir
+  porque:
+    es: Le llega "ha fallado".
+    en: It gets "it failed".
+- texto:
+    es: Facturas reaccionó por libre a "pedido pagado"
+    en: Invoices reacted freely to "order paid"
+  grupo: rec
+  porque:
+    es: Nadie más lo está mirando.
+    en: Nobody else is watching.
+- texto:
+    es: Facturas leyó el evento de una cola, una hora después
+    en: Invoices read the event from a queue, an hour later
+  grupo: rec
+  porque:
+    es: El emisor siguió hace rato.
+    en: The sender moved on long ago.
+pistas:
+- es: ¿Alguien esperaba una respuesta?
+  en: Was anyone waiting for an answer?
+explicacion:
+  es: Donde solo se entera el receptor, hacen falta reintentos y avisos.
+  en: Where only the receiver finds out, retries and alerts are needed.

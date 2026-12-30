@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- evento
+- evento-u-orden
+enunciado:
+  es: ¿Cuál es el mejor nombre para un evento?
+  en: Which is the best name for an event?
+opciones:
+- texto:
+    es: PaqueteEntregado
+    en: ParcelDelivered
+  correcta: true
+  porque:
+    es: Un hecho, en pasado.
+    en: A fact, in the past.
+- texto:
+    es: EntregaElPaquete
+    en: DeliverTheParcel
+  porque:
+    es: Es una orden.
+    en: It is a command.
+- texto:
+    es: Paquete
+    en: Parcel
+  porque:
+    es: No dice qué ha pasado.
+    en: It does not say what has happened.
+- texto:
+    es: PaqueteServicioPrincipal
+    en: ParcelMainService
+  porque:
+    es: Es el nombre de una pieza.
+    en: It is the name of a piece.
+pistas:
+- es: Un hecho, no una petición.
+  en: A fact, not a request.
+explicacion:
+  es: Leyendo el nombre se sabe qué ha ocurrido.
+  en: Reading the name tells you what has happened.

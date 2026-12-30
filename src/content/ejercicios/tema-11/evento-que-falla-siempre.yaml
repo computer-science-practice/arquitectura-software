@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- evento-que-falla
+enunciado:
+  es: Un receptor intenta una y otra vez el mismo evento, porque trae una fecha imposible. Detrás hay
+    3000 eventos esperando. ¿Qué conviene hacer?
+  en: A receiver tries the same event over and over, because it brings an impossible date. Behind it,
+    3000 events are waiting. What is best?
+opciones:
+- texto:
+    es: Apagar el receptor hasta mañana
+    en: Switching the receiver off until tomorrow
+  porque:
+    es: Seguiría ahí, con más cola.
+    en: It would still be there, with a longer queue.
+- texto:
+    es: Apartarlo tras unos intentos y avisar
+    en: Putting it aside after a few tries and raising an alert
+  correcta: true
+  porque:
+    es: Los demás pasan y alguien lo mira.
+    en: The others go through and someone looks at it.
+- texto:
+    es: Seguir intentándolo hasta que funcione
+    en: Carrying on until it works
+  porque:
+    es: La fecha no se va a arreglar sola.
+    en: The date will not fix itself.
+- texto:
+    es: Borrarlo sin decir nada
+    en: Deleting it without saying anything
+  porque:
+    es: Nadie sabría que se perdió.
+    en: Nobody would know it was lost.
+pistas:
+- es: ¿Sirve de algo repetir?
+  en: Is there any point in repeating?
+explicacion:
+  es: Repetir arregla cortes, no datos malos.
+  en: Repeating fixes outages, not bad data.

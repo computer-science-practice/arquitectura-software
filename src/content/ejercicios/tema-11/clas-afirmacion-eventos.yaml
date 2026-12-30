@@ -1,0 +1,60 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- dirigida-por-eventos
+- con-director
+- evento
+enunciado:
+  es: ¿Es cierto?
+  en: Is it true?
+grupos:
+- id: cie
+  nombre:
+    es: Cierto
+    en: 'True'
+- id: fal
+  nombre:
+    es: Falso
+    en: 'False'
+elementos:
+- texto:
+    es: Un receptor puede rechazar un evento para que no haya pasado
+    en: A receiver can reject an event so that it did not happen
+  grupo: fal
+  porque:
+    es: Ya ha pasado.
+    en: It has already happened.
+- texto:
+    es: Con eventos, el sistema es más fácil de entender
+    en: With events, the system is easier to understand
+  grupo: fal
+  porque:
+    es: Se ve peor el recorrido.
+    en: The route is harder to see.
+- texto:
+    es: Un evento puede no tener ningún receptor
+    en: An event may have no receivers
+  grupo: cie
+  porque:
+    es: El emisor lo publica igual.
+    en: The sender publishes it anyway.
+- texto:
+    es: Un proceso con director no puede usar mensajes
+    en: A process with a director cannot use messages
+  grupo: fal
+  porque:
+    es: Las órdenes también van por mensajes.
+    en: Commands can travel as messages too.
+- texto:
+    es: Se pueden usar eventos entre servicios y transacciones dentro de cada uno
+    en: Events can be used between services and transactions inside each
+  grupo: cie
+  porque:
+    es: Son compatibles.
+    en: They are compatible.
+pistas:
+- es: 'Distingue "evento" de "mensaje": una orden también es un mensaje.'
+  en: 'Tell "event" from "message": a command is a message too.'
+explicacion:
+  es: Mensaje es el sobre; evento u orden, lo que lleva dentro.
+  en: Message is the envelope; event or command, what it carries.

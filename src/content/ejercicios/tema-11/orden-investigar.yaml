@@ -1,0 +1,27 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- no-se-ve-el-recorrido
+- seguir-una-peticion
+enunciado:
+  es: A una persona le han llegado cuatro correos por el mismo pedido. El sistema va por eventos. Ordena
+    la investigación.
+  en: Someone has received four emails for the same order. The system runs on events. Put the investigation
+    in order.
+pasos:
+- es: Conseguir el identificador de ese pedido
+  en: Get the identifier of that order
+- es: Buscarlo en los registros de todos los servicios
+  en: Look it up in every service's logs
+- es: Dibujar qué evento provocó cada correo
+  en: Draw which event caused each email
+- es: Encontrar el evento que sobra y quién lo publica
+  en: Find the unneeded event and who publishes it
+- es: Corregir ese emisor y comprobarlo con otro pedido
+  en: Fix that sender and check with another order
+pistas:
+- es: Primero los hechos y después el arreglo.
+  en: Facts first, then the fix.
+explicacion:
+  es: El dibujo se hace con lo que pasó, no con lo que se cree.
+  en: The drawing is made from what happened, not from what is believed.

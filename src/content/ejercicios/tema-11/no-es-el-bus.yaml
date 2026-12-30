@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- con-director
+- bus-de-servicios
+enunciado:
+  es: 'Una compañera dice: "Un director es lo mismo que el bus de SOA: una pieza en el centro". ¿Qué diferencia
+    importa más?'
+  en: 'A colleague says: "A director is the same as SOA''s bus: a piece in the centre". Which difference
+    matters most?'
+opciones:
+- texto:
+    es: El director lleva un proceso; el bus, las reglas de todos
+    en: The director runs one process; the bus, everybody's rules
+  correcta: true
+  porque:
+    es: Puede haber un director por proceso, de cada equipo.
+    en: There can be one director per process, owned by each team.
+- texto:
+    es: El director solo funciona dentro de un monolito
+    en: The director works only inside a monolith
+  porque:
+    es: También entre servicios.
+    en: Between services too.
+- texto:
+    es: El director no puede fallar
+    en: The director cannot fail
+  porque:
+    es: Puede, y su proceso se para.
+    en: It can, and its process stops.
+- texto:
+    es: El bus no manda órdenes
+    en: The bus does not send commands
+  porque:
+    es: Sí llama a los servicios.
+    en: It does call the services.
+pistas:
+- es: ¿Cuánto sabe cada uno?
+  en: How much does each one know?
+explicacion:
+  es: Si un director empieza a llevar todos los procesos, se está volviendo un bus.
+  en: If a director starts running every process, it is turning into a bus.

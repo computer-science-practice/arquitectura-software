@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- evento-con-datos
+- evento-con-identificador
+enunciado:
+  es: Un servicio publica "producto cambiado" solo con el número. Sus 40 receptores preguntan casi siempre
+    el precio, y el servicio se ahoga. ¿Qué arreglo es el más sencillo?
+  en: A service publishes "product changed" with only the number. Its 40 receivers almost always ask for
+    the price, and the service chokes. What is the simplest fix?
+opciones:
+- texto:
+    es: Publicar el evento dos veces
+    en: Publishing the event twice
+  porque:
+    es: Habría el doble de preguntas.
+    en: There would be twice as many questions.
+- texto:
+    es: Meter el precio en el evento
+    en: Putting the price in the event
+  correcta: true
+  porque:
+    es: Desaparecen casi todas las preguntas.
+    en: Almost all the questions disappear.
+- texto:
+    es: Meter en el evento la ficha entera, con los 200 campos
+    en: Putting the whole record in the event, with its 200 fields
+  porque:
+    es: Lleva mucho que nadie pide.
+    en: It carries a lot nobody asks for.
+- texto:
+    es: Prohibir que los receptores pregunten
+    en: Forbidding receivers from asking
+  porque:
+    es: Se quedarían sin el precio.
+    en: They would be left without the price.
+pistas:
+- es: ¿Qué dato piden casi todos?
+  en: Which data do almost all of them ask for?
+explicacion:
+  es: Lo que casi todos necesitan, y nada más.
+  en: What almost everyone needs, and nothing else.

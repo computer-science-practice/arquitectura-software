@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- sin-director
+- con-director
+enunciado:
+  es: ¿Con qué dos nombres se conocen "sin director" y "con director"?
+  en: By which two names are "without a director" and "with a director" known?
+opciones:
+- texto:
+    es: Emisor y receptor
+    en: Sender and receiver
+  porque:
+    es: Eso son los papeles en un evento.
+    en: Those are the roles in an event.
+- texto:
+    es: Orquestación y coreografía
+    en: Orchestration and choreography
+  porque:
+    es: Están al revés.
+    en: They are the wrong way round.
+- texto:
+    es: Síncrona y asíncrona
+    en: Synchronous and asynchronous
+  porque:
+    es: Eso habla de esperar.
+    en: That is about waiting.
+- texto:
+    es: Coreografía y orquestación
+    en: Choreography and orchestration
+  correcta: true
+  porque:
+    es: En el baile cada uno sabe su paso.
+    en: In a dance each knows their step.
+pistas:
+- es: ¿Dónde hay alguien con una batuta?
+  en: Where is there somebody with a baton?
+explicacion:
+  es: En la orquesta hay director; en la danza, cada cual conoce su parte.
+  en: An orchestra has a conductor; in a dance, each knows their part.

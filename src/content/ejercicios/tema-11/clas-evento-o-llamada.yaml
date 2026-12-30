@@ -1,0 +1,59 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- eventos-donde-hacen-falta
+- llamada-que-espera
+enunciado:
+  es: ¿Evento o llamada que espera?
+  en: Event or call that waits?
+grupos:
+- id: eve
+  nombre:
+    es: Evento
+    en: Event
+- id: lla
+  nombre:
+    es: Llamada
+    en: Call
+elementos:
+- texto:
+    es: Saber si la contraseña es correcta
+    en: Knowing whether the password is right
+  grupo: lla
+  porque:
+    es: Hace falta la respuesta.
+    en: The answer is needed.
+- texto:
+    es: Anunciar que ha terminado un partido
+    en: Announcing that a match has ended
+  grupo: eve
+  porque:
+    es: Interesa a varios.
+    en: It interests several.
+- texto:
+    es: Decir que un libro ha vuelto a la estantería
+    en: Saying that a book is back on the shelf
+  grupo: eve
+  porque:
+    es: Que lo use quien quiera.
+    en: Whoever wants it can use it.
+- texto:
+    es: Preguntar el precio antes de cobrar
+    en: Asking the price before charging
+  grupo: lla
+  porque:
+    es: Sin precio no se sigue.
+    en: You cannot go on without the price.
+- texto:
+    es: Contar a otros que alguien se ha registrado
+    en: Telling others that someone has signed up
+  grupo: eve
+  porque:
+    es: No hay que esperar a nadie.
+    en: There is no need to wait for anyone.
+pistas:
+- es: ¿Hace falta la respuesta para seguir?
+  en: Is the answer needed to go on?
+explicacion:
+  es: Se pregunta con llamadas y se cuenta con eventos.
+  en: You ask with calls and tell with events.

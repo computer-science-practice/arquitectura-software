@@ -1,0 +1,59 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- emisor-y-receptor
+- evento-con-datos
+enunciado:
+  es: En un sistema por eventos, Pedidos publica "pedido pagado" con sus datos. ¿Hay que tocar Pedidos?
+  en: In an event system, Orders publishes "order paid" with its data. Must Orders be touched?
+grupos:
+- id: 'no'
+  nombre:
+    es: 'No'
+    en: 'No'
+- id: si
+  nombre:
+    es: Sí
+    en: 'Yes'
+elementos:
+- texto:
+    es: Un receptor necesita dentro del evento un dato que no va
+    en: A receiver needs data that is not in the event
+  grupo: si
+  porque:
+    es: Hay que añadirlo.
+    en: It must be added.
+- texto:
+    es: Un receptor cambia su base de datos
+    en: A receiver changes its database
+  grupo: 'no'
+  porque:
+    es: Es cosa suya.
+    en: That is its business.
+- texto:
+    es: Se retira un receptor
+    en: A receiver is removed
+  grupo: 'no'
+  porque:
+    es: No lo conocía.
+    en: It did not know it.
+- texto:
+    es: Se decide publicar también "pedido cancelado"
+    en: It is decided to publish "order cancelled" too
+  grupo: si
+  porque:
+    es: Es otro hecho que cuenta el emisor.
+    en: It is another fact told by the sender.
+- texto:
+    es: Se apunta un receptor nuevo que usa los datos que ya van
+    en: A new receiver signs up, using the data already sent
+  grupo: 'no'
+  porque:
+    es: Pedidos ni se entera.
+    en: Orders does not even notice.
+pistas:
+- es: ¿Cambia lo que cuenta el emisor?
+  en: Does what the sender tells change?
+explicacion:
+  es: Solo se toca si cambia lo que dice, no quién lo oye.
+  en: It is only touched if what it says changes, not who hears it.

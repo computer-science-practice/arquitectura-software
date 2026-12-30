@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- no-se-ve-el-recorrido
+- seguir-una-peticion
+enunciado:
+  es: Al dar de baja a un cliente, a veces se borra también su factura, y nadie sabe por qué. El sistema
+    va por eventos. ¿Cómo se encuentra antes el motivo?
+  en: When a customer is removed, sometimes their invoice is deleted too, and nobody knows why. The system
+    runs on events. What is the quickest way to find the reason?
+opciones:
+- texto:
+    es: Preguntando al emisor quién escucha
+    en: Asking the sender who is listening
+  porque:
+    es: No lo sabe.
+    en: It does not know.
+- texto:
+    es: Leyendo de arriba abajo todo el código del servicio Clientes
+    en: Reading the whole code of the Customers service from top to bottom
+  porque:
+    es: No dice quién reacciona.
+    en: It does not say who reacts.
+- texto:
+    es: Quitando receptores hasta que deje de pasar
+    en: Removing receivers until it stops
+  porque:
+    es: Rompería otras cosas.
+    en: It would break other things.
+- texto:
+    es: Buscando el identificador de una baja en todos los registros
+    en: Searching all the logs for the identifier of one removal
+  correcta: true
+  porque:
+    es: Enseña el recorrido real.
+    en: It shows the real route.
+pistas:
+- es: ¿Qué acompaña a cada petición?
+  en: What goes along with each request?
+explicacion:
+  es: El identificador une lo que hicieron todos.
+  en: The identifier joins what everyone did.

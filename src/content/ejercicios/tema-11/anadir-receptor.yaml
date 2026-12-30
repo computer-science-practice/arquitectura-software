@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- emisor-y-receptor
+- dirigida-por-eventos
+enunciado:
+  es: Un taller publica "coche reparado". Ahora el lavadero quiere enterarse. ¿Qué hay que cambiar en
+    el taller?
+  en: A garage publishes "car repaired". Now the car wash wants to know. What has to change in the garage?
+opciones:
+- texto:
+    es: Nada
+    en: Nothing
+  correcta: true
+  porque:
+    es: El lavadero se apunta al evento.
+    en: The car wash signs up for the event.
+- texto:
+    es: El nombre del evento
+    en: The event's name
+  porque:
+    es: Sigue siendo el mismo hecho.
+    en: It is still the same fact.
+- texto:
+    es: El código que repara el coche
+    en: The code that repairs the car
+  porque:
+    es: No sabe quién escucha.
+    en: It does not know who is listening.
+- texto:
+    es: La base de datos del taller
+    en: The garage's database
+  porque:
+    es: No interviene.
+    en: It is not involved.
+pistas:
+- es: ¿Quién se apunta a quién?
+  en: Who signs up for whom?
+explicacion:
+  es: Es la gran ventaja del estilo.
+  en: It is the great advantage of the style.

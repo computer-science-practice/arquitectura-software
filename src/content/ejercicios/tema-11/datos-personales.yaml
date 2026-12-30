@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- evento-con-datos
+- evento-con-identificador
+enunciado:
+  es: Una clínica publica "consulta terminada" y la escuchan nueve servicios. Solo Historial necesita
+    el diagnóstico. ¿Qué pones en el evento?
+  en: A clinic publishes "consultation finished", heard by nine services. Only Records needs the diagnosis.
+    What do you put in the event?
+opciones:
+- texto:
+    es: El nombre del paciente y su diagnóstico, sin la fecha
+    en: The patient's name and diagnosis, without the date
+  porque:
+    es: Sigue siendo un dato médico.
+    en: It is still medical data.
+- texto:
+    es: El diagnóstico completo, para ahorrar una llamada
+    en: The full diagnosis, to save a call
+  porque:
+    es: Lo leerían nueve servicios.
+    en: Nine services would read it.
+- texto:
+    es: El diagnóstico con una nota que pida no leerlo a los demás
+    en: The diagnosis with a note asking the others not to read it
+  porque:
+    es: Una nota no protege nada.
+    en: A note protects nothing.
+- texto:
+    es: El número de consulta; Historial pide el diagnóstico
+    en: The consultation number; Records asks for the diagnosis
+  correcta: true
+  porque:
+    es: Los otros ocho no lo ven.
+    en: The other eight do not see it.
+pistas:
+- es: ¿Quién puede leer el evento?
+  en: Who can read the event?
+explicacion:
+  es: 'Lo delicado no se reparte: se pide con permiso.'
+  en: 'Sensitive data is not handed out: it is requested with permission.'

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- evento-con-datos
+- evento-con-identificador
+enunciado:
+  es: A las 10 se publica "pedido creado, 40 €". A las 10:05 el precio pasa a 50 €. Facturas estaba caído
+    y lee el evento a las 10:10. Tiene que facturar **lo que se aceptó al comprar**. ¿Qué evento le sirve?
+  en: At 10:00 "order created, 40 €" is published. At 10:05 the price becomes 50 €. Invoices was down
+    and reads the event at 10:10. It must invoice **what was accepted on buying**. Which event suits it?
+opciones:
+- texto:
+    es: 'Con datos: trae los 40 € de aquel momento'
+    en: 'With data: it brings the 40 € of that moment'
+  correcta: true
+  porque:
+    es: Es justo lo que se aceptó.
+    en: It is exactly what was accepted.
+- texto:
+    es: 'Ninguno: hay que esperar a que el precio vuelva a bajar'
+    en: 'Neither: wait for the price to drop again'
+  porque:
+    es: El de datos sirve.
+    en: The one with data works.
+- texto:
+    es: 'Da igual: los dos dan el mismo precio'
+    en: 'Either: both give the same price'
+  porque:
+    es: Uno da 40 y el otro 50.
+    en: One gives 40 and the other 50.
+- texto:
+    es: 'Con identificador: al preguntar le dirán lo de ahora'
+    en: 'With an identifier: on asking it will be told today''s'
+  porque:
+    es: Le dirían 50 €.
+    en: It would be told 50 €.
+pistas:
+- es: ¿Datos de entonces o de ahora?
+  en: Data from then or from now?
+explicacion:
+  es: Si hiciera falta lo más reciente, sería al revés.
+  en: If the most recent were needed, it would be the other way round.

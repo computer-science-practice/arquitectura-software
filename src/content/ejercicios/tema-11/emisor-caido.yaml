@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- evento-con-datos
+- evento-con-identificador
+enunciado:
+  es: Avisos recibe un evento y necesita la dirección de correo. En ese momento, el emisor está caído.
+    ¿Cuándo puede Avisos hacer su trabajo de todas formas?
+  en: Notices receives an event and needs the email address. At that moment, the sender is down. When
+    can Notices do its job anyway?
+opciones:
+- texto:
+    es: Si el evento trae el identificador
+    en: If the event brings the identifier
+  porque:
+    es: Tendría que llamar a quien está caído.
+    en: It would have to call the one that is down.
+- texto:
+    es: Si la dirección viene en el evento
+    en: If the address comes in the event
+  correcta: true
+  porque:
+    es: No tiene que preguntar.
+    en: It does not have to ask.
+- texto:
+    es: Si hay un segundo receptor
+    en: If there is a second receiver
+  porque:
+    es: Tendría el mismo problema.
+    en: It would have the same problem.
+- texto:
+    es: Nunca
+    en: Never
+  porque:
+    es: Hay un caso en que sí.
+    en: There is a case in which it can.
+pistas:
+- es: ¿Tiene que llamar a alguien?
+  en: Does it have to call anyone?
+explicacion:
+  es: Los datos dentro del evento dan independencia.
+  en: Data inside the event gives independence.

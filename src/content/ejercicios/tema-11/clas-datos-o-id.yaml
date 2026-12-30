@@ -1,0 +1,52 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- evento-con-datos
+- evento-con-identificador
+enunciado:
+  es: ¿De qué clase es cada evento?
+  en: What kind is each event?
+grupos:
+- id: dat
+  nombre:
+    es: Con datos
+    en: With data
+- id: ide
+  nombre:
+    es: Con identificador
+    en: With an identifier
+elementos:
+- texto:
+    es: '"Vuelo 7 retrasado: sale a las 18:40 por la puerta 5"'
+    en: '"Flight 7 delayed: leaves at 18:40 from gate 5"'
+  grupo: dat
+  porque:
+    es: No hace falta preguntar.
+    en: No need to ask.
+- texto:
+    es: '"Socio 51 cambiado: ahora vive en Soria, calle Real 3"'
+    en: '"Member 51 changed: now lives in Soria, calle Real 3"'
+  grupo: dat
+  porque:
+    es: Trae el dato nuevo.
+    en: It brings the new data.
+- texto:
+    es: '"Socio 51 cambiado"'
+    en: '"Member 51 changed"'
+  grupo: ide
+  porque:
+    es: Solo dice cuál.
+    en: It only says which one.
+- texto:
+    es: '"Vuelo 7 actualizado"'
+    en: '"Flight 7 updated"'
+  grupo: ide
+  porque:
+    es: Hay que preguntar qué.
+    en: You have to ask what.
+pistas:
+- es: ¿Hay que llamar para saber más?
+  en: Do you have to call to know more?
+explicacion:
+  es: Uno ahorra llamadas; el otro, tamaño.
+  en: One saves calls; the other, size.

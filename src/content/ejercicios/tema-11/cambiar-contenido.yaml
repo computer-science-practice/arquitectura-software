@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- evento-con-datos
+- cambiar-lo-que-se-envia
+enunciado:
+  es: '"Pedido creado" lleva `importe` en euros y lo leen once servicios de otros equipos. Hay que añadir
+    la moneda. ¿Cuál es el cambio más seguro?'
+  en: '"Order created" carries `amount` in euros and is read by eleven services from other teams. The
+    currency has to be added. Which is the safest change?'
+opciones:
+- texto:
+    es: Añadir `moneda` y dejar `importe` como está
+    en: Adding `currency` and leaving `amount` as it is
+  correcta: true
+  porque:
+    es: Quien no la conozca sigue funcionando.
+    en: Those unaware of it carry on working.
+- texto:
+    es: Avisar a los once y cambiarlo todo la misma noche
+    en: Telling all eleven and changing everything the same night
+  porque:
+    es: Hay que coordinar once publicaciones.
+    en: Eleven releases must be coordinated.
+- texto:
+    es: Cambiar `importe` por un texto como "40 EUR"
+    en: Changing `amount` to text such as "40 EUR"
+  porque:
+    es: Rompe a los once.
+    en: It breaks all eleven.
+- texto:
+    es: Quitar `importe` y poner `total`
+    en: Removing `amount` and adding `total`
+  porque:
+    es: También los rompe.
+    en: It breaks them too.
+pistas:
+- es: ¿Qué cambio no nota quien no lo espera?
+  en: Which change goes unnoticed by those not expecting it?
+explicacion:
+  es: No conocer a los receptores obliga a cuidar más lo que se envía.
+  en: Not knowing the receivers forces you to take more care over what is sent.

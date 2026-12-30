@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- sin-director
+- emisor-y-receptor
+enunciado:
+  es: Cuando alguien puntúa una película, quieren enterarse Recomendaciones, Estadísticas y Premios. Son
+    independientes y cada mes aparece otro interesado. ¿Qué eliges?
+  en: When someone rates a film, Recommendations, Statistics and Awards want to know. They are independent
+    and every month another interested party appears. What do you choose?
+opciones:
+- texto:
+    es: Un director que mande una orden a cada interesado
+    en: A director sending a command to each interested party
+  porque:
+    es: Habría que cambiarlo cada mes.
+    en: It would have to change every month.
+- texto:
+    es: Que los interesados lean la tabla de puntuaciones
+    en: The interested parties reading the ratings table
+  porque:
+    es: Los ataría a ella.
+    en: It would tie them to it.
+- texto:
+    es: Publicar "película puntuada", sin director
+    en: Publishing "film rated", without a director
+  correcta: true
+  porque:
+    es: Cada interesado se apunta.
+    en: Each interested party signs up.
+- texto:
+    es: Que Puntuaciones llame a cada uno y espere
+    en: Ratings calling each one and waiting
+  porque:
+    es: La haría lenta y dependiente.
+    en: It would make it slow and dependent.
+pistas:
+- es: No hay pasos ni nada que deshacer.
+  en: There are no steps and nothing to undo.
+explicacion:
+  es: Reaccionar por libre a un hecho es el caso ideal.
+  en: Reacting freely to a fact is the ideal case.

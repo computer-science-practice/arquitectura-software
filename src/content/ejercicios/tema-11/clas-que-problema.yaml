@@ -1,0 +1,64 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- no-se-ve-el-recorrido
+- cadena-sin-fin
+- evento-que-falla
+enunciado:
+  es: ¿Qué problema hay en cada caso?
+  en: What is the problem in each case?
+grupos:
+- id: rec
+  nombre:
+    es: No se ve el recorrido
+    en: The route cannot be seen
+- id: cad
+  nombre:
+    es: Cadena sin fin
+    en: Endless chain
+- id: fal
+  nombre:
+    es: Un receptor falla en silencio
+    en: A receiver fails silently
+elementos:
+- texto:
+    es: Un evento con un dato raro se borró sin dejar rastro
+    en: An event with odd data was deleted without a trace
+  grupo: fal
+  porque:
+    es: Había que apartarlo.
+    en: It should have been put aside.
+- texto:
+    es: Stock y Catálogo se responden el uno al otro toda la noche
+    en: Stock and Catalogue answer each other all night
+  grupo: cad
+  porque:
+    es: Cada uno provoca al otro.
+    en: Each causes the other.
+- texto:
+    es: Nadie sabe decir qué pasa cuando se borra una cuenta
+    en: Nobody can say what happens when an account is deleted
+  grupo: rec
+  porque:
+    es: Hay que mirar quién escucha.
+    en: You have to look at who listens.
+- texto:
+    es: Hace una semana que no salen facturas y nadie lo sabía
+    en: No invoices for a week and nobody knew
+  grupo: fal
+  porque:
+    es: Falta un aviso.
+    en: An alert is missing.
+- texto:
+    es: Una sola edición produjo 90 000 eventos
+    en: A single edit produced 90,000 events
+  grupo: cad
+  porque:
+    es: Se publica sin cambio de verdad.
+    en: It publishes without a real change.
+pistas:
+- es: Demasiados, ninguno o sin mapa.
+  en: Too many, none or no map.
+explicacion:
+  es: Los tres vienen de no saber quién escucha.
+  en: All three come from not knowing who is listening.

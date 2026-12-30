@@ -27,3 +27,4 @@ At the end of each topic there are a few to justify a decision in writing, which
 8. [Pipeline and microkernel](tema-8/) · [exam](tema-8/examen/)
 9. [Distributed systems: what gets harder](tema-9/) · [exam](tema-9/examen/)
 10. [Service-based, SOA and space-based](tema-10/) · [exam](tema-10/examen/)
+11. [Event-driven architecture](tema-11/) · [exam](tema-11/examen/)

@@ -1,0 +1,27 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- sin-director
+- evento-que-falla
+enunciado:
+  es: 'Sin director: Cobros escucha "reserva hecha"; Llaves escucha "reserva cobrada"; Reservas escucha
+    "cobro rechazado". Un cobro se rechaza. Ordena lo que pasa.'
+  en: 'Without a director: Charges listens to "booking made"; Keys listens to "booking charged"; Bookings
+    listens to "charge rejected". A charge is rejected. Put what happens in order.'
+pasos:
+- es: Reservas guarda la reserva
+  en: Bookings stores the booking
+- es: Reservas publica "reserva hecha"
+  en: Bookings publishes "booking made"
+- es: Cobros intenta cobrar y no puede
+  en: Charges tries to charge and cannot
+- es: Cobros publica "cobro rechazado"
+  en: Charges publishes "charge rejected"
+- es: Reservas anula la reserva
+  en: Bookings cancels the booking
+pistas:
+- es: ¿Llega a enterarse Llaves?
+  en: Does Keys ever find out?
+explicacion:
+  es: 'Llaves nunca reacciona: no ha habido "reserva cobrada".'
+  en: 'Keys never reacts: there was no "booking charged".'

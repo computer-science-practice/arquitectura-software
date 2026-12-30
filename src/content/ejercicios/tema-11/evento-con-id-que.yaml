@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- evento-con-identificador
+enunciado:
+  es: Un receptor recibe solo "cita 88 cambiada". ¿Qué tiene que hacer para saber la nueva hora?
+  en: A receiver gets only "appointment 88 changed". What must it do to know the new time?
+opciones:
+- texto:
+    es: Preguntar al emisor
+    en: Ask the sender
+  correcta: true
+  porque:
+    es: El evento solo trae el identificador.
+    en: The event brings only the identifier.
+- texto:
+    es: Preguntar a los demás receptores
+    en: Ask the other receivers
+  porque:
+    es: No se conocen entre ellos.
+    en: They do not know each other.
+- texto:
+    es: 'Nada: la hora viene en el identificador'
+    en: 'Nothing: the time is in the identifier'
+  porque:
+    es: El 88 es solo un número.
+    en: 88 is just a number.
+- texto:
+    es: Esperar a otro evento, que llegará con la hora
+    en: Wait for another event, which will bring the time
+  porque:
+    es: Nadie ha dicho que llegue.
+    en: Nobody said one would come.
+pistas:
+- es: ¿Quién tiene el dato?
+  en: Who has the data?
+explicacion:
+  es: Evento pequeño a cambio de una llamada de vuelta.
+  en: A small event in exchange for a call back.

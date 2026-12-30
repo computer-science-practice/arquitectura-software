@@ -1,0 +1,50 @@
+tipo: test
+dificultad: media
+conceptos:
+- dirigida-por-eventos
+- emisor-y-receptor
+enunciado:
+  es: ¿Qué se consigue al pasar del primer método al segundo?
+  en: What is achieved by moving from the first method to the second?
+figura:
+  java:
+    es: "class Cursos {\n    Correos correos; Tesoreria tesoreria; Aulas aulas; Eventos eventos;\n\n \
+      \   void cancelarAntes(int curso) {\n        correos.avisar(curso);\n        tesoreria.devolver(curso);\n\
+      \        aulas.liberar(curso);\n    }\n\n    void cancelarAhora(int curso) {\n        eventos.publicar(new\
+      \ CursoCancelado(curso));\n    }\n}"
+    en: "class Courses {\n    Emails emails; Treasury treasury; Rooms rooms; Events events;\n\n    void\
+      \ cancelBefore(int course) {\n        emails.tell(course);\n        treasury.refund(course);\n \
+      \       rooms.release(course);\n    }\n\n    void cancelNow(int course) {\n        events.publish(new\
+      \ CourseCancelled(course));\n    }\n}"
+opciones:
+- texto:
+    es: Que el dinero se devuelva antes
+    en: The money is refunded sooner
+  porque:
+    es: Puede que incluso tarde algo más.
+    en: It may even take a little longer.
+- texto:
+    es: Que ya no haya que devolver el dinero
+    en: The money no longer has to be refunded
+  porque:
+    es: Tesorería tiene que reaccionar.
+    en: Treasury has to react.
+- texto:
+    es: Cursos deja de conocer a los otros tres
+    en: Courses stops knowing the other three
+  correcta: true
+  porque:
+    es: Se puede añadir un cuarto sin tocarlo.
+    en: A fourth can be added without touching it.
+- texto:
+    es: Que Cursos sepa si los tres han terminado
+    en: Courses knows whether all three have finished
+  porque:
+    es: Es justo lo que pierde.
+    en: That is exactly what it loses.
+pistas:
+- es: ¿A quién nombra cada método?
+  en: Whom does each method name?
+explicacion:
+  es: Se gana independencia y se pierde el "hecho".
+  en: Independence is gained and the "done" is lost.

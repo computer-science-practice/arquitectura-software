@@ -1,0 +1,63 @@
+tipo: test
+dificultad: baja
+conceptos:
+- con-director
+enunciado:
+  es: ¿Quién es el director?
+  en: Who is the director?
+figura:
+  diagrama:
+    tipo: secuencia
+    participantes:
+      a: Almacén|Warehouse
+      g: Gestor|Manager
+      e: Envíos|Shipping
+    mensajes:
+    - de: g
+      a: a
+      texto: prepara la caja|prepare the box
+      tipo: asincrono
+    - de: a
+      a: g
+      texto: preparada|prepared
+      tipo: asincrono
+    - de: g
+      a: e
+      texto: recoge la caja|collect the box
+      tipo: asincrono
+    - de: e
+      a: g
+      texto: recogida|collected
+      tipo: asincrono
+opciones:
+- texto:
+    es: Gestor
+    en: Manager
+  correcta: true
+  porque:
+    es: Manda las órdenes y recibe las respuestas.
+    en: It sends the commands and receives the answers.
+- texto:
+    es: Envíos
+    en: Shipping
+  porque:
+    es: Recibe una orden.
+    en: It receives a command.
+- texto:
+    es: Almacén
+    en: Warehouse
+  porque:
+    es: Recibe una orden.
+    en: It receives a command.
+- texto:
+    es: Nadie
+    en: Nobody
+  porque:
+    es: Hay uno que manda a los demás.
+    en: One of them commands the others.
+pistas:
+- es: ¿De quién salen las órdenes?
+  en: Where do the commands come from?
+explicacion:
+  es: Todas las flechas pasan por él.
+  en: All the arrows go through it.

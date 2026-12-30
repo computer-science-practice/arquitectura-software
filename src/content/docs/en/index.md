@@ -45,7 +45,7 @@ Each topic builds on the previous ones, so it is best to follow the order.
 8. [Pipeline and microkernel](temario/tema-8/) · [summary](resumen/tema-8/) · [exercises](ejercicios/tema-8/) · [exam](ejercicios/tema-8/examen/)
 9. [Distributed systems: what gets harder](temario/tema-9/) · [summary](resumen/tema-9/) · [exercises](ejercicios/tema-9/) · [exam](ejercicios/tema-9/examen/)
 10. [Service-based, SOA and space-based](temario/tema-10/) · [summary](resumen/tema-10/) · [exercises](ejercicios/tema-10/) · [exam](ejercicios/tema-10/examen/)
-11. Event-driven architecture
+11. [Event-driven architecture](temario/tema-11/) · [summary](resumen/tema-11/) · [exercises](ejercicios/tema-11/) · [exam](ejercicios/tema-11/examen/)
 12. Microservices
 13. Choosing a style
 

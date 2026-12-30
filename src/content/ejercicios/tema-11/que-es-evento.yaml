@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- evento
+enunciado:
+  es: ¿Qué es un **evento**?
+  en: What is an **event**?
+opciones:
+- texto:
+    es: El anuncio de algo que ya ha pasado
+    en: The announcement of something that has already happened
+  correcta: true
+  porque:
+    es: '"Pedido enviado", por ejemplo.'
+    en: '"Order shipped", for example.'
+- texto:
+    es: Una petición a otro servicio, que tiene que contestar enseguida
+    en: A request to another service, which must answer at once
+  porque:
+    es: Eso es una llamada que espera.
+    en: That is a call that waits.
+- texto:
+    es: Una reunión del equipo
+    en: A team meeting
+  porque:
+    es: Aquí hablamos de programas.
+    en: Here we are talking about programs.
+- texto:
+    es: Un error del programa que hay que arreglar cuanto antes
+    en: A program error to be fixed as soon as possible
+  porque:
+    es: Puede ser algo normal.
+    en: It may be something ordinary.
+pistas:
+- es: Se nombra en pasado.
+  en: It is named in the past.
+explicacion:
+  es: Cuenta un hecho; no pide nada.
+  en: It tells a fact; it asks for nothing.

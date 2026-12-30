@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- evento
+- coherencia-final
+enunciado:
+  es: Un servicio publica "asiento reservado" y **después** lo guarda en su base de datos. A veces el
+    guardado falla. ¿Qué pasa?
+  en: A service publishes "seat booked" and **then** stores it in its database. Sometimes storing fails.
+    What happens?
+opciones:
+- texto:
+    es: Los demás reaccionan a algo que no ha pasado
+    en: The others react to something that has not happened
+  correcta: true
+  porque:
+    es: El evento era mentira.
+    en: The event was a lie.
+- texto:
+    es: 'Nada grave: el evento se retira solo de las colas'
+    en: 'Nothing serious: the event withdraws itself from the queues'
+  porque:
+    es: Lo publicado no se retira.
+    en: What is published is not withdrawn.
+- texto:
+    es: Los receptores lo guardan por él
+    en: The receivers store it on its behalf
+  porque:
+    es: Cada uno hace lo suyo.
+    en: Each does its own.
+- texto:
+    es: Se guarda dos veces
+    en: It is stored twice
+  porque:
+    es: No se guarda ninguna.
+    en: It is not stored at all.
+pistas:
+- es: ¿Era verdad cuando se dijo?
+  en: Was it true when it was said?
+explicacion:
+  es: 'Primero ocurre y luego se cuenta. Y si falla el contar, hay otro problema: lo verás en el tema
+    17.'
+  en: 'First it happens and then it is told. And if the telling fails, there is another problem: you will
+    see it in topic 17.'

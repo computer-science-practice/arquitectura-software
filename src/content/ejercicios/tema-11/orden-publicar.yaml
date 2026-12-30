@@ -1,0 +1,25 @@
+tipo: ordenar
+dificultad: baja
+conceptos:
+- emisor-y-receptor
+- evento
+enunciado:
+  es: Ordena la vida de un evento.
+  en: Put the life of an event in order.
+pasos:
+- es: Pasa algo en el emisor
+  en: Something happens in the sender
+- es: El emisor lo publica
+  en: The sender publishes it
+- es: El evento espera en la cola
+  en: The event waits in the queue
+- es: Un receptor lo recoge
+  en: A receiver picks it up
+- es: El receptor hace su trabajo
+  en: The receiver does its work
+pistas:
+- es: Primero ocurre y después se cuenta.
+  en: First it happens and then it is told.
+explicacion:
+  es: Nunca se anuncia algo que todavía no ha pasado.
+  en: You never announce something that has not happened yet.

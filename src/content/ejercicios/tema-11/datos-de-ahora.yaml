@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- evento-con-datos
+- evento-con-identificador
+enunciado:
+  es: Una tienda publica "dirección cambiada". Un cliente la cambia tres veces en un minuto y los eventos
+    pueden llegar **desordenados**. Reparto necesita la última. ¿Qué evita el error?
+  en: A shop publishes "address changed". A customer changes it three times in a minute and the events
+    may arrive **out of order**. Delivery needs the latest. What avoids the mistake?
+opciones:
+- texto:
+    es: Preguntar la dirección al emisor al recibir el evento
+    en: Asking the sender for the address on receiving the event
+  correcta: true
+  porque:
+    es: Contesta con la de ahora, llegue como llegue.
+    en: It answers with the current one, whatever the order.
+- texto:
+    es: Repartir a las tres
+    en: Delivering to all three
+  porque:
+    es: Solo una es buena.
+    en: Only one is right.
+- texto:
+    es: Guardar la dirección que trae el último evento en llegar
+    en: Storing the address brought by the last event to arrive
+  porque:
+    es: El último en llegar puede ser el más viejo.
+    en: The last to arrive may be the oldest.
+- texto:
+    es: Guardar la del primer evento y no hacer caso de los demás
+    en: Storing the first event's and ignoring the rest
+  porque:
+    es: Puede ser una intermedia.
+    en: It may be one in between.
+pistas:
+- es: '"Último en llegar" no es "último en pasar".'
+  en: '"Last to arrive" is not "last to happen".'
+explicacion:
+  es: También valdría poner un número de cambio y no aceptar los más viejos.
+  en: A change number, rejecting older ones, would also work.

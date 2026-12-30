@@ -1,0 +1,70 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- evento-u-orden
+- evento
+enunciado:
+  es: Son mensajes de un parque de atracciones. ¿Qué es cada uno en realidad?
+  en: These are messages from an amusement park. What is each one really?
+grupos:
+- id: eve
+  nombre:
+    es: Un evento
+    en: An event
+- id: ord
+  nombre:
+    es: Una orden
+    en: A command
+- id: dis
+  nombre:
+    es: Una orden disfrazada de evento
+    en: A command disguised as an event
+elementos:
+- texto:
+    es: Reserva mesa para seis
+    en: Book a table for six
+  grupo: ord
+  porque:
+    es: Una petición.
+    en: A request.
+- texto:
+    es: Pulsera vendida
+    en: Wristband sold
+  grupo: eve
+  porque:
+    es: Un hecho.
+    en: A fact.
+- texto:
+    es: Atracción cerrada
+    en: Ride closed
+  grupo: eve
+  porque:
+    es: Un hecho.
+    en: A fact.
+- texto:
+    es: Taquilla debe ser avisada
+    en: Box office has to be told
+  grupo: dis
+  porque:
+    es: Suena a hecho, pero pide algo a Taquilla.
+    en: It sounds like a fact, but it asks the box office for something.
+- texto:
+    es: Se necesita que Limpieza vaya a la noria
+    en: Cleaning is needed at the big wheel
+  grupo: dis
+  porque:
+    es: Decide lo que hace otro.
+    en: It decides what another does.
+- texto:
+    es: Cierra la atracción
+    en: Close the ride
+  grupo: ord
+  porque:
+    es: Una petición clara.
+    en: A clear request.
+pistas:
+- es: Mira quién decide lo que hay que hacer.
+  en: Look at who decides what must be done.
+explicacion:
+  es: 'Si el emisor decide por otro, es una orden: mejor decirlo claro.'
+  en: 'If the sender decides for another, it is a command: better to say so clearly.'

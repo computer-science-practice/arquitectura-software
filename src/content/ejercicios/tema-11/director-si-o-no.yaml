@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- con-director
+- sin-director
+enunciado:
+  es: 'Una agencia vende viajes: reserva vuelo, hotel y coche, en ese orden. Si falla uno, hay que anular
+    los anteriores, y el cliente pregunta a menudo "¿por dónde va lo mío?". ¿Qué eliges?'
+  en: 'An agency sells trips: it books flight, hotel and car, in that order. If one fails, the earlier
+    ones must be cancelled, and customers often ask "how far along is mine?". What do you choose?'
+opciones:
+- texto:
+    es: Sin director, y que el cliente pregunte a cada parte
+    en: Without a director, with the customer asking each part
+  porque:
+    es: Nadie sabría el conjunto.
+    en: Nobody would know the whole.
+- texto:
+    es: Un evento para cada campo del formulario
+    en: An event for each form field
+  porque:
+    es: No ordena nada.
+    en: It orders nothing.
+- texto:
+    es: Con director
+    en: With a director
+  correcta: true
+  porque:
+    es: Lleva la cuenta y deshace en orden.
+    en: It keeps track and undoes in order.
+- texto:
+    es: Sin director, para que sea más fácil añadir receptores
+    en: Without a director, so receivers are easier to add
+  porque:
+    es: Aquí importan los pasos y los fallos.
+    en: Here steps and failures matter.
+pistas:
+- es: Pasos, errores y vuelta atrás.
+  en: Steps, errors and undoing.
+explicacion:
+  es: Alguien tiene que saber por dónde va y qué hay que anular.
+  en: Somebody has to know how far it has got and what to cancel.

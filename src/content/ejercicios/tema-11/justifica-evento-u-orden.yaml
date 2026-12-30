@@ -1,0 +1,47 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- evento-u-orden
+- emisor-y-receptor
+enunciado:
+  es: En una biblioteca, el código que registra una devolución manda el mensaje "EnviaCorreoAlSiguiente"
+    a la parte de Avisos. Propón un evento en su lugar y explica qué mejora.
+  en: In a library, the code that records a return sends the message "EmailTheNextPerson" to the Notices
+    part. Propose an event instead and explain what improves.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 40
+  max: 90
+criterios:
+- es: Propone un evento con nombre en pasado
+  en: It proposes an event named in the past
+- es: Explica quién decide ahora que se envía el correo
+  en: It explains who now decides that the email is sent
+- es: Da una ventaja, como añadir otro receptor
+  en: It gives an advantage, such as adding another receiver
+ejemplo:
+  es: 'Publicaría "LibroDevuelto", con el número del libro. Es un hecho y no le pide nada a nadie.
+
+
+    Ahora el código de devoluciones sabe que hay que enviar un correo, y eso no es cosa suya. Con el evento,
+    Avisos lo escucha y decide a quién escribe.
+
+
+    Si mañana Estadísticas quiere contar las devoluciones, se apunta al mismo evento. No hay que tocar
+    el código que las registra.'
+  en: 'I would publish "BookReturned", with the book''s number. It is a fact and asks nothing of anyone.
+
+
+    Now the returns code knows that an email must be sent, and that is not its business. With the event,
+    Notices listens and decides whom to write to.
+
+
+    If Statistics wants to count returns tomorrow, it signs up for the same event. The code that records
+    them does not have to be touched.'
+pistas:
+- es: ¿Qué ha pasado, y qué hay que hacer?
+  en: What has happened, and what must be done?
+explicacion:
+  es: El emisor cuenta; el receptor decide.
+  en: The sender tells; the receiver decides.
