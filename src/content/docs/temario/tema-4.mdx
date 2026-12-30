@@ -1,0 +1,195 @@
+---
+title: 'Tema 4. Medir y vigilar las características'
+description: 'Convertir "que vaya rápido" en un número, comprobarlo solo en cada cambio y ver qué partes de un sistema tienen necesidades distintas.'
+sidebar:
+  label: '4. Medir y vigilar las características'
+  order: 4
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Vencejo ya sabe qué quiere: elasticidad, disponibilidad y facilidad de cambio. Pasan seis meses. En una reunión, alguien asegura que la web va bien. Otra persona dice que va fatal. Nadie enseña un número, así que gana quien más levanta la voz.
+
+Una característica que no se mide es una opinión. En este tema las medirás, harás que se **vigilen solas** y verás que no todas las partes del sistema necesitan lo mismo.
+
+## Del adjetivo al número
+
+<Explica concepto="medida-objetiva">
+
+Una **medida objetiva** es un número que dos personas obtienen igual, con su condición y su límite: qué se mide, en qué situación y cuánto es aceptable.
+
+</Explica>
+
+| Se dice | Se puede medir |
+|---|---|
+| "Que vaya rápido" | La búsqueda contesta en menos de 1 s con 3000 personas a la vez |
+| "Que no se caiga" | Se puede usar el 99,9 % del tiempo de cada mes |
+| "Que sea fácil de cambiar" | De pedir un cambio pequeño a tenerlo publicado pasan menos de 2 días |
+
+## La media engaña
+
+La búsqueda se hace diez veces y tarda, en segundos: 0,2 · 0,2 · 0,3 · 0,3 · 0,3 · 0,3 · 0,4 · 0,4 · 0,6 · 7.
+
+La media es $\frac{10}{10} = 1$ segundo. Suena bien. Pero nueve personas esperaron mucho menos, y una, **siete segundos**. La media no describe a nadie.
+
+<Explica concepto="percentil">
+
+El **percentil** 90 es el valor que no se supera el 90 % de las veces. Si el p90 es 0,6 s, nueve de cada diez búsquedas tardan 0,6 s o menos.
+
+</Explica>
+
+Para sacarlo se ordenan los tiempos y se cuenta: con diez datos, el p90 es el noveno, 0,6 s. El p100, el peor, es 7 s. En los sistemas de verdad se miran el p95 y el p99, porque uno de cada cien, con un millón de visitas, son diez mil personas enfadadas.
+
+## Los nueves
+
+<Explica concepto="medir-la-disponibilidad">
+
+La **disponibilidad** se mide con la parte del tiempo en que el sistema se puede usar:
+
+$$
+\text{disponibilidad} = \frac{\text{tiempo en marcha}}{\text{tiempo total}}
+$$
+
+</Explica>
+
+Como siempre está cerca del 100 %, se habla de cuántos **nueves** tiene:
+
+| Disponibilidad | Parado al año, como mucho |
+|---|---|
+| 99 % | 87,6 horas (tres días y medio) |
+| 99,9 % | 8,76 horas |
+| 99,99 % | 52,6 minutos |
+| 99,999 % | 5,3 minutos |
+
+Cada nueve de más divide entre diez el tiempo parado, y suele costar bastante más que el anterior.
+
+Si se sabe cada cuánto falla algo y cuánto tarda en volver, sale igual: con 999 horas de media entre fallos y una hora de reparación, $\frac{999}{999 + 1} = 0{,}999$. Por eso hay dos caminos: fallar menos o **volver antes**.
+
+<Explica concepto="disponibilidad-de-varias-piezas">
+
+Si para funcionar hacen falta **todas** las piezas, y fallan cada una por su lado, sus disponibilidades se **multiplican**: el conjunto es peor que la peor.
+
+Si basta con **una** de varias copias, se multiplica lo que falla cada una: el conjunto es mejor que la mejor.
+
+</Explica>
+
+Con números:
+
+- Web, billetes y pagos en cadena, cada una al 99 %: $0{,}99 · 0{,}99 · 0{,}99 = 0{,}970299$. Un 97 %: once días parado al año.
+- Dos copias de la web, cada una al 99 %: solo falla si fallan las dos, $0{,}01 · 0{,}01 = 0{,}0001$. Disponibilidad, $1 - 0{,}0001 = 0{,}9999$.
+
+La segunda cuenta exige que los fallos no tengan nada que ver entre sí. Dos copias en el mismo edificio se apagan juntas si se va la luz.
+
+## Medir el código
+
+Las características del equipo también se miden. Ya conoces la inestabilidad y la distancia del tema 2. Otra muy usada:
+
+<Explica concepto="complejidad-ciclomatica">
+
+La **complejidad ciclomática** cuenta los caminos independientes de un método: **1 más el número de decisiones** (`if`, `while`, `for`, `case`, `&&`, `||`). Cuantos más caminos, más pruebas hacen falta y más cuesta entenderlo.
+
+</Explica>
+
+```java
+class Tarifas {
+    double precio(double base, int edad, boolean familia) {
+        double total = base;
+        if (edad < 12 || edad > 64) total *= 0.5;
+        if (familia) total -= 2;
+        return total;
+    }
+}
+```
+
+Dos `if` y un `||`: tres decisiones, complejidad $1 + 3 = 4$. Como orientación, por encima de 10 conviene partir el método. También aquí manda el sentido común: un método largo con un `switch` de veinte casos sencillos puede estar bien.
+
+## Que se vigilen solas
+
+Medir una vez no sirve de mucho. Hace falta que alguien avise **el día** que se estropea.
+
+<Explica concepto="funcion-de-aptitud">
+
+Una **función de aptitud** (*fitness function*) es cualquier comprobación automática y objetiva de que una característica de la arquitectura se sigue cumpliendo.
+
+</Explica>
+
+No es una herramienta concreta. Puede ser una prueba, una medición en marcha o un pequeño programa:
+
+| Característica | Función de aptitud |
+|---|---|
+| Módulos bien separados | Una prueba falla si `avisos` usa algo de `billetes` |
+| Rendimiento | Cada noche se simulan 3000 personas; falla si el p95 pasa de 1 s |
+| Seguridad | Falla si se usa una biblioteca con un fallo conocido |
+| Tolerancia a fallos | Una vez por semana se apaga un servidor a propósito y se mira si la venta sigue |
+
+La primera se puede escribir como una prueba de Java. Con la biblioteca ArchUnit queda casi como una frase:
+
+```java
+@ArchTest
+static final ArchRule avisosNoConoceBilletes =
+    noClasses().that().resideInAPackage("..avisos..")
+        .should().dependOnClassesThat().resideInAPackage("..billetes..");
+```
+
+Si mañana alguien toma un atajo, la prueba falla antes de publicar. La regla deja de depender de que Nora lo lea todo.
+
+<Explica concepto="cuando-se-comprueba">
+
+Una función de aptitud puede comprobarse:
+
+- **al cambiar el código**, antes de publicar: módulos, complejidad, bibliotecas;
+- **de vez en cuando**, por ejemplo cada noche: pruebas con muchos usuarios;
+- **siempre, con el sistema en marcha**: tiempos de respuesta, errores, caídas.
+
+</Explica>
+
+Tienen que ayudar al equipo, no castigarlo. Si nadie entiende por qué existe una regla, acabará buscando la manera de saltársela. Otra vez, el porqué.
+
+## No todo necesita lo mismo
+
+La venta de billetes necesita elasticidad. Los informes de contabilidad, no: los usan tres personas. Si van en el mismo programa, para que crezca la venta hay que hacer crecer también los informes.
+
+<Explica concepto="quantum-de-arquitectura">
+
+Un ***quantum*** de arquitectura es la parte más pequeña del sistema que:
+
+1. se puede **publicar por separado** y hace algo útil completo;
+2. incluye **todo lo que necesita** para funcionar, también su base de datos;
+3. mientras trabaja, no tiene que **esperar la respuesta** de otra parte.
+
+</Explica>
+
+Dos partes que comparten base de datos son el **mismo** *quantum*, porque no se puede tocar una sin la otra. Dos que se llaman y se esperan también forman uno solo mientras dura la llamada: si una se cae o va lenta, arrastra a la otra.
+
+<Diagrama nombre="tema-4/quanta" />
+
+Contabilidad recibe los billetes por mensajes y tiene su base de datos. Si se para una hora, la venta ni se entera, y los mensajes esperan en la cola. Son dos *quanta*.
+
+<Explica concepto="caracteristicas-por-quantum">
+
+Cada *quantum* puede tener **sus propias características**. Un sistema con uno solo tiene las mismas para todo.
+
+</Explica>
+
+| | Venta | Contabilidad |
+|---|---|---|
+| Elasticidad | Mucha | Ninguna |
+| Disponibilidad | 99,9 % | Basta en horario de oficina |
+| Que las cuentas cuadren | Importante | Lo primero |
+
+Esto responde a una pregunta que parecía de gustos: ¿un programa o varios? Si todas las partes necesitan **las mismas** características, uno basta. Si necesitan **cosas distintas**, conviene separarlas en varios *quanta*. Separarlas sin ese motivo es pagar por nada.
+
+## Los números de Vencejo
+
+| Qué | Medida | Cómo se vigila |
+|---|---|---|
+| Elasticidad | De 100 a 3000 personas en 10 minutos, p95 menor de 2 s | Ensayo el primer lunes de mes |
+| Disponibilidad | 99,9 % al mes | Una visita automática cada minuto |
+| Facilidad de cambio | `avisos` no usa `billetes`; complejidad menor de 10 | En cada cambio |
+
+En la siguiente reunión ya nadie levanta la voz. Se mira la tabla.
+
+## Para practicar
+
+En los ejercicios convertirás quejas en medidas, leerás percentiles, calcularás nueves en cadena y con copias, y contarás los *quanta* de varios dibujos.

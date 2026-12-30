@@ -1,0 +1,8 @@
+nombre: { es: "Medir la disponibilidad", en: "Measuring availability" }
+tipo: definicion
+definicion:
+  es: "Tiempo en marcha entre tiempo total. Se habla de cuántos nueves tiene."
+  en: "Time running over total time. People talk about how many nines it has."
+formula: "\\text{disponibilidad} = \\frac{\\text{en marcha}}{\\text{total}} || \\text{availability} = \\frac{\\text{running}}{\\text{total}}"
+alias: { es: ["Los nueves"], en: ["The nines"] }
+relacionados: [disponibilidad, disponibilidad-de-varias-piezas]

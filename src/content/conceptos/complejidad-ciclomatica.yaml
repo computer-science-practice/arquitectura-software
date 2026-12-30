@@ -1,0 +1,6 @@
+nombre: { es: "Complejidad ciclomática", en: "Cyclomatic complexity" }
+tipo: definicion
+definicion:
+  es: "Caminos independientes de un método: 1 más el número de decisiones."
+  en: "Independent paths through a method: 1 plus the number of decisions."
+relacionados: [facilidad-de-probar, facilidad-de-cambio]

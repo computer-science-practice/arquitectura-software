@@ -1,0 +1,59 @@
+tipo: arquitectura
+piezas:
+  web:
+    tipo: pantalla
+    nombre: Web de venta|Sales site
+    en:
+    - 0.0
+    - 0.0
+  billetes:
+    nombre: Billetes|Tickets
+    en:
+    - 1.3
+    - 0.0
+  bd1:
+    tipo: base
+    nombre: Billetes|Tickets
+    en:
+    - 2.6
+    - 0.0
+  cola:
+    tipo: cola
+    nombre: Billetes vendidos|Tickets sold
+    en:
+    - 1.3
+    - 1.3
+  cont:
+    nombre: Contabilidad|Accounting
+    en:
+    - 2.8
+    - 1.3
+  bd2:
+    tipo: base
+    nombre: Cuentas|Accounts
+    en:
+    - 4.1
+    - 1.3
+areas:
+- nombre: Quantum 1
+  piezas:
+  - web
+  - billetes
+  - bd1
+- nombre: Quantum 2
+  piezas:
+  - cont
+  - bd2
+llamadas:
+- de: web
+  a: billetes
+- de: billetes
+  a: bd1
+- de: billetes
+  a: cola
+  tipo: mensaje
+- de: cola
+  a: cont
+  tipo: mensaje
+- de: cont
+  a: bd2

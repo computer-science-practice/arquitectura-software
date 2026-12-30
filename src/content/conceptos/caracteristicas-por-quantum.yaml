@@ -1,0 +1,6 @@
+nombre: { es: "Características por quantum", en: "Characteristics per quantum" }
+tipo: regla
+definicion:
+  es: "Cada *quantum* puede tener las suyas. Si las partes necesitan cosas distintas, conviene separarlas."
+  en: "Each quantum can have its own. If the parts need different things, it is worth separating them."
+relacionados: [quantum-de-arquitectura, pocas-caracteristicas]

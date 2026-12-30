@@ -1,0 +1,12 @@
+nombre: { es: "Disponibilidad de varias piezas", en: "Availability of several pieces" }
+tipo: regla
+definicion:
+  es: "Si hacen falta todas, se multiplican. Si basta una copia, se multiplica lo que falla cada una y se resta de 1."
+  en: "If all are needed, multiply them. If one copy is enough, multiply how much each fails and subtract from 1."
+ejemplo:
+  es: "Tres al 99 % en cadena dan un 97 %; dos copias al 99 %, un 99,99 %."
+  en: "Three at 99% in a chain give 97%; two copies at 99%, 99,99%."
+relacionados: [medir-la-disponibilidad, tolerancia-a-fallos]
+errores:
+  - es: "Aplicarlo a copias que fallan juntas, como dos servidores en el mismo edificio."
+    en: "Applying it to copies that fail together, such as two servers in the same building."

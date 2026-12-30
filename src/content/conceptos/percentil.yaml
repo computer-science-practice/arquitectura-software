@@ -1,0 +1,10 @@
+nombre: { es: "Percentil", en: "Percentile" }
+tipo: definicion
+definicion:
+  es: "El percentil 95 es el valor que no se supera el 95 % de las veces."
+  en: "The 95th percentile is the value not exceeded 95% of the time."
+alias: { es: ["p95", "p99"], en: ["p95", "p99"] }
+relacionados: [medida-objetiva, rendimiento]
+errores:
+  - es: "Fiarse de la media: esconde a quienes esperan mucho."
+    en: "Trusting the average: it hides those who wait a long time."

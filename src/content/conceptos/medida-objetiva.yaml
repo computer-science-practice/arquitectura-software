@@ -1,0 +1,12 @@
+nombre: { es: "Medida objetiva", en: "Objective measure" }
+tipo: definicion
+definicion:
+  es: "Un número que dos personas obtienen igual, con su situación y su límite."
+  en: "A number two people obtain in the same way, with its situation and its limit."
+ejemplo:
+  es: "La búsqueda contesta en menos de 1 s con 3000 personas a la vez."
+  en: "The search answers in under 1 s with 3000 people at once."
+relacionados: [percentil, funcion-de-aptitud, caracteristica-de-arquitectura]
+errores:
+  - es: "Dar el límite sin la situación: \"en menos de 1 s\", ¿con cuántas personas?"
+    en: "Giving the limit without the situation: \"in under 1 s\", with how many people?"

@@ -1,0 +1,6 @@
+nombre: { es: "Cuándo se comprueba", en: "When it is checked" }
+tipo: definicion
+definicion:
+  es: "Al cambiar el código, de vez en cuando o siempre, con el sistema en marcha."
+  en: "When the code changes, from time to time or always, with the system running."
+relacionados: [funcion-de-aptitud]

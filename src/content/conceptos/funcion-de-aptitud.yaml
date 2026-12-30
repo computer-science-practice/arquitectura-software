@@ -1,0 +1,10 @@
+nombre: { es: "Función de aptitud", en: "Fitness function" }
+tipo: definicion
+definicion:
+  es: "Comprobación automática y objetiva de que una característica se sigue cumpliendo."
+  en: "An automatic, objective check that a characteristic is still being met."
+alias: { es: ["Fitness function"], en: ["Architecture fitness function"] }
+relacionados: [cuando-se-comprueba, medida-objetiva]
+errores:
+  - es: "Creer que es una herramienta concreta: puede ser una prueba, una medición o un ensayo."
+    en: "Believing it is a specific tool: it can be a test, a measurement or a rehearsal."
