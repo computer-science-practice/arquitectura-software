@@ -1,0 +1,6 @@
+nombre: { es: "Código de respuesta", en: "Response code" }
+tipo: definicion
+definicion:
+  es: "Los 2, bien; los 4, la petición está mal; los 5, falla el servicio."
+  en: "The 2s, fine; the 4s, the request is wrong; the 5s, the service is failing."
+relacionados: [recurso, reintentar-bien]

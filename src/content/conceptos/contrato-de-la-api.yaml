@@ -1,0 +1,7 @@
+nombre: { es: "Contrato de una API", en: "API contract" }
+tipo: definicion
+definicion:
+  es: "Lo que un servicio promete: direcciones, datos, códigos y errores."
+  en: "What a service promises: addresses, data, codes and errors."
+alias: { es: ["OpenAPI"], en: ["OpenAPI"] }
+relacionados: [cambio-compatible, version-de-la-api]

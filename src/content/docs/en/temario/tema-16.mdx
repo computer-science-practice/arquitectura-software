@@ -1,0 +1,199 @@
+---
+title: 'Topic 16. Direct calls: REST, gRPC and what to do when something fails'
+description: 'How two services talk when one waits for the other: REST, gRPC, contracts that do not break, and the defences that stop one''s failure from bringing down the rest.'
+sidebar:
+  label: '16. Direct calls: REST, gRPC and what to do when something fails'
+  order: 16
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+It is Friday and Payments is slow: it takes 30 seconds to answer. Tickets calls it and waits. Within five minutes, Tickets has hundreds of requests waiting and stops answering **everything**, including those who only wanted to see a timetable. The whole website goes down.
+
+Payments was not down. It was only slow. And it has taken the others with it.
+
+## Asking properly: REST
+
+<Explica concepto="recurso">
+
+In **REST**, each thing in the business is a **resource** with its address: `/trips/312`. What you want to do is said by the HTTP **verb**, and not by the address.
+
+</Explica>
+
+| Verb | What for | Can it be repeated? |
+|---|---|---|
+| `GET` | Reading | Yes: it changes nothing |
+| `PUT` | Leaving a resource as stated | Yes: it ends up the same |
+| `DELETE` | Deleting | Yes: it stays deleted |
+| `POST` | Creating or requesting an operation | **No**, unless prepared for |
+
+<Explica concepto="verbos-que-se-repiten">
+
+**`GET`, `PUT` and `DELETE` can be repeated** without fear; `POST` cannot. Whoever builds the service has to honour it: a `GET` that changes something is a trap.
+
+</Explica>
+
+<Explica concepto="codigo-de-respuesta">
+
+The **response code** says whose problem it is. Those starting with **2** (200, 201), all well. With **4** (400, 404, 409), the request will not do: repeating it as is hardly ever helps. With **5** (500, 503), the service is failing: it may work later.
+
+</Explica>
+
+Addresses carry business names: `POST /trips/312/bookings`, and not `/makeBooking?t=312`.
+
+### The contract
+
+<Explica concepto="contrato-de-la-api">
+
+A service's **contract** (its *API*) is what it promises: addresses, data, codes and errors. It is written in a file that people and programs understand; for REST, the usual one is **OpenAPI**.
+
+</Explica>
+
+<Explica concepto="cambio-compatible">
+
+A **compatible change** does not break those already using the contract: adding a field or an address. Removing, changing the name or the meaning, or asking for new mandatory data **does** break it.
+
+</Explica>
+
+For this to work, readers have to **ignore** the fields they do not know.
+
+<Explica concepto="version-de-la-api">
+
+If something has to break, a **new version** is published (`/v2/trips`) and **both live together** until nobody uses the old one.
+
+</Explica>
+
+## gRPC
+
+<Explica concepto="grpc">
+
+**gRPC** lets you call another service as if it were a method. The contract is written in a `.proto` file, and the code for both sides is generated from it. Data travels in binary, smaller than as text.
+
+</Explica>
+
+```codigo
+service Payments {
+  rpc Charge (Charge) returns (Result);
+}
+
+message Charge {
+  string operation = 1;
+  int32 cents = 2;
+}
+```
+
+The numbers identify each field. **They are never reused**: an old program would read one thing for another.
+
+<Explica concepto="rest-o-grpc">
+
+**REST** for what is opened to others and for the web: anyone understands it. **gRPC** between in-house services that call each other a lot: faster, but less convenient to look at.
+
+</Explica>
+
+It looks like a method, but **it is still the network**. It takes time and fails like any call.
+
+## Finding the other one
+
+Today there are three copies of Payments; tonight, ten. Their addresses change by themselves.
+
+<Explica concepto="encontrar-el-servicio">
+
+**Service discovery** lets you call by **name** (`payments`) while something else knows which copies are alive and shares out the calls. Today it is almost always done by the platform it runs on; you will see it in topic 25.
+
+</Explica>
+
+Every few seconds each copy sends a signal that it is still alive, or something asks it. Any that goes quiet is taken off the list.
+
+## Keeping failure from spreading
+
+<Explica concepto="caida-en-cadena">
+
+There is a **cascading failure** when a slow or fallen service exhausts whoever calls it, that one exhausts the next, and in the end everything falls.
+
+</Explica>
+
+That is what happened to Vencejo. There are five defences, and they are used together.
+
+### 1. Timeout
+
+You know it from topic 9. It is the first: **no call without a timeout**. At Vencejo, Payments almost always answers in 300 ms, so the wait is 2 seconds, and not 30.
+
+```java
+class PaymentsClient {
+    RestClient create() {
+        var connection = new JdkClientHttpRequestFactory();
+        connection.setReadTimeout(Duration.ofSeconds(2));
+        return RestClient.builder()
+            .baseUrl("http://payments")
+            .requestFactory(connection)
+            .build();
+    }
+}
+```
+
+### 2. Retrying, but properly
+
+<Explica concepto="reintentar-bien">
+
+**Retrying properly** means repeating only what **can be repeated**, only if the failure is **temporary**, **a few times**, waiting **longer each time** and with a little **randomness**.
+
+</Explica>
+
+Randomness prevents a thousand programs that failed at once from calling again at once.
+
+<Explica concepto="tormenta-de-reintentos">
+
+A **retry storm** comes when everyone repeats against a service that can take no more. If three services in a chain try three times each, the one at the end gets **27 calls** for each request.
+
+</Explica>
+
+That is why retrying is done in **a single place** in the chain.
+
+Charging is a `POST`. To be able to repeat it, Tickets always sends the same **operation number**, and Payments does not charge the same number twice.
+
+### 3. Circuit breaker
+
+<Explica concepto="cortacircuitos">
+
+A **circuit breaker** watches the calls to another service. If too many fail, **it opens** and answers with an error **at once**, without calling. After a while it lets a few trial calls through: if they work, **it closes**; if not, it stays open.
+
+</Explica>
+
+<Diagrama nombre="tema-16/corta" />
+
+Like the one at home: **closed** lets current through; **open** cuts it. It gains two things: the caller is not exhausted by waiting, and the one in trouble gets a break to recover.
+
+### 4. Compartments
+
+<Explica concepto="compartimentos">
+
+**Compartments** (*bulkhead*) give each thing **a limited share** of the resources. If Payments can only take up 20 of the 200 waiting slots, the other 180 keep serving timetables. It is like a ship: one room floods, and not the ship.
+
+</Explica>
+
+### 5. A backup plan
+
+<Explica concepto="plan-de-reserva">
+
+A **backup plan** (*fallback*) is what is done when there is no answer: stored data, a default value or telling the truth, "you cannot pay right now; we are holding your seat for 15 minutes".
+
+</Explica>
+
+What will not do is making things up. Accepting a card without checking it is not a plan: it is a gift.
+
+| Defence | Against what |
+|---|---|
+| Timeout | Waiting forever |
+| Retrying properly | A temporary outage |
+| Circuit breaker | Insisting with one that is in trouble |
+| Compartments | One using up everybody's resources |
+| Backup plan | Leaving people without an answer |
+
+## What Vencejo does
+
+The following Friday Payments is slow again. After a few failures, the circuit breaker opens. The website shows timetables, lets people book and warns that payment will take a while. Two minutes later it closes by itself. Nobody has had to get out of bed.
+
+## Practice
+
+In the exercises you will choose verbs and codes, look for breaking changes, count retries and put each defence where it is needed.

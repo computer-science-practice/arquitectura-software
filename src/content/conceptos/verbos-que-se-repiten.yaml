@@ -1,0 +1,6 @@
+nombre: { es: "Verbos que se pueden repetir", en: "Verbs that can be repeated" }
+tipo: regla
+definicion:
+  es: "`GET`, `PUT` y `DELETE` se repiten sin cambiar el resultado; `POST`, no."
+  en: "`GET`, `PUT` and `DELETE` are repeated without changing the result; `POST` is not."
+relacionados: [operacion-repetible, reintentar-bien]

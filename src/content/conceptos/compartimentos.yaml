@@ -1,0 +1,7 @@
+nombre: { es: "Compartimentos", en: "Compartments" }
+tipo: metodo
+definicion:
+  es: "Cada llamada a otro servicio solo puede ocupar una parte de los recursos."
+  en: "Each call to another service can take up only part of the resources."
+alias: { es: ["Mamparo"], en: ["Bulkhead"] }
+relacionados: [caida-en-cadena]

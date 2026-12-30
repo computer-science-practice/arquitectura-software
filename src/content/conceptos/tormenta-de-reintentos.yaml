@@ -1,0 +1,6 @@
+nombre: { es: "Tormenta de reintentos", en: "Retry storm" }
+tipo: definicion
+definicion:
+  es: "Todos repiten contra un servicio que ya no puede más; en cadena, los intentos se multiplican."
+  en: "Everyone repeats against a service that can take no more; in a chain, attempts multiply."
+relacionados: [reintentar-bien, cortacircuitos]

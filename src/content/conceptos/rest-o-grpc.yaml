@@ -1,0 +1,6 @@
+nombre: { es: "REST o gRPC", en: "REST or gRPC" }
+tipo: regla
+definicion:
+  es: "REST hacia fuera y para la web; gRPC entre servicios propios que se llaman mucho."
+  en: "REST outwards and for the web; gRPC between own services that call each other a lot."
+relacionados: [grpc, recurso]

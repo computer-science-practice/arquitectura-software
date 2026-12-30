@@ -1,0 +1,12 @@
+nombre: { es: "Recurso", en: "Resource" }
+tipo: definicion
+definicion:
+  es: "En REST, cada cosa del negocio con su dirección; el verbo dice qué se hace con ella."
+  en: "In REST, each thing in the business with its address; the verb says what is done with it."
+ejemplo:
+  es: "`GET /viajes/312`"
+  en: "`GET /trips/312`"
+relacionados: [verbos-que-se-repiten, codigo-de-respuesta]
+errores:
+  - es: "Poner el verbo en la dirección: `/hacerReserva`."
+    en: "Putting the verb in the address: `/makeBooking`."

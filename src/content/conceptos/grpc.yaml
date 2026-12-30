@@ -1,0 +1,10 @@
+nombre: { es: "gRPC", en: "gRPC" }
+tipo: definicion
+definicion:
+  es: "Llamadas a otro servicio con un contrato `.proto`, código generado y datos en binario."
+  en: "Calls to another service with a `.proto` contract, generated code and binary data."
+alias: { es: ["Protocol Buffers", "Protobuf"], en: ["Protocol Buffers", "Protobuf"] }
+relacionados: [rest-o-grpc, contrato-de-la-api]
+errores:
+  - es: "Reutilizar el número de un campo borrado."
+    en: "Reusing the number of a deleted field."

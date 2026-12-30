@@ -1,0 +1,9 @@
+nombre: { es: "Cortacircuitos", en: "Circuit breaker" }
+tipo: metodo
+definicion:
+  es: "Si fallan muchas llamadas se abre y contesta con error al momento; después prueba y, si va bien, se cierra."
+  en: "If many calls fail it opens and answers with an error at once; later it tries and, if it works, closes."
+relacionados: [caida-en-cadena, tiempo-limite, plan-de-reserva]
+errores:
+  - es: "Creer que \"abierto\" deja pasar: abierto corta."
+    en: "Thinking that \"open\" lets calls through: open cuts them."

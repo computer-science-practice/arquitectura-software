@@ -1,0 +1,46 @@
+tipo: arquitectura
+piezas:
+  c:
+    tipo: modulo
+    nombre: Cerrado|Closed
+    en:
+    - 0.0
+    - 0.0
+    nota: deja pasar|lets through
+  a:
+    tipo: modulo
+    nombre: Abierto|Open
+    en:
+    - 2.2
+    - 0.0
+    nota: corta|cuts
+    resalta: true
+  p:
+    tipo: modulo
+    nombre: Probando|Half-open
+    en:
+    - 2.2
+    - 1.5
+    nota: unas pocas|a few
+llamadas:
+- de: c
+  a: a
+  texto: fallan muchas|many fail
+- de: a
+  a: p
+  texto: pasa un rato|a while passes
+- de: p
+  a: c
+  texto: van bien|they work
+  por:
+  - - 0.0
+    - 1.5
+- de: p
+  a: a
+  texto: fallan|they fail
+  por:
+  - - 3.4
+    - 1.5
+  - - 3.4
+    - 0.0
+descripcion: Estados de un cortacircuitos.|States of a circuit breaker.

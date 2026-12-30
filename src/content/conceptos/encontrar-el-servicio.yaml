@@ -1,0 +1,7 @@
+nombre: { es: "Encontrar un servicio", en: "Finding a service" }
+tipo: definicion
+definicion:
+  es: "Llamar por el nombre y que otro sepa qué copias están vivas y reparta las llamadas."
+  en: "Calling by name while something else knows which copies are alive and shares out the calls."
+alias: { es: ["Descubrimiento de servicios"], en: ["Service discovery"] }
+relacionados: [sistema-distribuido]

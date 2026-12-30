@@ -1,0 +1,6 @@
+nombre: { es: "Cambio compatible", en: "Compatible change" }
+tipo: regla
+definicion:
+  es: "Añadir no rompe; quitar, cambiar el nombre o el significado, o exigir algo nuevo, sí."
+  en: "Adding does not break; removing, changing the name or meaning, or demanding something new does."
+relacionados: [cambiar-lo-que-se-envia, contrato-de-la-api]

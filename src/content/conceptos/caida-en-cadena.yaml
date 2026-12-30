@@ -1,0 +1,6 @@
+nombre: { es: "Caída en cadena", en: "Cascading failure" }
+tipo: definicion
+definicion:
+  es: "Un servicio lento o caído agota a quien lo llama, y ese al siguiente."
+  en: "A slow or fallen service exhausts its caller, and that one the next."
+relacionados: [tiempo-limite, cortacircuitos, compartimentos]

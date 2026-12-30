@@ -1,0 +1,6 @@
+nombre: { es: "Reintentar bien", en: "Retrying properly" }
+tipo: metodo
+definicion:
+  es: "Solo lo repetible y pasajero, pocas veces, esperando cada vez más y con algo de azar."
+  en: "Only what is repeatable and temporary, a few times, waiting longer each time and with some randomness."
+relacionados: [operacion-repetible, tormenta-de-reintentos]

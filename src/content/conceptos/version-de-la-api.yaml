@@ -1,0 +1,6 @@
+nombre: { es: "Versión de una API", en: "API version" }
+tipo: metodo
+definicion:
+  es: "Si hay que romper, se publica otra versión y conviven hasta que nadie use la vieja."
+  en: "If something has to break, another version is published and both live together until nobody uses the old one."
+relacionados: [cambio-compatible]

@@ -1,0 +1,6 @@
+nombre: { es: "Plan de reserva", en: "Backup plan" }
+tipo: metodo
+definicion:
+  es: "Qué se hace cuando no hay respuesta: un dato guardado, un valor por defecto o decir la verdad."
+  en: "What is done when there is no answer: stored data, a default value or telling the truth."
+relacionados: [cortacircuitos, fallo-parcial]

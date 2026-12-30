@@ -1,0 +1,199 @@
+---
+title: 'Tema 16. Llamadas directas: REST, gRPC y qué hacer si algo falla'
+description: 'Cómo se hablan dos servicios cuando uno espera al otro: REST, gRPC, contratos que no se rompen y las defensas para que el fallo de uno no tire a los demás.'
+sidebar:
+  label: '16. Llamadas directas: REST, gRPC y qué hacer si algo falla'
+  order: 16
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Es viernes y Pagos va lento: tarda 30 segundos en contestar. Billetes lo llama y espera. En cinco minutos, Billetes tiene cientos de peticiones esperando y deja de contestar a **todo**, también a quien solo quería ver un horario. La web entera se cae.
+
+Pagos no estaba caído. Solo iba lento. Y se ha llevado por delante a los demás.
+
+## Preguntar bien: REST
+
+<Explica concepto="recurso">
+
+En **REST**, cada cosa del negocio es un **recurso** con su dirección: `/viajes/312`. Lo que se quiere hacer lo dice el **verbo** de HTTP, y no la dirección.
+
+</Explica>
+
+| Verbo | Para qué | ¿Se puede repetir? |
+|---|---|---|
+| `GET` | Leer | Sí: no cambia nada |
+| `PUT` | Dejar un recurso como se dice | Sí: queda igual |
+| `DELETE` | Borrar | Sí: sigue borrado |
+| `POST` | Crear o pedir una operación | **No**, si no se prepara |
+
+<Explica concepto="verbos-que-se-repiten">
+
+**`GET`, `PUT` y `DELETE` se pueden repetir** sin miedo; `POST`, no. Quien hace el servicio tiene que cumplirlo: un `GET` que cambia algo es una trampa.
+
+</Explica>
+
+<Explica concepto="codigo-de-respuesta">
+
+El **código de respuesta** dice de quién es el problema. Los que empiezan por **2** (200, 201), todo bien. Por **4** (400, 404, 409), la petición no vale: repetirla igual casi nunca sirve. Por **5** (500, 503), falla el servicio: quizá más tarde vaya bien.
+
+</Explica>
+
+En las direcciones van nombres del negocio: `POST /viajes/312/reservas`, y no `/hacerReserva?v=312`.
+
+### El contrato
+
+<Explica concepto="contrato-de-la-api">
+
+El **contrato** de un servicio (su *API*) es lo que promete: direcciones, datos, códigos y errores. Se escribe en un archivo que entienden personas y programas; para REST, lo habitual es **OpenAPI**.
+
+</Explica>
+
+<Explica concepto="cambio-compatible">
+
+Un **cambio compatible** no rompe a quien ya usa el contrato: añadir un campo o una dirección. Quitar, cambiar el nombre o el significado, o pedir un dato nuevo obligatorio **sí** lo rompe.
+
+</Explica>
+
+Para que funcione, quien lee tiene que **no hacer caso** de los campos que no conoce.
+
+<Explica concepto="version-de-la-api">
+
+Si hay que romper, se publica una **versión nueva** (`/v2/viajes`) y **conviven las dos** hasta que nadie use la vieja.
+
+</Explica>
+
+## gRPC
+
+<Explica concepto="grpc">
+
+**gRPC** permite llamar a otro servicio como si fuera un método. El contrato se escribe en un archivo `.proto`, y de él se genera el código de los dos lados. Los datos viajan en binario, más pequeños que en texto.
+
+</Explica>
+
+```codigo
+service Pagos {
+  rpc Cobrar (Cobro) returns (Resultado);
+}
+
+message Cobro {
+  string operacion = 1;
+  int32 centimos = 2;
+}
+```
+
+Los números identifican cada campo. **No se reutilizan nunca**: un programa antiguo leería una cosa por otra.
+
+<Explica concepto="rest-o-grpc">
+
+**REST** para lo que se abre a otros y para la web: lo entiende cualquiera. **gRPC** entre servicios de la casa que se llaman mucho: más rápido, pero menos cómodo de mirar.
+
+</Explica>
+
+Parece un método, pero **sigue siendo la red**. Tarda y falla como cualquier llamada.
+
+## Encontrar al otro
+
+Hoy hay tres copias de Pagos; esta noche, diez. Sus direcciones cambian solas.
+
+<Explica concepto="encontrar-el-servicio">
+
+El **descubrimiento de servicios** permite llamar por el **nombre** (`pagos`) y que otro sepa qué copias están vivas y reparta las llamadas. Hoy casi siempre lo hace la plataforma donde se ejecuta; la verás en el tema 25.
+
+</Explica>
+
+Cada copia manda cada pocos segundos una señal de que sigue viva, o alguien se lo pregunta. La que calla sale de la lista.
+
+## Que el fallo no se contagie
+
+<Explica concepto="caida-en-cadena">
+
+Hay una **caída en cadena** cuando un servicio lento o caído agota a quien lo llama, ese agota al siguiente y acaba cayendo todo.
+
+</Explica>
+
+Eso le pasó a Vencejo. Hay cinco defensas, y se usan juntas.
+
+### 1. Tiempo límite
+
+Ya lo conoces del tema 9. Es la primera: **ninguna llamada sin tiempo límite**. En Vencejo, Pagos contesta en 300 ms casi siempre, así que se esperan 2 segundos, y no 30.
+
+```java
+class ClientePagos {
+    RestClient crear() {
+        var conexion = new JdkClientHttpRequestFactory();
+        conexion.setReadTimeout(Duration.ofSeconds(2));
+        return RestClient.builder()
+            .baseUrl("http://pagos")
+            .requestFactory(conexion)
+            .build();
+    }
+}
+```
+
+### 2. Reintentar, pero bien
+
+<Explica concepto="reintentar-bien">
+
+**Reintentar bien** es repetir solo lo que **se puede repetir**, solo si el fallo es **pasajero**, **pocas veces**, esperando **cada vez más** y con un poco de **azar**.
+
+</Explica>
+
+El azar evita que mil programas que fallaron a la vez vuelvan a llamar a la vez.
+
+<Explica concepto="tormenta-de-reintentos">
+
+Una **tormenta de reintentos** llega cuando todos repiten contra un servicio que ya no puede más. Si tres servicios en cadena lo intentan tres veces cada uno, el que está al final recibe **27 llamadas** por cada petición.
+
+</Explica>
+
+Por eso se reintenta en **un solo sitio** de la cadena.
+
+Cobrar es un `POST`. Para poder repetirlo, Billetes manda siempre el mismo **número de operación**, y Pagos no cobra dos veces el mismo número.
+
+### 3. Cortacircuitos
+
+<Explica concepto="cortacircuitos">
+
+Un **cortacircuitos** (*circuit breaker*) vigila las llamadas a otro servicio. Si fallan demasiadas, **se abre** y contesta con un error **al momento**, sin llamar. Pasado un rato deja pasar unas pocas de prueba: si van bien, **se cierra**; si no, sigue abierto.
+
+</Explica>
+
+<Diagrama nombre="tema-16/corta" />
+
+Como el de casa: **cerrado** deja pasar; **abierto** corta. Gana dos cosas: quien llama no se agota esperando, y el que está mal tiene un respiro para recuperarse.
+
+### 4. Compartimentos
+
+<Explica concepto="compartimentos">
+
+Los **compartimentos** (*bulkhead*) dan a cada cosa **una parte limitada** de los recursos. Si Pagos solo puede ocupar 20 esperas de las 200, las otras 180 siguen atendiendo horarios. Es como en un barco: se inunda una sala, y no el barco.
+
+</Explica>
+
+### 5. Un plan de reserva
+
+<Explica concepto="plan-de-reserva">
+
+Un **plan de reserva** (*fallback*) es qué se hace cuando no hay respuesta: un dato guardado, un valor por defecto o decir la verdad, "ahora no se puede pagar; te guardamos el asiento 15 minutos".
+
+</Explica>
+
+Lo que no vale es inventar. Dar por buena una tarjeta sin comprobarla no es un plan: es un regalo.
+
+| Defensa | Contra qué |
+|---|---|
+| Tiempo límite | Esperar para siempre |
+| Reintentar bien | Un corte pasajero |
+| Cortacircuitos | Insistir con quien está mal |
+| Compartimentos | Que uno agote los recursos de todos |
+| Plan de reserva | Dejar a la persona sin respuesta |
+
+## Lo que hace Vencejo
+
+El viernes siguiente Pagos vuelve a ir lento. Tras unos cuantos fallos, el cortacircuitos se abre. La web enseña horarios, deja reservar y avisa de que el pago tardará. A los dos minutos se cierra solo. Nadie ha tenido que levantarse.
+
+## Para practicar
+
+En los ejercicios elegirás verbos y códigos, buscarás cambios que rompen, contarás reintentos y pondrás cada defensa donde hace falta.
