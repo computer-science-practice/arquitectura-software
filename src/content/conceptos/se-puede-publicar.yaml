@@ -1,0 +1,6 @@
+nombre: { es: "¿Se puede publicar?", en: "Can it be released?" }
+tipo: metodo
+definicion:
+  es: "Se mira si la versión nueva cumple los contratos de las que están en marcha."
+  en: "You check whether the new version meets the contracts of those running."
+relacionados: [dos-mitades-del-contrato]

@@ -1,0 +1,6 @@
+nombre: { es: "Pocas de extremo a extremo", en: "Few end-to-end tests" }
+tipo: regla
+definicion:
+  es: "Para los pocos caminos que no pueden fallar, y para ver que todo está conectado."
+  en: "For the few paths that cannot fail, and to see that everything is connected."
+relacionados: [piramide-de-pruebas]

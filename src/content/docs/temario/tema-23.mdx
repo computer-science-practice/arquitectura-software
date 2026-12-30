@@ -1,0 +1,180 @@
+---
+title: 'Tema 23. Pruebas de integración, de contrato y de extremo a extremo'
+description: 'Lo que las pruebas unitarias no ven: tu código con una base de datos de verdad, dos servicios que tienen que entenderse y el sistema entero, sin que todo tarde horas.'
+sidebar:
+  label: '23. Pruebas de integración, de contrato y de extremo a extremo'
+  order: 23
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Las 300 pruebas unitarias de Billetes pasan. Las de Pagos, también. Se publican los dos el mismo día y no se cobra ni un billete.
+
+Pagos había cambiado `centimos` por `importe`. En las pruebas de Billetes, el doble de Pagos seguía contestando como antes. **Cada uno funcionaba solo**. Juntos, no.
+
+## Con una pieza de verdad
+
+<Explica concepto="prueba-de-integracion">
+
+Una **prueba de integración** comprueba que tu código se entiende con **una** pieza de verdad de las de fuera: la base de datos, la cola, un disco. No comprueba las reglas: de eso ya se encargan las unitarias.
+
+</Explica>
+
+Descubre lo que un doble no puede saber: una columna mal escrita, un texto que no cabe, una consulta que ordena al revés.
+
+<Explica concepto="base-distinta">
+
+Usar en las pruebas **una base distinta** a la de verdad, porque es más ligera, engaña. Admite cosas que la otra rechaza, y al revés. Hay que probar con **la misma y en la misma versión**.
+
+</Explica>
+
+<Explica concepto="pieza-en-contenedor">
+
+Una **pieza en un contenedor** es una base de datos o una cola de verdad que la prueba **arranca y tira** ella sola con Docker. En Java se hace con *Testcontainers*.
+
+</Explica>
+
+```java
+@DataJpaTest
+@Testcontainers
+class BilletesTest {
+
+    @Container
+    @ServiceConnection
+    static PostgreSQLContainer base = new PostgreSQLContainer("postgres:18.4");
+
+    @Autowired
+    Billetes billetes;
+
+    @Test
+    void cuentaSoloLosVendidosDeEseViaje() {
+        billetes.save(new Billete(312, "VENDIDO"));
+        billetes.save(new Billete(312, "ANULADO"));
+        billetes.save(new Billete(500, "VENDIDO"));
+
+        assertEquals(1, billetes.countByViajeAndEstado(312, "VENDIDO"));
+    }
+}
+```
+
+<Explica concepto="datos-de-cada-prueba">
+
+Cada prueba **crea sus datos y no deja rastro**. Con Spring, lo que guarda una prueba como esta se deshace al terminar. Si dos comparten datos, un día fallarán según cuál vaya primero.
+
+</Explica>
+
+Las tablas las crean **los mismos guiones** que se usan en la base de la calle. Así también se prueban ellos.
+
+<Explica concepto="servicio-entero-solo">
+
+También se puede arrancar **tu servicio entero, él solo**: se le llama por HTTP, con su base de verdad y con los demás servicios sustituidos. Comprueba que está bien montado, y basta con unas pocas.
+
+</Explica>
+
+## Que dos servicios se entiendan
+
+¿Cómo se descubre que `centimos` ahora es `importe`? Juntando los dos en una prueba grande, sí. Pero entonces hacen falta los ocho servicios en marcha, y los ocho equipos esperando.
+
+<Explica concepto="prueba-de-contrato">
+
+Una **prueba de contrato** comprueba que dos servicios **se entienden, sin juntarlos**. Cada uno se prueba en su casa contra el mismo **contrato**.
+
+</Explica>
+
+<Explica concepto="contrato-de-quien-llama">
+
+Lo escribe **quien llama**, y pone **solo lo que usa**: "si pido el cobro 7, espero un 200 con `centimos`, un número entero". Es un contrato **guiado por el consumidor**.
+
+</Explica>
+
+<Diagrama nombre="tema-23/contrato" />
+
+<Explica concepto="dos-mitades-del-contrato">
+
+Son **dos mitades**. En la primera, las pruebas de Billetes hablan con un Pagos de mentira y, si pasan, **dejan escrito** el contrato. En la segunda, las pruebas de Pagos **le lanzan esas peticiones al Pagos de verdad** y miran si contesta lo prometido.
+
+</Explica>
+
+Con la herramienta *Pact*, la primera mitad se escribe así:
+
+```java
+@PactConsumerTest
+@PactTestFor(providerName = "pagos")
+class ContratoConPagosTest {
+
+    @Pact(consumer = "billetes")
+    V4Pact verUnCobro(PactBuilder contrato) {
+        return contrato
+            .given("existe el cobro 7")
+            .expectsToReceiveHttpInteraction("ver un cobro", caso -> caso
+                .withRequest(peticion -> peticion.method("GET").path("/cobros/7"))
+                .willRespondWith(respuesta -> respuesta.status(200)
+                    .body(new PactDslJsonBody().integerType("centimos", 1800))))
+            .toPact();
+    }
+
+    @Test
+    void leeLosCentimos(MockServer pagosDeMentira) {
+        var cliente = new ClientePagos(pagosDeMentira.getUrl());
+
+        assertEquals(1800, cliente.centimosDe(7));
+    }
+}
+```
+
+`integerType` pide **un entero**, y no el 1800 justo. El contrato habla de la forma, no de los datos.
+
+Si alguien de Pagos cambia ahora `centimos` por `importe`, falla **su** prueba, en su ordenador, y le dice a quién rompería: a Billetes. En cambio, puede quitar un campo que nadie usa sin preguntar a nadie.
+
+<Explica concepto="lo-que-no-dice-el-contrato">
+
+Un contrato comprueba que **se entienden**, no que el otro **lo haga bien**. Que Pagos cobre de verdad lo prueba Pagos en su casa.
+
+</Explica>
+
+<Explica concepto="contrato-de-un-mensaje">
+
+Los **mensajes** también tienen contrato: qué campos lleva "billete vendido". Lo escribe quien lo recibe, y quien lo publica comprueba que lo cumple.
+
+</Explica>
+
+<Explica concepto="se-puede-publicar">
+
+Los contratos se guardan en un sitio común. Antes de publicar una versión se pregunta: **¿cumple los contratos de los que están en marcha ahora mismo?** Si no, no sale.
+
+</Explica>
+
+## El sistema entero
+
+<Explica concepto="pocas-de-extremo-a-extremo">
+
+Las de **extremo a extremo** se guardan para **los pocos caminos que no pueden fallar**: buscar, comprar y anular. No para los casos raros, que ya tienen su prueba pequeña.
+
+</Explica>
+
+Son las únicas que ven si todo está bien conectado: direcciones, permisos, configuración.
+
+<Explica concepto="esperar-a-la-senal">
+
+El correo llega un poco después de comprar. **No esperes un tiempo fijo**: pregunta cada poco **si ya ha llegado**, con un máximo. Va más rápido cuando va bien, y no falla cuando va lento.
+
+</Explica>
+
+<Explica concepto="probar-los-fallos">
+
+**Prueba también los fallos**: Pagos apagado, Pagos lento, un mensaje repetido, uno que llega tarde. Es lo que va a pasar, y nadie lo ve si no lo provoca.
+
+</Explica>
+
+Ninguna colección de pruebas se parece del todo a la calle, con sus datos y su gente. Lo que falta por ver se vigila después de publicar, y de eso habla el tema 26.
+
+## Lo que hace Vencejo
+
+Cada servicio prueba sus consultas con PostgreSQL en un contenedor. Hay contratos entre los que se llaman: Billetes tiene tres. Quedan cuatro pruebas de extremo a extremo, que tardan seis minutos.
+
+A la semana, Iván renombra otro campo en Pagos. En dos minutos sabe que rompe Billetes e Informes. Deja el campo viejo, añade el nuevo y avisa a los dos.
+
+## Para practicar
+
+En los ejercicios elegirás qué prueba ve cada fallo, leerás contratos, decidirás si se puede publicar y arreglarás esperas que fallan a ratos.

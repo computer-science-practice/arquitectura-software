@@ -1,0 +1,6 @@
+nombre: { es: "Probar los fallos", en: "Testing the failures" }
+tipo: regla
+definicion:
+  es: "Apagar o frenar una pieza, y repetir o retrasar un mensaje, para ver qué hace el sistema."
+  en: "Switching off or slowing down a piece, and repeating or delaying a message, to see what the system does."
+relacionados: [cortacircuitos, fallo-parcial]

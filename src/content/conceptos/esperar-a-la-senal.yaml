@@ -1,0 +1,6 @@
+nombre: { es: "Esperar a la señal", en: "Waiting for the signal" }
+tipo: metodo
+definicion:
+  es: "Preguntar cada poco si ya ha ocurrido, con un máximo, en vez de esperar un tiempo fijo."
+  en: "Asking every so often whether it has happened, up to a maximum, instead of waiting a fixed time."
+relacionados: [prueba-inestable, coherencia-final]

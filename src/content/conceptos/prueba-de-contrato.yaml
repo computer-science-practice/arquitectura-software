@@ -1,0 +1,7 @@
+nombre: { es: "Prueba de contrato", en: "Contract test" }
+tipo: definicion
+definicion:
+  es: "Comprueba que dos servicios se entienden sin juntarlos: cada uno se prueba contra el mismo contrato."
+  en: "It checks that two services understand each other without joining them: each is tested against the same contract."
+alias: { es: ["Pact"], en: ["Pact"] }
+relacionados: [dos-mitades-del-contrato, contrato-de-quien-llama]

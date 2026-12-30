@@ -1,0 +1,6 @@
+nombre: { es: "Datos de cada prueba", en: "Each test's data" }
+tipo: regla
+definicion:
+  es: "Cada prueba crea los suyos y no deja rastro."
+  en: "Each test creates its own and leaves no trace."
+relacionados: [prueba-inestable]

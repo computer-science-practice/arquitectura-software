@@ -1,0 +1,180 @@
+---
+title: 'Topic 23. Integration, contract and end-to-end tests'
+description: 'What unit tests do not see: your code with a real database, two services that have to understand each other, and the whole system, without it all taking hours.'
+sidebar:
+  label: '23. Integration, contract and end-to-end tests'
+  order: 23
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+The 300 unit tests in Tickets pass. So do those in Payments. Both are released the same day and not a single ticket is charged.
+
+Payments had changed `cents` to `amount`. In the Tickets tests, the double of Payments still answered as before. **Each worked on its own**. Together, they did not.
+
+## With a real piece
+
+<Explica concepto="prueba-de-integracion">
+
+An **integration test** checks that your code understands **one** real outside piece: the database, the queue, a disk. It does not check the rules: the unit tests already do that.
+
+</Explica>
+
+It finds what a double cannot know: a misspelt column, a text that does not fit, a query that sorts backwards.
+
+<Explica concepto="base-distinta">
+
+Using **a different database** from the real one in tests, because it is lighter, is misleading. It accepts things the other rejects, and the other way round. You have to test with **the same one, in the same version**.
+
+</Explica>
+
+<Explica concepto="pieza-en-contenedor">
+
+A **piece in a container** is a real database or queue that the test **starts and throws away** by itself with Docker. In Java this is done with *Testcontainers*.
+
+</Explica>
+
+```java
+@DataJpaTest
+@Testcontainers
+class TicketsTest {
+
+    @Container
+    @ServiceConnection
+    static PostgreSQLContainer database = new PostgreSQLContainer("postgres:18.4");
+
+    @Autowired
+    Tickets tickets;
+
+    @Test
+    void countsOnlyThoseSoldForThatTrip() {
+        tickets.save(new Ticket(312, "SOLD"));
+        tickets.save(new Ticket(312, "CANCELLED"));
+        tickets.save(new Ticket(500, "SOLD"));
+
+        assertEquals(1, tickets.countByTripAndState(312, "SOLD"));
+    }
+}
+```
+
+<Explica concepto="datos-de-cada-prueba">
+
+Each test **creates its own data and leaves no trace**. With Spring, whatever a test like this stores is undone at the end. If two share data, one day they will fail depending on which goes first.
+
+</Explica>
+
+The tables are created by **the same scripts** used on the real database. That way they get tested too.
+
+<Explica concepto="servicio-entero-solo">
+
+You can also start **your whole service, on its own**: you call it over HTTP, with its real database and with the other services replaced. It checks that it is put together properly, and a few are enough.
+
+</Explica>
+
+## Making sure two services understand each other
+
+How do you find out that `cents` is now `amount`? By joining both in one big test, yes. But then you need all eight services running, and all eight teams waiting.
+
+<Explica concepto="prueba-de-contrato">
+
+A **contract test** checks that two services **understand each other, without joining them**. Each is tested at home against the same **contract**.
+
+</Explica>
+
+<Explica concepto="contrato-de-quien-llama">
+
+It is written by **the caller**, and states **only what it uses**: "if I request charge 7, I expect a 200 with `cents`, a whole number". It is a **consumer-driven** contract.
+
+</Explica>
+
+<Diagrama nombre="tema-23/contrato" />
+
+<Explica concepto="dos-mitades-del-contrato">
+
+There are **two halves**. In the first, the Tickets tests talk to a fake Payments and, if they pass, **leave the contract in writing**. In the second, the Payments tests **send those requests to the real Payments** and check that it answers what was promised.
+
+</Explica>
+
+With the *Pact* tool, the first half is written like this:
+
+```java
+@PactConsumerTest
+@PactTestFor(providerName = "payments")
+class ContractWithPaymentsTest {
+
+    @Pact(consumer = "tickets")
+    V4Pact viewACharge(PactBuilder contract) {
+        return contract
+            .given("charge 7 exists")
+            .expectsToReceiveHttpInteraction("view a charge", interaction -> interaction
+                .withRequest(request -> request.method("GET").path("/charges/7"))
+                .willRespondWith(response -> response.status(200)
+                    .body(new PactDslJsonBody().integerType("cents", 1800))))
+            .toPact();
+    }
+
+    @Test
+    void readsTheCents(MockServer fakePayments) {
+        var client = new PaymentsClient(fakePayments.getUrl());
+
+        assertEquals(1800, client.centsOf(7));
+    }
+}
+```
+
+`integerType` asks for **a whole number**, not exactly 1800. The contract is about the shape, not the data.
+
+If someone in Payments now changes `cents` to `amount`, **their** test fails, on their computer, and tells them who they would break: Tickets. On the other hand, they can remove a field nobody uses without asking anyone.
+
+<Explica concepto="lo-que-no-dice-el-contrato">
+
+A contract checks that they **understand each other**, not that the other one **does it right**. That Payments really charges is tested by Payments at home.
+
+</Explica>
+
+<Explica concepto="contrato-de-un-mensaje">
+
+**Messages** have a contract too: which fields "ticket sold" carries. The receiver writes it, and the publisher checks that it meets it.
+
+</Explica>
+
+<Explica concepto="se-puede-publicar">
+
+Contracts are kept in a shared place. Before releasing a version you ask: **does it meet the contracts of those running right now?** If not, it does not go out.
+
+</Explica>
+
+## The whole system
+
+<Explica concepto="pocas-de-extremo-a-extremo">
+
+**End-to-end** tests are kept for **the few paths that cannot fail**: searching, buying and cancelling. Not for the odd cases, which already have their small test.
+
+</Explica>
+
+They are the only ones that see whether everything is properly connected: addresses, permissions, configuration.
+
+<Explica concepto="esperar-a-la-senal">
+
+The email arrives a little after buying. **Do not wait a fixed time**: ask every so often **whether it has arrived**, up to a maximum. It is faster when all goes well, and does not fail when things are slow.
+
+</Explica>
+
+<Explica concepto="probar-los-fallos">
+
+**Test the failures too**: Payments off, Payments slow, a repeated message, one arriving late. That is what will happen, and nobody sees it unless they provoke it.
+
+</Explica>
+
+No set of tests is quite like real life, with its data and its people. What is left to see is watched after releasing, which is what topic 26 is about.
+
+## What Vencejo does
+
+Each service tests its queries with PostgreSQL in a container. There are contracts between those that call each other: Tickets has three. Four end-to-end tests remain, taking six minutes.
+
+A week later, Iván renames another field in Payments. In two minutes he knows that it breaks Tickets and Reports. He keeps the old field, adds the new one and tells both.
+
+## Practice
+
+In the exercises you will choose which test sees each fault, read contracts, decide whether something can be released and fix waits that fail now and then.

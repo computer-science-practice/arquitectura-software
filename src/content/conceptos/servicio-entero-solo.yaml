@@ -1,0 +1,7 @@
+nombre: { es: "Un servicio entero, él solo", en: "A whole service, on its own" }
+tipo: metodo
+definicion:
+  es: "Se arranca tu servicio con su base de verdad y los demás sustituidos, y se le llama por HTTP."
+  en: "Your service is started with its real database and the others replaced, and called over HTTP."
+alias: { es: ["Prueba de componente"], en: ["Component test"] }
+relacionados: [prueba-de-integracion]

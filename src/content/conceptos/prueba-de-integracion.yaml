@@ -1,0 +1,6 @@
+nombre: { es: "Prueba de integración", en: "Integration test" }
+tipo: definicion
+definicion:
+  es: "Comprueba que tu código se entiende con una pieza de verdad de fuera: la base de datos, la cola."
+  en: "It checks that your code understands one real outside piece: the database, the queue."
+relacionados: [pieza-en-contenedor, tamano-de-prueba]

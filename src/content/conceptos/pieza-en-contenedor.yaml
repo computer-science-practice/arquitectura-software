@@ -1,0 +1,7 @@
+nombre: { es: "Pieza en un contenedor", en: "Piece in a container" }
+tipo: metodo
+definicion:
+  es: "La prueba arranca una base de datos o una cola de verdad con Docker, y la tira al acabar."
+  en: "The test starts a real database or queue with Docker, and throws it away at the end."
+alias: { es: ["Testcontainers"], en: ["Testcontainers"] }
+relacionados: [prueba-de-integracion]

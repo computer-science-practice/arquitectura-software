@@ -1,0 +1,6 @@
+nombre: { es: "Lo que no dice un contrato", en: "What a contract does not say" }
+tipo: regla
+definicion:
+  es: "Dice que se entienden, no que el otro haga bien su trabajo."
+  en: "It says they understand each other, not that the other does its job right."
+relacionados: [prueba-de-contrato]

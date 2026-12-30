@@ -1,0 +1,6 @@
+nombre: { es: "Contrato de un mensaje", en: "Message contract" }
+tipo: metodo
+definicion:
+  es: "Lo escribe quien recibe el mensaje y lo comprueba quien lo publica."
+  en: "Written by the message's receiver and checked by its publisher."
+relacionados: [prueba-de-contrato, evento-con-datos]

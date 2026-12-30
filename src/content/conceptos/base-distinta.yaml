@@ -1,0 +1,6 @@
+nombre: { es: "Una base distinta engaña", en: "A different database misleads" }
+tipo: regla
+definicion:
+  es: "Hay que probar con la misma base de datos, y en la misma versión, que se usa de verdad."
+  en: "You have to test with the same database, in the same version, as the one really used."
+relacionados: [prueba-de-integracion, pieza-en-contenedor]

@@ -1,0 +1,9 @@
+nombre: { es: "Las dos mitades de un contrato", en: "The two halves of a contract" }
+tipo: regla
+definicion:
+  es: "Quien llama lo escribe probando con un doble; quien contesta lo comprueba con su servicio de verdad."
+  en: "The caller writes it by testing with a double; the one answering checks it with its real service."
+relacionados: [prueba-de-contrato, se-puede-publicar]
+errores:
+  - es: "Hacer solo la primera: nadie habría comprobado nada en el otro lado."
+    en: "Doing only the first: nobody would have checked anything on the other side."

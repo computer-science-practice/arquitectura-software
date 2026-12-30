@@ -1,0 +1,9 @@
+nombre: { es: "Contrato de quien llama", en: "Consumer-driven contract" }
+tipo: definicion
+definicion:
+  es: "Lo escribe el que llama, solo con lo que usa."
+  en: "Written by the caller, with only what it uses."
+relacionados: [prueba-de-contrato, cambio-compatible]
+errores:
+  - es: "Copiar toda la respuesta del otro: se rompería con cualquier cambio."
+    en: "Copying the other's whole answer: any change would break it."

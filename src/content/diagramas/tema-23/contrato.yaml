@@ -1,0 +1,30 @@
+tipo: arquitectura
+piezas:
+  b:
+    nombre: Billetes|Tickets
+    en:
+    - 0.0
+    - 0.6
+    nota: quien llama|the caller
+  c:
+    tipo: base
+    nombre: Contrato|Contract
+    en:
+    - 1.8
+    - 0.6
+    resalta: true
+  p:
+    nombre: Pagos|Payments
+    en:
+    - 3.6
+    - 0.6
+    nota: quien contesta|the one answering
+llamadas:
+- de: b
+  a: c
+  texto: lo escribe|writes it
+- de: p
+  a: c
+  texto: lo cumple|meets it
+descripcion: Billetes escribe el contrato con lo que usa; Pagos comprueba en su casa que lo cumple.|Tickets
+  writes the contract with what it uses; Payments checks at home that it meets it.
