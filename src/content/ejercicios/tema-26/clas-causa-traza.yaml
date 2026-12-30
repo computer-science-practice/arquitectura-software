@@ -1,0 +1,57 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- traza
+- registros-metricas-trazas
+- una-llamada-por-fila
+enunciado:
+  es: ¿Qué cuenta cada traza?
+  en: What does each trace tell?
+grupos:
+- id: red
+  nombre:
+    es: Demasiadas llamadas pequeñas
+    en: Too many small calls
+- id: esp
+  nombre:
+    es: Espera a alguien
+    en: It waits for someone
+- id: pro
+  nombre:
+    es: Trabajo propio
+    en: Its own work
+elementos:
+- texto:
+    es: 'Ficha: 25 tramos iguales a Clientes'
+    en: 'Record: 25 identical spans to Customers'
+  grupo: red
+  porque:
+    es: Se podían pedir juntos.
+    en: They could be requested together.
+- texto:
+    es: Pedidos 5 s, y dentro el banco 4,9 s
+    en: Orders 5 s, and inside it the bank 4,9 s
+  grupo: esp
+  porque:
+    es: El tiempo es del banco.
+    en: The time is the bank's.
+- texto:
+    es: Informe 6 s, sin ningún tramo dentro
+    en: Report 6 s, with no span inside
+  grupo: pro
+  porque:
+    es: Calcula él.
+    en: It is calculating.
+- texto:
+    es: 'Listado: 80 tramos de 10 ms, uno detrás de otro'
+    en: 'List: 80 spans of 10 ms, one after another'
+  grupo: red
+  porque:
+    es: Una llamada por fila.
+    en: One call per row.
+pistas:
+- es: Mira cuántos tramos hay dentro y cuánto suman.
+  en: Look at how many spans are inside and what they add up to.
+explicacion:
+  es: Cada dibujo pide un arreglo distinto.
+  en: Each shape calls for a different fix.

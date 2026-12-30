@@ -1,0 +1,52 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- ampliar-y-recoger
+- volver-atras
+enunciado:
+  es: Tras cada paso, ¿se puede volver a la versión que había **justo antes**?
+  en: After each step, can you return to the version **just before** it?
+grupos:
+- id: si
+  nombre:
+    es: Se puede
+    en: You can
+- id: 'no'
+  nombre:
+    es: No se puede
+    en: You cannot
+elementos:
+- texto:
+    es: El programa escribe en la vieja y en la nueva
+    en: The program writes to the old and the new one
+  grupo: si
+  porque:
+    es: La vieja sigue al día.
+    en: The old one is still up to date.
+- texto:
+    es: Se ha añadido una columna que puede estar vacía
+    en: A column that may be empty was added
+  grupo: si
+  porque:
+    es: La anterior no la ve.
+    en: The previous one does not see it.
+- texto:
+    es: Se ha borrado la vieja, y la de antes aún escribía en ella
+    en: The old one was deleted, and the previous version still wrote to it
+  grupo: 'no'
+  porque:
+    es: Fallaría al guardar.
+    en: It would fail on storing.
+- texto:
+    es: El programa deja de escribir en la vieja, y la de antes la **leía**
+    en: The program stops writing to the old one, and the previous version **read** it
+  grupo: 'no'
+  porque:
+    es: Leería datos atrasados.
+    en: It would read stale data.
+pistas:
+- es: ¿Qué lee y qué escribe la versión de antes?
+  en: What does the previous version read and write?
+explicacion:
+  es: Si se saltan pasos, se pierde la vuelta.
+  en: Skipping steps loses the way back.

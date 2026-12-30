@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- canario
+enunciado:
+  es: Con el canario al 5 %, cada **petición** se manda al azar a una versión u otra. Quien compra ve
+    cambiar la pantalla a mitad. ¿Cómo se arregla?
+  en: With the canary at 5%, each **request** is sent at random to one version or the other. Buyers see
+    the screen change halfway. How is it fixed?
+opciones:
+- texto:
+    es: Eligiendo al 5 % de las personas, no de las peticiones
+    en: Choosing 5% of the people, not of the requests
+  correcta: true
+  porque:
+    es: Cada una ve siempre la misma.
+    en: Each always sees the same one.
+- texto:
+    es: Subiendo el canario al 50 % para que haya más copias
+    en: Raising the canary to 50% so there are more copies
+  porque:
+    es: Cambiaría todavía más.
+    en: It would change even more.
+- texto:
+    es: Quitando el identificador que se pasan los servicios
+    en: Removing the identifier the services pass on
+  porque:
+    es: No se podría seguir nada.
+    en: Nothing could be followed.
+- texto:
+    es: Dando más memoria a las copias de la versión nueva
+    en: Giving the new version's copies more memory
+  porque:
+    es: No es de memoria.
+    en: It is not about memory.
+pistas:
+- es: ¿Cuántas peticiones hace una sola compra?
+  en: How many requests does a single purchase make?
+explicacion:
+  es: Se decide con el número de cliente, y así siempre sale lo mismo.
+  en: Decide by customer number, so the result is always the same.

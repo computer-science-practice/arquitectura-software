@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- volver-atras
+enunciado:
+  es: Acabas de publicar y fallan muchas compras. ¿Qué haces **primero**?
+  en: You have just released and many purchases are failing. What do you do **first**?
+opciones:
+- texto:
+    es: Escribir una prueba
+    en: Write a test
+  porque:
+    es: Después.
+    en: Later.
+- texto:
+    es: Volver a la versión anterior
+    en: Go back to the previous version
+  correcta: true
+  porque:
+    es: La gente, antes que la causa.
+    en: People before the cause.
+- texto:
+    es: Buscar la causa en el código
+    en: Look for the cause in the code
+  porque:
+    es: Mientras tanto, siguen fallando.
+    en: Meanwhile they keep failing.
+- texto:
+    es: Averiguar quién lo programó
+    en: Find out who programmed it
+  porque:
+    es: No ayuda a nadie.
+    en: It helps nobody.
+pistas:
+- es: ¿Qué para el daño antes?
+  en: What stops the harm soonest?
+explicacion:
+  es: Después ya se investiga, con calma.
+  en: Then you investigate, calmly.

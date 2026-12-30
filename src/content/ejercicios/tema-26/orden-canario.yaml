@@ -1,0 +1,25 @@
+tipo: ordenar
+dificultad: baja
+conceptos:
+- canario
+- volver-atras
+enunciado:
+  es: Ordena una publicación con canario que va bien.
+  en: Put in order a canary release that goes well.
+pasos:
+- es: Se pone en marcha una copia nueva
+  en: A new copy is started
+- es: Se le manda al 5 % de la gente
+  en: 5% of people are sent to it
+- es: Se comparan sus fallos con los de los demás
+  en: Its failures are compared with the rest
+- es: Se sube al 50 %
+  en: It goes up to 50%
+- es: Lo ven todos
+  en: Everyone sees it
+pistas:
+- es: Mirar antes de subir.
+  en: Look before going up.
+explicacion:
+  es: Si en el tercer paso va mal, se vuelve atrás.
+  en: If the third step goes badly, you go back.

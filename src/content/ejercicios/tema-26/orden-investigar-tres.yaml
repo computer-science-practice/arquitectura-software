@@ -1,0 +1,24 @@
+tipo: ordenar
+dificultad: baja
+conceptos:
+- registros-metricas-trazas
+enunciado:
+  es: Algo va lento. Ordena cómo se busca.
+  en: Something is slow. Put the search in order.
+pasos:
+- es: Una métrica avisa de que la compra tarda más
+  en: A metric warns that buying takes longer
+- es: Se abre la traza de una compra lenta
+  en: The trace of a slow purchase is opened
+- es: Se ve en qué servicio se va el tiempo
+  en: You see in which service the time goes
+- es: Se leen los registros de ese servicio
+  en: That service's logs are read
+- es: Se encuentra la causa
+  en: The cause is found
+pistas:
+- es: De lejos a cerca.
+  en: From far to near.
+explicacion:
+  es: Leer todos los registros desde el principio sería buscar una aguja en un pajar.
+  en: Reading all the logs from the start would be a needle in a haystack.

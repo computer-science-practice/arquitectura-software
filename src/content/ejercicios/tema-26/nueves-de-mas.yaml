@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- objetivo-de-servicio
+- presupuesto-de-errores
+enunciado:
+  es: Un equipo tiene un objetivo del 99,9 % y lleva un año al 99,999 %. Publica una vez al mes "para
+    no estropearlo". ¿Qué le dirías?
+  en: A team has a 99,9% objective and has been at 99,999% for a year. It releases once a month "so as
+    not to spoil it". What would you say?
+opciones:
+- texto:
+    es: Que suba el objetivo al 99,999 % para siempre
+    en: Raise the objective to 99,999% forever
+  porque:
+    es: Lo pagaría caro, y nadie lo pidió.
+    en: It would cost dearly, and nobody asked for it.
+- texto:
+    es: Que está perfecto, y no cambie nada
+    en: It is perfect, and should change nothing
+  porque:
+    es: Pierde novedades sin ganar nada.
+    en: It loses new features for no gain.
+- texto:
+    es: Que deje de medir, porque va bien
+    en: Stop measuring, because it goes well
+  porque:
+    es: Entonces no sabría cuándo va mal.
+    en: Then it would not know when it goes badly.
+- texto:
+    es: 'Que puede publicar más: le sobra presupuesto'
+    en: 'It can release more: it has budget to spare'
+  correcta: true
+  porque:
+    es: Va mucho más seguro de lo que hace falta.
+    en: It is far safer than needed.
+pistas:
+- es: ¿Para qué sirve un presupuesto que no se gasta?
+  en: What use is a budget that is never spent?
+explicacion:
+  es: El objetivo dice cuánto es bastante, y no cuánto es posible.
+  en: The objective says how much is enough, not how much is possible.

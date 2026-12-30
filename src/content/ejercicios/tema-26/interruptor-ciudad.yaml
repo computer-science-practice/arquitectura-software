@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- publicar-no-es-encender
+enunciado:
+  es: Una función nueva da problemas solo en Toledo, donde se encendió ayer. ¿Qué es lo más rápido?
+  en: A new feature causes trouble only in Toledo, where it was turned on yesterday. What is quickest?
+opciones:
+- texto:
+    es: Publicar otra vez la versión de hace un mes
+    en: Releasing last month's version again
+  porque:
+    es: Se perderían otros cambios.
+    en: Other changes would be lost.
+- texto:
+    es: Encenderla en las demás ciudades para comparar
+    en: Turning it on in the other cities to compare
+  porque:
+    es: Más gente con el problema.
+    en: More people with the problem.
+- texto:
+    es: Apagar su interruptor en Toledo
+    en: Turning off its flag in Toledo
+  correcta: true
+  porque:
+    es: Sin publicar nada.
+    en: Without releasing anything.
+- texto:
+    es: Cerrar la web en Toledo hasta arreglarlo
+    en: Closing the website in Toledo until it is fixed
+  porque:
+    es: Lo de siempre funciona bien.
+    en: What was there before works fine.
+pistas:
+- es: Encender y publicar son cosas distintas.
+  en: Turning on and deploying are different things.
+explicacion:
+  es: Apagar tarda segundos.
+  en: Turning off takes seconds.

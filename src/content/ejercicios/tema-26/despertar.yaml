@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- avisos-que-sirven
+enunciado:
+  es: ¿Qué aviso merece despertar a alguien?
+  en: Which alert is worth waking someone for?
+opciones:
+- texto:
+    es: El disco está al 60 % de su capacidad
+    en: The disk is at 60% of its capacity
+  porque:
+    es: Puede esperar a mañana.
+    en: It can wait until tomorrow.
+- texto:
+    es: Nadie puede pagar desde hace cinco minutos
+    en: Nobody has been able to pay for five minutes
+  correcta: true
+  porque:
+    es: Lo notan los usuarios, y hay que actuar.
+    en: Users notice, and action is needed.
+- texto:
+    es: Se ha publicado una versión, y va bien
+    en: A version was released, and it is fine
+  porque:
+    es: Buena noticia, pero a su hora.
+    en: Good news, but in its own time.
+- texto:
+    es: El procesador ha subido un momento al 85 %
+    en: The processor briefly went up to 85%
+  porque:
+    es: Nadie lo nota.
+    en: Nobody notices.
+pistas:
+- es: ¿Lo notan los usuarios ahora mismo?
+  en: Do users notice right now?
+explicacion:
+  es: Lo demás se mira por la mañana.
+  en: The rest is looked at in the morning.

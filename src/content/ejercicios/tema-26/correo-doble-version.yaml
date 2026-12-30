@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- volver-atras
+- paso-sin-vuelta
+enunciado:
+  es: Se vuelve a la versión anterior en un minuto, pero 200 clientes ya han recibido un correo con el
+    precio equivocado. ¿Qué queda por hacer?
+  en: The previous version is back within a minute, but 200 customers already received an email with the
+    wrong price. What is left to do?
+opciones:
+- texto:
+    es: Publicar otra vez la versión que fallaba
+    en: Releasing the failing version again
+  porque:
+    es: Mandaría más.
+    en: It would send more.
+- texto:
+    es: Nada, porque ya se ha vuelto atrás
+    en: Nothing, because it was rolled back
+  porque:
+    es: El programa sí; los correos, no.
+    en: The program was; the emails were not.
+- texto:
+    es: Borrar los registros de esos envíos
+    en: Deleting the logs of those emails
+  porque:
+    es: Quedaría sin rastro, y sin arreglar.
+    en: No trace, and no fix.
+- texto:
+    es: Escribirles con el precio bueno
+    en: Writing to them with the right price
+  correcta: true
+  porque:
+    es: Es lo que compensa un correo.
+    en: That is what makes up for an email.
+pistas:
+- es: ¿Qué no se deshace al cambiar de versión?
+  en: What is not undone by changing version?
+explicacion:
+  es: Volver atrás para el daño; lo hecho se compensa aparte.
+  en: Going back stops the harm; what was done is made up for separately.

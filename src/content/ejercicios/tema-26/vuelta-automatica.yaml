@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- volver-atras
+- cuatro-senales
+enunciado:
+  es: Un sistema vuelve atrás solo si el canario falla el doble que los demás. Los demás fallan en el
+    0,01 % y el canario lleva 1 fallo de 2000 compras. Ha vuelto atrás tres veces esta semana, sin motivo.
+    ¿Qué está mal?
+  en: A system goes back by itself if the canary fails twice as much as the rest. The rest fail 0,01%
+    of the time and the canary has 1 failure in 2000 purchases. It has gone back three times this week,
+    for no reason. What is wrong?
+opciones:
+- texto:
+    es: El canario debería fallar siempre menos que los demás
+    en: The canary should always fail less than the rest
+  porque:
+    es: Con parecerse basta.
+    en: Being similar is enough.
+- texto:
+    es: Hay que comparar con la semana anterior, no con los demás
+    en: It must be compared with last week, not with the rest
+  porque:
+    es: Comparar a la vez es mejor.
+    en: Comparing at the same time is better.
+- texto:
+    es: Volver atrás nunca debe hacerlo una máquina
+    en: A machine should never go back by itself
+  porque:
+    es: Lo hace antes que una persona.
+    en: It does so faster than a person.
+- texto:
+    es: 'Decide con un solo fallo: hacen falta más datos'
+    en: 'It decides on one failure: more data is needed'
+  correcta: true
+  porque:
+    es: 1 de 2000 ya es cinco veces 0,01 %.
+    en: 1 in 2000 is already five times 0,01%.
+pistas:
+- es: ¿Podría ser casualidad un fallo?
+  en: Could one failure be chance?
+explicacion:
+  es: Se pide un mínimo de compras y de fallos antes de decidir.
+  en: Require a minimum of purchases and failures before deciding.

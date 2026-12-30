@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- traza
+- registros-metricas-trazas
+enunciado:
+  es: Guardar la traza de cada petición cuesta demasiado. Alguien propone guardar **una de cada cien,
+    al azar**. ¿Qué se pierde sobre todo?
+  en: Storing every request's trace costs too much. Someone proposes storing **one in a hundred, at random**.
+    What is mostly lost?
+opciones:
+- texto:
+    es: 'Nada: con una de cada cien se ve lo mismo'
+    en: 'Nothing: one in a hundred shows the same'
+  porque:
+    es: Se ve lo normal, no lo raro.
+    en: It shows the normal, not the rare.
+- texto:
+    es: Las métricas de cada servicio, que salen de ellas
+    en: Each service's metrics, which come from them
+  porque:
+    es: Se cuentan aparte, con todas.
+    en: They are counted separately, with all of them.
+- texto:
+    es: 'Las raras: justo las lentas y las que fallan'
+    en: 'The rare ones: precisely the slow and failing ones'
+  correcta: true
+  porque:
+    es: Son pocas, y casi todas se tiran.
+    en: They are few, and nearly all are dropped.
+- texto:
+    es: El orden de los tramos dentro de cada traza
+    en: The order of the spans inside each trace
+  porque:
+    es: Las guardadas están enteras.
+    en: Those stored are whole.
+pistas:
+- es: ¿Qué trazas quieres abrir cuando hay un problema?
+  en: Which traces do you want to open when there is a problem?
+explicacion:
+  es: Se guardan todas las que fallan o tardan mucho, y unas pocas de las normales.
+  en: Store all that fail or take long, and a few of the normal ones.

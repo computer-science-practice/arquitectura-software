@@ -47,4 +47,4 @@ Explicación completa de cada tema de la asignatura.
 
 24. [DevOps, integración y entrega continuas](tema-24/)
 25. [Contenedores y orquestación](tema-25/)
-26. Publicar sin parar el servicio y observar qué pasa
+26. [Publicar sin parar el servicio y observar qué pasa](tema-26/)

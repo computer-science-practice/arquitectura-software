@@ -69,5 +69,5 @@ Each topic builds on the previous ones, so it is best to follow the order.
 
 24. [DevOps, continuous integration and delivery](temario/tema-24/) · [summary](resumen/tema-24/) · [exercises](ejercicios/tema-24/) · [exam](ejercicios/tema-24/examen/)
 25. [Containers and orchestration](temario/tema-25/) · [summary](resumen/tema-25/) · [exercises](ejercicios/tema-25/) · [exam](ejercicios/tema-25/examen/)
-26. Releasing without stopping the service and observing what happens
+26. [Releasing without stopping the service and observing what happens](temario/tema-26/) · [summary](resumen/tema-26/) · [exercises](ejercicios/tema-26/) · [exam](ejercicios/tema-26/examen/)
 

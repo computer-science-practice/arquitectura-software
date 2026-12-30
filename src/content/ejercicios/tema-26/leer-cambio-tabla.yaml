@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ampliar-y-recoger
+- dos-versiones-a-la-vez
+enunciado:
+  es: La versión 8 guarda en `total` el precio **con** IVA. La 7 lo guardaba y lo leía **sin** IVA. Conviven
+    una hora. ¿Qué pasa?
+  en: Version 8 stores the price **with** VAT in `total`. Version 7 stored and read it **without** VAT.
+    They live together for an hour. What happens?
+opciones:
+- texto:
+    es: La versión 7 falla al leer el número nuevo
+    en: Version 7 fails on reading the new number
+  porque:
+    es: Para ella es un número normal.
+    en: To it, it is an ordinary number.
+- texto:
+    es: Se mezclan dos significados y no hay ningún error
+    en: Two meanings get mixed and there is no error
+  correcta: true
+  porque:
+    es: Y después no se sabe cuál es cuál.
+    en: And later you cannot tell which is which.
+- texto:
+    es: La base rechaza los precios de la versión 8
+    en: The database rejects version 8's prices
+  porque:
+    es: El tipo es el mismo.
+    en: The type is the same.
+- texto:
+    es: 'Nada: la columna y el tipo no han cambiado'
+    en: 'Nothing: the column and the type have not changed'
+  porque:
+    es: Ha cambiado lo que quieren decir.
+    en: What they mean has changed.
+pistas:
+- es: ¿Cambia el nombre, el tipo o el significado?
+  en: Does the name, the type or the meaning change?
+explicacion:
+  es: 'Un significado nuevo pide una columna nueva: `total_con_iva`.'
+  en: 'A new meaning calls for a new column: `total_with_vat`.'

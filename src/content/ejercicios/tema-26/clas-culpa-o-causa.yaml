@@ -1,0 +1,51 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- despues-de-un-fallo
+enunciado:
+  es: ¿Va en la hoja después de un fallo?
+  en: Does it go on the sheet after a fault?
+grupos:
+- id: si
+  nombre:
+    es: Sí
+    en: 'Yes'
+- id: 'no'
+  nombre:
+    es: 'No'
+    en: 'No'
+elementos:
+- texto:
+    es: Fulano no presta atención
+    en: So-and-so does not pay attention
+  grupo: 'no'
+  porque:
+    es: No arregla nada.
+    en: It fixes nothing.
+- texto:
+    es: La alarma tardó 40 minutos en sonar
+    en: The alarm took 40 minutes to go off
+  grupo: si
+  porque:
+    es: Se puede mejorar.
+    en: It can be improved.
+- texto:
+    es: Nada impedía borrar la base equivocada
+    en: Nothing prevented deleting the wrong database
+  grupo: si
+  porque:
+    es: Por qué fue posible.
+    en: Why it was possible.
+- texto:
+    es: Hay que tener más cuidado
+    en: We must be more careful
+  grupo: 'no'
+  porque:
+    es: No cambia nada concreto.
+    en: It changes nothing specific.
+pistas:
+- es: ¿Sale de ahí algún cambio de verdad?
+  en: Does any real change come out of it?
+explicacion:
+  es: '"Más cuidado" no es una medida; "pedir confirmación con el nombre", sí.'
+  en: '"More care" is not a measure; "ask to confirm by name" is.'

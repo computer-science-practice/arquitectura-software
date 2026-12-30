@@ -1,0 +1,21 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- presupuesto-de-errores
+- objetivo-de-servicio
+enunciado:
+  es: Una web tiene que estar en pie el 99,5 % del tiempo. ¿Cuántas **horas** puede estar caída en 30
+    días? Redondea a un decimal.
+  en: A website must be up 99,5% of the time. How many **hours** may it be down in 30 days? Round to one
+    decimal.
+respuestas:
+  es:
+  - 3,6
+  en:
+  - 3,6
+pistas:
+- es: 30 días son 720 horas.
+  en: 30 days are 720 hours.
+explicacion:
+  es: El 0,5 % de 720 es 3,6.
+  en: 0,5% of 720 is 3,6.

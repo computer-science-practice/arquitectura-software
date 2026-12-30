@@ -1,0 +1,52 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- ampliar-y-recoger
+- dos-versiones-a-la-vez
+enunciado:
+  es: Se publica por turnos. ¿Aguanta la versión **vieja** este cambio en la base?
+  en: A release goes in turns. Does the **old** version survive this database change?
+grupos:
+- id: si
+  nombre:
+    es: Aguanta
+    en: It survives
+- id: 'no'
+  nombre:
+    es: Se rompe
+    en: It breaks
+elementos:
+- texto:
+    es: Se borra una columna que la vieja lee
+    en: A column the old one reads is deleted
+  grupo: 'no'
+  porque:
+    es: No la encuentra.
+    en: It cannot find it.
+- texto:
+    es: Una columna nueva que puede quedar vacía
+    en: A new column that may be left empty
+  grupo: si
+  porque:
+    es: No la mira.
+    en: It does not look at it.
+- texto:
+    es: Una columna nueva **obligatoria**, sin valor por defecto
+    en: A new **compulsory** column with no default value
+  grupo: 'no'
+  porque:
+    es: Al guardar, la vieja no la rellena.
+    en: When storing, the old one does not fill it in.
+- texto:
+    es: Una tabla nueva
+    en: A new table
+  grupo: si
+  porque:
+    es: No la usa.
+    en: It does not use it.
+pistas:
+- es: ¿Qué hará la vieja al leer y al guardar?
+  en: What will the old one do when reading and storing?
+explicacion:
+  es: Añadir suele ir bien, si no obliga.
+  en: Adding is usually fine, if it forces nothing.

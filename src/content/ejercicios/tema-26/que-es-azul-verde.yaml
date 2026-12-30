@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- azul-verde
+enunciado:
+  es: ¿Qué hace falta para publicar con **azul y verde**?
+  en: What does **blue-green** need?
+opciones:
+- texto:
+    es: Dos equipos de programadores
+    en: Two teams of programmers
+  porque:
+    es: No tiene que ver.
+    en: Unrelated.
+- texto:
+    es: Cerrar por la noche
+    en: Closing at night
+  porque:
+    es: No se cierra.
+    en: Nothing is closed.
+- texto:
+    es: La mitad de máquinas
+    en: Half the machines
+  porque:
+    es: Al revés.
+    en: The other way round.
+- texto:
+    es: El doble de máquinas durante un rato
+    en: Twice the machines for a while
+  correcta: true
+  porque:
+    es: La nueva se monta entera al lado.
+    en: The new one is set up whole beside it.
+pistas:
+- es: Las dos versiones, enteras, a la vez.
+  en: Both versions, whole, at once.
+explicacion:
+  es: A cambio, volver es inmediato.
+  en: In exchange, going back is immediate.

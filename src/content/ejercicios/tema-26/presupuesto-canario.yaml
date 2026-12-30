@@ -1,0 +1,23 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- presupuesto-de-errores
+- canario
+enunciado:
+  es: Hay 2 millones de compras al mes y el objetivo es del 99,9 %. Una versión falla en el 20 % de las
+    compras durante una hora, en la que hay 4000. Con un canario al 5 %, ¿cuántos fallos del presupuesto
+    se **ahorran** frente a publicarla para todos?
+  en: There are 2 million purchases a month and the objective is 99,9%. A version fails 20% of purchases
+    during an hour with 4000 of them. With a 5% canary, how many failures are **saved** compared with
+    releasing to everyone?
+respuestas:
+  es:
+  - '760'
+  en:
+  - '760'
+pistas:
+- es: Fallos con todos, menos fallos con el 5 %.
+  en: Failures with everyone, minus failures with 5%.
+explicacion:
+  es: Con todos, 800; con el canario, 40. Se ahorran 760 de los 2000 que hay para el mes.
+  en: With everyone, 800; with the canary, 40. That saves 760 of the month's 2000.

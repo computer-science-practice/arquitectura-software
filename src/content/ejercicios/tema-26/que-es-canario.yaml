@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- canario
+enunciado:
+  es: ¿Qué es publicar con un **canario**?
+  en: What is a **canary** release?
+opciones:
+- texto:
+    es: Cambiar a todos los usuarios de golpe
+    en: Moving every user at once
+  porque:
+    es: Eso es azul y verde.
+    en: That is blue-green.
+- texto:
+    es: Probarlo solo en ensayo
+    en: Trying it only in staging
+  porque:
+    es: Son usuarios de verdad.
+    en: They are real users.
+- texto:
+    es: Cerrar la web y avisar
+    en: Closing the website and telling people
+  porque:
+    es: No se cierra.
+    en: Nothing is closed.
+- texto:
+    es: Que primero lo vean unos pocos usuarios
+    en: Letting a few users see it first
+  correcta: true
+  porque:
+    es: Si va mal, lo sufren pocos.
+    en: If it goes wrong, few suffer.
+pistas:
+- es: El pájaro de las minas.
+  en: The bird in the mines.
+explicacion:
+  es: Se comparan sus números con los de los demás.
+  en: Their numbers are compared with everyone else's.

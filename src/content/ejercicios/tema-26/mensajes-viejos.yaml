@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- dos-versiones-a-la-vez
+- cambiar-lo-que-se-envia
+enunciado:
+  es: La versión nueva de Billetes publica mensajes con un formato distinto. Se comprueba que las copias
+    nuevas de Avisos los entienden. Aun así, hay fallos durante diez minutos. ¿Por qué?
+  en: The new version of Tickets publishes messages in a different format. It is checked that the new
+    copies of Notices understand them. Even so, there are failures for ten minutes. Why?
+opciones:
+- texto:
+    es: Los mensajes nuevos tardan diez minutos en llegar
+    en: New messages take ten minutes to arrive
+  porque:
+    es: No explica los fallos.
+    en: That does not explain the failures.
+- texto:
+    es: La cola cambia el formato de los mensajes que guarda
+    en: The queue changes the format of the messages it stores
+  porque:
+    es: Los entrega tal cual.
+    en: It delivers them as they are.
+- texto:
+    es: Las copias nuevas de Avisos no estaban listas
+    en: The new copies of Notices were not ready
+  porque:
+    es: Entonces no leerían.
+    en: Then they would not be reading.
+- texto:
+    es: Aún había copias viejas de Avisos leyendo la cola
+    en: There were still old copies of Notices reading the queue
+  correcta: true
+  porque:
+    es: A ellas también les llegaban.
+    en: They got them too.
+pistas:
+- es: ¿Quién más lee de esa cola mientras se publica?
+  en: Who else reads from that queue during the release?
+explicacion:
+  es: Primero se publica quien lee los dos formatos; después, quien escribe el nuevo.
+  en: First release whoever reads both formats; then whoever writes the new one.

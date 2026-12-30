@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- cuatro-senales
+- percentil
+enunciado:
+  es: La media de la búsqueda es de 200 ms y no se mueve. Aun así, llegan quejas de lentitud. ¿Qué miras?
+  en: The average search takes 200 ms and does not move. Even so, complaints of slowness come in. What
+    do you look at?
+opciones:
+- texto:
+    es: El número total de búsquedas de cada día
+    en: The total number of searches each day
+  porque:
+    es: No habla de tiempo.
+    en: It does not speak of time.
+- texto:
+    es: La media de la semana pasada, por si era menor
+    en: Last week's average, in case it was lower
+  porque:
+    es: Sigue siendo una media.
+    en: It is still an average.
+- texto:
+    es: El percentil 99, y no la media
+    en: The 99th percentile, not the average
+  correcta: true
+  porque:
+    es: Los pocos muy lentos se esconden en ella.
+    en: The few very slow ones hide in it.
+- texto:
+    es: El tamaño de la base de datos del servicio
+    en: The size of the service's database
+  porque:
+    es: Puede influir, pero no lo demuestra.
+    en: It may matter, but proves nothing.
+pistas:
+- es: '¿Quién se queja: todos o unos pocos?'
+  en: 'Who complains: everyone or a few?'
+explicacion:
+  es: Con miles de personas, el 1 % son muchas quejas.
+  en: With thousands of people, 1% is a lot of complaints.

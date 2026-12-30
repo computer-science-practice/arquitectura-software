@@ -1,0 +1,55 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- registros-metricas-trazas
+enunciado:
+  es: ¿Qué es?
+  en: What is it?
+grupos:
+- id: met
+  nombre:
+    es: Métrica
+    en: Metric
+- id: tra
+  nombre:
+    es: Traza
+    en: Trace
+- id: reg
+  nombre:
+    es: Registro
+    en: Log
+elementos:
+- texto:
+    es: Esta compra pasó por cuatro servicios y se paró 3 s en el tercero
+    en: This purchase went through four services and stopped 3 s at the third
+  grupo: tra
+  porque:
+    es: Un camino con tiempos.
+    en: A path with times.
+- texto:
+    es: Hay 40 mensajes esperando en la cola
+    en: There are 40 messages waiting in the queue
+  grupo: met
+  porque:
+    es: Otro número.
+    en: Another number.
+- texto:
+    es: '"18:04 pago 712 rechazado: tarjeta caducada"'
+    en: '"18:04 payment 712 rejected: card expired"'
+  grupo: reg
+  porque:
+    es: Un hecho concreto.
+    en: One specific event.
+- texto:
+    es: Fallan 2 de cada 100 peticiones
+    en: 2 in every 100 requests fail
+  grupo: met
+  porque:
+    es: Un número.
+    en: A number.
+pistas:
+- es: ¿Cuánto, por dónde o qué pasó?
+  en: How much, which way or what happened?
+explicacion:
+  es: Se usan juntas.
+  en: They are used together.

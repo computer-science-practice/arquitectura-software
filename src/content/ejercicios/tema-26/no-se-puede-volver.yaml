@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- volver-atras
+- ampliar-y-recoger
+enunciado:
+  es: La versión 6 **borró** una columna que la 5 leía. La 6 va mal. ¿Se puede volver a la 5?
+  en: Version 6 **deleted** a column that version 5 read. Version 6 goes badly. Can you go back to 5?
+opciones:
+- texto:
+    es: 'No: la 5 no encontraría la columna'
+    en: 'No: 5 would not find the column'
+  correcta: true
+  porque:
+    es: Se recogió demasiado pronto.
+    en: It was contracted too soon.
+- texto:
+    es: 'Sí: la imagen de la 5 sigue guardada'
+    en: 'Yes: the image of 5 is still stored'
+  porque:
+    es: El programa sí; sus datos, no.
+    en: The program is; its data is not.
+- texto:
+    es: Sí, si se publica por turnos
+    en: Yes, if it is released in turns
+  porque:
+    es: Fallarían igual, de una en una.
+    en: They would fail all the same, one by one.
+- texto:
+    es: No, porque nunca se puede volver atrás
+    en: No, because you can never go back
+  porque:
+    es: Se puede si los datos encajan.
+    en: You can if the data fits.
+pistas:
+- es: ¿Qué necesita la 5 para funcionar?
+  en: What does version 5 need to work?
+explicacion:
+  es: Lo viejo se quita cuando ya seguro que no se va a volver.
+  en: Remove the old only once you are sure you will not go back.

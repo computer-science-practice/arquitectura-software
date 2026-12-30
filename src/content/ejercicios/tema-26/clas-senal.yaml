@@ -1,0 +1,59 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- cuatro-senales
+enunciado:
+  es: ¿Cuál de las cuatro señales es?
+  en: Which of the four signals is it?
+grupos:
+- id: tar
+  nombre:
+    es: Cuánto tarda
+    en: How long it takes
+- id: tra
+  nombre:
+    es: Cuánto trabajo recibe
+    en: How much work it gets
+- id: fal
+  nombre:
+    es: Cuánto falla
+    en: How much fails
+- id: lle
+  nombre:
+    es: Cómo de lleno está
+    en: How full it is
+elementos:
+- texto:
+    es: El 1 % acaba en error 500
+    en: 1% end in a 500 error
+  grupo: fal
+  porque:
+    es: Los fallos.
+    en: The failures.
+- texto:
+    es: 300 peticiones por segundo
+    en: 300 requests per second
+  grupo: tra
+  porque:
+    es: El trabajo.
+    en: The work.
+- texto:
+    es: Quedan libres 3 de las 50 conexiones a la base
+    en: 3 of the 50 database connections are free
+  grupo: lle
+  porque:
+    es: Está casi lleno.
+    en: Nearly full.
+- texto:
+    es: La mitad contesta en menos de 80 ms
+    en: Half answer in under 80 ms
+  grupo: tar
+  porque:
+    es: El tiempo.
+    en: The time.
+pistas:
+- es: 'Piensa en una tienda: cola, clientes, quejas y sitio.'
+  en: 'Think of a shop: queue, customers, complaints and room.'
+explicacion:
+  es: Con esas cuatro se ve casi todo.
+  en: With those four you see almost everything.

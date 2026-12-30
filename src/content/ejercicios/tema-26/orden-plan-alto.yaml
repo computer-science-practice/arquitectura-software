@@ -1,0 +1,28 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- publicar-no-es-encender
+- canario
+- ampliar-y-recoger
+enunciado:
+  es: Una función nueva necesita una tabla nueva y sustituye a otra vieja. Ordena el plan.
+  en: A new feature needs a new table and replaces an old one. Put the plan in order.
+pasos:
+- es: Crear la tabla nueva
+  en: Create the new table
+- es: Publicar el código, apagado
+  en: Deploy the code, switched off
+- es: Encenderlo para los empleados
+  en: Turn it on for employees
+- es: Encenderlo para el 5 % de la gente
+  en: Turn it on for 5% of people
+- es: Encenderlo para todos
+  en: Turn it on for everyone
+- es: Borrar la función vieja y el interruptor
+  en: Delete the old feature and the flag
+pistas:
+- es: De menos gente a más, y limpiar al final.
+  en: From fewer people to more, and clean up at the end.
+explicacion:
+  es: Hasta el último paso, se vuelve apagando.
+  en: Until the last step, you go back by switching off.

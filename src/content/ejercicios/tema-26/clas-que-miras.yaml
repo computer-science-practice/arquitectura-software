@@ -1,0 +1,55 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- registros-metricas-trazas
+enunciado:
+  es: ¿Qué mirarías?
+  en: What would you look at?
+grupos:
+- id: met
+  nombre:
+    es: Métricas
+    en: Metrics
+- id: tra
+  nombre:
+    es: Una traza
+    en: A trace
+- id: reg
+  nombre:
+    es: Registros
+    en: Logs
+elementos:
+- texto:
+    es: ¿A qué hora empezó a llenarse la cola?
+    en: When did the queue start filling up?
+  grupo: met
+  porque:
+    es: Un número en el tiempo.
+    en: A number over time.
+- texto:
+    es: ¿Por qué se rechazó el pago 712?
+    en: Why was payment 712 rejected?
+  grupo: reg
+  porque:
+    es: El motivo concreto.
+    en: The specific reason.
+- texto:
+    es: ¿Cuál de los siete servicios frena esta compra?
+    en: Which of the seven services slows this purchase?
+  grupo: tra
+  porque:
+    es: Un camino con tiempos.
+    en: A path with times.
+- texto:
+    es: ¿Falla más desde la publicación de ayer?
+    en: Has it failed more since yesterday's release?
+  grupo: met
+  porque:
+    es: Comparar en el tiempo.
+    en: Comparing over time.
+pistas:
+- es: ¿Muchas peticiones, una o un detalle?
+  en: Many requests, one, or a detail?
+explicacion:
+  es: Cada una contesta a su pregunta.
+  en: Each answers its own question.

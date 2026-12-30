@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- dos-versiones-a-la-vez
+enunciado:
+  es: Mientras se publica por turnos, ¿qué versiones están atendiendo?
+  en: While releasing in turns, which versions are serving?
+opciones:
+- texto:
+    es: Ninguna
+    en: Neither
+  porque:
+    es: No se cierra.
+    en: Nothing is closed.
+- texto:
+    es: Solo la vieja
+    en: Only the old
+  porque:
+    es: Ya hay alguna nueva.
+    en: Some are already new.
+- texto:
+    es: La vieja y la nueva
+    en: The old and the new
+  correcta: true
+  porque:
+    es: Durante un rato, las dos.
+    en: For a while, both.
+- texto:
+    es: Solo la nueva
+    en: Only the new
+  porque:
+    es: Aún quedan copias viejas.
+    en: Old copies remain.
+pistas:
+- es: Se cambian de una en una.
+  en: They are changed one by one.
+explicacion:
+  es: 'Y usan la misma base: se tienen que entender.'
+  en: 'And they use the same database: they must understand each other.'

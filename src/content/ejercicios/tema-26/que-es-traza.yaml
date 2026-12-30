@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- traza
+enunciado:
+  es: ¿Qué enseña una **traza**?
+  en: What does a **trace** show?
+opciones:
+- texto:
+    es: El camino de una petición y cuánto tarda cada paso
+    en: A request's path and how long each step takes
+  correcta: true
+  porque:
+    es: Por todos los servicios.
+    en: Through all the services.
+- texto:
+    es: Dónde está cada servidor
+    en: Where each server is
+  porque:
+    es: No va de lugares.
+    en: It is not about places.
+- texto:
+    es: Cuántas peticiones hay al día
+    en: How many requests there are a day
+  porque:
+    es: Eso es una métrica.
+    en: That is a metric.
+- texto:
+    es: Quién publicó cada versión de cada servicio
+    en: Who released each version of each service
+  porque:
+    es: Eso está en el historial.
+    en: That is in the history.
+pistas:
+- es: Seguir el rastro.
+  en: Following the trail.
+explicacion:
+  es: Funciona porque todos se pasan el mismo identificador.
+  en: It works because they all pass on the same identifier.

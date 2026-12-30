@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- cuatro-senales
+enunciado:
+  es: ¿Qué señal avisa **antes** de que los usuarios noten nada?
+  en: Which signal warns **before** users notice anything?
+opciones:
+- texto:
+    es: Cómo de lleno está el servicio
+    en: How full the service is
+  correcta: true
+  porque:
+    es: Se ve venir.
+    en: You can see it coming.
+- texto:
+    es: Cuántas peticiones acaban en error
+    en: How many requests end in error
+  porque:
+    es: Ya lo están notando.
+    en: They are already noticing.
+- texto:
+    es: Cuánto tarda el 1 % más lento
+    en: How long the slowest 1% take
+  porque:
+    es: Esos ya esperan.
+    en: Those are already waiting.
+- texto:
+    es: Cuántas quejas llegan por teléfono
+    en: How many complaints come by phone
+  porque:
+    es: Es la última en enterarse.
+    en: It is the last to know.
+pistas:
+- es: ¿Cuál habla del futuro?
+  en: Which one speaks of the future?
+explicacion:
+  es: Una cola que crece o un disco al 90 % son avisos para mañana por la mañana.
+  en: A growing queue or a disk at 90% are warnings for tomorrow morning.

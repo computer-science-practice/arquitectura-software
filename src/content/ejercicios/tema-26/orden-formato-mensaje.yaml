@@ -1,0 +1,26 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- dos-versiones-a-la-vez
+- cambio-compatible
+enunciado:
+  es: Billetes (publica) y Avisos (lee) cambian un campo de sus mensajes. Ordena sin que se pierda ninguno.
+  en: Tickets (publishes) and Notices (reads) change a field of their messages. Put it in order without
+    losing any.
+pasos:
+- es: Avisos aprende a leer los dos campos
+  en: Notices learns to read both fields
+- es: Se comprueba que no queda ninguna copia vieja de Avisos
+  en: It is checked that no old copy of Notices remains
+- es: Billetes publica solo el campo nuevo
+  en: Tickets publishes only the new field
+- es: Se vacían los mensajes viejos de la cola
+  en: The old messages in the queue run out
+- es: Avisos deja de leer el viejo
+  en: Notices stops reading the old one
+pistas:
+- es: Quien lee aprende antes de que nadie escriba distinto.
+  en: The reader learns before anyone writes differently.
+explicacion:
+  es: En la cola pueden quedar mensajes viejos durante días.
+  en: Old messages may stay in the queue for days.

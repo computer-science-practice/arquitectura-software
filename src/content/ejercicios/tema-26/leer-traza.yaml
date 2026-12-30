@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- traza
+enunciado:
+  es: ¿Dónde se va casi todo el tiempo de esta petición?
+  en: Where does nearly all this request's time go?
+figura:
+  codigo:
+    es: "Puerta             2,9 s\n  Pedidos          2,8 s\n    Stock          0,1 s\n    Clientes  \
+      \     2,5 s\n      Base         0,1 s"
+    en: "Gateway            2,9 s\n  Orders           2,8 s\n    Stock          0,1 s\n    Customers \
+      \     2,5 s\n      Database     0,1 s"
+opciones:
+- texto:
+    es: En la puerta, que es la que más tarda
+    en: In the gateway, which takes the longest
+  porque:
+    es: Incluye a todos los demás.
+    en: It includes all the rest.
+- texto:
+    es: En Pedidos
+    en: In Orders
+  porque:
+    es: 2,8 menos lo de dentro deja 0,2 s.
+    en: 2,8 minus what is inside leaves 0,2 s.
+- texto:
+    es: En la base de datos de Clientes
+    en: In the Customers database
+  porque:
+    es: Tarda 0,1 s.
+    en: It takes 0,1 s.
+- texto:
+    es: En el propio código de Clientes
+    en: In Customers' own code
+  correcta: true
+  porque:
+    es: 2,5 s, y su base solo usa 0,1.
+    en: 2,5 s, and its database only uses 0,1.
+pistas:
+- es: A cada tramo, réstale lo que lleva dentro.
+  en: From each span, subtract what is inside it.
+explicacion:
+  es: 'Clientes: 2,5 − 0,1 = 2,4 s propios.'
+  en: 'Customers: 2,5 − 0,1 = 2,4 s of its own.'

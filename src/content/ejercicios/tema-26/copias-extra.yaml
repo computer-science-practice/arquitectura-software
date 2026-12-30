@@ -1,0 +1,21 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- azul-verde
+- publicar-por-turnos
+enunciado:
+  es: Un servicio tiene 12 copias. ¿Cuántas copias **más** hacen falta a la vez con azul y verde que cambiándolas
+    por turnos, metiendo una nueva cada vez?
+  en: A service has 12 copies. How many **more** copies are needed at once with blue-green than changing
+    them in turns, bringing in one new copy at a time?
+respuestas:
+  es:
+  - '11'
+  en:
+  - '11'
+pistas:
+- es: 'Azul y verde: 24 a la vez. Por turnos: 13.'
+  en: 'Blue-green: 24 at once. In turns: 13.'
+explicacion:
+  es: 24 − 13 = 11. Es lo que se paga por poder volver de golpe.
+  en: 24 − 13 = 11. That is the price of being able to go back at once.

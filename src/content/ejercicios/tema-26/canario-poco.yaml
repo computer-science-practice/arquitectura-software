@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- canario
+enunciado:
+  es: Un canario al 1 % lleva 30 compras sin fallos. La versión vieja falla en el 0,5 %. ¿Qué puedes decir?
+  en: A canary at 1% has had 30 purchases with no failures. The old version fails 0,5% of the time. What
+    can you say?
+opciones:
+- texto:
+    es: 'Que la nueva es mejor: no falla nunca'
+    en: 'The new one is better: it never fails'
+  porque:
+    es: Aún no ha tenido ocasión.
+    en: It has not had the chance.
+- texto:
+    es: 'Casi nada: con 30 compras aún no se ve'
+    en: 'Hardly anything: 30 purchases are too few'
+  correcta: true
+  porque:
+    es: Con la vieja tampoco esperarías ninguno.
+    en: You would expect none with the old one either.
+- texto:
+    es: Que la nueva es igual de buena que la vieja
+    en: The new one is as good as the old
+  porque:
+    es: Podría fallar en el 3 % y no verse.
+    en: It could fail 3% of the time unseen.
+- texto:
+    es: Que hay que volver atrás, por si acaso
+    en: You must go back, just in case
+  porque:
+    es: No hay motivo todavía.
+    en: There is no reason yet.
+pistas:
+- es: ¿Cuántos fallos esperarías en 30 compras con la vieja?
+  en: How many failures would you expect in 30 purchases with the old one?
+explicacion:
+  es: Se espera a tener bastantes, o se sube un poco más.
+  en: Wait until there are enough, or go up a little.

@@ -1,0 +1,52 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- observabilidad
+- registros-utiles
+enunciado:
+  es: ¿Ayuda a que el sistema sea observable?
+  en: Does it help make the system observable?
+grupos:
+- id: si
+  nombre:
+    es: Sí
+    en: 'Yes'
+- id: 'no'
+  nombre:
+    es: 'No'
+    en: 'No'
+elementos:
+- texto:
+    es: Tener que publicar otra versión para saber qué pasa
+    en: Having to release another version to find out what is going on
+  grupo: 'no'
+  porque:
+    es: Justo lo que se quiere evitar.
+    en: Just what you want to avoid.
+- texto:
+    es: Pasar el mismo identificador a todos
+    en: Passing the same identifier to everyone
+  grupo: si
+  porque:
+    es: Se puede seguir la petición.
+    en: The request can be followed.
+- texto:
+    es: Apuntar en cada petición la versión que la atendió
+    en: Noting on each request the version that served it
+  grupo: si
+  porque:
+    es: Se pueden comparar versiones.
+    en: Versions can be compared.
+- texto:
+    es: Un registro distinto dentro de cada contenedor
+    en: A separate log inside each container
+  grupo: 'no'
+  porque:
+    es: Se pierde con él.
+    en: It is lost with it.
+pistas:
+- es: ¿Podrías contestar una pregunta nueva sin tocar el código?
+  en: Could you answer a new question without touching the code?
+explicacion:
+  es: Lo que no se cuenta, no se puede preguntar.
+  en: What is not told cannot be asked about.

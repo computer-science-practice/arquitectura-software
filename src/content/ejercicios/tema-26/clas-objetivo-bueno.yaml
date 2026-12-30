@@ -1,0 +1,51 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- objetivo-de-servicio
+enunciado:
+  es: ¿Es un buen objetivo de servicio?
+  en: Is it a good service level objective?
+grupos:
+- id: si
+  nombre:
+    es: Bueno
+    en: Good
+- id: 'no'
+  nombre:
+    es: Malo
+    en: Bad
+elementos:
+- texto:
+    es: Que vaya rápido
+    en: That it should be fast
+  grupo: 'no'
+  porque:
+    es: No se puede medir.
+    en: It cannot be measured.
+- texto:
+    es: El 99 % de las búsquedas, en menos de medio segundo, cada 30 días
+    en: 99% of searches in under half a second, every 30 days
+  grupo: si
+  porque:
+    es: Un número, un tiempo y algo que se nota.
+    en: A number, a period and something noticeable.
+- texto:
+    es: Cero errores para siempre
+    en: Zero errors forever
+  grupo: 'no'
+  porque:
+    es: Nadie puede cumplirlo.
+    en: Nobody can meet it.
+- texto:
+    es: El procesador, siempre por debajo del 70 %
+    en: The processor always below 70%
+  grupo: 'no'
+  porque:
+    es: El usuario no lo nota.
+    en: The user does not notice.
+pistas:
+- es: ¿Se mide, se nota y se puede cumplir?
+  en: Can it be measured, noticed and met?
+explicacion:
+  es: Habla de lo que vive el usuario.
+  en: It speaks of what the user goes through.

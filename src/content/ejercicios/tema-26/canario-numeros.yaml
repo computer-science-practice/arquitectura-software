@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- canario
+enunciado:
+  es: Tras 20 minutos, en la versión vieja fallan 40 de 20 000 compras y en el canario, 18 de 1000. ¿Qué
+    haces?
+  en: After 20 minutes, 40 of 20 000 purchases fail on the old version and 18 of 1000 on the canary. What
+    do you do?
+opciones:
+- texto:
+    es: Esperar a que acabe el día
+    en: Wait until the day ends
+  porque:
+    es: Ya se ve que va mal.
+    en: It is already clearly bad.
+- texto:
+    es: 'Subir: ha fallado menos veces'
+    en: 'Go up: it failed fewer times'
+  porque:
+    es: Porque ha tenido menos compras.
+    en: Because it had fewer purchases.
+- texto:
+    es: 'Volver atrás: falla nueve veces más'
+    en: 'Go back: it fails nine times more'
+  correcta: true
+  porque:
+    es: 1,8 % frente a 0,2 %.
+    en: 1,8% against 0,2%.
+- texto:
+    es: Subir al 50 % para tener más datos
+    en: Go up to 50% to get more data
+  porque:
+    es: Lo sufriría más gente.
+    en: More people would suffer it.
+pistas:
+- es: No mires cuántas, sino qué parte.
+  en: Do not look at how many, but at what share.
+explicacion:
+  es: 18 / 1000 = 1,8 % y 40 / 20 000 = 0,2 %.
+  en: 18 / 1000 = 1,8% and 40 / 20 000 = 0,2%.

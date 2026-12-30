@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- despues-de-un-fallo
+enunciado:
+  es: ¿Qué **no** se pone en la hoja de lo ocurrido?
+  en: What does **not** go on the sheet about what happened?
+opciones:
+- texto:
+    es: Por qué fue posible
+    en: Why it was possible
+  porque:
+    es: Es lo más importante.
+    en: That is the most important part.
+- texto:
+    es: Qué se va a cambiar
+    en: What will change
+  porque:
+    es: Para eso se escribe.
+    en: That is what it is for.
+- texto:
+    es: Quién tuvo la culpa
+    en: Who was to blame
+  correcta: true
+  porque:
+    es: Así la gente lo cuenta todo.
+    en: That way people tell everything.
+- texto:
+    es: Qué pasó y a qué hora
+    en: What happened and when
+  porque:
+    es: Es lo primero.
+    en: That comes first.
+pistas:
+- es: ¿Qué haría que la gente callara?
+  en: What would make people keep quiet?
+explicacion:
+  es: Las personas se equivocan siempre; se arregla lo que lo permitió.
+  en: People always make mistakes; fix what allowed it.

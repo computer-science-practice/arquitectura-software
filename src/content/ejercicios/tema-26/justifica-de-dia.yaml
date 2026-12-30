@@ -1,0 +1,44 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- canario
+- publicar-por-turnos
+- volver-atras
+enunciado:
+  es: Una tienda publica siempre los domingos a las cuatro de la mañana, con la web cerrada. Los fallos
+    aparecen el lunes a las diez. Explica por qué la noche no evita los fallos y propón otra manera.
+  en: A shop always releases on Sundays at four in the morning, with the website closed. Faults show up
+    on Monday at ten. Explain why the night does not avoid the faults and propose another way.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 40
+  max: 90
+criterios:
+- es: Dice que los fallos salen cuando lo usa la gente
+  en: It says faults show up when people use it
+- es: Propone publicar de día sin cerrar, por turnos o con canario
+  en: It proposes releasing by day without closing, in turns or with a canary
+- es: Cuenta con volver atrás
+  en: It plans for going back
+ejemplo:
+  es: 'De madrugada no hay nadie comprando, así que nadie encuentra los fallos. Salen el lunes, cuando
+    llega la gente, y para entonces el equipo está cansado o no recuerda qué cambió.
+
+
+    Publicaría un martes por la mañana, sin cerrar y con todos despiertos. Primero lo vería un 5 % de
+    los clientes. Si fallan más que los demás, los devolvería a la versión anterior en un momento. Si
+    va bien, subiría poco a poco hasta llegar a todos.'
+  en: 'In the small hours nobody is buying, so nobody finds the faults. They show up on Monday, when people
+    arrive, and by then the team is tired or does not remember what changed.
+
+
+    I would release on a Tuesday morning, without closing and with everyone awake. First, 5% of customers
+    would see it. If they fail more than the rest, I would return them to the previous version in a moment.
+    If it goes well, I would go up little by little until it reaches everyone.'
+pistas:
+- es: ¿Quién encuentra los fallos?
+  en: Who finds the faults?
+explicacion:
+  es: Se publica cuando hay gente para usarlo y gente para arreglarlo.
+  en: Release when there are people to use it and people to fix it.

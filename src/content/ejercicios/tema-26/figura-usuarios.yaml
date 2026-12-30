@@ -1,0 +1,41 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- canario
+enunciado:
+  es: Según la figura, ¿qué **tanto por ciento** de los usuarios ve la versión nueva en "Prueba"?
+  en: According to the figure, what **percentage** of users see the new version in "Trial"?
+figura:
+  diagrama:
+    tipo: versiones
+    momentos:
+    - nombre: Antes|Before
+      copias:
+      - '1'
+      - '1'
+      - '1'
+      nuevos: 0
+    - nombre: Prueba|Trial
+      copias:
+      - '1'
+      - '1'
+      - '1'
+      - '2'
+      nuevos: 10
+    - nombre: Al final|At the end
+      copias:
+      - '2'
+      - '2'
+      - '2'
+      nuevos: 100
+respuestas:
+  es:
+  - '10'
+  en:
+  - '10'
+pistas:
+- es: Mira la barra de los usuarios, no las copias.
+  en: Look at the users' bar, not the copies.
+explicacion:
+  es: La versión nueva es una copia de cuatro, pero solo recibe al 10 % de la gente.
+  en: The new version is one copy in four, but only gets 10% of people.

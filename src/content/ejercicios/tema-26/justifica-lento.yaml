@@ -1,0 +1,69 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- registros-metricas-trazas
+- traza
+- avisos-que-sirven
+enunciado:
+  es: Un sistema tiene doce servicios. Hoy, cuando un usuario dice "va lento", tres personas leen registros
+    en doce sitios distintos durante horas. Explica qué pondrías para encontrar la causa en minutos, cómo
+    lo usarías paso a paso y qué cuidarías en los registros.
+  en: A system has twelve services. Today, when a user says "it is slow", three people read logs in twelve
+    different places for hours. Explain what you would set up to find the cause in minutes, how you would
+    use it step by step and what you would take care of in the logs.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 70
+  max: 160
+criterios:
+- es: Propone métricas para saber si va mal y desde cuándo
+  en: It proposes metrics to know whether it goes badly and since when
+- es: Propone trazas con un identificador común
+  en: It proposes traces with a shared identifier
+- es: Reúne los registros en un sitio
+  en: It gathers the logs in one place
+- es: Deja fuera de los registros los datos personales y las claves
+  en: It leaves personal data and passwords out of the logs
+ejemplo:
+  es: 'Pondría tres cosas.
+
+
+    Primero, métricas de cada servicio: cuánto tarda, cuánto trabajo tiene, cuánto falla y cómo de lleno
+    está. Así sabría si de verdad va lento, desde qué hora y si coincide con una publicación.
+
+
+    Segundo, trazas. La puerta da un identificador a cada petición y todos los servicios se lo pasan.
+    Abriría una petición lenta y vería cuánto tarda cada tramo. En un minuto sé cuál de los doce es.
+
+
+    Tercero, los registros en un sitio común, con campos y con ese mismo identificador. Buscaría solo
+    los de esa petición y ese servicio, y ahí suele estar el motivo.
+
+
+    En los registros no pondría nombres, correos ni claves. Los lee mucha gente y se guardan mucho tiempo.
+    Con el número del cliente basta.'
+  en: 'I would set up three things.
+
+
+    First, metrics for each service: how long it takes, how much work it has, how much fails and how full
+    it is. That way I would know whether it really is slow, since what time and whether it matches a release.
+
+
+    Second, traces. The gateway gives each request an identifier and all the services pass it on. I would
+    open a slow request and see how long each span takes. Within a minute I know which of the twelve it
+    is.
+
+
+    Third, the logs in a shared place, with fields and with that same identifier. I would search only
+    for those of that request and that service, and the reason is usually there.
+
+
+    In the logs I would not put names, emails or passwords. Many people read them and they are kept for
+    a long time. The customer''s number is enough.'
+pistas:
+- es: ¿Qué pregunta contesta cada cosa?
+  en: Which question does each thing answer?
+explicacion:
+  es: De "va lento" a "es esta consulta", en tres pasos.
+  en: From "it is slow" to "it is this query", in three steps.

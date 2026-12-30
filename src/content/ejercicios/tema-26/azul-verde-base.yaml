@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- azul-verde
+- volver-atras
+enunciado:
+  es: Se pasa de azul a verde. A los 20 minutos se vuelve a azul porque verde va mal. Cada una tenía **su
+    propia** base, copiada antes del cambio. ¿Qué se pierde?
+  en: You switch from blue to green. After 20 minutes you go back to blue because green goes badly. Each
+    had **its own** database, copied before the change. What is lost?
+opciones:
+- texto:
+    es: Las compras anteriores al cambio de versión
+    en: The purchases made before the switch
+  porque:
+    es: Azul las tiene.
+    en: Blue has them.
+- texto:
+    es: Nada, porque azul seguía intacta al lado
+    en: Nothing, because blue was intact beside it
+  porque:
+    es: Intacta, y sin lo nuevo.
+    en: Intact, and without what is new.
+- texto:
+    es: Las compras hechas durante esos 20 minutos
+    en: The purchases made during those 20 minutes
+  correcta: true
+  porque:
+    es: Están en la base de verde.
+    en: They are in green's database.
+- texto:
+    es: La imagen de la versión verde
+    en: The image of the green version
+  porque:
+    es: Sigue en el registro.
+    en: It is still in the registry.
+pistas:
+- es: ¿Dónde se guardó lo de esos minutos?
+  en: Where were those minutes stored?
+explicacion:
+  es: Por eso suelen compartir la base, y entonces se tienen que entender.
+  en: That is why they usually share the database, and then must understand each other.

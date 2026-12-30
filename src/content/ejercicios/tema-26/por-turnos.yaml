@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- publicar-por-turnos
+enunciado:
+  es: Hay 6 copias y se cambian **de una en una**, esperando a que cada nueva esté lista. ¿Cómo se llama?
+  en: There are 6 copies and they are changed **one by one**, waiting for each new one to be ready. What
+    is it called?
+opciones:
+- texto:
+    es: Presupuesto de errores
+    en: Error budget
+  porque:
+    es: No es una manera de publicar.
+    en: That is not a way of releasing.
+- texto:
+    es: Por turnos
+    en: In turns (rolling)
+  correcta: true
+  porque:
+    es: Copia a copia.
+    en: Copy by copy.
+- texto:
+    es: Volver atrás
+    en: Going back
+  porque:
+    es: Se va hacia delante.
+    en: This goes forward.
+- texto:
+    es: Azul y verde
+    en: Blue-green
+  porque:
+    es: Se cambiarían todos de golpe.
+    en: Everyone would be moved at once.
+pistas:
+- es: De una en una.
+  en: One by one.
+explicacion:
+  es: Es lo normal en un orquestador.
+  en: It is the usual way in an orchestrator.

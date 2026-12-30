@@ -1,0 +1,27 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- canario
+- volver-atras
+- despues-de-un-fallo
+- registros-metricas-trazas
+enunciado:
+  es: Un canario va mal. Ordena desde que se nota hasta que se vuelve a publicar.
+  en: A canary goes badly. Order it from when it is noticed to the next release.
+pasos:
+- es: La métrica del canario se separa de la de los demás
+  en: The canary's metric drifts from the rest
+- es: Se devuelve a esa gente a la versión anterior
+  en: Those people are returned to the previous version
+- es: Una traza de las que fallaron señala el servicio
+  en: A trace of the failed ones points to the service
+- es: Se escribe una prueba que lo reproduce y se arregla
+  en: A test reproducing it is written and it is fixed
+- es: Sale otra vez, con otro canario
+  en: It goes out again, with another canary
+pistas:
+- es: Primero la gente, después la causa.
+  en: People first, then the cause.
+explicacion:
+  es: 'Las trazas ya están guardadas: no hace falta que siga fallando para mirarlas.'
+  en: 'The traces are already stored: it need not keep failing for you to look.'

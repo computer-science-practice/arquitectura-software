@@ -1,0 +1,24 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- azul-verde
+enunciado:
+  es: Ordena una publicación con azul y verde. Azul atiende ahora.
+  en: Put a blue-green release in order. Blue is serving now.
+pasos:
+- es: Se monta verde al lado, sin usuarios
+  en: Green is set up beside it, with no users
+- es: Se prueba verde
+  en: Green is tested
+- es: Se pasa a todos a verde
+  en: Everyone is moved to green
+- es: Se vigila un rato, con azul esperando
+  en: It is watched for a while, with blue waiting
+- es: Se quita azul
+  en: Blue is removed
+pistas:
+- es: Azul es el camino de vuelta.
+  en: Blue is the way back.
+explicacion:
+  es: Quitar azul demasiado pronto deja sin vuelta.
+  en: Removing blue too soon leaves no way back.

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- registros-utiles
+enunciado:
+  es: 'Un registro dice: "Entra ana@correo.example con la clave gato22". ¿Qué está mal?'
+  en: 'A log says: "ana@mail.example signs in with password gato22". What is wrong?'
+opciones:
+- texto:
+    es: Lleva datos que no debe
+    en: It holds data it should not
+  correcta: true
+  porque:
+    es: 'La clave y el correo: los registros los lee mucha gente.'
+    en: 'The password and the email: many people read the logs.'
+- texto:
+    es: Le falta un dibujo
+    en: It lacks a drawing
+  porque:
+    es: Un registro es texto.
+    en: A log is text.
+- texto:
+    es: Es demasiado corto
+    en: It is too short
+  porque:
+    es: Corto está bien.
+    en: Short is fine.
+- texto:
+    es: Debería ir en inglés
+    en: It should be in English
+  porque:
+    es: El idioma da igual.
+    en: The language does not matter.
+pistas:
+- es: ¿Quién puede leerlo?
+  en: Who can read it?
+explicacion:
+  es: Se apunta un identificador, y nunca la clave.
+  en: Note down an identifier, and never the password.

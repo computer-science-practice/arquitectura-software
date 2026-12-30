@@ -1,0 +1,51 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- volver-atras
+enunciado:
+  es: Va mal y quieres volver a la versión anterior. ¿Basta con eso?
+  en: It goes wrong and you want to return to the previous version. Is that enough?
+grupos:
+- id: si
+  nombre:
+    es: Basta
+    en: It is enough
+- id: 'no'
+  nombre:
+    es: Hace falta más
+    en: More is needed
+elementos:
+- texto:
+    es: La nueva pintaba mal un botón
+    en: The new one drew a button wrongly
+  grupo: si
+  porque:
+    es: Con la vieja sale bien.
+    en: It is right with the old one.
+- texto:
+    es: La nueva calculaba lento, sin guardar nada distinto
+    en: The new one was slow, storing nothing different
+  grupo: si
+  porque:
+    es: Los datos son los mismos.
+    en: The data is the same.
+- texto:
+    es: La nueva ha mandado 3000 correos equivocados
+    en: The new one sent 3000 wrong emails
+  grupo: 'no'
+  porque:
+    es: 'No vuelven: hay que mandar otros.'
+    en: 'They do not come back: others must be sent.'
+- texto:
+    es: La nueva ha guardado precios a la mitad
+    en: The new one stored prices halved
+  grupo: 'no'
+  porque:
+    es: Los datos malos se quedan.
+    en: The bad data stays.
+pistas:
+- es: ¿Ha dejado algo hecho?
+  en: Did it leave anything done?
+explicacion:
+  es: Volver arregla el programa, no lo que hizo.
+  en: Going back fixes the program, not what it did.

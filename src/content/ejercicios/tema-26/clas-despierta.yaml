@@ -1,0 +1,51 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- avisos-que-sirven
+enunciado:
+  es: Son las tres de la mañana. ¿Se despierta a alguien?
+  en: It is three in the morning. Should someone be woken up?
+grupos:
+- id: si
+  nombre:
+    es: Sí
+    en: 'Yes'
+- id: 'no'
+  nombre:
+    es: Mañana
+    en: Tomorrow
+elementos:
+- texto:
+    es: Ha caído una copia y ya hay otra
+    en: A copy went down and there is already another
+  grupo: 'no'
+  porque:
+    es: Se arregló solo.
+    en: It fixed itself.
+- texto:
+    es: Una de cada cinco compras falla
+    en: One in five purchases fails
+  grupo: si
+  porque:
+    es: Lo notan ahora.
+    en: They notice now.
+- texto:
+    es: La web no abre
+    en: The website does not open
+  grupo: si
+  porque:
+    es: Nada funciona.
+    en: Nothing works.
+- texto:
+    es: El disco se llenará dentro de tres semanas
+    en: The disk will fill up in three weeks
+  grupo: 'no'
+  porque:
+    es: Hay tiempo.
+    en: There is time.
+pistas:
+- es: ¿Lo notan los usuarios? ¿Hay que hacer algo ya?
+  en: Do users notice? Must something be done now?
+explicacion:
+  es: Un aviso falso cansa, y el siguiente se ignora.
+  en: A false alert is tiring, and the next is ignored.

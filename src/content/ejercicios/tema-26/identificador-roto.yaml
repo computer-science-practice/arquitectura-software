@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- traza
+- seguir-una-peticion
+enunciado:
+  es: 'Las trazas de las compras se cortan siempre al llegar a Avisos: aparece como una petición aparte.
+    ¿Qué falta?'
+  en: 'Purchase traces always stop on reaching Notices: it shows up as a separate request. What is missing?'
+opciones:
+- texto:
+    es: Darle más memoria a Avisos
+    en: Giving Notices more memory
+  porque:
+    es: No es de memoria.
+    en: It is not about memory.
+- texto:
+    es: Pasarle el identificador, también dentro del mensaje
+    en: Passing it the identifier, inside the message too
+  correcta: true
+  porque:
+    es: Sin él, empieza una traza nueva.
+    en: Without it, a new trace begins.
+- texto:
+    es: Que Avisos conteste antes
+    en: Notices answering sooner
+  porque:
+    es: La velocidad no une nada.
+    en: Speed joins nothing.
+- texto:
+    es: Una copia de los registros de Billetes en Avisos
+    en: A copy of Tickets' logs in Notices
+  porque:
+    es: Seguirían sin unirse.
+    en: They would still not be joined.
+pistas:
+- es: ¿Cómo sabe Avisos de qué compra es?
+  en: How does Notices know which purchase it is?
+explicacion:
+  es: Por HTTP va en una cabecera; por la cola, con el mensaje.
+  en: Over HTTP it goes in a header; over the queue, with the message.

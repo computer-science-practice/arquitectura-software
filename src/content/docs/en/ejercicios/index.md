@@ -51,3 +51,4 @@ At the end of each topic there are a few to justify a decision in writing, which
 
 24. [DevOps, continuous integration and delivery](tema-24/) · [exam](tema-24/examen/)
 25. [Containers and orchestration](tema-25/) · [exam](tema-25/examen/)
+26. [Releasing without stopping the service and observing what happens](tema-26/) · [exam](tema-26/examen/)

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- presupuesto-de-errores
+enunciado:
+  es: Queda medio mes y ya se ha gastado **todo** el presupuesto de errores. ¿Qué hace el equipo?
+  en: Half the month is left and the **whole** error budget is already spent. What does the team do?
+opciones:
+- texto:
+    es: Dejar las novedades y arreglar lo que falla
+    en: Leave new features and fix what fails
+  correcta: true
+  porque:
+    es: Para eso sirve el número.
+    en: That is what the number is for.
+- texto:
+    es: Publicar más deprisa, por si se arregla
+    en: Release faster, in case it gets fixed
+  porque:
+    es: Cada publicación añade riesgo.
+    en: Each release adds risk.
+- texto:
+    es: Bajar el objetivo hasta que cuadre
+    en: Lower the objective until it fits
+  porque:
+    es: Sería hacerse trampas.
+    en: That would be cheating.
+- texto:
+    es: Apagar los avisos hasta el mes que viene
+    en: Turn off the alerts until next month
+  porque:
+    es: Los usuarios lo notan igual.
+    en: Users notice all the same.
+pistas:
+- es: ¿Qué se hace cuando se acaba el dinero del mes?
+  en: What do you do when the month's money runs out?
+explicacion:
+  es: Así no hay que discutir cada vez si conviene publicar.
+  en: So there is no need to argue each time whether to release.

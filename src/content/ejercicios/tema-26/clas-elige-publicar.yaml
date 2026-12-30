@@ -1,0 +1,50 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- azul-verde
+- canario
+- publicar-por-turnos
+enunciado:
+  es: ¿Qué manera conviene?
+  en: Which way suits it?
+grupos:
+- id: tur
+  nombre:
+    es: Por turnos
+    en: In turns
+- id: azu
+  nombre:
+    es: Azul y verde
+    en: Blue-green
+- id: can
+  nombre:
+    es: Canario
+    en: Canary
+elementos:
+- texto:
+    es: Un cambio pequeño en un servicio interno con diez usuarios
+    en: A small change in an internal service with ten users
+  grupo: tur
+  porque:
+    es: Lo más sencillo.
+    en: The simplest.
+- texto:
+    es: Hay que poder volver en segundos, y sobran máquinas
+    en: You must be able to go back in seconds, and there are machines to spare
+  grupo: azu
+  porque:
+    es: La vieja sigue entera al lado.
+    en: The old one is still whole beside it.
+- texto:
+    es: 'Un cambio en la búsqueda, con un millón de visitas al día: se quiere saber si falla más'
+    en: 'A change to search, with a million visits a day: you want to know whether it fails more'
+  grupo: can
+  porque:
+    es: Con el 1 % ya hay números.
+    en: 1% already gives numbers.
+pistas:
+- es: ¿Cuánta gente hay, qué se quiere saber y cuánto se puede pagar?
+  en: How many people, what do you want to know and what can you afford?
+explicacion:
+  es: Con diez usuarios, un canario no da números.
+  en: With ten users, a canary gives no numbers.

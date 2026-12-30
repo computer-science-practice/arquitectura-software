@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- ampliar-y-recoger
+- dos-versiones-a-la-vez
+enunciado:
+  es: Se publica por turnos. La versión nueva cambia al arrancar la columna `tel` por `telefono`. ¿Qué
+    pasa?
+  en: A release goes in turns. On starting, the new version renames the column `tel` to `phone`. What
+    happens?
+opciones:
+- texto:
+    es: Fallan las copias nuevas en cuanto arrancan
+    en: The new copies fail as soon as they start
+  porque:
+    es: Ellas conocen el nombre nuevo.
+    en: They know the new name.
+- texto:
+    es: Se pierden todos los teléfonos guardados
+    en: All the stored phone numbers are lost
+  porque:
+    es: Siguen ahí, con otro nombre.
+    en: They are still there, under another name.
+- texto:
+    es: Nada, porque los datos son los mismos
+    en: Nothing, because the data is the same
+  porque:
+    es: El nombre importa.
+    en: The name matters.
+- texto:
+    es: Fallan las copias viejas que siguen atendiendo
+    en: The old copies still serving fail
+  correcta: true
+  porque:
+    es: Buscan `tel`, que ya no está.
+    en: They look for `tel`, which is gone.
+pistas:
+- es: ¿Quién más usa la base en ese momento?
+  en: Who else is using the database at that moment?
+explicacion:
+  es: Primero se añade la columna, y la vieja se quita al final.
+  en: First add the column, and remove the old one at the end.

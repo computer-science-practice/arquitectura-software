@@ -1,0 +1,24 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- traza
+- llamada-que-espera
+enunciado:
+  es: ¿Cuánto tardaría **Viaje** si llamara a los tres a la vez, y no uno detrás de otro? Contesta en
+    **milisegundos**.
+  en: How long would **Trip** take if it called all three at once, not one after another? Answer in **milliseconds**.
+figura:
+  codigo:
+    es: "Viaje         900 ms\n  Mapa        300 ms\n  Clima       350 ms\n  Hoteles     200 ms"
+    en: "Trip          900 ms\n  Map         300 ms\n  Weather     350 ms\n  Hotels      200 ms"
+respuestas:
+  es:
+  - '400'
+  en:
+  - '400'
+pistas:
+- es: ¿Cuánto trabajo propio tiene Viaje?
+  en: How much work of its own does Trip have?
+explicacion:
+  es: 'Lo propio son 900 − 850 = 50. A la vez, manda el más lento: 50 + 350 = 400.'
+  en: 'Its own work is 900 − 850 = 50. At once, the slowest rules: 50 + 350 = 400.'

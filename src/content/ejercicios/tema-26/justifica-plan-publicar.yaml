@@ -1,0 +1,84 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- canario
+- ampliar-y-recoger
+- volver-atras
+- objetivo-de-servicio
+- publicar-no-es-encender
+enunciado:
+  es: 'Una web de entradas de conciertos (300 000 visitas al día) va a cambiar cómo guarda los asientos:
+    de una columna de texto ("F12") a dos (`fila` y `numero`). Además estrena una pantalla para elegirlos.
+    No puede cerrar, y el objetivo es que salga bien el 99,9 % de las compras. Escribe el plan: en qué
+    orden cambias la base y el programa, cómo enseñas la pantalla, qué números miras, cuándo vuelves atrás
+    y hasta qué momento puedes hacerlo.'
+  en: 'A concert ticket website (300 000 visits a day) is going to change how it stores seats: from one
+    text column ("F12") to two (`row` and `number`). It is also launching a screen for choosing them.
+    It cannot close, and the objective is that 99,9% of purchases go well. Write the plan: in which order
+    you change the database and the program, how you show the screen, which numbers you watch, when you
+    go back and up to what point you can.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 120
+  max: 220
+criterios:
+- es: Amplía antes de usar, y recoge al final
+  en: It expands before using, and contracts at the end
+- es: Escribe en los dos sitios mientras conviven
+  en: It writes to both places while they live together
+- es: Separa la pantalla del cambio de datos
+  en: It separates the screen from the data change
+- es: Dice qué compara y con qué número vuelve atrás
+  en: It says what it compares and at which number it goes back
+- es: Dice desde cuándo ya no se puede volver
+  en: It says from when going back is no longer possible
+ejemplo:
+  es: 'Haría dos cambios separados: primero los datos y después la pantalla. Si los mezclo y falla algo,
+    no sabré cuál ha sido.
+
+
+    Los datos, en varias publicaciones. Añado `fila` y `numero`, que pueden estar vacías. Publico un programa
+    que escribe en los tres sitios y sigue leyendo el texto. Relleno las filas antiguas y compruebo que
+    coinciden todas. Después publico otro que lee las nuevas. Hasta aquí puedo volver atrás siempre, porque
+    el texto sigue al día.
+
+
+    La pantalla la publico apagada y la enciendo para los empleados. Luego, para el 5 % de la gente, un
+    martes por la mañana.
+
+
+    Miraría qué parte de las compras falla, cuánto tardan y cuántas entradas se venden, comparando ese
+    5 % con los demás. Si falla más de una de cada cien, vuelvo atrás solo, sin preguntar. Si va igual
+    que lo demás durante un día, subo a la mitad y después a todos.
+
+
+    Dejaría pasar dos semanas antes de borrar la columna de texto. Ese es el paso sin vuelta: desde ahí,
+    la versión vieja ya no funciona. Lo haría en una publicación aparte, con una copia de seguridad.'
+  en: 'I would make two separate changes: first the data and then the screen. If I mix them and something
+    fails, I will not know which it was.
+
+
+    The data, in several releases. I add `row` and `number`, which may be empty. I release a program that
+    writes to all three places and still reads the text. I fill in the old rows and check that they all
+    match. Then I release another that reads the new ones. Up to here I can always go back, because the
+    text is still up to date.
+
+
+    I deploy the screen switched off and turn it on for employees. Then, for 5% of people, on a Tuesday
+    morning.
+
+
+    I would watch what share of purchases fails, how long they take and how many tickets are sold, comparing
+    that 5% with the rest. If more than one in a hundred fails, it goes back by itself, without asking.
+    If it matches the rest for a day, I go up to half and then to everyone.
+
+
+    I would let two weeks pass before deleting the text column. That is the step of no return: from there,
+    the old version no longer works. I would do it in a separate release, with a backup.'
+pistas:
+- es: ¿En qué momento deja de funcionar la versión vieja?
+  en: At what point does the old version stop working?
+explicacion:
+  es: Un buen plan dice también cómo se deshace.
+  en: A good plan also says how it is undone.

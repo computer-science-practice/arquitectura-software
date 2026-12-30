@@ -68,5 +68,5 @@ Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
 
 24. [DevOps, integración y entrega continuas](temario/tema-24/) · [resumen](resumen/tema-24/) · [ejercicios](ejercicios/tema-24/) · [examen](ejercicios/tema-24/examen/)
 25. [Contenedores y orquestación](temario/tema-25/) · [resumen](resumen/tema-25/) · [ejercicios](ejercicios/tema-25/) · [examen](ejercicios/tema-25/examen/)
-26. Publicar sin parar el servicio y observar qué pasa
+26. [Publicar sin parar el servicio y observar qué pasa](temario/tema-26/) · [resumen](resumen/tema-26/) · [ejercicios](ejercicios/tema-26/) · [examen](ejercicios/tema-26/examen/)
 

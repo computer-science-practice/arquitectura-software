@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- registros-metricas-trazas
+enunciado:
+  es: '"Hoy se venden 12 billetes por minuto; ayer, 40." ¿Qué es esto?'
+  en: '"Today 12 tickets a minute are sold; yesterday, 40." What is this?'
+opciones:
+- texto:
+    es: Un contrato
+    en: A contract
+  porque:
+    es: No es un acuerdo entre servicios.
+    en: It is not an agreement between services.
+- texto:
+    es: Una métrica
+    en: A metric
+  correcta: true
+  porque:
+    es: Un número a lo largo del tiempo.
+    en: A number over time.
+- texto:
+    es: Un registro
+    en: A log
+  porque:
+    es: No cuenta un hecho concreto.
+    en: It does not tell of one specific event.
+- texto:
+    es: Una traza
+    en: A trace
+  porque:
+    es: No sigue una petición.
+    en: It does not follow one request.
+pistas:
+- es: ¿Un número, un camino o un suceso?
+  en: A number, a path or an event?
+explicacion:
+  es: Dice que algo va mal, pero no qué.
+  en: It says something is wrong, but not what.

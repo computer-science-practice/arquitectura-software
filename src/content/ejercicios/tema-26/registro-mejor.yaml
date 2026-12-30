@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- registros-utiles
+enunciado:
+  es: ¿Qué registro ayuda más cuando falla un pago?
+  en: Which log helps most when a payment fails?
+opciones:
+- texto:
+    es: '`pago=712 traza=8f3 resultado=rechazado motivo=caducada`'
+    en: '`payment=712 trace=8f3 result=rejected reason=expired`'
+  correcta: true
+  porque:
+    es: Se puede buscar por cada campo.
+    en: Each field can be searched.
+- texto:
+    es: '`Ha ocurrido un error inesperado. Contacte con el equipo.`'
+    en: '`An unexpected error has occurred. Contact the team.`'
+  porque:
+    es: No dice cuál ni por qué.
+    en: It says neither which nor why.
+- texto:
+    es: '`Pago rechazado a Ana Ruiz, tarjeta 4970 1234 1234 1234`'
+    en: '`Payment rejected for Ana Ruiz, card 4970 1234 1234 1234`'
+  porque:
+    es: Datos que no deben estar ahí.
+    en: Data that must not be there.
+- texto:
+    es: '`aquí 3`'
+    en: '`here 3`'
+  porque:
+    es: Solo lo entiende quien lo puso, y ese día.
+    en: Only whoever wrote it understands, and only that day.
+pistas:
+- es: ¿Cuál puedes buscar y no compromete a nadie?
+  en: Which one can you search without compromising anyone?
+explicacion:
+  es: Campos, identificadores y el motivo.
+  en: Fields, identifiers and the reason.

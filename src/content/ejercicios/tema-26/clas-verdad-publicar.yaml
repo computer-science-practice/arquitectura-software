@@ -1,0 +1,54 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- publicar-no-es-encender
+- objetivo-de-servicio
+- dos-versiones-a-la-vez
+- observabilidad
+enunciado:
+  es: ¿Es cierto?
+  en: Is it true?
+grupos:
+- id: cie
+  nombre:
+    es: Cierto
+    en: 'True'
+- id: fal
+  nombre:
+    es: Falso
+    en: 'False'
+elementos:
+- texto:
+    es: Lo más seguro es publicar de madrugada
+    en: Releasing in the small hours is safest
+  grupo: fal
+  porque:
+    es: Los fallos salen cuando llega la gente.
+    en: Faults show up when people arrive.
+- texto:
+    es: El objetivo debería ser siempre el 100 %
+    en: The objective should always be 100%
+  grupo: fal
+  porque:
+    es: Cuesta muchísimo y nadie lo nota.
+    en: It costs a fortune and nobody notices.
+- texto:
+    es: Se puede publicar algo sin que nadie lo vea
+    en: Something can be deployed without anyone seeing it
+  grupo: cie
+  porque:
+    es: Apagado, con un interruptor.
+    en: Off, with a feature flag.
+- texto:
+    es: Un sistema observable contesta a preguntas nuevas sin cambiarlo
+    en: An observable system answers new questions without being changed
+  grupo: cie
+  porque:
+    es: Con lo que ya cuenta.
+    en: With what it already tells.
+pistas:
+- es: Piensa en quién lo nota.
+  en: Think about who notices.
+explicacion:
+  es: De día y poco a poco, con todos despiertos.
+  en: By day and little by little, with everyone awake.

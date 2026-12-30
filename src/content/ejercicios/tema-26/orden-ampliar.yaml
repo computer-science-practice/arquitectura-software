@@ -1,0 +1,26 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- ampliar-y-recoger
+enunciado:
+  es: Hay que cambiar `tel` por `telefono` sin parar. Ordena las publicaciones.
+  en: '`tel` must become `phone` without stopping. Put the releases in order.'
+pasos:
+- es: Añadir la columna nueva
+  en: Add the new column
+- es: Escribir en las dos
+  en: Write to both
+- es: Copiar lo antiguo a la nueva
+  en: Copy the old data to the new one
+- es: Leer solo de la nueva
+  en: Read only from the new one
+- es: Dejar de escribir en la vieja
+  en: Stop writing to the old one
+- es: Borrar la vieja
+  en: Delete the old one
+pistas:
+- es: Si copias antes de escribir en las dos, se escapan los de en medio.
+  en: If you copy before writing to both, those in between slip away.
+explicacion:
+  es: En cada paso, la versión anterior sigue funcionando.
+  en: At each step, the previous version still works.

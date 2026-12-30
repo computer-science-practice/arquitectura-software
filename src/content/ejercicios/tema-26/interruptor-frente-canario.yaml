@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- publicar-no-es-encender
+- canario
+enunciado:
+  es: La compra nueva está lista, pero solo se puede enseñar a partir del día 1, por contrato, y ese día
+    a todos. ¿Cómo la publicas con menos riesgo?
+  en: The new purchase is ready, but by contract it can only be shown from the 1st, and that day to everyone.
+    How do you release it with least risk?
+opciones:
+- texto:
+    es: La semana antes, con un canario del 5 %
+    en: The week before, with a 5% canary
+  porque:
+    es: Lo verían usuarios antes de tiempo.
+    en: Users would see it too early.
+- texto:
+    es: El día 1 a las doce en punto, para todos de golpe
+    en: On the 1st at twelve sharp, for everyone at once
+  porque:
+    es: El código sería nuevo ese mismo día.
+    en: The code would be new that very day.
+- texto:
+    es: Antes, apagada, y los empleados la usan de verdad
+    en: Earlier, switched off, with employees really using it
+  correcta: true
+  porque:
+    es: El día 1 solo se enciende.
+    en: On the 1st it is just turned on.
+- texto:
+    es: La noche anterior, con la web cerrada
+    en: The night before, with the website closed
+  porque:
+    es: No la ha usado nadie todavía.
+    en: Nobody has used it yet.
+pistas:
+- es: Publicar y encender pueden ser días distintos.
+  en: Deploying and turning on can be different days.
+explicacion:
+  es: Y si algo va mal el día 1, se apaga.
+  en: And if something goes wrong on the 1st, it is turned off.

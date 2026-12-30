@@ -1,0 +1,50 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- publicar-por-turnos
+- azul-verde
+- canario
+enunciado:
+  es: ¿Qué manera de publicar es?
+  en: Which way of releasing is it?
+grupos:
+- id: tur
+  nombre:
+    es: Por turnos
+    en: In turns
+- id: azu
+  nombre:
+    es: Azul y verde
+    en: Blue-green
+- id: can
+  nombre:
+    es: Canario
+    en: Canary
+elementos:
+- texto:
+    es: Entra una copia nueva y sale una vieja, y así hasta el final
+    en: A new copy comes in and an old one leaves, and so on to the end
+  grupo: tur
+  porque:
+    es: Copia a copia.
+    en: Copy by copy.
+- texto:
+    es: Lo prueba el 2 % de la gente y se mira cómo va
+    en: 2% of people try it and you see how it goes
+  grupo: can
+  porque:
+    es: Pocos primero.
+    en: A few first.
+- texto:
+    es: Se montan otras diez copias al lado y se pasa a todos a la vez
+    en: Ten more copies are set up beside and everyone is moved at once
+  grupo: azu
+  porque:
+    es: De golpe.
+    en: All at once.
+pistas:
+- es: ¿De golpe, copia a copia o con unos pocos?
+  en: All at once, copy by copy or with a few?
+explicacion:
+  es: Las tres dejan la web abierta.
+  en: All three keep the website open.

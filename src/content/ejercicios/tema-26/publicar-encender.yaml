@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- publicar-no-es-encender
+enunciado:
+  es: El código nuevo está en marcha, pero su interruptor está apagado. ¿Qué ven los usuarios?
+  en: The new code is running, but its feature flag is off. What do users see?
+opciones:
+- texto:
+    es: Lo de siempre
+    en: The same as always
+  correcta: true
+  porque:
+    es: Está publicado, no encendido.
+    en: It is deployed, not turned on.
+- texto:
+    es: Lo nuevo
+    en: The new thing
+  porque:
+    es: Aún no.
+    en: Not yet.
+- texto:
+    es: Una página vacía
+    en: An empty page
+  porque:
+    es: Sigue lo anterior.
+    en: The previous one stays.
+- texto:
+    es: Un error
+    en: An error
+  porque:
+    es: No falla nada.
+    en: Nothing is failing.
+pistas:
+- es: Está ahí, apagado.
+  en: It is there, switched off.
+explicacion:
+  es: Se enciende otro día, y no hay que publicar otra vez.
+  en: It is turned on another day, with no need to deploy again.

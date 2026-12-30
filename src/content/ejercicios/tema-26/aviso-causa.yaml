@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- avisos-que-sirven
+- cuatro-senales
+enunciado:
+  es: 'Un equipo tiene 90 avisos: memoria, disco, procesador, copias que se reinician… Suenan 30 cada
+    noche, y el día que falló el pago nadie miró. ¿Qué cambia primero?'
+  en: 'A team has 90 alerts: memory, disk, processor, copies restarting… 30 go off every night, and the
+    day payment failed nobody looked. What do they change first?'
+opciones:
+- texto:
+    es: Añadir otro aviso, solo para los pagos
+    en: Adding another alert, just for payments
+  porque:
+    es: Sería el 91.
+    en: It would be number 91.
+- texto:
+    es: Poner a dos personas cada noche
+    en: Putting two people on each night
+  porque:
+    es: Dos personas cansadas.
+    en: Two tired people.
+- texto:
+    es: Subir el volumen de los más importantes
+    en: Turning up the volume of the important ones
+  porque:
+    es: Seguirían entre treinta.
+    en: They would still be among thirty.
+- texto:
+    es: Despertar solo por lo que notan los usuarios
+    en: Waking people only for what users notice
+  correcta: true
+  porque:
+    es: Lo demás, en un panel.
+    en: The rest, on a dashboard.
+pistas:
+- es: ¿Por qué no miró nadie?
+  en: Why did nobody look?
+explicacion:
+  es: Un aviso por el síntoma; la causa, en las trazas.
+  en: Alert on the symptom; find the cause in the traces.

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- cuatro-senales
+enunciado:
+  es: Las cuatro señales de todos los servicios están bien, pero hace media hora que no se vende nada
+    un sábado. ¿Qué faltaba en el panel?
+  en: All four signals are fine in every service, but nothing has been sold for half an hour on a Saturday.
+    What was missing from the dashboard?
+opciones:
+- texto:
+    es: Una métrica del negocio, como las ventas por minuto
+    en: A business metric, such as sales per minute
+  correcta: true
+  porque:
+    es: El botón de comprar puede no hacer nada.
+    en: The buy button may be doing nothing.
+- texto:
+    es: La memoria de cada una de las treinta copias
+    en: The memory of each of the thirty copies
+  porque:
+    es: Es otra señal técnica.
+    en: That is another technical signal.
+- texto:
+    es: El nombre de quien está de guardia ese sábado
+    en: The name of whoever is on duty that Saturday
+  porque:
+    es: No avisa de nada.
+    en: It warns of nothing.
+- texto:
+    es: Un objetivo del 100 % en todos los servicios
+    en: A 100% objective in every service
+  porque:
+    es: Seguiría todo verde.
+    en: Everything would still be green.
+pistas:
+- es: ¿Qué le importa de verdad a la empresa?
+  en: What does the company really care about?
+explicacion:
+  es: Si nadie llama a los servicios, tampoco fallan.
+  en: If nobody calls the services, they do not fail either.
