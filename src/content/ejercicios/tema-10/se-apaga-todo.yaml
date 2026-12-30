@@ -1,0 +1,21 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- guardar-despues
+enunciado:
+  es: Una web de subastas guarda después. Hay 200 pujas en la cola cuando se corta la luz en todas las
+    unidades. La cola conserva los mensajes en disco. ¿Cuántas de esas pujas se pierden?
+  en: An auction website stores afterwards. There are 200 bids in the queue when the power goes in all
+    the units. The queue keeps the messages on disk. How many of those bids are lost?
+respuestas:
+  es:
+  - '0'
+  en:
+  - '0'
+pistas:
+- es: Siguen en la cola.
+  en: They are still in the queue.
+explicacion:
+  es: Al volver, se leen de la cola y se guardan. Si la cola estuviera solo en memoria, se perderían todas.
+  en: On return, they are read from the queue and stored. If the queue were only in memory, they would
+    all be lost.

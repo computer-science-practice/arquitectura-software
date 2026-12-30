@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- choque-de-datos
+- atasco-que-se-mueve
+enunciado:
+  es: 'Una web basada en espacio tiene una copia de los datos en cada unidad. En un pico, el equipo pasa
+    de 5 a 40 unidades: contesta más rápido, pero hay muchas más reservas dobles. ¿Por qué?'
+  en: 'A space-based website keeps a copy of the data in each unit. In a peak, the team goes from 5 to
+    40 units: it answers faster, but there are many more double bookings. Why?'
+opciones:
+- texto:
+    es: Hay más copias que pueden cambiar lo mismo antes del aviso
+    en: There are more copies that can change the same thing before the notice
+  correcta: true
+  porque:
+    es: El choque crece con las copias.
+    en: Collisions grow with the copies.
+- texto:
+    es: Las unidades nuevas tienen un código distinto y todavía sin probar
+    en: The new units have different code, not yet tested
+  porque:
+    es: Son copias iguales.
+    en: They are identical copies.
+- texto:
+    es: Con más unidades llega más gente
+    en: More units bring more people
+  porque:
+    es: La gente no depende de las unidades.
+    en: People do not depend on the units.
+- texto:
+    es: La base de datos va más despacio con 40 conexiones y pierde reservas
+    en: The database is slower with 40 connections and loses bookings
+  porque:
+    es: No está en el camino de la reserva.
+    en: It is not in the path of the booking.
+pistas:
+- es: ¿Cuántas copias pueden vender lo mismo a la vez?
+  en: How many copies can sell the same thing at once?
+explicacion:
+  es: 'Ampliar no es gratis: aquí se paga con choques.'
+  en: 'Enlarging is not free: here you pay with collisions.'

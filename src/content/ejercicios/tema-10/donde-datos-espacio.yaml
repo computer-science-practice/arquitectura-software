@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- basada-en-espacio
+enunciado:
+  es: En una arquitectura **basada en espacio**, ¿de dónde salen los datos para contestar a una petición?
+  en: In a **space-based** architecture, where does the data to answer a request come from?
+opciones:
+- texto:
+    es: De la memoria
+    en: Memory
+  correcta: true
+  porque:
+    es: Por eso es tan rápida.
+    en: That is why it is so fast.
+- texto:
+    es: De la base de datos, siempre
+    en: The database, always
+  porque:
+    es: Se pone al día después.
+    en: It is brought up to date afterwards.
+- texto:
+    es: Del bus de servicios
+    en: The service bus
+  porque:
+    es: Esa pieza es de SOA.
+    en: That piece belongs to SOA.
+- texto:
+    es: De un archivo del navegador
+    en: A file in the browser
+  porque:
+    es: Los tiene la unidad de proceso.
+    en: The processing unit has it.
+pistas:
+- es: Lo que se quita de en medio es la base de datos.
+  en: What is taken out of the way is the database.
+explicacion:
+  es: Así la base de datos no frena cada petición.
+  en: That way the database does not slow down each request.

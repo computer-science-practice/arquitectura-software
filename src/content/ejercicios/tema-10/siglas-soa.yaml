@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- soa
+enunciado:
+  es: ¿Qué buscaban sobre todo las empresas con SOA?
+  en: What were companies mainly after with SOA?
+opciones:
+- texto:
+    es: Vender millones de entradas en un minuto
+    en: Selling millions of tickets in a minute
+  porque:
+    es: Para eso encaja otro estilo.
+    en: Another style fits that.
+- texto:
+    es: Que cada equipo decidiera por su cuenta
+    en: Each team deciding on its own
+  porque:
+    es: Todo pasaba por el centro.
+    en: Everything went through the centre.
+- texto:
+    es: Aprovechar los programas que ya tenían
+    en: Putting the programs they already had to use
+  correcta: true
+  porque:
+    es: Máquinas y licencias eran muy caras.
+    en: Machines and licences were very expensive.
+- texto:
+    es: No usar la red
+    en: Not using the network
+  porque:
+    es: SOA la usa mucho.
+    en: SOA uses it a lot.
+pistas:
+- es: Tenían decenas de programas que no se entendían.
+  en: They had dozens of programs that did not understand each other.
+explicacion:
+  es: La palabra clave era reutilizar.
+  en: The key word was reuse.

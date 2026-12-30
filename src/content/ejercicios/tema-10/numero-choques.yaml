@@ -1,0 +1,22 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- choque-de-datos
+enunciado:
+  es: En una web con copias repartidas, cada unidad vende de su copia. Quedan 3 entradas iguales y las
+    tres copias lo saben. Antes de que llegue ningún aviso, cada una de las 3 unidades vende 2 entradas.
+    ¿Cuántas entradas se han vendido **de más**?
+  en: On a website with replicated copies, each unit sells from its copy. 3 identical tickets are left
+    and all three copies know it. Before any notice arrives, each of the 3 units sells 2 tickets. How
+    many tickets were **oversold**?
+respuestas:
+  es:
+  - '3'
+  en:
+  - '3'
+pistas:
+- es: Suma lo vendido y resta lo que había.
+  en: Add up what was sold and subtract what there was.
+explicacion:
+  es: '3 · 2 = 6 vendidas y había 3: sobran 3. Ninguna unidad vio nada raro.'
+  en: '3 · 2 = 6 sold and there were 3: 3 too many. No unit saw anything odd.'

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- bus-de-servicios
+enunciado:
+  es: ¿Qué hace el **bus de servicios** en SOA?
+  en: What does the **service bus** do in SOA?
+opciones:
+- texto:
+    es: Enciende copias cuando llega gente
+    en: It switches on copies when people arrive
+  porque:
+    es: Eso va con la arquitectura basada en espacio.
+    en: That goes with space-based architecture.
+- texto:
+    es: Dibuja las pantallas
+    en: It draws the screens
+  porque:
+    es: Las pantallas le piden cosas a él.
+    en: The screens ask things of it.
+- texto:
+    es: Llama a los servicios en orden y junta las respuestas
+    en: It calls the services in order and joins the answers
+  correcta: true
+  porque:
+    es: También traduce los formatos.
+    en: It also translates formats.
+- texto:
+    es: Guarda los datos de toda la empresa en una sola tabla enorme
+    en: It stores the whole company's data in one huge table
+  porque:
+    es: No es una base de datos.
+    en: It is not a database.
+pistas:
+- es: Está en el centro.
+  en: It is in the centre.
+explicacion:
+  es: El bus coordina. Por eso, si se para, se para todo.
+  en: The bus coordinates. That is why, if it stops, everything stops.

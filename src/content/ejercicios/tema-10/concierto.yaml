@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- basada-en-espacio
+enunciado:
+  es: Una web de entradas tiene 100 visitas por minuto casi todo el año. Dos veces al año llegan 400 000
+    personas en cinco minutos. La base de datos no aguanta y hay dinero para hacerlo bien. ¿Qué estilo
+    encaja mejor?
+  en: A ticket website has 100 visits a minute almost all year. Twice a year 400,000 people arrive in
+    five minutes. The database cannot cope and there is money to do it well. Which style fits best?
+opciones:
+- texto:
+    es: Basado en espacio
+    en: Space-based
+  correcta: true
+  porque:
+    es: Está hecho para golpes enormes y breves.
+    en: It is made for huge, brief waves.
+- texto:
+    es: SOA
+    en: SOA
+  porque:
+    es: Todo pasaría por el bus.
+    en: Everything would go through the bus.
+- texto:
+    es: Monolito en capas
+    en: Layered monolith
+  porque:
+    es: Seguiría parándose en la base de datos.
+    en: It would still stop at the database.
+- texto:
+    es: Basado en servicios
+    en: Service-based
+  porque:
+    es: La base de datos seguiría en medio.
+    en: The database would still be in the way.
+pistas:
+- es: ¿Qué estilo quita la base de datos del camino?
+  en: Which style takes the database out of the way?
+explicacion:
+  es: Es caro y difícil, pero aquí hay un motivo.
+  en: It is expensive and hard, but here there is a reason.

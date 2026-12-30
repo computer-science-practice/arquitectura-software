@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- basada-en-espacio
+enunciado:
+  es: Una gestoría calcula 30 000 nóminas el último día del mes. Tarda seis horas y nadie espera delante
+    de la pantalla. Proponen una arquitectura basada en espacio. ¿Qué opinas?
+  en: A payroll firm works out 30,000 payslips on the last day of the month. It takes six hours and nobody
+    is waiting in front of a screen. A space-based architecture is proposed. What do you think?
+opciones:
+- texto:
+    es: 'Encaja: 30 000 es un número muy grande'
+    en: 'It fits: 30,000 is a very large number'
+  porque:
+    es: Importa cuánta gente espera a la vez.
+    en: What matters is how many people wait at once.
+- texto:
+    es: 'No encaja: no hay miles de personas a la vez'
+    en: 'It does not fit: there are not thousands of people at once'
+  correcta: true
+  porque:
+    es: Un proceso nocturno puede ir por tubería.
+    en: A night process can go through a pipeline.
+- texto:
+    es: 'No encaja: las nóminas no se pueden guardar en memoria'
+    en: 'It does not fit: payslips cannot be kept in memory'
+  porque:
+    es: Se puede; el motivo es otro.
+    en: They can; the reason is another one.
+- texto:
+    es: 'Encaja: el último día del mes es un pico'
+    en: 'It fits: the last day of the month is a peak'
+  porque:
+    es: Es un trabajo largo, no un golpe de gente.
+    en: It is a long job, not a crowd.
+pistas:
+- es: ¿Quién está esperando?
+  en: Who is waiting?
+explicacion:
+  es: El estilo se paga cuando mucha gente espera respuesta a la vez.
+  en: The style pays off when many people await an answer at the same time.

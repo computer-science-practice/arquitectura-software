@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- servicio-grande
+- coherencia-final
+enunciado:
+  es: Una tienda tiene un servicio Pedidos que guarda el pedido y descuenta las existencias en una transacción.
+    Proponen separar Existencias en otro servicio, con su base de datos, "para que quede más limpio".
+    Los mismos cuatro programadores llevan las dos cosas. ¿Qué pesa más?
+  en: A shop has an Orders service that stores the order and deducts stock in one transaction. Someone
+    proposes separating Stock into another service, with its own database, "so it is cleaner". The same
+    four programmers handle both. What weighs more?
+opciones:
+- texto:
+    es: Que las existencias ya no podrán fallar
+    en: Stock will no longer be able to fail
+  porque:
+    es: Podrá fallar por separado.
+    en: It will be able to fail separately.
+- texto:
+    es: Que la red es gratis si están en el mismo edificio
+    en: The network is free if they are in the same building
+  porque:
+    es: Es una suposición falsa.
+    en: That is a false assumption.
+- texto:
+    es: 'Perder la transacción: habría que deshacer a mano'
+    en: 'Losing the transaction: undoing by hand would be needed'
+  correcta: true
+  porque:
+    es: Y no se gana independencia que alguien necesite.
+    en: And no independence anyone needs is gained.
+- texto:
+    es: Que habrá dos servicios más pequeños y fáciles de leer
+    en: There will be two smaller services that are easy to read
+  porque:
+    es: Eso se consigue con módulos dentro.
+    en: Modules inside achieve that.
+pistas:
+- es: ¿Qué hacía por ellos la transacción?
+  en: What was the transaction doing for them?
+explicacion:
+  es: Sin un motivo del negocio, mejor módulos dentro del servicio.
+  en: Without a business reason, better modules inside the service.

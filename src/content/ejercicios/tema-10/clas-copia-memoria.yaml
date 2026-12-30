@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- copia-repartida-o-comun
+enunciado:
+  es: ¿Una copia en cada unidad o una memoria común?
+  en: A copy in each unit or a shared memory?
+grupos:
+- id: cop
+  nombre:
+    es: Copia en cada unidad
+    en: Copy in each unit
+- id: com
+  nombre:
+    es: Memoria común
+    en: Shared memory
+elementos:
+- texto:
+    es: El horario de apertura
+    en: The opening hours
+  grupo: cop
+  porque:
+    es: Cambia poco.
+    en: It changes little.
+- texto:
+    es: El saldo de una tarjeta regalo
+    en: The balance of a gift card
+  grupo: com
+  porque:
+    es: Tiene que cuadrar.
+    en: It must add up.
+- texto:
+    es: Los textos de ayuda
+    en: The help texts
+  grupo: cop
+  porque:
+    es: Cambian muy poco.
+    en: They change very little.
+- texto:
+    es: Las entradas que quedan
+    en: The tickets left
+  grupo: com
+  porque:
+    es: Tienen que cuadrar.
+    en: They must add up.
+- texto:
+    es: La lista de países
+    en: The list of countries
+  grupo: cop
+  porque:
+    es: Casi no cambia.
+    en: It hardly changes.
+pistas:
+- es: ¿Cambia poco o tiene que cuadrar?
+  en: Does it change little or must it add up?
+explicacion:
+  es: Lo que cambia poco se puede copiar sin miedo.
+  en: What changes little can be copied without fear.

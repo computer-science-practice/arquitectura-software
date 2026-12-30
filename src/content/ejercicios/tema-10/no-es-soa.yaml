@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- soa
+- reutilizar-ata
+- bus-de-servicios
+enunciado:
+  es: 'Una empresa tiene seis servicios que se mandan mensajes. En medio hay una cola que **solo lleva**
+    los mensajes: no decide el orden ni conoce el negocio. Alguien dice: "tenemos un centro, así que esto
+    es SOA". ¿Qué contestas?'
+  en: 'A company has six services that send each other messages. In the middle is a queue that **only
+    carries** the messages: it does not decide the order or know the business. Someone says: "we have
+    a centre, so this is SOA". What do you answer?'
+opciones:
+- texto:
+    es: Que no, porque SOA no usa la red
+    en: No, because SOA does not use the network
+  porque:
+    es: Sí la usa.
+    en: It does use it.
+- texto:
+    es: 'Que sí: cualquier pieza que esté en medio es un bus de servicios'
+    en: 'Yes: any piece in the middle is a service bus'
+  porque:
+    es: Depende de lo que haga.
+    en: It depends on what it does.
+- texto:
+    es: Que sí, porque son más de cinco servicios
+    en: Yes, because there are more than five services
+  porque:
+    es: El número no lo decide.
+    en: The number does not decide it.
+- texto:
+    es: 'Que no: el bus de SOA coordina y decide, y esta cola no'
+    en: 'No: SOA''s bus coordinates and decides, and this queue does not'
+  correcta: true
+  porque:
+    es: La lógica sigue en los servicios.
+    en: The logic is still in the services.
+pistas:
+- es: ¿Quién sabe qué hay que hacer después?
+  en: Who knows what has to be done next?
+explicacion:
+  es: Lo importante no es el sitio, sino cuánto sabe la pieza.
+  en: What matters is not the place but how much the piece knows.

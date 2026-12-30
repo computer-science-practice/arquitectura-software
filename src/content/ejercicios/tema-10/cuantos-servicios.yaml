@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- basada-en-servicios
+enunciado:
+  es: ¿Cuántos servicios suele tener una arquitectura **basada en servicios**?
+  en: How many services does a **service-based** architecture usually have?
+opciones:
+- texto:
+    es: Uno por cada persona que programa
+    en: One per programmer
+  porque:
+    es: Se divide por partes del negocio.
+    en: It is divided by parts of the business.
+- texto:
+    es: Cientos, cada uno con una sola función
+    en: Hundreds, each with a single function
+  porque:
+    es: Eso sería otro estilo, mucho más repartido.
+    en: That would be another style, far more spread out.
+- texto:
+    es: Uno solo, que lo hace todo
+    en: Just one, which does everything
+  porque:
+    es: Eso es un monolito.
+    en: That is a monolith.
+- texto:
+    es: Unos pocos y grandes
+    en: A few large ones
+  correcta: true
+  porque:
+    es: Entre cuatro y doce, más o menos.
+    en: Between four and twelve, more or less.
+pistas:
+- es: Es el primer paso al salir de un monolito.
+  en: It is the first step when leaving a monolith.
+explicacion:
+  es: Pocos servicios, uno por parte del negocio.
+  en: Few services, one per part of the business.

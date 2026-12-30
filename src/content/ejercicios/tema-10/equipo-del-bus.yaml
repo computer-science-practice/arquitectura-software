@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- bus-de-servicios
+- soa
+enunciado:
+  es: Para que la web enseñe un dato que ya existe, el equipo de la web espera tres semanas a que el equipo
+    del bus añada un paso. ¿Cuál es el problema de fondo?
+  en: For the website to show data that already exists, the website team waits three weeks for the bus
+    team to add a step. What is the underlying problem?
+opciones:
+- texto:
+    es: La web debería leer directamente las tablas de los demás
+    en: The website should read the others' tables directly
+  porque:
+    es: Se ataría a sus tablas.
+    en: It would be tied to their tables.
+- texto:
+    es: Los datos están en memoria
+    en: The data is in memory
+  porque:
+    es: No tiene que ver.
+    en: It is unrelated.
+- texto:
+    es: El bus tarda tres semanas en contestar cada una de las llamadas
+    en: The bus takes three weeks to answer each of the calls
+  porque:
+    es: Lo que tarda es el equipo.
+    en: It is the team that takes time.
+- texto:
+    es: La lógica está en el centro y todos dependen de ese equipo
+    en: The logic is in the centre and everyone depends on that team
+  correcta: true
+  porque:
+    es: Cada cambio hace cola.
+    en: Every change queues up.
+pistas:
+- es: Piensa en quién tiene que hacer cada cambio.
+  en: Think about who has to make each change.
+explicacion:
+  es: 'Poca lógica en el centro: es la lección de SOA.'
+  en: 'Little logic in the centre: that is SOA''s lesson.'

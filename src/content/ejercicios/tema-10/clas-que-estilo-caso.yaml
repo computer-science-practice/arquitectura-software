@@ -1,0 +1,64 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- basada-en-servicios
+- basada-en-espacio
+- monolito-modular
+enunciado:
+  es: Elige lo más sencillo que cubra cada caso.
+  en: Choose the simplest option that covers each case.
+grupos:
+- id: mon
+  nombre:
+    es: Monolito modular
+    en: Modular monolith
+- id: ser
+  nombre:
+    es: Basado en servicios
+    en: Service-based
+- id: esp
+  nombre:
+    es: Basado en espacio
+    en: Space-based
+elementos:
+- texto:
+    es: Cuatro equipos que se estorban al publicar, con carga normal
+    en: Four teams in each other's way when releasing, with a normal load
+  grupo: ser
+  porque:
+    es: Cada uno publica lo suyo.
+    en: Each releases its own.
+- texto:
+    es: Un equipo de cuatro, sin picos, que publica una vez por semana
+    en: A team of four, no peaks, releasing once a week
+  grupo: mon
+  porque:
+    es: Nada pide repartir.
+    en: Nothing asks for spreading out.
+- texto:
+    es: 'Dos áreas: una cambia a diario y la otra tiene prohibido cambiar en campaña'
+    en: 'Two areas: one changes daily and the other must not change in season'
+  grupo: ser
+  porque:
+    es: Hay que publicar por separado.
+    en: They must be released separately.
+- texto:
+    es: Una empresa nueva que aún no sabe qué partes tendrá
+    en: A new company that does not yet know which parts it will have
+  grupo: mon
+  porque:
+    es: Es fácil mover las fronteras.
+    en: Boundaries are easy to move.
+- texto:
+    es: Un sorteo con un millón de personas en dos minutos, y la base de datos se hunde
+    en: A draw with a million people in two minutes, and the database collapses
+  grupo: esp
+  porque:
+    es: Golpe enorme y breve.
+    en: A huge, brief wave.
+pistas:
+- es: ¿Hay equipos que se estorban? ¿Hay un golpe enorme?
+  en: Are teams in each other's way? Is there a huge wave?
+explicacion:
+  es: Se sube un escalón solo cuando hay un motivo.
+  en: You go up a step only when there is a reason.

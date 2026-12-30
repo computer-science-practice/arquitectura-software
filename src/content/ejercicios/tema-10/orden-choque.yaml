@@ -1,0 +1,24 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- choque-de-datos
+enunciado:
+  es: Ordena cómo se llega a vender dos veces la mesa 5.
+  en: Put in order how table 5 ends up being sold twice.
+pasos:
+- es: La mesa 5 está libre en las dos copias
+  en: Table 5 is free in both copies
+- es: La copia A la reserva para Marta
+  en: Copy A books it for Marta
+- es: La copia A envía el aviso a la copia B
+  en: Copy A sends the notice to copy B
+- es: Antes de que llegue el aviso, la copia B la reserva para Luis
+  en: Before the notice arrives, copy B books it for Luis
+- es: El aviso llega a la copia B, demasiado tarde
+  en: The notice reaches copy B, too late
+pistas:
+- es: El aviso tarda en llegar.
+  en: The notice takes time to arrive.
+explicacion:
+  es: Por eso hay más choques cuanto más tarda el aviso.
+  en: That is why the longer the notice takes, the more collisions there are.

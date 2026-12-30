@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tablas-por-areas
+enunciado:
+  es: ¿Qué tabla es la mejor candidata para ser **común** a los seis servicios de un ayuntamiento?
+  en: Which table is the best candidate to be **shared** by the six services of a town council?
+opciones:
+- texto:
+    es: La de citas, que rediseñan dos veces al mes
+    en: Appointments, redesigned twice a month
+  porque:
+    es: Cada cambio tocaría a seis.
+    en: Each change would touch six.
+- texto:
+    es: La de facturas, que solo leen dos servicios
+    en: Invoices, read by only two services
+  porque:
+    es: Los otros cuatro no la necesitan.
+    en: The other four do not need it.
+- texto:
+    es: La de multas, que solo usa Tráfico y cambia a todas horas
+    en: Fines, used only by Traffic and changed constantly
+  porque:
+    es: Es de un solo servicio.
+    en: It belongs to one service.
+- texto:
+    es: La de barrios, que leen todos y cambia cada varios años
+    en: Districts, read by all and changed every few years
+  correcta: true
+  porque:
+    es: Muy usada y casi quieta.
+    en: Widely used and almost still.
+pistas:
+- es: Muy usada y muy estable.
+  en: Widely used and very stable.
+explicacion:
+  es: Se depende sin miedo de lo que no cambia.
+  en: You can depend without fear on what does not change.

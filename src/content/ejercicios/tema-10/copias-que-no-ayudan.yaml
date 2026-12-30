@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- atasco-que-se-mueve
+enunciado:
+  es: Una petición tarda 20 ms en el servicio y 300 ms en la base de datos, que está saturada. Se pasa
+    de 4 a 8 copias del servicio. ¿Qué es lo más probable?
+  en: A request takes 20 ms in the service and 300 ms in the database, which is saturated. The service
+    goes from 4 to 8 copies. What is most likely?
+opciones:
+- texto:
+    es: Que siga igual de lenta, o peor
+    en: That it stays just as slow, or worse
+  correcta: true
+  porque:
+    es: Más copias preguntan a la misma base saturada.
+    en: More copies ask the same saturated database.
+- texto:
+    es: Que tarde la mitad
+    en: That it takes half the time
+  porque:
+    es: El tiempo no está en el servicio.
+    en: The time is not in the service.
+- texto:
+    es: Que baje un poco la espera de la base de datos, que ahora tiene más ayuda
+    en: That the database wait drops a little, as it now has more help
+  porque:
+    es: Tiene más clientes, no más ayuda.
+    en: It has more clients, not more help.
+- texto:
+    es: Que tarde 20 ms
+    en: That it takes 20 ms
+  porque:
+    es: La base de datos sigue ahí.
+    en: The database is still there.
+pistas:
+- es: ¿Dónde se van los 300 ms?
+  en: Where do the 300 ms go?
+explicacion:
+  es: Se amplía lo que está atascado, no lo que está al lado.
+  en: You enlarge what is blocked, not what is next to it.

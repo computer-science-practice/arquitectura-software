@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- atasco-que-se-mueve
+enunciado:
+  es: Pones diez copias de un servicio y todo sigue igual de lento. Las diez preguntan a la misma base
+    de datos. ¿Dónde está ahora el atasco?
+  en: You set up ten copies of a service and everything is just as slow. All ten ask the same database.
+    Where is the bottleneck now?
+opciones:
+- texto:
+    es: En la base de datos
+    en: In the database
+  correcta: true
+  porque:
+    es: Es lo único que no se ha ampliado.
+    en: It is the only thing not enlarged.
+- texto:
+    es: En el navegador de cada persona
+    en: In each person's browser
+  porque:
+    es: Está esperando también.
+    en: It is waiting too.
+- texto:
+    es: En las diez copias
+    en: In the ten copies
+  porque:
+    es: Están esperando.
+    en: They are waiting.
+- texto:
+    es: Ya no hay atasco
+    en: There is no bottleneck now
+  porque:
+    es: 'Sigue lento: lo hay.'
+    en: 'It is still slow: there is.'
+pistas:
+- es: ¿Qué pieza sigue siendo una sola?
+  en: Which piece is still a single one?
+explicacion:
+  es: El atasco pasa a la pieza siguiente.
+  en: The bottleneck moves to the next piece.

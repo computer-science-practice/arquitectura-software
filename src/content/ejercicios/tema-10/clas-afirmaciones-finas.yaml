@@ -1,0 +1,60 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- basada-en-servicios
+- soa
+- basada-en-espacio
+enunciado:
+  es: ¿Es cierto?
+  en: Is it true?
+grupos:
+- id: cie
+  nombre:
+    es: Cierto
+    en: 'True'
+- id: fal
+  nombre:
+    es: Falso
+    en: 'False'
+elementos:
+- texto:
+    es: SOA y la basada en servicios son lo mismo con otro nombre
+    en: SOA and service-based are the same thing with another name
+  grupo: fal
+  porque:
+    es: Una reutiliza y centraliza; la otra divide por negocio.
+    en: One reuses and centralises; the other divides by business.
+- texto:
+    es: En la basada en espacio no hay base de datos
+    en: In space-based there is no database
+  grupo: fal
+  porque:
+    es: La hay, fuera del camino de la petición.
+    en: There is one, out of the path of the request.
+- texto:
+    es: Una memoria común tiene menos choques que copias en cada unidad
+    en: A shared memory has fewer collisions than copies in each unit
+  grupo: cie
+  porque:
+    es: Todas miran el mismo dato.
+    en: They all look at the same data.
+- texto:
+    es: En la basada en servicios se puede dar una base de datos propia a un servicio
+    en: In service-based, a service can be given its own database
+  grupo: cie
+  porque:
+    es: Cuando necesita independencia.
+    en: When it needs independence.
+- texto:
+    es: Con más copias de un servicio, la web siempre va más rápida
+    en: With more copies of a service, the website is always faster
+  grupo: fal
+  porque:
+    es: No si el atasco está en otra pieza.
+    en: Not if the bottleneck is in another piece.
+pistas:
+- es: Cuidado con "no hay", "lo mismo" y "siempre".
+  en: Beware of "no", "the same" and "always".
+explicacion:
+  es: Las frases con "siempre" suelen esconder un caso que falla.
+  en: Sentences with "always" often hide a case that fails.

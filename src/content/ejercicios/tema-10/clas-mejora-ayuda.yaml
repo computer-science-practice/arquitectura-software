@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- atasco-que-se-mueve
+enunciado:
+  es: El atasco está en la base de datos, que recibe demasiadas lecturas. ¿Ayuda?
+  en: The bottleneck is in the database, which gets too many reads. Does it help?
+grupos:
+- id: si
+  nombre:
+    es: Ayuda
+    en: Helps
+- id: 'no'
+  nombre:
+    es: No ayuda
+    en: Does not help
+elementos:
+- texto:
+    es: Quitar una consulta que se repite en cada página
+    en: Removing a query repeated on every page
+  grupo: si
+  porque:
+    es: Quita lecturas.
+    en: It removes reads.
+- texto:
+    es: Guardar en memoria lo que más se consulta
+    en: Keeping what is read most in memory
+  grupo: si
+  porque:
+    es: Quita lecturas.
+    en: It removes reads.
+- texto:
+    es: Darle a la base de datos una máquina más potente
+    en: Giving the database a more powerful machine
+  grupo: si
+  porque:
+    es: Amplía la pieza atascada.
+    en: It enlarges the blocked piece.
+- texto:
+    es: Poner el doble de copias de la web
+    en: Doubling the copies of the website
+  grupo: 'no'
+  porque:
+    es: Preguntan a la misma base.
+    en: They ask the same database.
+- texto:
+    es: Comprar una red más rápida entre la gente y la web
+    en: Buying a faster network between people and the website
+  grupo: 'no'
+  porque:
+    es: El atasco está más adentro.
+    en: The bottleneck is further in.
+pistas:
+- es: ¿Le llegan menos lecturas, o puede con más?
+  en: Does it get fewer reads, or can it take more?
+explicacion:
+  es: Solo sirve lo que toca la pieza atascada.
+  en: Only what touches the blocked piece works.

@@ -1,0 +1,64 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- soa
+- basada-en-espacio
+- una-base-para-todos
+enunciado:
+  es: ¿De qué estilo es típico cada problema?
+  en: Which style is each problem typical of?
+grupos:
+- id: ser
+  nombre:
+    es: Basado en servicios
+    en: Service-based
+- id: soa
+  nombre:
+    es: SOA
+    en: SOA
+- id: esp
+  nombre:
+    es: Basado en espacio
+    en: Space-based
+elementos:
+- texto:
+    es: Un cambio en una tabla común obliga a revisar los cinco servicios
+    en: A change in a shared table forces a check of all five services
+  grupo: ser
+  porque:
+    es: Comparten base de datos.
+    en: They share a database.
+- texto:
+    es: La cola de peticiones al equipo de la pieza central
+    en: The queue of requests to the central piece's team
+  grupo: soa
+  porque:
+    es: El bus es de un solo equipo.
+    en: The bus belongs to one team.
+- texto:
+    es: Un servicio lleno de casos para contentar a diez departamentos
+    en: A service full of cases to please ten departments
+  grupo: soa
+  porque:
+    es: Reutilizar ata.
+    en: Reusing ties.
+- texto:
+    es: Dos copias venden la misma entrada
+    en: Two copies sell the same ticket
+  grupo: esp
+  porque:
+    es: Es un choque de datos.
+    en: It is a data collision.
+- texto:
+    es: Es muy difícil probar con miles de personas
+    en: Testing with thousands of people is very hard
+  grupo: esp
+  porque:
+    es: Hay que simular el golpe.
+    en: The wave must be simulated.
+pistas:
+- es: Busca la pieza que causa el problema.
+  en: Look for the piece causing the problem.
+explicacion:
+  es: Cada estilo paga su ventaja con un problema.
+  en: Each style pays for its advantage with a problem.

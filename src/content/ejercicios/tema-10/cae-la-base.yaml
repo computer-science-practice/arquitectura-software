@@ -1,0 +1,19 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- una-base-para-todos
+- quantum-de-arquitectura
+enunciado:
+  es: En un museo, tres servicios usan una sola base de datos. ¿Cuántos *quanta* de arquitectura hay?
+  en: In a museum, three services use a single database. How many architecture *quanta* are there?
+respuestas:
+  es:
+  - '1'
+  en:
+  - '1'
+pistas:
+- es: Lo que necesitan para funcionar cuenta dentro.
+  en: What they need to work counts inside.
+explicacion:
+  es: 'Comparten la base de datos: forman uno.'
+  en: 'They share the database: they form one.'

@@ -1,0 +1,30 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- soa
+- bus-de-servicios
+- reutilizar-ata
+enunciado:
+  es: Una empresa quiere quitar poco a poco la lógica de su bus. Ordena los pasos para no dejar de vender
+    en ningún momento.
+  en: A company wants to take the logic out of its bus little by little. Put the steps in order so sales
+    never stop.
+pasos:
+- es: Hacer una lista de las reglas del negocio que viven en el bus
+  en: List the business rules living in the bus
+- es: Elegir una regla y decidir qué servicio debería tenerla
+  en: Choose one rule and decide which service should have it
+- es: Escribir la regla en ese servicio, sin quitarla todavía del bus
+  en: Write the rule in that service, without removing it from the bus yet
+- es: Comprobar que los dos dan el mismo resultado
+  en: Check that both give the same result
+- es: Pasar a usar la del servicio
+  en: Switch to using the service's
+- es: Borrar la regla del bus
+  en: Delete the rule from the bus
+pistas:
+- es: Lo viejo se borra cuando lo nuevo ya funciona.
+  en: The old is deleted once the new works.
+explicacion:
+  es: Una regla cada vez, y siempre se puede volver atrás.
+  en: One rule at a time, and you can always go back.

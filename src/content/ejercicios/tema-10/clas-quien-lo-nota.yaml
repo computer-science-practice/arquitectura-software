@@ -1,0 +1,62 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- tablas-por-areas
+- una-base-para-todos
+enunciado:
+  es: Un zoo tiene cuatro servicios (Entradas, Animales, Tienda y Personal) y una base de datos por áreas.
+    La tabla `recinto` es común; las demás son de su servicio. ¿Hay que revisar un servicio o los cuatro?
+  en: A zoo has four services (Tickets, Animals, Shop and Staff) and a database divided by areas. The
+    `enclosure` table is shared; the rest belong to their service. Must one service be checked or all
+    four?
+grupos:
+- id: uno
+  nombre:
+    es: Uno
+    en: One
+- id: cua
+  nombre:
+    es: Los cuatro
+    en: All four
+elementos:
+- texto:
+    es: Borrar una columna de `recinto` que "nadie usa"
+    en: Deleting a column of `enclosure` that "nobody uses"
+  grupo: cua
+  porque:
+    es: Hay que comprobarlo en los cuatro.
+    en: It must be checked in all four.
+- texto:
+    es: Dividir en dos la tabla `turno`
+    en: Splitting the `shift` table in two
+  grupo: uno
+  porque:
+    es: Es solo de Personal.
+    en: It belongs only to Staff.
+- texto:
+    es: Añadir el peso a la tabla `animal`
+    en: Adding weight to the `animal` table
+  grupo: uno
+  porque:
+    es: Es solo de Animales.
+    en: It belongs only to Animals.
+- texto:
+    es: Cambiar el nombre de una columna de `recinto`
+    en: Renaming a column of `enclosure`
+  grupo: cua
+  porque:
+    es: Es la común.
+    en: It is the shared one.
+- texto:
+    es: Cambiar el código que calcula el precio de la entrada, sin tocar tablas
+    en: Changing the code that works out the ticket price, without touching tables
+  grupo: uno
+  porque:
+    es: Está dentro de Entradas.
+    en: It is inside Tickets.
+pistas:
+- es: ¿De quién es la tabla?
+  en: Whose table is it?
+explicacion:
+  es: Por eso las comunes tienen que ser pocas y quietas.
+  en: That is why the shared ones must be few and still.

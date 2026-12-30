@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tablas-por-areas
+- una-base-para-todos
+enunciado:
+  es: Una universidad tiene cinco servicios y una base de datos por áreas. Becas necesita la nota media,
+    que está en una tabla de Expedientes. Lo rápido es leer esa tabla. Expedientes cambia sus tablas cada
+    mes. ¿Qué eliges?
+  en: A university has five services and a database divided by areas. Grants needs the average mark, which
+    is in a table of Records. The quick thing is to read that table. Records changes its tables every
+    month. What do you choose?
+opciones:
+- texto:
+    es: Llevar las becas dentro de Expedientes
+    en: Moving grants inside Records
+  porque:
+    es: Es otra parte del negocio.
+    en: It is another part of the business.
+- texto:
+    es: Leer la tabla, porque está en la misma base
+    en: Reading the table, as it is in the same database
+  porque:
+    es: Se rompería cualquier mes.
+    en: It would break any month.
+- texto:
+    es: Pedírsela a Expedientes
+    en: Asking Records for it
+  correcta: true
+  porque:
+    es: Sus tablas pueden cambiar sin romper Becas.
+    en: Its tables can change without breaking Grants.
+- texto:
+    es: Hacer común la tabla de notas
+    en: Making the marks table shared
+  porque:
+    es: Las comunes son las que casi no cambian.
+    en: Shared ones are those that hardly change.
+pistas:
+- es: ¿Qué pasa el mes que viene?
+  en: What happens next month?
+explicacion:
+  es: Una llamada más a cambio de no romperse cada mes.
+  en: One more call in exchange for not breaking every month.

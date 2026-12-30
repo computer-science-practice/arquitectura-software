@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tablas-por-areas
+enunciado:
+  es: En una base de datos compartida y dividida por áreas, ¿quién usa la tabla de turnos de Oficina?
+  en: In a shared database divided by areas, who uses Office's shifts table?
+opciones:
+- texto:
+    es: Todos los servicios
+    en: All services
+  porque:
+    es: Solo las comunes son de todos.
+    en: Only the shared ones are everyone's.
+- texto:
+    es: Solo Oficina
+    en: Only Office
+  correcta: true
+  porque:
+    es: Es una tabla de su área.
+    en: It is a table in its area.
+- texto:
+    es: Nadie
+    en: Nobody
+  porque:
+    es: La usa su servicio.
+    en: Its service uses it.
+- texto:
+    es: El primero que la necesite
+    en: Whoever needs it first
+  porque:
+    es: Se decide antes de quién es.
+    en: Whose it is gets decided beforehand.
+pistas:
+- es: Hay tablas comunes y tablas con dueño.
+  en: There are shared tables and tables with an owner.
+explicacion:
+  es: Así un cambio en sus tablas no molesta a los demás.
+  en: That way a change in its tables does not bother the others.

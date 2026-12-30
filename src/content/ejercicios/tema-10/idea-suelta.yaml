@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- basada-en-espacio
+- compromiso
+enunciado:
+  es: Una web de recetas va lenta. El 95 % de las visitas miran la portada, que cambia una vez al día.
+    ¿Qué basta con hacer?
+  en: A recipe website is slow. 95% of visits look at the front page, which changes once a day. What is
+    enough?
+opciones:
+- texto:
+    es: Poner un bus de servicios delante
+    en: Putting a service bus in front
+  porque:
+    es: Añade otra parada.
+    en: It adds another stop.
+- texto:
+    es: Dividirla en doce servicios
+    en: Dividing it into twelve services
+  porque:
+    es: No quita las consultas repetidas.
+    en: It does not remove the repeated queries.
+- texto:
+    es: Rehacer la web con arquitectura basada en espacio
+    en: Rebuilding the website with space-based architecture
+  porque:
+    es: Es carísimo para una sola página.
+    en: It is hugely expensive for a single page.
+- texto:
+    es: Guardar la portada en memoria
+    en: Keeping the front page in memory
+  correcta: true
+  porque:
+    es: Toma una idea del estilo sin llevárselo entero.
+    en: It takes one idea from the style without taking all of it.
+pistas:
+- es: ¿Hace falta el estilo entero?
+  en: Is the whole style needed?
+explicacion:
+  es: Un dato que cambia una vez al día se copia sin riesgo.
+  en: Data that changes once a day can be copied without risk.

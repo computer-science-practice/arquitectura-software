@@ -1,0 +1,21 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- tablas-por-areas
+- una-base-para-todos
+enunciado:
+  es: Una biblioteca tiene cuatro servicios y una base de datos. La tabla `socio` es común; la tabla `multa`
+    es solo de Préstamos. Se añade una columna obligatoria a `multa`. ¿Cuántos servicios hay que revisar?
+  en: A library has four services and one database. The `member` table is shared; the `fine` table belongs
+    only to Loans. A mandatory column is added to `fine`. How many services must be checked?
+respuestas:
+  es:
+  - '1'
+  en:
+  - '1'
+pistas:
+- es: ¿Quién usa esa tabla?
+  en: Who uses that table?
+explicacion:
+  es: Solo Préstamos. Si el cambio fuera en `socio`, serían los cuatro.
+  en: Only Loans. If the change were in `member`, it would be all four.

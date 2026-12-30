@@ -1,0 +1,67 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- copia-repartida-o-comun
+- coherencia-final
+enunciado:
+  es: Una compañía de ferris contesta desde copias en memoria con un minuto de retraso. ¿Es aceptable
+    en cada caso?
+  en: A ferry company answers from in-memory copies one minute old. Is it acceptable in each case?
+grupos:
+- id: si
+  nombre:
+    es: Aceptable
+    en: Acceptable
+- id: 'no'
+  nombre:
+    es: Hay que mirar el dato bueno
+    en: The real data must be checked
+elementos:
+- texto:
+    es: Decidir si cabe un camión más en la bodega
+    en: Deciding whether one more lorry fits in the hold
+  grupo: 'no'
+  porque:
+    es: Un dato viejo sería peligroso.
+    en: Old data would be dangerous.
+- texto:
+    es: Enseñar las fotos del barco
+    en: Showing photos of the ship
+  grupo: si
+  porque:
+    es: No importa que sean de hace un minuto.
+    en: It does not matter that they are a minute old.
+- texto:
+    es: Confirmar la última plaza de coche
+    en: Confirming the last car space
+  grupo: 'no'
+  porque:
+    es: Se podría vender dos veces.
+    en: It might be sold twice.
+- texto:
+    es: Cobrar con un vale que solo vale una vez
+    en: Charging with a voucher valid only once
+  grupo: 'no'
+  porque:
+    es: Se gastaría dos veces.
+    en: It would be spent twice.
+- texto:
+    es: Enseñar "quedan unas 40 plazas" al buscar
+    en: Showing "about 40 places left" when searching
+  grupo: si
+  porque:
+    es: Es orientativo; se comprueba al comprar.
+    en: It is a guide; it is checked when buying.
+- texto:
+    es: Enseñar los horarios del mes que viene
+    en: Showing next month's timetables
+  grupo: si
+  porque:
+    es: Un minuto no se nota.
+    en: One minute is not noticed.
+pistas:
+- es: Una cosa es enseñar y otra, comprometerse.
+  en: Showing is one thing; committing is another.
+explicacion:
+  es: El mismo dato puede ser viejo al buscar y tiene que ser bueno al comprar.
+  en: The same data may be old when searching and must be right when buying.

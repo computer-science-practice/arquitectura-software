@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- bus-de-servicios
+- disponibilidad-de-varias-piezas
+enunciado:
+  es: En una empresa con SOA, una venta pasa por el bus y por dos servicios. Cada una de las tres piezas
+    funciona el 99 % del tiempo, por separado. ¿Qué tanto por ciento del tiempo se puede vender, más o
+    menos?
+  en: In a company with SOA, a sale goes through the bus and two services. Each of the three pieces works
+    99% of the time, independently. Roughly what percentage of the time can sales be made?
+opciones:
+- texto:
+    es: 99 %
+    en: 99%
+  porque:
+    es: Hacen falta las tres a la vez.
+    en: All three are needed at once.
+- texto:
+    es: 97 %
+    en: 97%
+  correcta: true
+  porque:
+    es: 0,99 · 0,99 · 0,99 ≈ 0,97.
+    en: 0,99 · 0,99 · 0,99 ≈ 0,97.
+- texto:
+    es: 99,9 %
+    en: 99,9%
+  porque:
+    es: Eso sería si bastara con una.
+    en: That would be if one were enough.
+- texto:
+    es: 90 %
+    en: 90%
+  porque:
+    es: Baja, pero no tanto.
+    en: It drops, but not that much.
+pistas:
+- es: 'Hacen falta las tres: se multiplican.'
+  en: 'All three are needed: multiply.'
+explicacion:
+  es: Y sin el bus no se vende nada de nada, sea lo que sea.
+  en: And without the bus nothing at all gets sold.

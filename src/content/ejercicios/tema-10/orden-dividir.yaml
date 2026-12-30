@@ -1,0 +1,25 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- basada-en-servicios
+- tablas-por-areas
+enunciado:
+  es: Un monolito modular va a pasar a servicios grandes. Ordena los pasos para no romper nada.
+  en: A modular monolith is moving to large services. Put the steps in order so nothing breaks.
+pasos:
+- es: Elegir las áreas del negocio que quieren publicar por separado
+  en: Choose the business areas that want to release separately
+- es: 'Repartir las tablas: comunes y de cada área'
+  en: 'Divide the tables: shared and each area''s'
+- es: Comprobar que ningún módulo lee tablas de otra área
+  en: Check that no module reads another area's tables
+- es: Sacar un área a su propio servicio
+  en: Move one area out to its own service
+- es: Mirar cómo va antes de sacar la siguiente
+  en: See how it goes before moving the next one
+pistas:
+- es: Primero se ordenan los datos y después se separa el programa.
+  en: First the data is put in order, then the program is separated.
+explicacion:
+  es: 'De uno en uno: si algo va mal, se sabe qué fue.'
+  en: 'One at a time: if something goes wrong, you know what it was.'

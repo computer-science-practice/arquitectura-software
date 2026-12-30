@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- choque-de-datos
+- copia-repartida-o-comun
+enunciado:
+  es: Un cine vende con unidades de proceso y cada una guarda su propia copia de las butacas. En los estrenos,
+    algunas butacas se venden dos veces. ¿Qué cambio lo arregla?
+  en: A cinema sells with processing units, each keeping its own copy of the seats. At premieres, some
+    seats are sold twice. Which change fixes it?
+opciones:
+- texto:
+    es: Copiar también los horarios en cada unidad
+    en: Copying the timetables into each unit too
+  porque:
+    es: No tiene que ver con las butacas.
+    en: It has nothing to do with seats.
+- texto:
+    es: Llevar las butacas a una memoria común
+    en: Moving the seats to a shared memory
+  correcta: true
+  porque:
+    es: Todas miran y cambian el mismo dato.
+    en: They all look at and change the same data.
+- texto:
+    es: Encender más unidades de proceso en los estrenos
+    en: Switching on more processing units at premieres
+  porque:
+    es: Habría más copias y más choques.
+    en: There would be more copies and more collisions.
+- texto:
+    es: Vaciar la cola más despacio
+    en: Emptying the queue more slowly
+  porque:
+    es: El choque está en la memoria.
+    en: The collision is in memory.
+pistas:
+- es: ¿Dónde está el dato que se contradice?
+  en: Where is the data that contradicts itself?
+explicacion:
+  es: Lo que tiene que cuadrar no se copia en cada unidad.
+  en: What must add up is not copied into each unit.

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- unidad-de-proceso
+enunciado:
+  es: ¿Qué lleva dentro una **unidad de proceso**?
+  en: What does a **processing unit** contain?
+opciones:
+- texto:
+    es: Solo el código, y pide todo lo demás
+    en: Only the code, asking for everything else
+  porque:
+    es: Entonces volvería a depender de la base de datos.
+    en: Then it would depend on the database again.
+- texto:
+    es: El código y los datos que necesita
+    en: The code and the data it needs
+  correcta: true
+  porque:
+    es: Se basta sola.
+    en: It manages on its own.
+- texto:
+    es: Solo los datos
+    en: Only the data
+  porque:
+    es: Sin código no puede contestar.
+    en: Without code it cannot answer.
+- texto:
+    es: Las tablas de la empresa entera
+    en: The whole company's tables
+  porque:
+    es: Solo lo que necesita.
+    en: Only what it needs.
+pistas:
+- es: Se basta sola.
+  en: It manages on its own.
+explicacion:
+  es: Por eso se pueden encender muchas iguales.
+  en: That is why many identical ones can be switched on.

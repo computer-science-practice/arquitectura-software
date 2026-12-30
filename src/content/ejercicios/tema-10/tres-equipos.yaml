@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- basada-en-servicios
+enunciado:
+  es: Una editorial tiene un monolito, tres equipos que se estorban al publicar y poca experiencia con
+    la red. Cada equipo lleva un área distinta. No hay picos. ¿Qué recomiendas?
+  en: A publisher has a monolith, three teams that get in each other's way when releasing and little experience
+    with networks. Each team handles a different area. There are no peaks. What do you recommend?
+opciones:
+- texto:
+    es: Un bus central que decida el orden de cada tarea
+    en: A central bus deciding the order of each task
+  porque:
+    es: Los tres equipos dependerían del bus.
+    en: All three teams would depend on the bus.
+- texto:
+    es: Un servicio por cada pantalla
+    en: One service per screen
+  porque:
+    es: Serían muchas piezas para gente sin experiencia.
+    en: That would be many pieces for people without experience.
+- texto:
+    es: Unidades de proceso con todos los datos en memoria
+    en: Processing units with all data in memory
+  porque:
+    es: No hay picos que lo justifiquen.
+    en: There are no peaks to justify it.
+- texto:
+    es: Tres servicios grandes con la misma base de datos
+    en: Three large services with the same database
+  correcta: true
+  porque:
+    es: Resuelve lo que duele con pocas piezas.
+    en: It solves what hurts with few pieces.
+pistas:
+- es: Busca la solución más sencilla que quite el estorbo.
+  en: Look for the simplest solution that removes the nuisance.
+explicacion:
+  es: 'Uno por equipo y por área: cada cual publica lo suyo.'
+  en: 'One per team and area: each releases its own.'

@@ -1,0 +1,59 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- basada-en-servicios
+- servicio-grande
+enunciado:
+  es: ¿Es verdad de la arquitectura basada en servicios?
+  en: Is it true of service-based architecture?
+grupos:
+- id: si
+  nombre:
+    es: Sí
+    en: 'Yes'
+- id: 'no'
+  nombre:
+    es: 'No'
+    en: 'No'
+elementos:
+- texto:
+    es: Es más sencilla que tener cien servicios
+    en: It is simpler than having a hundred services
+  grupo: si
+  porque:
+    es: Hay menos piezas.
+    en: There are fewer pieces.
+- texto:
+    es: Hace falta un servicio por cada tabla
+    en: One service per table is needed
+  grupo: 'no'
+  porque:
+    es: Se divide por partes del negocio.
+    en: It is divided by parts of the business.
+- texto:
+    es: Un servicio puede tener módulos dentro
+    en: A service can have modules inside
+  grupo: si
+  porque:
+    es: O capas.
+    en: Or layers.
+- texto:
+    es: Todo pasa por un bus central
+    en: Everything goes through a central bus
+  grupo: 'no'
+  porque:
+    es: Eso es SOA.
+    en: That is SOA.
+- texto:
+    es: Cada servicio se publica por separado
+    en: Each service is released separately
+  grupo: si
+  porque:
+    es: Es para lo que se divide.
+    en: That is what it is divided for.
+pistas:
+- es: Pocos, grandes y por negocio.
+  en: Few, large and by business.
+explicacion:
+  es: Es el primer paso más prudente.
+  en: It is the most cautious first step.

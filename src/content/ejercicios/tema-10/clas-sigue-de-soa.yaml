@@ -1,0 +1,59 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- soa
+- reutilizar-ata
+enunciado:
+  es: De las ideas de SOA, ¿cuáles siguen vivas y cuáles se evitan hoy?
+  en: Which SOA ideas are still alive and which are avoided today?
+grupos:
+- id: viv
+  nombre:
+    es: Sigue viva
+    en: Still alive
+- id: evi
+  nombre:
+    es: Se evita
+    en: Avoided
+elementos:
+- texto:
+    es: Unir programas que ya existen
+    en: Joining existing programs
+  grupo: viv
+  porque:
+    es: Se hace a diario.
+    en: It is done daily.
+- texto:
+    es: Poner las reglas del negocio en la pieza central
+    en: Putting business rules in the central piece
+  grupo: evi
+  porque:
+    es: Todo acaba dependiendo de ella.
+    en: Everything ends up depending on it.
+- texto:
+    es: Un único servicio Cliente que valga para todos los departamentos
+    en: A single Customer service suiting every department
+  grupo: evi
+  porque:
+    es: Ata a todos.
+    en: It ties them all.
+- texto:
+    es: Dividir el sistema en servicios
+    en: Dividing the system into services
+  grupo: viv
+  porque:
+    es: Es la base de otros estilos.
+    en: It is the basis of other styles.
+- texto:
+    es: Dividir los servicios por capas técnicas
+    en: Dividing services by technical layers
+  grupo: evi
+  porque:
+    es: Una venta tocaría una docena.
+    en: One sale would touch a dozen.
+pistas:
+- es: Lo que falló fue el centro.
+  en: What failed was the centre.
+explicacion:
+  es: Se quedó lo de integrar y se fue lo de centralizar.
+  en: Integration stayed and centralisation went.

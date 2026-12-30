@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- una-base-para-todos
+- basada-en-servicios
+enunciado:
+  es: ¿Qué comparten casi siempre los servicios de una arquitectura basada en servicios?
+  en: What do the services of a service-based architecture almost always share?
+opciones:
+- texto:
+    es: La memoria del programa
+    en: The program's memory
+  porque:
+    es: Son programas distintos.
+    en: They are different programs.
+- texto:
+    es: La base de datos
+    en: The database
+  correcta: true
+  porque:
+    es: Así leen lo que necesitan sin llamarse.
+    en: That way they read what they need without calling each other.
+- texto:
+    es: El día de publicación
+    en: The release day
+  porque:
+    es: Se publican por separado.
+    en: They are released separately.
+- texto:
+    es: El equipo que los programa
+    en: The team that programs them
+  porque:
+    es: Cada equipo puede llevar el suyo.
+    en: Each team can look after its own.
+pistas:
+- es: Está debajo de todos en el dibujo.
+  en: It is below them all in the drawing.
+explicacion:
+  es: Compartirla es cómodo, pero los une.
+  en: Sharing it is convenient, but it ties them.

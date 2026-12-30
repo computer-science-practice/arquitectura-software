@@ -1,0 +1,70 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- servicio-grande
+- division-por-dominio
+enunciado:
+  es: Una clínica se divide en tres servicios grandes. ¿Dónde va cada cosa?
+  en: A clinic is divided into three large services. Where does each thing go?
+grupos:
+- id: cit
+  nombre:
+    es: Citas
+    en: Appointments
+- id: his
+  nombre:
+    es: Historial
+    en: Records
+- id: fac
+  nombre:
+    es: Facturación
+    en: Billing
+elementos:
+- texto:
+    es: Apuntar una alergia
+    en: Noting an allergy
+  grupo: his
+  porque:
+    es: Es información médica.
+    en: It is medical information.
+- texto:
+    es: Adjuntar una radiografía
+    en: Attaching an X-ray
+  grupo: his
+  porque:
+    es: Es del historial.
+    en: It belongs to the record.
+- texto:
+    es: Cobrar a la aseguradora
+    en: Charging the insurer
+  grupo: fac
+  porque:
+    es: Es dinero.
+    en: It is money.
+- texto:
+    es: Mover una visita al jueves
+    en: Moving a visit to Thursday
+  grupo: cit
+  porque:
+    es: Es de la agenda.
+    en: It belongs to the diary.
+- texto:
+    es: Devolver un cobro repetido
+    en: Refunding a duplicate charge
+  grupo: fac
+  porque:
+    es: Es dinero.
+    en: It is money.
+- texto:
+    es: Avisar de los huecos libres
+    en: Announcing free slots
+  grupo: cit
+  porque:
+    es: Sale de la agenda.
+    en: It comes from the diary.
+pistas:
+- es: Agenda, salud o dinero.
+  en: Diary, health or money.
+explicacion:
+  es: Cada servicio hace un trabajo entero.
+  en: Each service does a whole job.

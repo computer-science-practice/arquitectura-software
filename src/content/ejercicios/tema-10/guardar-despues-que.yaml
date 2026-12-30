@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- guardar-despues
+enunciado:
+  es: ¿Qué quiere decir que la base de datos se guarda **después**?
+  en: What does it mean that the database is stored **afterwards**?
+opciones:
+- texto:
+    es: Que no se guarda nunca
+    en: It is never stored
+  porque:
+    es: Se guarda, más tarde.
+    en: It is stored, later.
+- texto:
+    es: Que se guarda al apagar
+    en: It is stored when switching off
+  porque:
+    es: Se va guardando todo el rato.
+    en: It is being stored all the time.
+- texto:
+    es: Que solo se guarda si alguien pulsa un botón de guardar
+    en: It is only stored if someone presses a save button
+  porque:
+    es: Es automático.
+    en: It is automatic.
+- texto:
+    es: Que va por detrás de la memoria unos segundos
+    en: It is a few seconds behind the memory
+  correcta: true
+  porque:
+    es: Los cambios esperan en una cola.
+    en: The changes wait in a queue.
+pistas:
+- es: Los cambios pasan antes por una cola.
+  en: The changes go through a queue first.
+explicacion:
+  es: Es una coherencia final entre la memoria y la base.
+  en: It is eventual consistency between memory and database.

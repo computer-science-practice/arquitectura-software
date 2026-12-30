@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- servicio-grande
+enunciado:
+  es: Un servicio Venta reserva y cobra dentro del mismo programa, con una base de datos. ¿Qué gana?
+  en: A Sales service books and charges inside the same program, with one database. What does it gain?
+opciones:
+- texto:
+    es: Que se puede publicar el cobro sin publicar la reserva
+    en: Charging can be released without releasing booking
+  porque:
+    es: Van en el mismo programa.
+    en: They are in the same program.
+- texto:
+    es: Que ya no puede fallar nunca
+    en: It can no longer ever fail
+  porque:
+    es: Puede fallar, pero no queda a medias.
+    en: It may fail, but it is not left half done.
+- texto:
+    es: Que reservar y cobrar van en una transacción
+    en: Booking and charging go in one transaction
+  correcta: true
+  porque:
+    es: O se hacen los dos, o ninguno.
+    en: Either both are done or neither.
+- texto:
+    es: Que no hace falta probarlo
+    en: It need not be tested
+  porque:
+    es: Hay que probarlo entero.
+    en: It has to be tested whole.
+pistas:
+- es: '"O todo o nada".'
+  en: '"All or nothing".'
+explicacion:
+  es: Es la gran ventaja de los servicios grandes.
+  en: It is the great advantage of large services.

@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- basada-en-servicios
+- una-base-para-todos
+- quantum-de-arquitectura
+enunciado:
+  es: Una aseguradora tiene cinco servicios grandes con una base de datos. Solo la web de Presupuestos
+    tiene picos, y en ellos la base de datos se satura y frena a los otros cuatro. Los otros van bien.
+    ¿Cuál es el cambio más pequeño que lo resuelve?
+  en: An insurer has five large services with one database. Only the Quotes website has peaks, during
+    which the database gets saturated and slows the other four. The others are fine. What is the smallest
+    change that solves it?
+opciones:
+- texto:
+    es: Darle a Presupuestos su propia base de datos
+    en: Giving Quotes its own database
+  correcta: true
+  porque:
+    es: Pasa a ser otro *quantum* y no molesta.
+    en: It becomes another *quantum* and does not bother anyone.
+- texto:
+    es: Poner más copias de Presupuestos sin tocar los datos
+    en: More copies of Quotes without touching the data
+  porque:
+    es: Saturarían aún más la base.
+    en: They would saturate the database even more.
+- texto:
+    es: Darle una base de datos a cada uno de los cinco
+    en: Giving each of the five a database
+  porque:
+    es: Cuatro no lo necesitan.
+    en: Four do not need it.
+- texto:
+    es: Volver a juntarlo todo en un solo programa
+    en: Putting everything back into a single program
+  porque:
+    es: Seguirían con la misma base de datos.
+    en: They would still have the same database.
+pistas:
+- es: ¿Quién necesita algo distinto, y qué comparte con los demás?
+  en: Who needs something different, and what does it share with the rest?
+explicacion:
+  es: Lo que los une es la base de datos; se separa solo ahí.
+  en: What ties them is the database; you separate only there.

@@ -1,0 +1,98 @@
+tipo: test
+dificultad: baja
+conceptos:
+- basada-en-espacio
+enunciado:
+  es: ¿Qué estilo es?
+  en: Which style is it?
+figura:
+  diagrama:
+    tipo: arquitectura
+    piezas:
+      via:
+        tipo: usuario
+        nombre: Gente|People
+        en:
+        - 1.5
+        - 0.0
+      u1:
+        nombre: Unidad 1|Unit 1
+        en:
+        - 0.0
+        - 1.3
+        nota: código y datos|code and data
+      u2:
+        nombre: Unidad 2|Unit 2
+        en:
+        - 1.5
+        - 1.3
+        nota: código y datos|code and data
+      u3:
+        nombre: Unidad 3|Unit 3
+        en:
+        - 3.0
+        - 1.3
+        nota: código y datos|code and data
+      co:
+        tipo: cola
+        nombre: Cambios|Changes
+        en:
+        - 1.5
+        - 2.6
+      bd:
+        tipo: base
+        nombre: Datos|Data
+        en:
+        - 3.0
+        - 2.6
+    llamadas:
+    - de: via
+      a: u1
+    - de: via
+      a: u2
+    - de: via
+      a: u3
+    - de: u1
+      a: co
+      tipo: mensaje
+    - de: u2
+      a: co
+      tipo: mensaje
+    - de: u3
+      a: co
+      tipo: mensaje
+    - de: co
+      a: bd
+      tipo: mensaje
+opciones:
+- texto:
+    es: SOA
+    en: SOA
+  porque:
+    es: No hay un bus que coordine.
+    en: There is no bus coordinating.
+- texto:
+    es: Monolito en capas
+    en: Layered monolith
+  porque:
+    es: Hay varias unidades por la red.
+    en: There are several units over the network.
+- texto:
+    es: Basado en servicios
+    en: Service-based
+  porque:
+    es: Los servicios preguntarían a la base de datos.
+    en: The services would ask the database.
+- texto:
+    es: Basado en espacio
+    en: Space-based
+  correcta: true
+  porque:
+    es: Cada unidad tiene sus datos y la base va después.
+    en: Each unit has its data and the database comes afterwards.
+pistas:
+- es: Mira cuándo se llega a la base de datos.
+  en: Look at when the database is reached.
+explicacion:
+  es: La base de datos está al final, no en el camino.
+  en: The database is at the end, not in the way.

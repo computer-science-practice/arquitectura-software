@@ -26,3 +26,4 @@ At the end of each topic there are a few to justify a decision in writing, which
 7. [Monoliths: layered and modular](tema-7/) · [exam](tema-7/examen/)
 8. [Pipeline and microkernel](tema-8/) · [exam](tema-8/examen/)
 9. [Distributed systems: what gets harder](tema-9/) · [exam](tema-9/examen/)
+10. [Service-based, SOA and space-based](tema-10/) · [exam](tema-10/examen/)

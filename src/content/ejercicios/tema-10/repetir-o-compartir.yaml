@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- reutilizar-ata
+- compromiso
+enunciado:
+  es: Dos servicios de equipos distintos necesitan una función de veinte líneas que redondea precios,
+    pero cada país la quiere cambiar a su manera. ¿Qué es más razonable?
+  en: Two services from different teams need a twenty-line function that rounds prices, but each country
+    wants to change it its own way. What is more reasonable?
+opciones:
+- texto:
+    es: Que uno use la del otro y pida permiso para cambiarla
+    en: One using the other's and asking permission to change it
+  porque:
+    es: Un equipo esperaría al otro.
+    en: One team would wait for the other.
+- texto:
+    es: Ponerla en la pieza central, para que nadie la repita
+    en: Putting it in the central piece, so nobody repeats it
+  porque:
+    es: Es el error de SOA.
+    en: That is SOA's mistake.
+- texto:
+    es: Que cada servicio tenga la suya
+    en: Each service having its own
+  correcta: true
+  porque:
+    es: Cambian por motivos distintos.
+    en: They change for different reasons.
+- texto:
+    es: Un servicio Redondeo al que llaman los dos
+    en: A Rounding service both of them call
+  porque:
+    es: Una llamada por la red para veinte líneas, y los ata.
+    en: A network call for twenty lines, and it ties them.
+pistas:
+- es: ¿Van a cambiar juntas?
+  en: Will they change together?
+explicacion:
+  es: Repetir veinte líneas sale más barato que atar a dos equipos.
+  en: Repeating twenty lines is cheaper than tying two teams.

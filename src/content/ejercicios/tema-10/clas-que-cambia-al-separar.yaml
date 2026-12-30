@@ -1,0 +1,62 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- servicio-grande
+- una-base-para-todos
+- precio-de-distribuir
+enunciado:
+  es: Un servicio grande con su base de datos se parte en dos servicios, cada uno con la suya. ¿Se gana
+    o se pierde?
+  en: A large service with its database is split into two services, each with its own. Is it gained or
+    lost?
+grupos:
+- id: gan
+  nombre:
+    es: Se gana
+    en: Gained
+- id: pie
+  nombre:
+    es: Se pierde
+    en: Lost
+elementos:
+- texto:
+    es: Unir las tablas de las dos partes en una consulta
+    en: Joining both parts' tables in one query
+  grupo: pie
+  porque:
+    es: Están en bases distintas.
+    en: They are in different databases.
+- texto:
+    es: Publicar una parte sin tocar la otra
+    en: Releasing one part without touching the other
+  grupo: gan
+  porque:
+    es: Son programas distintos.
+    en: They are different programs.
+- texto:
+    es: Que una parte llame a la otra sin poder fallar por la red
+    en: One part calling the other without a network failure being possible
+  grupo: pie
+  porque:
+    es: Ahora hay red.
+    en: Now there is a network.
+- texto:
+    es: Ampliar solo la parte que tiene más carga
+    en: Enlarging only the part with more load
+  grupo: gan
+  porque:
+    es: Cada una tiene sus copias.
+    en: Each has its own copies.
+- texto:
+    es: La transacción que cubría las dos partes
+    en: The transaction covering both parts
+  grupo: pie
+  porque:
+    es: Ya son dos bases de datos.
+    en: There are now two databases.
+pistas:
+- es: Imagina las dos partes en máquinas distintas.
+  en: Imagine the two parts on different machines.
+explicacion:
+  es: Se cambia comodidad por independencia.
+  en: You trade convenience for independence.

@@ -1,0 +1,81 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- basada-en-servicios
+- basada-en-espacio
+- atasco-que-se-mueve
+enunciado:
+  es: 'Una empresa vende abonos para doce piscinas. Tiene un monolito y tres equipos que se esperan para
+    publicar. El 1 de junio, a las nueve, 50 000 personas quieren un abono, y la web se cae. Han medido:
+    ese día, el 92 % de las consultas a la base de datos son "¿qué abonos hay y cuánto cuestan?". Un consultor
+    propone rehacerlo todo con arquitectura basada en espacio. ¿Qué recomiendas tú?'
+  en: 'A company sells passes for twelve swimming pools. It has a monolith and three teams that wait for
+    each other to release. On 1 June at nine, 50,000 people want a pass, and the website goes down. They
+    have measured: that day, 92% of the queries to the database are "which passes are there and how much
+    are they?". A consultant proposes rebuilding everything with space-based architecture. What do you
+    recommend?'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 120
+  max: 220
+criterios:
+- es: 'Separa los dos problemas: publicar y el pico'
+  en: 'It separates the two problems: releasing and the peak'
+- es: Propone un estilo para el primero y lo justifica
+  en: It proposes a style for the first and justifies it
+- es: Usa el 92 % para resolver el pico sin cambiar de estilo
+  en: It uses the 92% to solve the peak without changing style
+- es: Dice qué se seguiría haciendo en la base de datos y por qué
+  en: It says what would still be done in the database and why
+- es: Nombra un inconveniente de la propuesta del consultor
+  en: It names a drawback of the consultant's proposal
+ejemplo:
+  es: 'Hay dos problemas distintos y los resolvería por separado.
+
+
+    El primero es que tres equipos se esperan para publicar. Haría tres servicios grandes, uno por equipo,
+    con la misma base de datos y las tablas repartidas por áreas. Cada equipo publicaría lo suyo, y vender
+    un abono seguiría siendo una transacción dentro de un servicio.
+
+
+    El segundo es el 1 de junio. Casi todas las consultas piden la lista de abonos y los precios, que
+    ese día no cambian. La guardaría en memoria en cada copia. A la base de datos le quedaría el 8 %,
+    y ahí están las compras. Las dejaría en la base de datos, porque cobrar dos veces o perder un abono
+    sería grave. Unos días antes encendería más copias de la venta y haría una prueba con muchas visitas
+    simuladas.
+
+
+    No aceptaría la propuesta del consultor. Es cara, difícil de probar y trae choques de datos, y todo
+    por una mañana al año.
+
+
+    Después de junio volvería a medir. Si el atasco siguiera en las compras, entonces sí pensaría en algo
+    más, pero solo para esa parte.'
+  en: 'There are two different problems and I would solve them separately.
+
+
+    The first is that three teams wait for each other to release. I would make three large services, one
+    per team, with the same database and the tables divided by areas. Each team would release its own,
+    and selling a pass would still be one transaction inside a service.
+
+
+    The second is 1 June. Almost all queries ask for the list of passes and the prices, which do not change
+    that day. I would keep it in memory in each copy. The database would be left with 8%, which includes
+    the purchases. I would leave those in the database, because charging twice or losing a pass would
+    be serious. A few days before I would switch on more copies of sales and run a test with many simulated
+    visits.
+
+
+    I would not accept the consultant''s proposal. It is expensive, hard to test and brings data collisions,
+    all for one morning a year.
+
+
+    After June I would measure again. If the bottleneck were still in the purchases, then I would think
+    of something more, but only for that part.'
+pistas:
+- es: ¿Es un problema o son dos?
+  en: Is it one problem or two?
+explicacion:
+  es: Medir antes ahorra cambiar de estilo sin necesidad.
+  en: Measuring first saves changing style needlessly.

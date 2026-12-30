@@ -1,0 +1,21 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- una-base-para-todos
+- quantum-de-arquitectura
+enunciado:
+  es: Un hotel tiene cuatro servicios. Reservas y Restaurante usan la base A. Limpieza y Turnos usan la
+    base B. Los de una base no llaman a los de la otra. ¿Cuántos *quanta* hay?
+  en: A hotel has four services. Bookings and Restaurant use database A. Cleaning and Shifts use database
+    B. Those on one database do not call those on the other. How many *quanta* are there?
+respuestas:
+  es:
+  - '2'
+  en:
+  - '2'
+pistas:
+- es: Agrupa por la base de datos que usan.
+  en: Group them by the database they use.
+explicacion:
+  es: 'Cada base une a sus servicios: dos grupos independientes.'
+  en: 'Each database ties its services: two independent groups.'

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- servicio-grande
+- basada-en-servicios
+enunciado:
+  es: 'Un gimnasio tiene tres servicios: Socios (altas, cuotas y cobros), Clases (horarios y reservas)
+    y Personal (turnos). Hay que cobrar 5 € más a quien se da de alta en enero. ¿Qué se publica?'
+  en: 'A gym has three services: Members (sign-ups, fees and charges), Classes (timetables and bookings)
+    and Staff (shifts). People who sign up in January must be charged 5 € more. What is released?'
+opciones:
+- texto:
+    es: Los tres
+    en: All three
+  porque:
+    es: Se publican por separado.
+    en: They are released separately.
+- texto:
+    es: Personal
+    en: Staff
+  porque:
+    es: No lleva altas.
+    en: It does not handle sign-ups.
+- texto:
+    es: Socios
+    en: Members
+  correcta: true
+  porque:
+    es: Las altas y los cobros están dentro.
+    en: Sign-ups and charges are inside.
+- texto:
+    es: Socios y Clases
+    en: Members and Classes
+  porque:
+    es: Las clases no cambian.
+    en: Classes do not change.
+pistas:
+- es: ¿Quién lleva las altas y los cobros?
+  en: Who handles sign-ups and charges?
+explicacion:
+  es: Dividir por negocio hace que un cambio toque un solo servicio.
+  en: Dividing by business makes a change touch a single service.

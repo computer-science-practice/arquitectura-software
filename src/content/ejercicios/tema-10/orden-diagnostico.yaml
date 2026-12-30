@@ -1,0 +1,25 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- atasco-que-se-mueve
+- compromiso
+enunciado:
+  es: Una web va lenta en los picos. Ordena lo que harías, de lo primero a lo último.
+  en: A website is slow at peaks. Put in order what you would do, from first to last.
+pasos:
+- es: Medir cuánto tarda cada pieza en un pico
+  en: Measure how long each piece takes during a peak
+- es: Señalar la pieza que está atascada
+  en: Identify the blocked piece
+- es: Probar el arreglo más barato en esa pieza
+  en: Try the cheapest fix on that piece
+- es: Volver a medir y ver a dónde ha pasado el atasco
+  en: Measure again and see where the bottleneck has moved
+- es: Si aun así no llega, plantearse cambiar de estilo
+  en: If it is still not enough, consider changing style
+pistas:
+- es: Sin medir no se sabe qué pieza es.
+  en: Without measuring you do not know which piece it is.
+explicacion:
+  es: 'Cambiar de estilo es lo más caro: va lo último.'
+  en: 'Changing style is the most expensive thing: it goes last.'

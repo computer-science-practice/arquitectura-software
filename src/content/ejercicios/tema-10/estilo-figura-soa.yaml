@@ -1,0 +1,89 @@
+tipo: test
+dificultad: baja
+conceptos:
+- soa
+- bus-de-servicios
+enunciado:
+  es: ¿Qué estilo es?
+  en: Which style is it?
+figura:
+  diagrama:
+    tipo: arquitectura
+    piezas:
+      a:
+        tipo: pantalla
+        nombre: Tienda|Shop
+        en:
+        - 0.0
+        - 0.0
+      c:
+        tipo: pantalla
+        nombre: Oficina|Office
+        en:
+        - 2.4
+        - 0.0
+      bus:
+        tipo: puerta
+        nombre: Pieza central|Central piece
+        en:
+        - 1.2
+        - 1.2
+        nota: ordena y traduce|orders and translates
+      x:
+        nombre: Clientes|Customers
+        en:
+        - 0.0
+        - 2.4
+      y:
+        nombre: Facturas|Invoices
+        en:
+        - 1.2
+        - 2.4
+      z:
+        nombre: Almacén|Warehouse
+        en:
+        - 2.4
+        - 2.4
+    llamadas:
+    - de: a
+      a: bus
+    - de: c
+      a: bus
+    - de: bus
+      a: x
+    - de: bus
+      a: y
+    - de: bus
+      a: z
+opciones:
+- texto:
+    es: SOA
+    en: SOA
+  correcta: true
+  porque:
+    es: La pieza central es el bus de servicios.
+    en: The central piece is the service bus.
+- texto:
+    es: Basado en espacio
+    en: Space-based
+  porque:
+    es: No hay copias con datos en memoria.
+    en: There are no copies with data in memory.
+- texto:
+    es: Monolito modular
+    en: Modular monolith
+  porque:
+    es: Son varios programas.
+    en: They are several programs.
+- texto:
+    es: Tuberías y filtros
+    en: Pipes and filters
+  porque:
+    es: No es una fila de pasos.
+    en: It is not a row of steps.
+pistas:
+- es: ¿Qué hay en medio?
+  en: What is in the middle?
+explicacion:
+  es: Todo pasa por el centro.
+  en: Everything goes through the centre.

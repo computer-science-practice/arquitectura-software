@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- reutilizar-ata
+enunciado:
+  es: Ocho departamentos usan el mismo servicio Persona. Recursos Humanos pide que el teléfono sea obligatorio,
+    y eso rompe a Marketing, que no lo tiene. ¿Qué se está viendo?
+  en: Eight departments use the same Person service. Human Resources asks for the phone number to be mandatory,
+    and that breaks Marketing, which does not have it. What is being seen?
+opciones:
+- texto:
+    es: Que falta un tiempo límite
+    en: That a timeout is missing
+  porque:
+    es: Nadie está esperando.
+    en: Nobody is waiting.
+- texto:
+    es: Un choque de datos entre dos copias
+    en: A data collision between two copies
+  porque:
+    es: No hay dos copias cambiando lo mismo.
+    en: There are not two copies changing the same thing.
+- texto:
+    es: Que la red es lenta
+    en: That the network is slow
+  porque:
+    es: No es un problema de velocidad.
+    en: It is not a speed problem.
+- texto:
+    es: Que reutilizar también ata
+    en: That reusing ties you too
+  correcta: true
+  porque:
+    es: Cada cambio tiene que servir a ocho.
+    en: Each change has to suit eight.
+pistas:
+- es: ¿Por qué el cambio de uno rompe al otro?
+  en: Why does one's change break the other?
+explicacion:
+  es: A veces es mejor que cada uno tenga su "persona".
+  en: Sometimes it is better for each to have its own "person".

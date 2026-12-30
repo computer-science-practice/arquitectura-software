@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- basada-en-espacio
+- copia-repartida-o-comun
+- compromiso
+enunciado:
+  es: Una web de museos tiene un pico al mes. Al medir, el 90 % de las consultas son horarios y precios,
+    y el 10 % son compras. Con solo el 10 % de la carga, la base de datos va sobrada. ¿Qué haces?
+  en: A museum website has one peak a month. Measuring shows that 90% of queries are timetables and prices,
+    and 10% are purchases. With only 10% of the load, the database has room to spare. What do you do?
+opciones:
+- texto:
+    es: Las compras en memoria y los horarios en la base
+    en: Purchases in memory and timetables in the database
+  porque:
+    es: Deja el 90 % donde estorba.
+    en: It leaves the 90% where it is a nuisance.
+- texto:
+    es: Todo en memoria, y guardar después también las compras
+    en: Everything in memory, storing purchases afterwards too
+  porque:
+    es: Trae choques sin necesidad.
+    en: It brings collisions needlessly.
+- texto:
+    es: Horarios y precios en memoria; las compras, en la base
+    en: Timetables and prices in memory; purchases, in the database
+  correcta: true
+  porque:
+    es: Quita el atasco y conserva la transacción.
+    en: It removes the bottleneck and keeps the transaction.
+- texto:
+    es: Más copias de la web y nada más
+    en: More copies of the website and nothing else
+  porque:
+    es: La base recibiría lo mismo.
+    en: The database would get the same.
+pistas:
+- es: Quita del camino lo que más pesa y menos cambia.
+  en: Take out of the way what weighs most and changes least.
+explicacion:
+  es: Se toma la idea, no el estilo entero.
+  en: You take the idea, not the whole style.

@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- choque-de-datos
+enunciado:
+  es: Dos copias hacen esto a la vez. ¿Puede haber un choque de datos?
+  en: Two copies do this at the same time. Can there be a data collision?
+grupos:
+- id: si
+  nombre:
+    es: Sí
+    en: 'Yes'
+- id: 'no'
+  nombre:
+    es: 'No'
+    en: 'No'
+elementos:
+- texto:
+    es: Las dos venden la última entrada
+    en: Both sell the last ticket
+  grupo: si
+  porque:
+    es: Cambian el mismo dato.
+    en: They change the same data.
+- texto:
+    es: Una vende la mesa 3 y otra la mesa 8
+    en: One books table 3 and the other table 8
+  grupo: 'no'
+  porque:
+    es: Son datos distintos.
+    en: They are different data.
+- texto:
+    es: Una lee los horarios y otra lee los precios
+    en: One reads timetables and the other prices
+  grupo: 'no'
+  porque:
+    es: Solo leen.
+    en: They only read.
+- texto:
+    es: Las dos leen el menú
+    en: Both read the menu
+  grupo: 'no'
+  porque:
+    es: Leer no cambia nada.
+    en: Reading changes nothing.
+- texto:
+    es: Las dos cambian el nombre del mismo cliente
+    en: Both change the same customer's name
+  grupo: si
+  porque:
+    es: Quedaría uno de los dos.
+    en: One of the two would be left.
+pistas:
+- es: ¿Cambian las dos el mismo dato?
+  en: Do both change the same data?
+explicacion:
+  es: 'Hacen falta dos cosas: cambiar y que sea lo mismo.'
+  en: 'Two things are needed: changing, and the same thing.'

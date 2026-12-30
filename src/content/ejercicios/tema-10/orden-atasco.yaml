@@ -1,0 +1,20 @@
+tipo: ordenar
+dificultad: baja
+conceptos:
+- atasco-que-se-mueve
+enunciado:
+  es: Una web se va ampliando. Ordena por dónde pasa el atasco, desde lo que ve la gente hacia dentro.
+  en: A website is being enlarged. Put in order where the bottleneck goes, from what people see inwards.
+pasos:
+- es: La web, que es una sola copia
+  en: The website, which is a single copy
+- es: Los servicios, cuando ya hay muchas webs
+  en: The services, once there are many websites
+- es: La base de datos, cuando ya hay muchos servicios
+  en: The database, once there are many services
+pistas:
+- es: Al ampliar una pieza, el límite pasa a la siguiente.
+  en: When a piece is enlarged, the limit moves to the next.
+explicacion:
+  es: La base de datos es la más difícil de ampliar.
+  en: The database is the hardest to enlarge.

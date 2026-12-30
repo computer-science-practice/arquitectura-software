@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- basada-en-servicios
+enunciado:
+  es: Un museo tiene los servicios Entradas, Tienda y Exposiciones, con una base de datos común y sin
+    llamarse entre ellos. El programa de Tienda se cae. ¿Qué pasa?
+  en: A museum has the services Tickets, Shop and Exhibitions, with a shared database and no calls between
+    them. The Shop program goes down. What happens?
+opciones:
+- texto:
+    es: Se pierden los datos de la tienda
+    en: The shop's data is lost
+  porque:
+    es: Están en la base de datos.
+    en: It is in the database.
+- texto:
+    es: Se siguen vendiendo entradas
+    en: Tickets are still sold
+  correcta: true
+  porque:
+    es: Entradas no depende de Tienda.
+    en: Tickets does not depend on Shop.
+- texto:
+    es: Entradas vende los productos de la tienda
+    en: Tickets sells the shop's products
+  porque:
+    es: No sabe hacerlo.
+    en: It does not know how.
+- texto:
+    es: Se para todo, porque comparten la base de datos
+    en: Everything stops, because they share the database
+  porque:
+    es: La base de datos sigue en marcha.
+    en: The database is still running.
+pistas:
+- es: ¿Qué pieza se ha caído?
+  en: Which piece has gone down?
+explicacion:
+  es: Si cayera la base de datos, sí se pararía todo.
+  en: If the database went down, then everything would stop.

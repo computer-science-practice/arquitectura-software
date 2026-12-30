@@ -1,0 +1,25 @@
+tipo: ordenar
+dificultad: baja
+conceptos:
+- basada-en-espacio
+- guardar-despues
+enunciado:
+  es: Ordena lo que pasa cuando alguien puja en una subasta montada con arquitectura basada en espacio.
+  en: Put in order what happens when someone bids in an auction set up with space-based architecture.
+pasos:
+- es: La puja llega a una unidad
+  en: The bid reaches a unit
+- es: La unidad mira la puja más alta en su memoria
+  en: The unit looks at the highest bid in its memory
+- es: La unidad apunta la nueva puja en su memoria
+  en: The unit notes the new bid in its memory
+- es: Se deja un mensaje en la cola
+  en: A message is left in the queue
+- es: Otro programa lee la cola y guarda en la base de datos
+  en: Another program reads the queue and stores it in the database
+pistas:
+- es: La base de datos va la última.
+  en: The database comes last.
+explicacion:
+  es: La persona recibe su respuesta sin esperar a la base de datos.
+  en: The person gets an answer without waiting for the database.

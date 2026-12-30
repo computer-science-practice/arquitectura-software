@@ -1,0 +1,50 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- basada-en-servicios
+- servicio-grande
+enunciado:
+  es: 'Una cadena de peluquerías tiene un monolito y dos equipos que se estorban: uno lleva las citas
+    y otro, los sueldos. Alguien propone hacer treinta servicios. Explica por qué empezarías con dos.'
+  en: 'A chain of hairdressers has a monolith and two teams that get in each other''s way: one handles
+    appointments and the other, wages. Someone proposes making thirty services. Explain why you would
+    start with two.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 40
+  max: 90
+criterios:
+- es: Dice que dos servicios ya quitan el estorbo
+  en: It says two services already remove the nuisance
+- es: Explica un problema de tener treinta
+  en: It explains a problem of having thirty
+- es: Cuenta una ventaja de los servicios grandes
+  en: It gives an advantage of large services
+ejemplo:
+  es: 'El problema es que dos equipos se estorban al publicar. Con dos servicios, Citas y Sueldos, cada
+    equipo publica el suyo cuando quiere. Ya está resuelto.
+
+
+    Con treinta habría muchas llamadas por la red, y cada una puede fallar o tardar. También habría treinta
+    programas que publicar y vigilar.
+
+
+    Además, dentro de un servicio grande puedo reservar la cita y cobrar la señal en una sola transacción.
+    Si un día hace falta, se divide más.'
+  en: 'The problem is that two teams get in each other''s way when releasing. With two services, Appointments
+    and Wages, each team releases its own when it wants. That solves it.
+
+
+    With thirty there would be many calls over the network, and each may fail or be slow. There would
+    also be thirty programs to release and look after.
+
+
+    Besides, inside a large service I can book the appointment and charge the deposit in a single transaction.
+    If it is needed one day, it can be divided further.'
+pistas:
+- es: ¿Cuántos equipos se estorban?
+  en: How many teams are in each other's way?
+explicacion:
+  es: Tantos servicios como motivos, no más.
+  en: As many services as reasons, no more.

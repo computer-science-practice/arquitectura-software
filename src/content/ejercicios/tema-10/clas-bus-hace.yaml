@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- bus-de-servicios
+enunciado:
+  es: En SOA, ¿lo hace el bus o un servicio?
+  en: In SOA, does the bus do it or a service?
+grupos:
+- id: bus
+  nombre:
+    es: El bus
+    en: The bus
+- id: ser
+  nombre:
+    es: Un servicio
+    en: A service
+elementos:
+- texto:
+    es: Calcular la nómina de una persona
+    en: Working out a person's payroll
+  grupo: ser
+  porque:
+    es: Es trabajo del negocio.
+    en: It is business work.
+- texto:
+    es: Pasar una fecha de un formato a otro
+    en: Turning a date from one format into another
+  grupo: bus
+  porque:
+    es: Traduce.
+    en: It translates.
+- texto:
+    es: Decidir a qué servicio llamar primero
+    en: Deciding which service to call first
+  grupo: bus
+  porque:
+    es: Coordina.
+    en: It coordinates.
+- texto:
+    es: Guardar la dirección de un cliente
+    en: Storing a customer's address
+  grupo: ser
+  porque:
+    es: Lo hace el servicio Cliente.
+    en: The Customer service does it.
+- texto:
+    es: Juntar tres respuestas en una
+    en: Joining three answers into one
+  grupo: bus
+  porque:
+    es: Reúne.
+    en: It gathers.
+pistas:
+- es: El bus coordina, traduce y junta.
+  en: The bus coordinates, translates and joins.
+explicacion:
+  es: El trabajo de verdad lo hacen los servicios.
+  en: The services do the real work.

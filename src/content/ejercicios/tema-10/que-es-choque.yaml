@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- choque-de-datos
+enunciado:
+  es: ¿Cuándo hay un **choque de datos**?
+  en: When is there a **data collision**?
+opciones:
+- texto:
+    es: Cuando dos copias cambian lo mismo sin saberlo
+    en: When two copies change the same thing without knowing
+  correcta: true
+  porque:
+    es: El aviso no llegó a tiempo.
+    en: The notice did not arrive in time.
+- texto:
+    es: Cuando se llena el disco
+    en: When the disk fills up
+  porque:
+    es: Es otro problema.
+    en: That is another problem.
+- texto:
+    es: Cuando dos personas leen a la vez la misma página
+    en: When two people read the same page at once
+  porque:
+    es: Leer no cambia nada.
+    en: Reading changes nothing.
+- texto:
+    es: Cuando un servicio tarda en contestar más de lo normal
+    en: When a service takes longer than usual to answer
+  porque:
+    es: Eso es lentitud.
+    en: That is slowness.
+pistas:
+- es: Dos ventas del mismo asiento.
+  en: Two sales of the same seat.
+explicacion:
+  es: Leer no choca; cambiar, sí.
+  en: Reading does not collide; changing does.

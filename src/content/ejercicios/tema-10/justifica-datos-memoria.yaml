@@ -1,0 +1,63 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- copia-repartida-o-comun
+- choque-de-datos
+- guardar-despues
+enunciado:
+  es: 'Un teatro usa unidades de proceso con datos en memoria. Tiene tres datos: el programa de la temporada,
+    las butacas libres y el número de visitas de la web. Decide cómo guardas cada uno (copia en cada unidad
+    o memoria común) y explica qué pasaría si te equivocas con las butacas.'
+  en: 'A theatre uses processing units with data in memory. It has three pieces of data: the season''s
+    programme, the free seats and the number of visits to the website. Decide how you keep each one (a
+    copy in each unit or a shared memory) and explain what would happen if you got the seats wrong.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 70
+  max: 140
+criterios:
+- es: Pone el programa como copia en cada unidad y dice por qué
+  en: It puts the programme as a copy in each unit and says why
+- es: Pone las butacas en una memoria común y dice por qué
+  en: It puts the seats in a shared memory and says why
+- es: Decide las visitas con una razón
+  en: It decides the visits with a reason
+- es: Explica cómo se vendería dos veces una butaca
+  en: It explains how a seat would be sold twice
+ejemplo:
+  es: 'El programa de la temporada lo copiaría en cada unidad. Se consulta muchísimo y cambia un par de
+    veces al año. Si una copia tarda un minuto en enterarse, no pasa nada.
+
+
+    Las butacas irían en una memoria común. Es algo más lenta, pero todas las unidades miran el mismo
+    dato.
+
+
+    Las visitas las contaría en cada unidad y las sumaría de vez en cuando. Si el total va un poco atrasado,
+    nadie sale perjudicado.
+
+
+    Si copiara las butacas en cada unidad, habría choques. La unidad 1 vende la butaca 20 y avisa. Antes
+    de que llegue el aviso, la unidad 2 todavía la ve libre y la vende también. En la puerta habría dos
+    personas con la misma butaca.'
+  en: 'I would copy the season''s programme into each unit. It is read a great deal and changes a couple
+    of times a year. If a copy takes a minute to find out, nothing happens.
+
+
+    The seats would go in a shared memory. It is a little slower, but all units look at the same data.
+
+
+    I would count visits in each unit and add them up now and then. If the total is slightly behind, nobody
+    is harmed.
+
+
+    If I copied the seats into each unit, there would be collisions. Unit 1 sells seat 20 and sends the
+    notice. Before the notice arrives, unit 2 still sees it as free and sells it too. At the door there
+    would be two people with the same seat.'
+pistas:
+- es: Piensa en qué daño hace cada dato si está viejo.
+  en: Think about what harm each piece of data does when old.
+explicacion:
+  es: 'No hay una respuesta para todos los datos: se decide uno a uno.'
+  en: 'There is no single answer for all data: you decide one by one.'

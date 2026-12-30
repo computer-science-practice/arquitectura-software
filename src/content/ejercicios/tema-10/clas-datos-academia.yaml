@@ -1,0 +1,59 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- copia-repartida-o-comun
+- choque-de-datos
+enunciado:
+  es: Una academia vende cursos con unidades en memoria. ¿Dónde pondrías cada dato?
+  en: A school sells courses with in-memory units. Where would you put each piece of data?
+grupos:
+- id: cop
+  nombre:
+    es: Copia en cada unidad
+    en: Copy in each unit
+- id: com
+  nombre:
+    es: Memoria común
+    en: Shared memory
+elementos:
+- texto:
+    es: Las plazas libres
+    en: The free places
+  grupo: com
+  porque:
+    es: Si no cuadran, se venden de más.
+    en: If they do not add up, too many are sold.
+- texto:
+    es: Cuántas veces se ha usado un vale de un solo uso
+    en: How many times a single-use voucher has been used
+  grupo: com
+  porque:
+    es: Se gastaría dos veces.
+    en: It would be spent twice.
+- texto:
+    es: La descripción de cada curso
+    en: Each course's description
+  grupo: cop
+  porque:
+    es: Se cambia un par de veces al año.
+    en: It changes a couple of times a year.
+- texto:
+    es: La lista de temas
+    en: The list of topics
+  grupo: cop
+  porque:
+    es: Cambia poco.
+    en: It changes little.
+- texto:
+    es: La foto del profesorado
+    en: The teachers' photos
+  grupo: cop
+  porque:
+    es: Casi no cambia.
+    en: It hardly changes.
+pistas:
+- es: ¿Qué pasa si dos copias no coinciden durante un segundo?
+  en: What happens if two copies disagree for a second?
+explicacion:
+  es: La pregunta es cuánto daño hace un dato viejo.
+  en: The question is how much harm old data does.

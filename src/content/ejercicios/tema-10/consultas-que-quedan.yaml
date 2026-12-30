@@ -1,0 +1,23 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- atasco-que-se-mueve
+- copia-repartida-o-comun
+enunciado:
+  es: 'La base de datos aguanta 2000 consultas por segundo. En un pico llegan 9000: 8000 son del catálogo
+    y 1000 de compras. Se guarda el catálogo en memoria y solo 1 de cada 10 consultas del catálogo sigue
+    llegando a la base. ¿Cuántas consultas por segundo recibe ahora la base de datos?'
+  en: 'The database copes with 2000 queries a second. In a peak 9000 arrive: 8000 for the catalogue and
+    1000 for purchases. The catalogue is kept in memory and only 1 in 10 catalogue queries still reaches
+    the database. How many queries a second does the database get now?'
+respuestas:
+  es:
+  - '1800'
+  en:
+  - '1800'
+pistas:
+- es: La décima parte del catálogo más las compras.
+  en: A tenth of the catalogue plus the purchases.
+explicacion:
+  es: 8000 / 10 = 800, y 800 + 1000 = 1800. Cabe, aunque por poco.
+  en: 8000 / 10 = 800, and 800 + 1000 = 1800. It fits, though only just.

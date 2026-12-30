@@ -22,7 +22,7 @@ Explicación completa de cada tema de la asignatura.
 7. [Monolitos: en capas y modular](tema-7/)
 8. [Tuberías y micronúcleo](tema-8/)
 9. [Sistemas distribuidos: qué se complica](tema-9/)
-10. Basados en servicios, SOA y basada en espacio
+10. [Basados en servicios, SOA y basada en espacio](tema-10/)
 11. Arquitectura dirigida por eventos
 12. Microservicios
 13. Elegir un estilo

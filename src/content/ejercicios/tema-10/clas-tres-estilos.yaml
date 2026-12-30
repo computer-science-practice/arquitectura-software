@@ -1,0 +1,64 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- basada-en-servicios
+- soa
+- basada-en-espacio
+enunciado:
+  es: ¿De qué estilo es cada pieza?
+  en: Which style does each piece belong to?
+grupos:
+- id: ser
+  nombre:
+    es: Basado en servicios
+    en: Service-based
+- id: soa
+  nombre:
+    es: SOA
+    en: SOA
+- id: esp
+  nombre:
+    es: Basado en espacio
+    en: Space-based
+elementos:
+- texto:
+    es: Un servicio Cliente para toda la empresa
+    en: One Customer service for the whole company
+  grupo: soa
+  porque:
+    es: Reutilizar era la idea.
+    en: Reuse was the idea.
+- texto:
+    es: Un bus que coordina a los demás
+    en: A bus that coordinates the rest
+  grupo: soa
+  porque:
+    es: La pieza central.
+    en: The central piece.
+- texto:
+    es: Una cola que lleva los cambios a la base de datos
+    en: A queue taking the changes to the database
+  grupo: esp
+  porque:
+    es: Se guarda después.
+    en: It is stored afterwards.
+- texto:
+    es: Unidades con los datos en memoria
+    en: Units with data in memory
+  grupo: esp
+  porque:
+    es: La base queda fuera del camino.
+    en: The database is out of the way.
+- texto:
+    es: Cinco servicios grandes y una base de datos
+    en: Five large services and one database
+  grupo: ser
+  porque:
+    es: Pocos y grandes.
+    en: Few and large.
+pistas:
+- es: Pocos, centro o memoria.
+  en: Few, centre or memory.
+explicacion:
+  es: Cada estilo tiene una pieza que lo delata.
+  en: Each style has a piece that gives it away.

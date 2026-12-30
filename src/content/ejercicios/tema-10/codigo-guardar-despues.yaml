@@ -1,0 +1,52 @@
+tipo: test
+dificultad: alta
+conceptos:
+- guardar-despues
+- choque-de-datos
+enunciado:
+  es: Este código está en una unidad de proceso. ¿Qué puede salir mal si se apaga la unidad justo **después**
+    de contestar?
+  en: This code is in a processing unit. What can go wrong if the unit is switched off right **after**
+    answering?
+figura:
+  java:
+    es: "class Pujas {\n    private final Map<String, Integer> memoria = new HashMap<>();\n    private\
+      \ final List<String> pendientes = new ArrayList<>();\n\n    String pujar(String lote, int euros)\
+      \ {\n        memoria.put(lote, euros);\n        pendientes.add(lote);   // se guardarán dentro de\
+      \ un rato\n        return \"Puja aceptada\";\n    }\n}"
+    en: "class Bids {\n    private final Map<String, Integer> memory = new HashMap<>();\n    private final\
+      \ List<String> pending = new ArrayList<>();\n\n    String bid(String lot, int euros) {\n       \
+      \ memory.put(lot, euros);\n        pending.add(lot);   // they will be stored in a while\n     \
+      \   return \"Bid accepted\";\n    }\n}"
+opciones:
+- texto:
+    es: La puja anterior vuelve a estar como pendiente
+    en: The previous bid becomes pending again
+  porque:
+    es: También se ha perdido la memoria.
+    en: The memory has been lost too.
+- texto:
+    es: Se guarda dos veces en la base de datos
+    en: It is stored twice in the database
+  porque:
+    es: No llega a guardarse ni una.
+    en: It does not get stored even once.
+- texto:
+    es: Se pierde una puja que dijimos que estaba aceptada
+    en: A bid we said was accepted is lost
+  correcta: true
+  porque:
+    es: La lista de pendientes también está en memoria.
+    en: The pending list is in memory too.
+- texto:
+    es: 'Nada: lo pendiente está a salvo en la lista'
+    en: 'Nothing: what is pending is safe in the list'
+  porque:
+    es: La lista desaparece al apagar.
+    en: The list vanishes when switched off.
+pistas:
+- es: ¿Dónde viven las dos colecciones?
+  en: Where do both collections live?
+explicacion:
+  es: Los pendientes tienen que ir a una cola que conserve los mensajes.
+  en: The pending ones must go to a queue that keeps the messages.
