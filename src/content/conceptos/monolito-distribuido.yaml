@@ -1,0 +1,6 @@
+nombre: { es: "Monolito distribuido", en: "Distributed monolith" }
+tipo: definicion
+definicion:
+  es: "Muchos servicios que no se pueden publicar por separado: los costes de repartir sin sus ventajas."
+  en: "Many services that cannot be released separately: the costs of spreading out without the advantages."
+relacionados: [microservicio, datos-de-cada-servicio, precio-de-distribuir]

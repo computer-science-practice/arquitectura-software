@@ -1,0 +1,148 @@
+---
+title: 'Topic 12. Microservices'
+description: 'Small services, each with its data and its team. What is gained, what is paid, what size to make them, how to leave a monolith little by little and why you hardly ever start here.'
+sidebar:
+  label: '12. Microservices'
+  order: 12
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Three years have gone by. Vencejo sells in forty cities, tickets from other companies too, and has eight teams. Sales, the large service, is touched by four teams at once. Releasing is a fight again.
+
+Now it is time to look at microservices. They have come **after** having the problem, not before.
+
+## What they are
+
+<Explica concepto="microservicio">
+
+A **microservice** is a service that does **a single business function**, has **its own data** and is released **without coordinating** with the others.
+
+</Explica>
+
+<Diagrama nombre="tema-12/micro" />
+
+<Explica concepto="datos-de-cada-servicio">
+
+**Each service's data belongs only to it.** Nobody else enters its database: you have to ask it for the data or listen to its events. It is the rule that makes everything else possible.
+
+</Explica>
+
+If two services read the same table, changing it forces both to be released at once. They are no longer independent.
+
+<Explica concepto="equipo-dueno">
+
+Each service has **one owning team**, which writes it, releases it and looks after it if it goes down. A team can have several services; a service cannot belong to several teams.
+
+</Explica>
+
+Conway's law rules here again: services end up looking like the teams. That is why they are designed at the same time.
+
+## What is gained and what is paid
+
+| Gained | Paid |
+|---|---|
+| Releasing one part without stopping or telling the rest | Many programs to release and watch |
+| Enlarging only what has load | The network in between: slow and with failures |
+| A failure does not bring everything down | Transactions between services disappear |
+| Choosing technology for each part | More things to know about |
+| Teams that do not wait for each other | Following a request through ten places |
+
+You saw everything in the right-hand column in topic 9. The next topics are, to a large extent, how to pay for it.
+
+<Explica concepto="antes-de-empezar">
+
+**Before starting**, three things are needed: releasing **automatically**, being able to **see** what happens in each service, and teams that take care of their own **right to the end**. Without them, each new service is a new problem.
+
+</Explica>
+
+## What size
+
+"Micro" is misleading. It is not measured in lines.
+
+<Explica concepto="motivos-para-dividir">
+
+There are **reasons to divide** a service when it holds parts that:
+
+- change at very different paces;
+- need to be enlarged separately;
+- must not go down together;
+- have data with different protection;
+- do unrelated things.
+
+</Explica>
+
+<Explica concepto="motivos-para-juntar">
+
+There are **reasons to join** two services when:
+
+- they have to change in **one transaction**;
+- they call each other **non-stop**;
+- almost every change touches **both**.
+
+</Explica>
+
+They are weighed up. Tickets and Seats change at once in each sale: they go together. Payments is separated, because it has card data, an auditor checks it and other companies use it.
+
+<Explica concepto="empezar-por-grandes">
+
+If in doubt, **start with large services**. Splitting one later is work. Joining two that already have separate databases is far more work.
+
+</Explica>
+
+### The distributed monolith
+
+<Explica concepto="monolito-distribuido">
+
+A **distributed monolith** is many services that **cannot be released separately**. It has the costs of spreading out and none of the advantages.
+
+</Explica>
+
+It is recognised by three signs:
+
+- to bring out something new, four services are released, and in order;
+- they share tables;
+- if one goes down, they all do, because they call each other in a chain.
+
+## Leaving the monolith little by little
+
+Redoing everything from scratch usually goes wrong. For two years there is nothing new, and the old system keeps changing meanwhile.
+
+<Explica concepto="sustituir-poco-a-poco">
+
+**Replacing little by little** means putting an entrance in front of the old system and moving functions **one at a time** to new services. The old part shrinks until it can be switched off, or until it is no longer a nuisance.
+
+</Explica>
+
+<Diagrama nombre="tema-12/sustituir" />
+
+The steps, for each function:
+
+1. Leave it well separated **inside** the monolith, as a module.
+2. Give it its own tables.
+3. Move it to a service and send it **part** of the requests.
+4. If it goes well, send it all of them. If not, going back means changing the entrance.
+5. **Delete** the old code. If it is not deleted, there are two systems forever.
+
+Which goes first? One that hurts, but not the most tangled. The first is for learning.
+
+## When not to
+
+<Explica concepto="microservicios-no">
+
+Microservices **are not worth it** with a small team, with a business whose shape is still changing or without automatic releases. A modular monolith gives almost all the tidiness without the network.
+
+</Explica>
+
+There is one more reason to wait. At the start you do not know where the boundaries are. Moving a boundary between modules takes an afternoon; between services, with their data, weeks.
+
+## What Vencejo does
+
+It moves **Payments** out, and this time there is a reason. It is the same service Iván returned to the monolith years ago, when it needed nothing different. Nora opens record 9 and writes number 14: "Replaces 9. Payments will be used by three other companies and goes through its own audit".
+
+The following year Discounts and Search move out, and Office is split into Timetables and Reports. What is left of Sales is now called Tickets, with the seats inside. With Customers and Notices, there are **eight services, not eighty**, and each has its reason written down.
+
+## Practice
+
+In the exercises you will look for reasons to divide and to join, spot distributed monoliths, put a gradual exit in order and say no quite a few times.

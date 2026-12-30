@@ -1,0 +1,6 @@
+nombre: { es: "Los datos de cada servicio son solo suyos", en: "Each service's data belongs only to it" }
+tipo: regla
+definicion:
+  es: "Nadie más entra en su base de datos: se los piden o escuchan sus eventos."
+  en: "Nobody else enters its database: they ask for the data or listen to its events."
+relacionados: [microservicio, tablas-de-cada-modulo, evento-con-datos]

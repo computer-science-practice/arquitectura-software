@@ -1,0 +1,6 @@
+nombre: { es: "Empezar por servicios grandes", en: "Start with large services" }
+tipo: regla
+definicion:
+  es: "En la duda, grandes: partir cuesta menos que juntar."
+  en: "If in doubt, large: splitting costs less than joining."
+relacionados: [basada-en-servicios, motivos-para-dividir]

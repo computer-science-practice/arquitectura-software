@@ -1,0 +1,6 @@
+nombre: { es: "Antes de empezar con microservicios", en: "Before starting with microservices" }
+tipo: regla
+definicion:
+  es: "Publicación automática, ver qué pasa en cada servicio y equipos que se ocupen de lo suyo."
+  en: "Automatic releases, seeing what happens in each service and teams that take care of their own."
+relacionados: [microservicios-no, seguir-una-peticion]

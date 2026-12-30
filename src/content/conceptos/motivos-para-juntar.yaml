@@ -1,0 +1,6 @@
+nombre: { es: "Motivos para juntar", en: "Reasons to join" }
+tipo: regla
+definicion:
+  es: "Una transacción común, llamadas sin parar o cambios que siempre tocan los dos."
+  en: "A shared transaction, non-stop calls or changes that always touch both."
+relacionados: [motivos-para-dividir, cambiar-juntos]

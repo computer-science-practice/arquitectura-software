@@ -1,0 +1,10 @@
+nombre: { es: "Sustituir poco a poco", en: "Replacing little by little" }
+tipo: metodo
+definicion:
+  es: "Una entrada delante del sistema viejo y las funciones, de una en una, a servicios nuevos."
+  en: "An entrance in front of the old system and functions moved, one at a time, to new services."
+alias: { es: ["Higuera estranguladora"], en: ["Strangler fig"] }
+relacionados: [monolito-modular, arquitectura-que-evoluciona]
+errores:
+  - es: "No borrar el código viejo: quedan dos sistemas para siempre."
+    en: "Not deleting the old code: two systems remain forever."

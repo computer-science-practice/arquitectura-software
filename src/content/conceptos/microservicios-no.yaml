@@ -1,0 +1,6 @@
+nombre: { es: "Cuándo no usar microservicios", en: "When not to use microservices" }
+tipo: regla
+definicion:
+  es: "Equipo pequeño, negocio que aún cambia de forma o publicación a mano."
+  en: "Small team, business still changing shape or manual releases."
+relacionados: [antes-de-empezar, monolito-modular]

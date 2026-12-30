@@ -1,0 +1,148 @@
+---
+title: 'Tema 12. Microservicios'
+description: 'Servicios pequeños, cada uno con sus datos y su equipo. Qué se gana, qué se paga, de qué tamaño hacerlos, cómo salir poco a poco de un monolito y por qué casi nunca se empieza por aquí.'
+sidebar:
+  label: '12. Microservicios'
+  order: 12
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Han pasado tres años. Vencejo vende en cuarenta ciudades, también billetes de otras compañías, y tiene ocho equipos. Venta, el servicio grande, lo tocan cuatro equipos a la vez. Publicar vuelve a ser una pelea.
+
+Ahora sí hay que mirar los microservicios. Han llegado **después** de tener el problema, y no antes.
+
+## Qué son
+
+<Explica concepto="microservicio">
+
+Un **microservicio** es un servicio que hace **una sola función del negocio**, tiene **sus propios datos** y se publica **sin coordinarse** con los demás.
+
+</Explica>
+
+<Diagrama nombre="tema-12/micro" />
+
+<Explica concepto="datos-de-cada-servicio">
+
+**Los datos de cada servicio son solo suyos.** Nadie más entra en su base de datos: hay que pedírselos o escuchar sus eventos. Es la regla que hace posible todo lo demás.
+
+</Explica>
+
+Si dos servicios leen la misma tabla, cambiarla obliga a publicar los dos a la vez. Ya no son independientes.
+
+<Explica concepto="equipo-dueno">
+
+Cada servicio tiene **un equipo dueño**, que lo escribe, lo publica y lo atiende si se cae. Un equipo puede llevar varios servicios; un servicio no puede ser de varios equipos.
+
+</Explica>
+
+Aquí manda otra vez la ley de Conway: los servicios acaban pareciéndose a los equipos. Por eso se diseñan a la vez.
+
+## Qué se gana y qué se paga
+
+| Se gana | Se paga |
+|---|---|
+| Publicar una parte sin parar ni avisar al resto | Muchos programas que publicar y vigilar |
+| Ampliar solo lo que tiene carga | La red en medio: lenta y con fallos |
+| Que un fallo no lo tire todo | Las transacciones entre servicios desaparecen |
+| Elegir tecnología en cada parte | Hay que saber de más cosas |
+| Equipos que no se esperan | Seguir una petición por diez sitios |
+
+Todo lo de la columna derecha lo viste en el tema 9. Los próximos temas son, en buena parte, cómo pagarlo.
+
+<Explica concepto="antes-de-empezar">
+
+**Antes de empezar** hacen falta tres cosas: publicar de forma **automática**, poder **ver** qué pasa en cada servicio y tener equipos que se ocupen de lo suyo **hasta el final**. Sin ellas, cada servicio nuevo es un problema nuevo.
+
+</Explica>
+
+## De qué tamaño
+
+"Micro" engaña. No se mide en líneas.
+
+<Explica concepto="motivos-para-dividir">
+
+Hay **motivos para dividir** un servicio cuando dentro conviven partes que:
+
+- cambian a ritmos muy distintos;
+- necesitan ampliarse por separado;
+- no deben caerse juntas;
+- tienen datos con distinta protección;
+- hacen cosas que no tienen que ver.
+
+</Explica>
+
+<Explica concepto="motivos-para-juntar">
+
+Hay **motivos para juntar** dos servicios cuando:
+
+- tienen que cambiar en **una transacción**;
+- se llaman **sin parar**;
+- casi todos los cambios tocan **los dos**.
+
+</Explica>
+
+Se ponen en la balanza. Billetes y Asientos cambian a la vez en cada venta: van juntos. Pagos se separa, porque tiene datos de tarjetas, lo revisa un auditor y lo usan otras compañías.
+
+<Explica concepto="empezar-por-grandes">
+
+En la duda, **empieza por servicios grandes**. Partir uno más tarde es trabajo. Juntar dos que ya tienen bases de datos separadas es mucho más trabajo.
+
+</Explica>
+
+### El monolito distribuido
+
+<Explica concepto="monolito-distribuido">
+
+Un **monolito distribuido** son muchos servicios que **no se pueden publicar por separado**. Tiene los costes de repartir y ninguna de sus ventajas.
+
+</Explica>
+
+Se reconoce por tres señales:
+
+- para sacar una novedad se publican cuatro servicios, y en orden;
+- comparten tablas;
+- si cae uno, caen todos, porque se llaman en cadena.
+
+## Salir poco a poco del monolito
+
+Rehacerlo todo de cero suele salir mal. Durante dos años no hay novedades, y el sistema viejo sigue cambiando mientras tanto.
+
+<Explica concepto="sustituir-poco-a-poco">
+
+**Sustituir poco a poco** es poner una entrada delante del sistema viejo y pasar las funciones **de una en una** a servicios nuevos. Lo viejo encoge hasta que se puede apagar, o hasta que ya no molesta.
+
+</Explica>
+
+<Diagrama nombre="tema-12/sustituir" />
+
+Los pasos, para cada función:
+
+1. Dejarla bien separada **dentro** del monolito, como un módulo.
+2. Darle sus tablas.
+3. Sacarla a un servicio y enviarle **una parte** de las peticiones.
+4. Si va bien, enviárselas todas. Si no, volver atrás es cambiar la entrada.
+5. **Borrar** el código viejo. Si no se borra, hay dos sistemas para siempre.
+
+¿Cuál va primero? Una que duela, pero no la más enredada. La primera sirve para aprender.
+
+## Cuándo no
+
+<Explica concepto="microservicios-no">
+
+Los microservicios **no compensan** con un equipo pequeño, con un negocio que aún cambia de forma o sin publicación automática. Un monolito modular da casi toda la limpieza sin la red.
+
+</Explica>
+
+Hay un motivo más para esperar. Al empezar no se sabe dónde están las fronteras. Mover una frontera entre módulos es una tarde; entre servicios, con sus datos, son semanas.
+
+## Lo que hace Vencejo
+
+Saca **Pagos**, y esta vez hay motivo. Es el mismo servicio que Iván devolvió al monolito años atrás, cuando no necesitaba nada distinto. Nora abre el registro 9 y escribe el 14: "Sustituye al 9. Pagos lo usarán otras tres compañías y pasa una auditoría propia".
+
+Al año siguiente salen Descuentos y Búsqueda, y Oficina se parte en Horarios e Informes. Lo que queda de Venta pasa a llamarse Billetes, con los asientos dentro. Con Clientes y Avisos, son **ocho servicios, y no ochenta**, y cada uno tiene un motivo apuntado.
+
+## Para practicar
+
+En los ejercicios buscarás motivos para dividir y para juntar, descubrirás monolitos distribuidos, ordenarás una salida poco a poco y dirás que no unas cuantas veces.

@@ -1,0 +1,6 @@
+nombre: { es: "Motivos para dividir", en: "Reasons to divide" }
+tipo: regla
+definicion:
+  es: "Ritmos de cambio, carga, fallos o protección distintos, o trabajos que no tienen que ver."
+  en: "Different paces of change, load, failures or protection, or unrelated jobs."
+relacionados: [motivos-para-juntar, caracteristicas-por-quantum]

@@ -1,0 +1,52 @@
+tipo: arquitectura
+piezas:
+  bil:
+    nombre: Billetes|Tickets
+    en:
+    - 0.0
+    - 0.0
+  pag:
+    nombre: Pagos|Payments
+    en:
+    - 1.5
+    - 0.0
+  des:
+    nombre: Descuentos|Discounts
+    en:
+    - 3.0
+    - 0.0
+  b1:
+    tipo: base
+    nombre: Sus datos|Its data
+    en:
+    - 0.0
+    - 1.2
+  b2:
+    tipo: base
+    nombre: Sus datos|Its data
+    en:
+    - 1.5
+    - 1.2
+  b3:
+    tipo: base
+    nombre: Sus datos|Its data
+    en:
+    - 3.0
+    - 1.2
+llamadas:
+- de: bil
+  a: pag
+- de: bil
+  a: b1
+- de: pag
+  a: b2
+- de: des
+  a: b3
+- de: bil
+  a: des
+  tipo: mensaje
+  por:
+  - - 0.0
+    - -0.8
+  - - 3.0
+    - -0.8

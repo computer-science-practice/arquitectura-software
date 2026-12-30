@@ -1,0 +1,9 @@
+nombre: { es: "Microservicio", en: "Microservice" }
+tipo: definicion
+definicion:
+  es: "Servicio que hace una sola función del negocio, con sus propios datos, y se publica sin coordinarse."
+  en: "A service that does a single business function, with its own data, and is released without coordinating."
+relacionados: [datos-de-cada-servicio, equipo-dueno, basada-en-servicios]
+errores:
+  - es: "Medir el tamaño en líneas de código."
+    en: "Measuring the size in lines of code."

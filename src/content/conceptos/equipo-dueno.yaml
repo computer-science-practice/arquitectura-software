@@ -1,0 +1,6 @@
+nombre: { es: "Un equipo dueño", en: "One owning team" }
+tipo: regla
+definicion:
+  es: "Escribe el servicio, lo publica y lo atiende si se cae."
+  en: "It writes the service, releases it and looks after it if it goes down."
+relacionados: [ley-de-conway, microservicio]
