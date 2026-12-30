@@ -1,0 +1,9 @@
+nombre: { es: "Decidir y aplicar", en: "Deciding and applying" }
+tipo: regla
+definicion:
+  es: "Al decidir se comprueban las reglas; al aplicar, no se comprueba nada ni se hace nada fuera."
+  en: "When deciding, rules are checked; when applying, nothing is checked and nothing is done outside."
+relacionados: [reconstruir]
+errores:
+  - es: "Mandar un correo al aplicar un evento: se repetiría cada vez."
+    en: "Sending an email when applying an event: it would repeat every time."

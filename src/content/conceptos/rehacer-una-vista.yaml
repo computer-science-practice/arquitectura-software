@@ -1,0 +1,6 @@
+nombre: { es: "Rehacer una vista", en: "Rebuilding a view" }
+tipo: metodo
+definicion:
+  es: "Tirarla y leer los eventos desde el principio, para corregirla o contestar algo nuevo."
+  en: "Throwing it away and reading the events from the beginning, to fix it or answer something new."
+relacionados: [vista-desde-eventos]

@@ -1,0 +1,6 @@
+nombre: { es: "Reconstruir", en: "Rebuilding" }
+tipo: metodo
+definicion:
+  es: "Empezar de cero y aplicar los eventos en orden; los mismos eventos dan el mismo estado."
+  en: "Starting from zero and applying the events in order; the same events give the same state."
+relacionados: [foto-del-estado, decidir-y-aplicar]

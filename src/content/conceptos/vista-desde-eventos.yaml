@@ -1,0 +1,7 @@
+nombre: { es: "Vista hecha con eventos", en: "View made from events" }
+tipo: definicion
+definicion:
+  es: "Una tabla que se pone al día con cada evento para contestar una pregunta."
+  en: "A table updated with each event to answer a question."
+alias: { es: ["Proyección"], en: ["Projection"] }
+relacionados: [rehacer-una-vista, coherencia-final]

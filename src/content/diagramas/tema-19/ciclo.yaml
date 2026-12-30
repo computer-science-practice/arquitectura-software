@@ -1,0 +1,28 @@
+tipo: secuencia
+participantes:
+  v:
+    nombre: Viajera|Passenger
+    actor: true
+  b: Billetes|Tickets
+  h: Historia del 88|History of 88
+mensajes:
+- de: v
+  a: b
+  texto: anula el 88|cancel 88
+- de: b
+  a: h
+  texto: lee|read
+- de: h
+  a: b
+  texto: eventos 1, 2 y 3|events 1, 2 and 3
+  tipo: respuesta
+- de: b
+  a: b
+  texto: reconstruye y decide|rebuild and decide
+- de: b
+  a: h
+  texto: 'añade el 4: anulado|add 4: cancelled'
+- de: b
+  a: v
+  texto: anulado|cancelled
+  tipo: respuesta

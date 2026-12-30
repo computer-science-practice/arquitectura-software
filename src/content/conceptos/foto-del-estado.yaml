@@ -1,0 +1,6 @@
+nombre: { es: "Foto del estado", en: "Snapshot" }
+tipo: metodo
+definicion:
+  es: "El estado hasta un evento; se aplican solo los siguientes, y se puede borrar y rehacer."
+  en: "The state up to one event; only later ones are applied, and it can be deleted and remade."
+relacionados: [reconstruir]

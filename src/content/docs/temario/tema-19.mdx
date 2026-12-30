@@ -1,0 +1,166 @@
+---
+title: 'Tema 19. Guardar los eventos'
+description: 'Guardar todo lo que ha pasado en vez de cómo está ahora: cómo se calcula el estado, para qué sirven las fotos y las vistas, y cuándo no compensa.'
+sidebar:
+  label: '19. Guardar los eventos'
+  order: 19
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Una viajera reclama: pagó 32 € y en su billete pone 24 €. En la base de datos de Billetes hay una fila: `billete 88 · 24 €`. Nada más. ¿Se cambió el precio? ¿Cuándo? ¿Se le devolvieron 8 €? Nadie lo sabe. Cada cambio ha borrado el anterior.
+
+## Guardar lo que ha pasado
+
+<Explica concepto="guardar-los-eventos">
+
+**Guardar los eventos** (*event sourcing*) es apuntar **cada cambio** como un evento, uno detrás de otro, en vez de guardar solo cómo está ahora. El estado **se calcula** a partir de ellos.
+
+</Explica>
+
+| Solo el estado | Los eventos |
+|---|---|
+| Billete 88: 24 € | 1. Vendido por 32 € |
+| | 2. Aplicado descuento de familia, -8 € |
+| | 3. Devueltos 8 € |
+
+Un banco lo hace así desde siempre. Tu cuenta es la lista de movimientos, y el saldo es una suma.
+
+<Explica concepto="solo-se-anade">
+
+En el **almacén de eventos** solo se **añade**. No se cambia ni se borra lo escrito. Si hubo un error, se apunta **otro evento** que lo corrige.
+
+</Explica>
+
+<Explica concepto="historia-de-un-agregado">
+
+Cada agregado tiene **su propia historia**, numerada: 1, 2, 3… Para saber cómo está el billete 88 solo se leen los eventos del 88.
+
+</Explica>
+
+No es lo mismo que los eventos del tema 17. Aquellos **avisan** a otros servicios y después sobran. Estos **son los datos**, y no salen de casa tal cual.
+
+## Calcular el estado
+
+<Explica concepto="reconstruir">
+
+**Reconstruir** un agregado es empezar de cero y **aplicar sus eventos en orden**. Los mismos eventos dan siempre el mismo estado.
+
+</Explica>
+
+```java
+sealed interface Evento {
+    record Vendido(int centimos) implements Evento {}
+    record Rebajado(int centimos) implements Evento {}
+    record Anulado() implements Evento {}
+}
+
+record Billete(int precio, boolean anulado) {
+
+    static Billete reconstruye(List<Evento> historia) {
+        var billete = new Billete(0, false);
+        for (var evento : historia) {
+            billete = billete.aplica(evento);
+        }
+        return billete;
+    }
+
+    Billete aplica(Evento evento) {
+        return switch (evento) {
+            case Evento.Vendido v -> new Billete(v.centimos(), false);
+            case Evento.Rebajado r -> new Billete(precio - r.centimos(), anulado);
+            case Evento.Anulado a -> new Billete(precio, true);
+        };
+    }
+}
+```
+
+<Explica concepto="decidir-y-aplicar">
+
+**Decidir** y **aplicar** son cosas distintas. Al decidir se comprueban las reglas y puede salir "no". Al aplicar no se comprueba nada: eso **ya pasó**.
+
+</Explica>
+
+Tampoco se manda un correo al aplicar. Reconstruir el billete 88 mil veces no puede enviar mil correos.
+
+<Diagrama nombre="tema-19/ciclo" />
+
+Si dos personas cambian el 88 a la vez, las dos quieren añadir el evento 4. Solo entra uno; la otra vuelve a leer y decide de nuevo. Es el número de versión del tema 15, y aquí sale gratis.
+
+## Que no sea lento
+
+Un billete tiene cinco eventos. La cuenta de una empresa que compra a diario tiene 40 000.
+
+<Explica concepto="foto-del-estado">
+
+Una **foto** (*snapshot*) guarda el estado hasta un evento. Para reconstruir se parte de la foto y se aplican **solo los siguientes**. Se puede borrar y volver a hacer: la verdad siguen siendo los eventos.
+
+</Explica>
+
+Con una foto en el 39 900 solo se leen 100. Pero no la pongas de entrada: unos cientos de eventos se leen en un momento.
+
+<Explica concepto="vista-desde-eventos">
+
+Una **vista** (*proyección*) es una tabla hecha **a partir de los eventos** para contestar una pregunta: "billetes de mañana a Soria". Se pone al día con cada evento nuevo, un poco después.
+
+</Explica>
+
+Sin vistas habría que reconstruir todos los billetes para saber cuáles van a Soria.
+
+<Explica concepto="rehacer-una-vista">
+
+Una vista se puede **tirar y rehacer** leyendo los eventos desde el principio. Así se corrige un error, o se contesta una pregunta **que nadie había hecho** cuando ocurrieron.
+
+</Explica>
+
+"¿Cuánta gente anula en la última hora?" Con los eventos guardados, se calcula también para el año pasado.
+
+## Los eventos envejecen
+
+<Explica concepto="eventos-antiguos">
+
+Los eventos de hace cinco años **siguen teniendo que leerse**. Se añaden campos con un valor por defecto o, al leer, se **traduce** el formato viejo al nuevo. No se reescribe lo guardado.
+
+</Explica>
+
+<Explica concepto="datos-personales-en-eventos">
+
+Hay leyes, como el RGPD, que dan derecho a **borrar datos personales**, y aquí no se borra nada. Lo mejor es **no meterlos** en el evento: se guarda un identificador, y el nombre, en una tabla que sí se puede borrar.
+
+</Explica>
+
+Otra manera es cifrar los datos de cada persona con su propia clave y tirar la clave cuando lo pida. Conviene consultarlo antes con quien sepa de leyes.
+
+## Cuándo sí y cuándo no
+
+<Explica concepto="cuando-guardar-eventos">
+
+Compensa cuando **la historia vale**: dinero, reclamaciones, auditorías, o reglas que dependen de lo que pasó antes. No compensa para fichas que solo se leen y se cambian.
+
+</Explica>
+
+| Se gana | Se paga |
+|---|---|
+| Saber qué pasó y por qué | Más código, y una manera de pensar nueva |
+| Volver a cualquier momento | Vistas que van un poco por detrás |
+| Preguntas nuevas sobre datos viejos | Formatos antiguos para siempre |
+| Añadir es rápido | Corregir un error es más trabajo |
+
+<Explica concepto="registro-de-cambios">
+
+Si solo hace falta saber **quién cambió qué**, basta un **registro de cambios**: el estado se guarda como siempre y, en la misma transacción, se apunta una línea. Es mucho más barato, pero la verdad sigue siendo el estado.
+
+</Explica>
+
+Tampoco es todo o nada. Se elige **para una parte**, no para el sistema entero.
+
+## Lo que hace Vencejo
+
+Nora guarda los eventos solo en **Pagos**, donde cada céntimo se discute y pasa una auditoría. En Billetes pone un registro de cambios. En Clientes, nada: es una ficha.
+
+A la siguiente reclamación, Iván lee la historia del pago en voz alta por teléfono. Tarda un minuto.
+
+## Para practicar
+
+En los ejercicios calcularás estados a partir de sus eventos, elegirás entre foto, vista y registro de cambios, y decidirás dónde compensa guardar la historia.

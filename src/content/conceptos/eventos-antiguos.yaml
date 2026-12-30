@@ -1,0 +1,6 @@
+nombre: { es: "Eventos antiguos", en: "Old events" }
+tipo: regla
+definicion:
+  es: "Hay que poder leerlos siempre: se dan valores por defecto o se traducen al leer."
+  en: "They must always be readable: default values are given or they are translated on reading."
+relacionados: [cambio-compatible, solo-se-anade]

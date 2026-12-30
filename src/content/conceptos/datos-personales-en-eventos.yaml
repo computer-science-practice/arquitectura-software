@@ -1,0 +1,6 @@
+nombre: { es: "Datos personales en eventos", en: "Personal data in events" }
+tipo: regla
+definicion:
+  es: "Se guarda un identificador, y los datos, en una tabla que sí se puede borrar."
+  en: "An identifier is stored, and the data goes in a table that can be deleted from."
+relacionados: [solo-se-anade]

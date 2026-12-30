@@ -1,0 +1,6 @@
+nombre: { es: "Cuándo guardar los eventos", en: "When to use event sourcing" }
+tipo: regla
+definicion:
+  es: "Cuando la historia vale: dinero, reclamaciones, auditorías; no para fichas que se leen y se cambian."
+  en: "When history has value: money, complaints, audits; not for records that are read and changed."
+relacionados: [registro-de-cambios]

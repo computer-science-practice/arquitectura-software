@@ -1,0 +1,6 @@
+nombre: { es: "Historia de un agregado", en: "An aggregate's history" }
+tipo: definicion
+definicion:
+  es: "Los eventos de un solo agregado, numerados; el número evita que dos añadan a la vez."
+  en: "The events of a single aggregate, numbered; the number stops two from adding at once."
+relacionados: [agregado, version-del-agregado]

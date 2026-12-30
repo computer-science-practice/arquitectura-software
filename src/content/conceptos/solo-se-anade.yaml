@@ -1,0 +1,6 @@
+nombre: { es: "Solo se añade", en: "Only adding" }
+tipo: regla
+definicion:
+  es: "Lo escrito no se cambia ni se borra; un error se corrige con otro evento."
+  en: "What is written is not changed or deleted; a mistake is corrected with another event."
+relacionados: [guardar-los-eventos, compensacion]

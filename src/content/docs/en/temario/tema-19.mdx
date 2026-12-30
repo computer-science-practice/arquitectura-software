@@ -1,0 +1,166 @@
+---
+title: 'Topic 19. Storing the events'
+description: 'Storing everything that has happened instead of how things stand now: how the state is worked out, what snapshots and views are for, and when it is not worth it.'
+sidebar:
+  label: '19. Storing the events'
+  order: 19
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+A passenger complains: they paid €32 and their ticket says €24. In the Tickets database there is one row: `ticket 88 · €24`. Nothing else. Was the price changed? When? Were they refunded €8? Nobody knows. Each change has erased the previous one.
+
+## Storing what has happened
+
+<Explica concepto="guardar-los-eventos">
+
+**Event sourcing** means noting **each change** as an event, one after another, instead of storing only how things stand now. The state **is worked out** from them.
+
+</Explica>
+
+| Only the state | The events |
+|---|---|
+| Ticket 88: €24 | 1. Sold for €32 |
+| | 2. Family discount applied, -€8 |
+| | 3. €8 refunded |
+
+A bank has always done it this way. Your account is the list of movements, and the balance is a sum.
+
+<Explica concepto="solo-se-anade">
+
+In the **event store** you only **add**. What is written is not changed or deleted. If there was a mistake, **another event** is noted to correct it.
+
+</Explica>
+
+<Explica concepto="historia-de-un-agregado">
+
+Each aggregate has **its own history**, numbered: 1, 2, 3… To know how ticket 88 stands, only the events of 88 are read.
+
+</Explica>
+
+This is not the same as the events in topic 17. Those **tell** other services and are then no longer needed. These **are the data**, and do not leave home as they are.
+
+## Working out the state
+
+<Explica concepto="reconstruir">
+
+**Rebuilding** an aggregate means starting from zero and **applying its events in order**. The same events always give the same state.
+
+</Explica>
+
+```java
+sealed interface Event {
+    record Sold(int cents) implements Event {}
+    record Reduced(int cents) implements Event {}
+    record Cancelled() implements Event {}
+}
+
+record Ticket(int price, boolean cancelled) {
+
+    static Ticket rebuild(List<Event> history) {
+        var ticket = new Ticket(0, false);
+        for (var event : history) {
+            ticket = ticket.apply(event);
+        }
+        return ticket;
+    }
+
+    Ticket apply(Event event) {
+        return switch (event) {
+            case Event.Sold s -> new Ticket(s.cents(), false);
+            case Event.Reduced r -> new Ticket(price - r.cents(), cancelled);
+            case Event.Cancelled c -> new Ticket(price, true);
+        };
+    }
+}
+```
+
+<Explica concepto="decidir-y-aplicar">
+
+**Deciding** and **applying** are different things. When deciding, the rules are checked and the answer may be "no". When applying, nothing is checked: it **has already happened**.
+
+</Explica>
+
+Nor is an email sent when applying. Rebuilding ticket 88 a thousand times cannot send a thousand emails.
+
+<Diagrama nombre="tema-19/ciclo" />
+
+If two people change 88 at once, both want to add event 4. Only one gets in; the other reads again and decides afresh. It is the version number from topic 15, and here it comes for free.
+
+## Keeping it fast
+
+A ticket has five events. The account of a company that buys every day has 40 000.
+
+<Explica concepto="foto-del-estado">
+
+A **snapshot** stores the state up to one event. To rebuild, you start from the snapshot and apply **only the later ones**. It can be deleted and made again: the events are still the truth.
+
+</Explica>
+
+With a snapshot at 39 900, only 100 are read. But do not add one from the start: a few hundred events are read in no time.
+
+<Explica concepto="vista-desde-eventos">
+
+A **view** (*projection*) is a table made **from the events** to answer a question: "tomorrow's tickets to Soria". It is updated with each new event, a little later.
+
+</Explica>
+
+Without views, every ticket would have to be rebuilt to know which ones go to Soria.
+
+<Explica concepto="rehacer-una-vista">
+
+A view can be **thrown away and rebuilt** by reading the events from the beginning. That is how you fix a mistake, or answer a question **nobody had asked** when they happened.
+
+</Explica>
+
+"How many people cancel in the last hour?" With the events stored, it can be worked out for last year too.
+
+## Events grow old
+
+<Explica concepto="eventos-antiguos">
+
+Events from five years ago **still have to be read**. Fields are added with a default value or, on reading, the old format is **translated** to the new one. What is stored is not rewritten.
+
+</Explica>
+
+<Explica concepto="datos-personales-en-eventos">
+
+There are laws, such as the GDPR, that give a right to **erase personal data**, and here nothing is erased. The best thing is **not to put it** in the event: an identifier is stored, and the name goes in a table that can be deleted from.
+
+</Explica>
+
+Another way is to encrypt each person's data with its own key and throw the key away on request. It is wise to check first with someone who knows the law.
+
+## When to and when not to
+
+<Explica concepto="cuando-guardar-eventos">
+
+It is worth it when **the history has value**: money, complaints, audits, or rules that depend on what happened before. It is not worth it for records that are only read and changed.
+
+</Explica>
+
+| You gain | You pay |
+|---|---|
+| Knowing what happened and why | More code, and a new way of thinking |
+| Going back to any moment | Views that lag a little behind |
+| New questions about old data | Old formats forever |
+| Adding is fast | Fixing a mistake takes more work |
+
+<Explica concepto="registro-de-cambios">
+
+If you only need to know **who changed what**, a **change log** is enough: the state is stored as usual and, in the same transaction, a line is noted. It is far cheaper, but the state is still the truth.
+
+</Explica>
+
+It is not all or nothing either. It is chosen **for one part**, not for the whole system.
+
+## What Vencejo does
+
+Nora stores events only in **Payments**, where every cent is argued over and audits take place. In Tickets she adds a change log. In Customers, nothing: it is a record.
+
+At the next complaint, Iván reads the payment's history aloud over the phone. It takes a minute.
+
+## Practice
+
+In the exercises you will work out states from their events, choose between snapshot, view and change log, and decide where storing the history is worth it.

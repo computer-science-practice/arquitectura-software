@@ -1,0 +1,6 @@
+nombre: { es: "Registro de cambios", en: "Change log" }
+tipo: metodo
+definicion:
+  es: "El estado se guarda como siempre y se apunta además quién cambió qué; es más barato."
+  en: "The state is stored as usual and who changed what is also noted; it is cheaper."
+relacionados: [cuando-guardar-eventos, guardar-los-eventos]

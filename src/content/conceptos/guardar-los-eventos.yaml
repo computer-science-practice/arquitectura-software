@@ -1,0 +1,13 @@
+nombre: { es: "Guardar los eventos", en: "Event sourcing" }
+tipo: definicion
+definicion:
+  es: "Apuntar cada cambio como un evento y calcular el estado a partir de ellos."
+  en: "Noting each change as an event and working out the state from them."
+ejemplo:
+  es: "Una cuenta: los movimientos se guardan y el saldo se suma."
+  en: "An account: the movements are stored and the balance is added up."
+alias: { es: ["Event sourcing"], en: ["Event-sourced model"] }
+relacionados: [reconstruir, solo-se-anade]
+errores:
+  - es: "Confundirlo con publicar eventos para avisar a otros."
+    en: "Confusing it with publishing events to tell others."
