@@ -1,0 +1,54 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- contenedor
+- orquestador-no
+- contenedor-o-maquina-virtual
+- varios-a-la-vez
+enunciado:
+  es: ¿Es cierto?
+  en: Is it true?
+grupos:
+- id: cie
+  nombre:
+    es: Cierto
+    en: 'True'
+- id: fal
+  nombre:
+    es: Falso
+    en: 'False'
+elementos:
+- texto:
+    es: Un monolito puede ir en un contenedor
+    en: A monolith can go in a container
+  grupo: cie
+  porque:
+    es: Es solo otra manera de empaquetar.
+    en: It is just another way of packaging.
+- texto:
+    es: Un contenedor suele arrancar antes que una máquina virtual
+    en: A container usually starts sooner than a virtual machine
+  grupo: cie
+  porque:
+    es: No arranca otro sistema operativo.
+    en: It does not start another operating system.
+- texto:
+    es: Si usas contenedores, necesitas Kubernetes
+    en: If you use containers, you need Kubernetes
+  grupo: fal
+  porque:
+    es: Con pocos basta Compose o una plataforma.
+    en: With few, Compose or a platform is enough.
+- texto:
+    es: Los contenedores de C4 son los de Docker
+    en: C4's containers are Docker's
+  grupo: fal
+  porque:
+    es: Son partes de un dibujo.
+    en: They are parts of a drawing.
+pistas:
+- es: 'Son dos temas distintos: empaquetar y dirigir.'
+  en: 'They are two separate matters: packaging and conducting.'
+explicacion:
+  es: Empieza por lo más sencillo que sirva.
+  en: Start with the simplest thing that works.

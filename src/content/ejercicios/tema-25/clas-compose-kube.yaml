@@ -1,0 +1,52 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- varios-a-la-vez
+- orquestador
+enunciado:
+  es: ¿Lo hacen los dos, Compose en una máquina y un orquestador en muchas?
+  en: Do both do it, Compose on one machine and an orchestrator on many?
+grupos:
+- id: dos
+  nombre:
+    es: Los dos
+    en: Both
+- id: orq
+  nombre:
+    es: Solo el orquestador
+    en: Only the orchestrator
+elementos:
+- texto:
+    es: Llamar a otro contenedor por su nombre
+    en: Calling another container by its name
+  grupo: dos
+  porque:
+    es: Los dos lo permiten.
+    en: Both allow it.
+- texto:
+    es: Pasar los contenedores a otra máquina si se rompe una
+    en: Moving the containers to another machine if one breaks
+  grupo: orq
+  porque:
+    es: Compose solo conoce la suya.
+    en: Compose only knows its own.
+- texto:
+    es: Describir los contenedores en un archivo
+    en: Describing the containers in a file
+  grupo: dos
+  porque:
+    es: Los dos se guardan con el código.
+    en: Both are kept with the code.
+- texto:
+    es: Elegir la máquina con más sitio
+    en: Choosing the machine with most room
+  grupo: orq
+  porque:
+    es: Para eso hacen falta varias.
+    en: That needs several.
+pistas:
+- es: ¿Hace falta más de una máquina?
+  en: Is more than one machine needed?
+explicacion:
+  es: La diferencia está en el número de máquinas.
+  en: The difference lies in the number of machines.

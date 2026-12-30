@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- vivo-o-listo
+- estado-deseado
+enunciado:
+  es: Un servicio tarda 50 segundos en arrancar. "¿Estás viva?" se pregunta desde el segundo 10, y a los
+    30 segundos de fallos se reinicia. ¿Qué pasará?
+  en: A service takes 50 seconds to start. "Are you alive?" is asked from second 10, and after 30 seconds
+    of failures it is restarted. What will happen?
+opciones:
+- texto:
+    es: Arrancará a la segunda, porque ya tiene los datos cargados
+    en: It will start on the second try, with its data already loaded
+  porque:
+    es: Cada vez empieza de cero.
+    en: Each time it starts from zero.
+- texto:
+    es: Se reiniciará siempre antes de acabar de arrancar
+    en: It will always be restarted before it finishes starting
+  correcta: true
+  porque:
+    es: Lo cierran en el segundo 40.
+    en: It is closed at second 40.
+- texto:
+    es: El orquestador aprenderá cuánto tarda y esperará más
+    en: The orchestrator will learn how long it takes and wait
+  porque:
+    es: Hace lo que se le ha dicho.
+    en: It does what it was told.
+- texto:
+    es: Atenderá llamadas a medias desde el segundo 10
+    en: It will half serve calls from second 10
+  porque:
+    es: Aún no está lista.
+    en: It is not ready yet.
+pistas:
+- es: ¿En qué segundo se reinicia?
+  en: At which second is it restarted?
+explicacion:
+  es: Se le da más tiempo al principio, antes de preguntar si vive.
+  en: Give it more time at first, before asking whether it is alive.

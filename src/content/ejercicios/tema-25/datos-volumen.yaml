@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- contenedor-desechable
+enunciado:
+  es: Una base de datos va en un contenedor con un **volumen**. Se cambia el contenedor por otro con la
+    misma versión. ¿Qué pasa con los datos?
+  en: A database runs in a container with a **volume**. The container is swapped for another of the same
+    version. What happens to the data?
+opciones:
+- texto:
+    es: Hay que copiarlos a mano de uno a otro
+    en: They must be copied by hand from one to the other
+  porque:
+    es: No se han movido.
+    en: They have not moved.
+- texto:
+    es: Pasan a formar parte de la imagen de la base
+    en: They become part of the database image
+  porque:
+    es: La imagen no cambia.
+    en: The image does not change.
+- texto:
+    es: Se pierden, como todo lo de un contenedor
+    en: They are lost, like everything in a container
+  porque:
+    es: Solo lo que estaba dentro.
+    en: Only what was inside.
+- texto:
+    es: 'Siguen ahí: el nuevo usa el mismo volumen'
+    en: 'They are still there: the new one uses the same volume'
+  correcta: true
+  porque:
+    es: El volumen no es parte del contenedor.
+    en: The volume is not part of the container.
+pistas:
+- es: ¿Dónde estaban escritos?
+  en: Where were they written?
+explicacion:
+  es: 'Un volumen no sustituye a las copias de seguridad: si borras algo, se borra.'
+  en: 'A volume does not replace backups: if you delete something, it is deleted.'

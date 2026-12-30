@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- pedir-y-limitar
+- compartimentos
+enunciado:
+  es: Informes, sin límites, comparte máquina con Pagos. Un informe enorme se come la memoria. ¿A quién
+    afecta?
+  en: Reports, with no limits, shares a machine with Payments. A huge report eats up the memory. Who is
+    affected?
+opciones:
+- texto:
+    es: También a Pagos, que no ha hecho nada
+    en: Payments too, which did nothing
+  correcta: true
+  porque:
+    es: Comparten la máquina.
+    en: They share the machine.
+- texto:
+    es: 'Solo a Informes: los contenedores están aislados'
+    en: 'Only Reports: containers are isolated'
+  porque:
+    es: Aislados, pero con la misma memoria.
+    en: Isolated, but with the same memory.
+- texto:
+    es: 'A nadie: la memoria la da el orquestador'
+    en: 'Nobody: the orchestrator provides the memory'
+  porque:
+    es: La memoria es la de la máquina.
+    en: Memory is the machine's.
+- texto:
+    es: A los servicios de las demás máquinas
+    en: The services on the other machines
+  porque:
+    es: Cada una tiene la suya.
+    en: Each has its own.
+pistas:
+- es: ¿Qué comparten dos contenedores vecinos?
+  en: What do two neighbouring containers share?
+explicacion:
+  es: Un límite es un compartimento del barco.
+  en: A limit is one of the ship's compartments.

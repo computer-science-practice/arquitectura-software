@@ -50,3 +50,4 @@ Al final de cada tema hay unos pocos para justificar una decisión por escrito, 
 ## Llevarlo a producción
 
 24. [DevOps, integración y entrega continuas](tema-24/) · [examen](tema-24/examen/)
+25. [Contenedores y orquestación](tema-25/) · [examen](tema-25/examen/)

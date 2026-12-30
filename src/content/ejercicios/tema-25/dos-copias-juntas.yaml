@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- estado-deseado
+- disponibilidad
+enunciado:
+  es: Pagos tiene tres copias y se para una máquina. Pagos deja de funcionar dos minutos. ¿Cómo puede
+    ser?
+  en: Payments has three copies and one machine stops. Payments is down for two minutes. How can that
+    be?
+opciones:
+- texto:
+    es: Las tres estaban en esa máquina
+    en: All three were on that machine
+  correcta: true
+  porque:
+    es: Nadie pidió separarlas.
+    en: Nobody asked to keep them apart.
+- texto:
+    es: Con tres copias, si falla una fallan las otras
+    en: With three copies, if one fails so do the rest
+  porque:
+    es: Son independientes.
+    en: They are independent.
+- texto:
+    es: El orquestador para el servicio si falta una máquina
+    en: The orchestrator stops the service if a machine is missing
+  porque:
+    es: Al revés, lo mantiene.
+    en: On the contrary, it keeps it up.
+- texto:
+    es: Las copias nuevas tardan siempre dos minutos en morir
+    en: New copies always take two minutes to die
+  porque:
+    es: No explica la parada.
+    en: That does not explain the outage.
+pistas:
+- es: ¿Dónde estaban?
+  en: Where were they?
+explicacion:
+  es: Se le dice al orquestador que las reparta entre máquinas.
+  en: You tell the orchestrator to spread them over machines.

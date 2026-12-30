@@ -1,0 +1,80 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- orquestador-no
+- varios-a-la-vez
+- contenedor
+- crecer-solo
+enunciado:
+  es: 'Una empresa de cuatro programadores lleva la web de matrículas de 30 academias: un monolito con
+    su base, instalado a mano en un servidor. Una semana al año, en septiembre, hay veinte veces más gente.
+    Han leído que "hay que pasar a Kubernetes". Di qué problema tienen de verdad, si usarías contenedores,
+    si usarías un orquestador, cómo pasarías septiembre y qué te haría cambiar de idea.'
+  en: 'A company of four programmers runs the enrolment website for 30 academies: a monolith with its
+    database, installed by hand on one server. One week a year, in September, there are twenty times more
+    people. They have read that "you must move to Kubernetes". Say what their real problem is, whether
+    you would use containers, whether you would use an orchestrator, how you would get through September
+    and what would change your mind.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 120
+  max: 220
+criterios:
+- es: Separa el problema de instalar del de aguantar septiembre
+  en: It separates the installing problem from coping with September
+- es: Decide sobre los contenedores con un motivo
+  en: It decides on containers with a reason
+- es: Decide sobre el orquestador pensando en quién lo cuida
+  en: It decides on the orchestrator considering who looks after it
+- es: Mira si la base aguanta y que no se guarde nada dentro
+  en: It checks that the database copes and nothing is kept inside
+- es: Dice qué le haría cambiar de idea
+  en: It says what would change its mind
+ejemplo:
+  es: 'Veo dos problemas. Uno es de todo el año: está instalado a mano, y si se rompe el servidor nadie
+    sabe rehacerlo deprisa. El otro dura una semana.
+
+
+    Para el primero usaría contenedores. El monolito va muy bien en uno, no hace falta dividirlo. Con
+    un Dockerfile, la línea crea la imagen y arranca igual en todas partes.
+
+
+    No pondría Kubernetes. Son cuatro personas y un programa. Tendrían otro sistema que aprender y cuidar
+    durante once meses y medio para usarlo dos semanas. Buscaría una plataforma a la que se le da la imagen
+    y ella la ejecuta, con más o menos copias.
+
+
+    Para septiembre, antes comprobaría dos cosas. Que el programa no guarda nada dentro, como los documentos
+    de las matrículas, porque habrá varias copias. Y que la base aguanta: haría una prueba en julio, con
+    gente inventada. Si se atasca, más copias no ayudarían, y contrataría una base mayor ese mes.
+
+
+    Cambiaría de idea si tuvieran muchos más programas, varios equipos y alguien que supiera llevarlo.'
+  en: 'I see two problems. One lasts all year: it is installed by hand, and if the server breaks nobody
+    knows how to rebuild it quickly. The other lasts a week.
+
+
+    For the first I would use containers. The monolith does very well in one, there is no need to split
+    it. With a Dockerfile, the pipeline creates the image and it starts the same everywhere.
+
+
+    I would not use Kubernetes. They are four people and one program. They would have another system to
+    learn and look after for eleven and a half months to use it for two weeks. I would look for a platform
+    that is given the image and runs it, with more or fewer copies.
+
+
+    For September, I would first check two things. That the program keeps nothing inside, such as enrolment
+    documents, because there will be several copies. And that the database copes: I would run a test in
+    July, with made-up people. If it jams, more copies would not help, and I would hire a bigger database
+    that month.
+
+
+    I would change my mind if they had many more programs, several teams and someone who knew how to run
+    it.'
+pistas:
+- es: ¿Cuántas semanas al año hace falta cada cosa?
+  en: How many weeks a year is each thing needed?
+explicacion:
+  es: Una herramienta buena para otros puede ser una carga para ti.
+  en: A tool that is good for others can be a burden for you.

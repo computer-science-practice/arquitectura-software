@@ -1,0 +1,52 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- estado-deseado
+- version-fijada
+enunciado:
+  es: Hay 4 copias de la 2.1 y no cambia nada más. ¿Hace algo el orquestador?
+  en: There are 4 copies of 2.1 and nothing else changes. Does the orchestrator do anything?
+grupos:
+- id: si
+  nombre:
+    es: Sí
+    en: 'Yes'
+- id: 'no'
+  nombre:
+    es: 'No'
+    en: 'No'
+elementos:
+- texto:
+    es: Se guarda la 2.2 en el registro, y nada más
+    en: 2.2 is stored in the registry, and nothing else
+  grupo: 'no'
+  porque:
+    es: Nadie la ha pedido.
+    en: Nobody has asked for it.
+- texto:
+    es: El archivo pasa a pedir la 2.2
+    en: The file now asks for 2.2
+  grupo: si
+  porque:
+    es: Las copias ya no son las pedidas.
+    en: The copies are no longer those wanted.
+- texto:
+    es: Se vuelve a aplicar el mismo archivo
+    en: The same file is applied again
+  grupo: 'no'
+  porque:
+    es: Lo que hay ya es lo pedido.
+    en: What there is is already what was asked for.
+- texto:
+    es: Alguien borra a mano una copia
+    en: Someone deletes a copy by hand
+  grupo: si
+  porque:
+    es: Quedan tres y se quieren cuatro.
+    en: Three remain and four are wanted.
+pistas:
+- es: ¿Hay diferencia entre lo pedido y lo que hay?
+  en: Is there a difference between what was asked for and what there is?
+explicacion:
+  es: 'Sin diferencia, no hay trabajo: aplicar dos veces lo mismo no hace nada.'
+  en: 'No difference, no work: applying the same thing twice does nothing.'

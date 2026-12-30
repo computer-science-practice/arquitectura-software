@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- crecer-solo
+enunciado:
+  es: Con mucha gente, Billetes pasa solo de 3 a 12 copias, y todo va **peor**. La base está al 100 %.
+    ¿Por qué?
+  en: With many users, Tickets goes by itself from 3 to 12 copies, and everything gets **worse**. The
+    database is at 100%. Why?
+opciones:
+- texto:
+    es: Las copias nuevas se quitan trabajo unas a otras
+    en: The new copies take work from each other
+  porque:
+    es: Eso sería bueno.
+    en: That would be good.
+- texto:
+    es: Doce copias son demasiadas para un solo orquestador
+    en: Twelve copies are too many for one orchestrator
+  porque:
+    es: Lleva miles.
+    en: It handles thousands.
+- texto:
+    es: Hay cuatro veces más copias preguntando a la misma base
+    en: Four times as many copies are querying the same database
+  correcta: true
+  porque:
+    es: El atasco estaba detrás.
+    en: The jam was behind them.
+- texto:
+    es: Las copias nuevas tienen una imagen distinta de las otras
+    en: The new copies have a different image from the others
+  porque:
+    es: Todas salen de la misma.
+    en: They all come from the same one.
+pistas:
+- es: ¿Qué parte estaba llena ya?
+  en: Which part was already full?
+explicacion:
+  es: 'Primero, la base: copias para leer, menos consultas. Después, más copias.'
+  en: 'First the database: reading copies, fewer queries. Then more copies.'

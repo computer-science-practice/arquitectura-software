@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- contenedor
+- orquestador
+- integracion-continua
+- prueba-de-contrato
+enunciado:
+  es: ¿Qué lo resuelve?
+  en: What solves it?
+grupos:
+- id: con
+  nombre:
+    es: Contenedores
+    en: Containers
+- id: orq
+  nombre:
+    es: Un orquestador
+    en: An orchestrator
+- id: nin
+  nombre:
+    es: Ninguno de los dos
+    en: Neither
+elementos:
+- texto:
+    es: Dos servicios no se ponen de acuerdo en un campo
+    en: Two services disagree on a field
+  grupo: nin
+  porque:
+    es: Es cosa del contrato.
+    en: That is a matter for the contract.
+- texto:
+    es: Un servicio pide Java 21 y otro Java 25 en el mismo servidor
+    en: One service wants Java 21 and another Java 25 on the same server
+  grupo: con
+  porque:
+    es: Cada uno lleva el suyo.
+    en: Each carries its own.
+- texto:
+    es: El descuento se calcula mal
+    en: The discount is worked out wrongly
+  grupo: nin
+  porque:
+    es: Se calcularía mal en todas las copias.
+    en: It would be wrong in every copy.
+- texto:
+    es: De madrugada nadie sustituye las copias que mueren
+    en: Nobody replaces the copies that die in the small hours
+  grupo: orq
+  porque:
+    es: Lo hace solo.
+    en: It does so by itself.
+pistas:
+- es: ¿Es de empaquetar, de mantener en marcha o de otra cosa?
+  en: Is it about packaging, keeping things running or something else?
+explicacion:
+  es: Ninguna plataforma arregla un programa equivocado.
+  en: No platform fixes a wrong program.

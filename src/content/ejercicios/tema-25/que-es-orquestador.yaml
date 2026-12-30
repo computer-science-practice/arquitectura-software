@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- orquestador
+enunciado:
+  es: ¿Qué hace un **orquestador**?
+  en: What does an **orchestrator** do?
+opciones:
+- texto:
+    es: Escribe el código de los servicios
+    en: It writes the services' code
+  porque:
+    es: Lo escribe el equipo.
+    en: The team writes it.
+- texto:
+    es: Dibuja el sistema
+    en: It draws the system
+  porque:
+    es: No dibuja.
+    en: It does not draw.
+- texto:
+    es: Prueba que las reglas del negocio están bien
+    en: It tests that the business rules are right
+  porque:
+    es: Eso son las pruebas.
+    en: That is what tests are for.
+- texto:
+    es: Mantiene en marcha contenedores en muchas máquinas
+    en: It keeps containers running on many machines
+  correcta: true
+  porque:
+    es: Los arranca, los mueve y los sustituye.
+    en: It starts, moves and replaces them.
+pistas:
+- es: Dirige a muchos músicos.
+  en: It conducts many musicians.
+explicacion:
+  es: Kubernetes es el más usado.
+  en: Kubernetes is the most used.

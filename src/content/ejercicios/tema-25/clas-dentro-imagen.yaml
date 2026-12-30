@@ -1,0 +1,60 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- imagen-pequena
+- ajustes-y-claves
+- contenedor-desechable
+enunciado:
+  es: ¿Va dentro de la imagen?
+  en: Does it go inside the image?
+grupos:
+- id: si
+  nombre:
+    es: Sí
+    en: 'Yes'
+- id: 'no'
+  nombre:
+    es: 'No'
+    en: 'No'
+elementos:
+- texto:
+    es: Los pedidos de los clientes
+    en: The customers' orders
+  grupo: 'no'
+  porque:
+    es: 'Son datos: van fuera.'
+    en: 'They are data: outside.'
+- texto:
+    es: Las bibliotecas que usa
+    en: The libraries it uses
+  grupo: si
+  porque:
+    es: Sin ellas no arranca.
+    en: It will not start without them.
+- texto:
+    es: El programa
+    en: The program
+  grupo: si
+  porque:
+    es: Para eso está.
+    en: That is what it is for.
+- texto:
+    es: La clave de la base
+    en: The database password
+  grupo: 'no'
+  porque:
+    es: Se da al arrancar.
+    en: Given on starting.
+- texto:
+    es: El compilador
+    en: The compiler
+  grupo: 'no'
+  porque:
+    es: Ya no hace falta.
+    en: No longer needed.
+pistas:
+- es: ¿Hace falta para ejecutar, y es igual en todas partes?
+  en: Is it needed to run, and the same everywhere?
+explicacion:
+  es: Lo justo para ejecutar, y nada secreto.
+  en: Just what is needed to run, and nothing secret.

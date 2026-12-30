@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- contenedor-o-maquina-virtual
+enunciado:
+  es: ¿Qué lleva una **máquina virtual** que no lleva un contenedor?
+  en: What does a **virtual machine** carry that a container does not?
+opciones:
+- texto:
+    es: Las bibliotecas que usa el programa
+    en: The libraries the program uses
+  porque:
+    es: También los dos.
+    en: Both again.
+- texto:
+    es: El programa que se quiere ejecutar
+    en: The program you want to run
+  porque:
+    es: Lo llevan los dos.
+    en: Both carry it.
+- texto:
+    es: Un sistema operativo entero, con su núcleo
+    en: A whole operating system, kernel included
+  correcta: true
+  porque:
+    es: Los contenedores comparten el de la máquina.
+    en: Containers share the machine's.
+- texto:
+    es: Un disco de verdad, con sus tornillos
+    en: A real disk, screws and all
+  porque:
+    es: Ninguno de los dos.
+    en: Neither does.
+pistas:
+- es: ¿Quién tarda más en arrancar, y por qué?
+  en: Which takes longer to start, and why?
+explicacion:
+  es: Pesa más, y está más separada de las demás.
+  en: It weighs more, and is more separated from the rest.

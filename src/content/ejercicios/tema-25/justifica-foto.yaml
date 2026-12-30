@@ -1,0 +1,47 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- contenedor-desechable
+- imagen
+enunciado:
+  es: Una web de recetas va en un contenedor y guarda dentro las fotos que suben los usuarios. Al publicar
+    la versión 2 han desaparecido todas. Explica qué ha pasado y cómo lo arreglas para la próxima.
+  en: A recipe website runs in a container and stores inside it the photos users upload. On releasing
+    version 2 they have all vanished. Explain what happened and how you fix it for next time.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 40
+  max: 90
+criterios:
+- es: Explica que al publicar se tira el contenedor viejo
+  en: It explains that releasing throws away the old container
+- es: Dice que el nuevo sale de la imagen, sin las fotos
+  en: It says the new one comes from the image, without the photos
+- es: Propone guardarlas fuera
+  en: It proposes storing them outside
+ejemplo:
+  es: 'Al publicar la versión 2 se tiró el contenedor viejo y se arrancó otro con la imagen nueva. Las
+    fotos estaban escritas dentro del viejo, y se fueron con él. La imagen solo lleva el programa.
+
+
+    Para la próxima, las guardaría fuera: en un volumen, que sigue ahí aunque cambie el contenedor, o
+    en un servicio de archivos. También haría copias de seguridad.
+
+
+    Así puedo tirar el contenedor cuando quiera sin perder nada.'
+  en: 'On releasing version 2 the old container was thrown away and another started from the new image.
+    The photos were written inside the old one, and went with it. The image only carries the program.
+
+
+    For next time, I would store them outside: in a volume, which stays there even if the container changes,
+    or in a file service. I would also make backups.
+
+
+    That way I can throw the container away whenever I like without losing anything.'
+pistas:
+- es: ¿Dónde estaban escritas las fotos?
+  en: Where were the photos written?
+explicacion:
+  es: Un contenedor se trata como si fuera a desaparecer hoy.
+  en: Treat a container as if it were going to vanish today.

@@ -1,0 +1,57 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- vivo-o-listo
+- pedir-y-limitar
+enunciado:
+  es: Un servicio de Mapas tarda 40 segundos en cargar sus datos al arrancar, y a veces se queda bloqueado
+    del todo. Usa además un servicio externo de tráfico, que falla a menudo. Explica qué comprobarías
+    en "¿estás viva?" y en "¿estás lista?", y qué harías con el servicio de tráfico.
+  en: A Maps service takes 40 seconds to load its data on starting, and sometimes hangs completely. It
+    also uses an external traffic service, which often fails. Explain what you would check in "are you
+    alive?" and in "are you ready?", and what you would do about the traffic service.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 70
+  max: 140
+criterios:
+- es: '"¿Viva?" solo mira si el propio programa responde'
+  en: '"Alive?" only checks whether the program itself responds'
+- es: '"¿Lista?" espera a que se carguen los datos'
+  en: '"Ready?" waits for the data to load'
+- es: Dice qué hace el orquestador en cada caso
+  en: It says what the orchestrator does in each case
+- es: Deja el tráfico fuera de "¿viva?" y da una alternativa
+  en: It leaves traffic out of "alive?" and gives an alternative
+ejemplo:
+  es: 'En "¿estás viva?" miraría solo si el programa contesta. Si se queda bloqueado, no contestará, y
+    el orquestador lo reiniciará, que es justo lo que quiero. Le daría más de 40 segundos al arrancar,
+    para que no lo cierre mientras carga.
+
+
+    En "¿estás lista?" miraría si los datos ya están cargados. Mientras no lo estén, no recibe llamadas,
+    pero nadie lo reinicia.
+
+
+    El tráfico no lo pondría en "¿viva?". Falla a menudo, y se reiniciarían todas las copias sin arreglar
+    nada. Tampoco en "¿lista?", porque Mapas puede dibujar el mapa sin tráfico. Si falla, enseñaría el
+    mapa con un aviso: "sin datos de tráfico".'
+  en: 'In "are you alive?" I would only check whether the program answers. If it hangs, it will not answer,
+    and the orchestrator will restart it, which is just what I want. I would give it more than 40 seconds
+    on starting, so that it is not closed while loading.
+
+
+    In "are you ready?" I would check whether the data is loaded. Until it is, it gets no calls, but nobody
+    restarts it.
+
+
+    I would not put traffic in "alive?". It often fails, and every copy would be restarted without fixing
+    anything. Nor in "ready?", because Maps can draw the map without traffic. If it fails, I would show
+    the map with a notice: "no traffic data".'
+pistas:
+- es: ¿Qué arregla un reinicio y qué no?
+  en: What does a restart fix and what does it not?
+explicacion:
+  es: Se pregunta por lo propio, no por lo de los demás.
+  en: Ask about its own state, not other people's.

@@ -1,0 +1,62 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- vivo-o-listo
+- pedir-y-limitar
+- crecer-solo
+- contenedor-desechable
+enunciado:
+  es: ¿Qué está mal puesto?
+  en: What is badly set up?
+grupos:
+- id: viv
+  nombre:
+    es: '"¿Estás viva?"'
+    en: '"Are you alive?"'
+- id: lis
+  nombre:
+    es: '"¿Estás lista?"'
+    en: '"Are you ready?"'
+- id: lim
+  nombre:
+    es: Los límites
+    en: The limits
+- id: den
+  nombre:
+    es: Guarda algo dentro
+    en: It keeps something inside
+elementos:
+- texto:
+    es: Una copia se queda bloqueada para siempre y nadie la reinicia
+    en: A copy hangs forever and nobody restarts it
+  grupo: viv
+  porque:
+    es: Contesta que vive sin mirar nada.
+    en: It says it is alive without checking.
+- texto:
+    es: Un servicio lento de otro equipo frena a sus vecinos de máquina
+    en: Another team's service slows its machine neighbours
+  grupo: lim
+  porque:
+    es: Usa procesador sin freno.
+    en: It uses processor with no brake.
+- texto:
+    es: Las llamadas llegan a copias que aún están cargando
+    en: Calls reach copies that are still loading
+  grupo: lis
+  porque:
+    es: Dicen que están listas antes de tiempo.
+    en: They say they are ready too soon.
+- texto:
+    es: Al quitar copias por la noche, desaparecen trabajos pendientes
+    en: When copies are removed at night, pending jobs vanish
+  grupo: den
+  porque:
+    es: Estaban en su memoria.
+    en: They were in its memory.
+pistas:
+- es: ¿Quién toma la mala decisión, y con qué dato?
+  en: Who takes the bad decision, and on what information?
+explicacion:
+  es: El orquestador solo sabe lo que le cuentan.
+  en: The orchestrator only knows what it is told.

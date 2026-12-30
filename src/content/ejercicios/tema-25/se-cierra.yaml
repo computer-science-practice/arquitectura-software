@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- pedir-y-limitar
+enunciado:
+  es: Informes tiene un límite de 512 Mi. Al pedir el informe del año, el contenedor se cierra y arranca
+    otra vez. ¿Qué ha pasado?
+  en: Reports has a 512 Mi limit. On requesting the yearly report, the container closes and starts again.
+    What happened?
+opciones:
+- texto:
+    es: Alguien ha publicado una versión nueva
+    en: Someone released a new version
+  porque:
+    es: Sería casualidad.
+    en: That would be a coincidence.
+- texto:
+    es: Ha ido demasiado despacio con el informe
+    en: It went too slowly with the report
+  porque:
+    es: Ir lento no lo cierra.
+    en: Slowness does not close it.
+- texto:
+    es: Ha pasado de su límite de memoria
+    en: It went over its memory limit
+  correcta: true
+  porque:
+    es: Se cierra, y el orquestador lo vuelve a arrancar.
+    en: It is closed, and the orchestrator starts it again.
+- texto:
+    es: Faltaba la clave de la base de datos
+    en: The database password was missing
+  porque:
+    es: Habría fallado al arrancar.
+    en: It would have failed on starting.
+pistas:
+- es: ¿Qué necesita un informe muy grande?
+  en: What does a very big report need?
+explicacion:
+  es: O se lee por partes, o se le da más límite.
+  en: Either read it in parts, or raise the limit.

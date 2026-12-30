@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- capas-de-una-imagen
+enunciado:
+  es: Un Dockerfile copia primero **todo el código** y después descarga las bibliotecas. Cada cambio tarda
+    6 minutos. ¿Por qué?
+  en: A Dockerfile first copies **all the code** and then downloads the libraries. Each change takes 6
+    minutes. Why?
+opciones:
+- texto:
+    es: El código ocupa demasiado para una sola capa
+    en: The code is too big for a single layer
+  porque:
+    es: Suele ocupar poquísimo.
+    en: It usually takes up very little.
+- texto:
+    es: Docker no guarda nunca las bibliotecas
+    en: Docker never stores libraries
+  porque:
+    es: Sí, si su paso no se repite.
+    en: It does, if their step is not repeated.
+- texto:
+    es: Se descargan otra vez con cada cambio
+    en: They are downloaded again with each change
+  correcta: true
+  porque:
+    es: Cambia un paso anterior, y se repite lo de detrás.
+    en: An earlier step changes, so what follows is repeated.
+- texto:
+    es: Falta un orquestador que lo reparta
+    en: An orchestrator to share it out is missing
+  porque:
+    es: No crea imágenes.
+    en: It does not create images.
+pistas:
+- es: ¿Qué cambia en cada publicación, y qué hay después?
+  en: What changes each time, and what comes after it?
+explicacion:
+  es: Se copia antes la lista de bibliotecas, se descargan y después va el código.
+  en: Copy the list of libraries first, download them, and then add the code.

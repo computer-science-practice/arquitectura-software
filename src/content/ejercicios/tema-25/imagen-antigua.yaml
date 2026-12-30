@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- version-fijada
+- imagen
+- construir-una-vez
+enunciado:
+  es: Una imagen con versión fijada lleva ocho meses en marcha sin cambios. Un informe dice que su Java
+    tiene un agujero grave, descubierto ayer. ¿Qué se hace?
+  en: An image with a pinned version has been running unchanged for eight months. A report says its Java
+    has a serious hole, discovered yesterday. What is done?
+opciones:
+- texto:
+    es: 'Nada: una versión fijada no cambia, y por eso es segura'
+    en: 'Nothing: a pinned version does not change, so it is safe'
+  porque:
+    es: No cambia, y tampoco se arregla.
+    en: It does not change, nor does it get fixed.
+- texto:
+    es: Reiniciar todas las copias para que cojan el Java nuevo
+    en: Restart every copy so they pick up the new Java
+  porque:
+    es: Arrancarían con el mismo.
+    en: They would start with the same one.
+- texto:
+    es: Entrar en cada contenedor y poner el Java nuevo a mano
+    en: Go into each container and put the new Java in by hand
+  porque:
+    es: Se perdería con el primer cambio.
+    en: It would be lost at the first change.
+- texto:
+    es: Crear otra imagen sobre un Java arreglado y publicarla
+    en: Create another image on a fixed Java and release it
+  correcta: true
+  porque:
+    es: La vieja no se arregla sola.
+    en: The old one will not fix itself.
+pistas:
+- es: ¿De dónde sale el Java de cada copia?
+  en: Where does each copy's Java come from?
+explicacion:
+  es: Fijar la versión obliga a subirla a propósito, cada poco tiempo.
+  en: Pinning the version means you must raise it on purpose, every so often.

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- contenedor-desechable
+- estado-deseado
+enunciado:
+  es: A las tres, Iván entra en un contenedor y corrige un archivo a mano. Funciona. Dos días después,
+    el fallo vuelve. ¿Por qué?
+  en: At three, Iván goes into a container and fixes a file by hand. It works. Two days later, the fault
+    is back. Why?
+opciones:
+- texto:
+    es: Alguien deshizo el cambio de Iván a propósito
+    en: Someone undid Iván's change on purpose
+  porque:
+    es: No hizo falta nadie.
+    en: Nobody was needed.
+- texto:
+    es: Se arrancó otra copia de la imagen sin arreglar
+    en: Another copy was started from the unfixed image
+  correcta: true
+  porque:
+    es: El arreglo se fue con el contenedor.
+    en: The fix went away with the container.
+- texto:
+    es: El orquestador revisa y corrige los archivos cambiados
+    en: The orchestrator checks and corrects changed files
+  porque:
+    es: Mira copias, no archivos.
+    en: It looks at copies, not files.
+- texto:
+    es: Los archivos de un contenedor caducan a los dos días
+    en: A container's files expire after two days
+  porque:
+    es: Duran lo que dure él.
+    en: They last as long as it does.
+pistas:
+- es: ¿De dónde salen las copias nuevas?
+  en: Where do new copies come from?
+explicacion:
+  es: Se arregla el código, y sale otra imagen.
+  en: Fix the code, and out comes another image.

@@ -1,0 +1,57 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- vivo-o-listo
+- estado-deseado
+- pedir-y-limitar
+enunciado:
+  es: ¿Qué hace el orquestador?
+  en: What does the orchestrator do?
+grupos:
+- id: rei
+  nombre:
+    es: Reinicia la copia
+    en: Restarts the copy
+- id: qui
+  nombre:
+    es: Deja de mandarle llamadas
+    en: Stops sending it calls
+- id: arr
+  nombre:
+    es: Arranca otra en otro sitio
+    en: Starts another elsewhere
+elementos:
+- texto:
+    es: Pasa de su límite de memoria
+    en: It goes over its memory limit
+  grupo: rei
+  porque:
+    es: Se cierra y arranca en la misma máquina.
+    en: It is closed and started on the same machine.
+- texto:
+    es: No contesta bien a "¿estás viva?" tres veces seguidas
+    en: It fails "are you alive?" three times in a row
+  grupo: rei
+  porque:
+    es: Se da por muerta.
+    en: It is taken for dead.
+- texto:
+    es: Dice que aún no está lista
+    en: It says it is not ready yet
+  grupo: qui
+  porque:
+    es: Se le da tiempo.
+    en: It is given time.
+- texto:
+    es: Se quema la máquina donde estaba
+    en: The machine it was on burns out
+  grupo: arr
+  porque:
+    es: No hay dónde reiniciarla.
+    en: There is nowhere to restart it.
+pistas:
+- es: ¿Está rota la copia, ocupada o sin máquina?
+  en: Is the copy broken, busy or without a machine?
+explicacion:
+  es: Cada pregunta tiene su consecuencia.
+  en: Each question has its consequence.

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- varios-a-la-vez
+enunciado:
+  es: Quieres arrancar en tu ordenador el programa, su base y una cola. ¿Con qué basta?
+  en: You want to start the program, its database and a queue on your computer. What is enough?
+opciones:
+- texto:
+    es: Un Kubernetes con diez máquinas
+    en: A Kubernetes with ten machines
+  porque:
+    es: Para tres contenedores sobra.
+    en: Too much for three containers.
+- texto:
+    es: Instalar cada cosa a mano
+    en: Installing each thing by hand
+  porque:
+    es: Es lo que se quería evitar.
+    en: That is what we wanted to avoid.
+- texto:
+    es: Docker Compose
+    en: Docker Compose
+  correcta: true
+  porque:
+    es: Un archivo y una orden.
+    en: One file and one command.
+- texto:
+    es: Tres ordenadores
+    en: Three computers
+  porque:
+    es: Caben en uno.
+    en: They fit on one.
+pistas:
+- es: Una sola máquina.
+  en: A single machine.
+explicacion:
+  es: Compose cuida los de una máquina.
+  en: Compose looks after those on one machine.

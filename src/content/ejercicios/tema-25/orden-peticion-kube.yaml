@@ -1,0 +1,26 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- servicio-con-nombre
+- vivo-o-listo
+- nombres-de-kubernetes
+enunciado:
+  es: Billetes llama a Pagos. Ordena el camino.
+  en: Tickets calls Payments. Put the journey in order.
+pasos:
+- es: Billetes llama a `http://pagos`
+  en: Tickets calls `http://payments`
+- es: El nombre lleva al Service
+  en: The name leads to the Service
+- es: El Service se queda con las copias listas
+  en: The Service keeps the ready copies
+- es: Elige una de ellas
+  en: It picks one of them
+- es: Contesta el contenedor de ese Pod
+  en: The container in that Pod answers
+pistas:
+- es: Del nombre a la copia.
+  en: From the name to the copy.
+explicacion:
+  es: Billetes no sabe cuántas copias hay, ni le importa.
+  en: Tickets does not know how many copies there are, nor care.

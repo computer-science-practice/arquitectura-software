@@ -1,0 +1,48 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- orquestador-no
+enunciado:
+  es: Tres empresas. ¿Qué les conviene?
+  en: Three companies. What suits them?
+grupos:
+- id: pla
+  nombre:
+    es: Una plataforma que ejecuta la imagen
+    en: A platform that runs the image
+- id: con
+  nombre:
+    es: Kubernetes contratado
+    en: Hired Kubernetes
+- id: pro
+  nombre:
+    es: Kubernetes propio
+    en: Their own Kubernetes
+elementos:
+- texto:
+    es: Un hospital que no puede sacar los datos de su edificio, con doce especialistas
+    en: A hospital that cannot take data out of its building, with twelve specialists
+  grupo: pro
+  porque:
+    es: Obligación y gente.
+    en: An obligation, and the people.
+- texto:
+    es: Tres personas, un monolito y una base
+    en: Three people, a monolith and a database
+  grupo: pla
+  porque:
+    es: No tienen a nadie que cuide más.
+    en: They have nobody to look after more.
+- texto:
+    es: Diez equipos y cuarenta servicios, sin gente dedicada a las máquinas
+    en: Ten teams and forty services, with nobody devoted to machines
+  grupo: con
+  porque:
+    es: Necesitan orquestador, pero no llevarlo.
+    en: They need an orchestrator, but not to run it.
+pistas:
+- es: ¿Qué necesitan y quién lo va a cuidar?
+  en: What do they need and who will look after it?
+explicacion:
+  es: La pregunta no es qué es mejor, sino quién lo cuida.
+  en: The question is not what is best, but who looks after it.

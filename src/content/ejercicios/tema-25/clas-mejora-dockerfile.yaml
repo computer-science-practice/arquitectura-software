@@ -1,0 +1,57 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- imagen-pequena
+- capas-de-una-imagen
+- version-fijada
+enunciado:
+  es: ¿Para qué sirve cada cambio en un Dockerfile?
+  en: What is each change in a Dockerfile for?
+grupos:
+- id: ant
+  nombre:
+    es: Crearla más deprisa
+    en: Creating it faster
+- id: seg
+  nombre:
+    es: Más seguridad
+    en: More security
+- id: igu
+  nombre:
+    es: Que salga siempre igual
+    en: Always getting the same
+elementos:
+- texto:
+    es: Copiar las bibliotecas antes que el programa
+    en: Copying the libraries before the program
+  grupo: ant
+  porque:
+    es: Se aprovecha la capa.
+    en: The layer is reused.
+- texto:
+    es: Añadir `USER 1000`
+    en: Adding `USER 1000`
+  grupo: seg
+  porque:
+    es: Menos permisos.
+    en: Fewer permissions.
+- texto:
+    es: Cambiar `latest` por `25-jre`
+    en: Changing `latest` to `25-jre`
+  grupo: igu
+  porque:
+    es: Se sabe de dónde se parte.
+    en: You know where you start from.
+- texto:
+    es: Quitar las herramientas que no se usan
+    en: Removing unused tools
+  grupo: seg
+  porque:
+    es: Menos por donde entrar.
+    en: Fewer ways in.
+pistas:
+- es: ¿Qué problema evita?
+  en: Which problem does it avoid?
+explicacion:
+  es: Son pocas líneas, y cada una cuenta.
+  en: They are few lines, and each counts.

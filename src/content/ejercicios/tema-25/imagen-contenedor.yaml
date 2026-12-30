@@ -1,0 +1,18 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- imagen
+enunciado:
+  es: De una sola **imagen** arrancas cinco programas iguales. ¿Cuántos **contenedores** hay?
+  en: From a single **image** you start five identical programs. How many **containers** are there?
+respuestas:
+  es:
+  - '5'
+  en:
+  - '5'
+pistas:
+- es: El molde es uno.
+  en: There is one mould.
+explicacion:
+  es: Una imagen, cinco contenedores.
+  en: One image, five containers.

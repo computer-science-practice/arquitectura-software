@@ -1,0 +1,21 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- pedir-y-limitar
+- disponibilidad-de-varias-piezas
+enunciado:
+  es: Hay 30 copias y en cada máquina caben 8. Tiene que caber todo aunque **se pare una** máquina. ¿Cuántas
+    máquinas hacen falta como mínimo?
+  en: There are 30 copies and each machine fits 8. Everything must fit even if **one** machine stops.
+    How many machines are needed at least?
+respuestas:
+  es:
+  - '5'
+  en:
+  - '5'
+pistas:
+- es: ¿Cuántas para las 30? Y una más por si acaso.
+  en: How many for the 30? And one more just in case.
+explicacion:
+  es: '30 / 8 son 3,75: cuatro. Con una de más, cinco.'
+  en: '30 / 8 is 3,75: four. With one to spare, five.'

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- version-fijada
+enunciado:
+  es: ¿Por qué no se usa `postgres:latest` en serio?
+  en: Why not use `postgres:latest` for real?
+opciones:
+- texto:
+    es: Es de pago
+    en: It costs money
+  porque:
+    es: No.
+    en: It does not.
+- texto:
+    es: No trae la base de datos
+    en: It does not include the database
+  porque:
+    es: Sí la trae.
+    en: It does.
+- texto:
+    es: Es más lenta que las demás
+    en: It is slower than the rest
+  porque:
+    es: Es la misma imagen con otro nombre.
+    en: It is the same image under another name.
+- texto:
+    es: Mañana puede ser otra versión
+    en: Tomorrow it may be another version
+  correcta: true
+  porque:
+    es: No dice cuál es.
+    en: It does not say which one it is.
+pistas:
+- es: '"La última"… ¿de qué día?'
+  en: '"The latest"… on which day?'
+explicacion:
+  es: Se pone la versión exacta.
+  en: Write the exact version.

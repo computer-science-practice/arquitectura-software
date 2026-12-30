@@ -1,0 +1,25 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- ajustes-y-claves
+- estado-deseado
+enunciado:
+  es: Hay que cambiar un tiempo límite de Pagos, que está en la configuración. Ordena los pasos.
+  en: A Payments time limit, held in the configuration, must be changed. Put the steps in order.
+pasos:
+- es: Se cambia el valor en el archivo guardado con el código
+  en: The value is changed in the file kept with the code
+- es: Alguien lo revisa
+  en: Someone reviews it
+- es: Se aplica en el orquestador
+  en: It is applied to the orchestrator
+- es: Arrancan copias con el valor nuevo
+  en: Copies start with the new value
+- es: Se quitan las viejas
+  en: The old ones are removed
+pistas:
+- es: La imagen no cambia.
+  en: The image does not change.
+explicacion:
+  es: 'No se entra en un contenedor a tocar nada: se arranca otro.'
+  en: 'You do not go into a container to touch things: you start another.'

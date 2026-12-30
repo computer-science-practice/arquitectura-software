@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- contenedor-desechable
+enunciado:
+  es: Un programa guarda las fotos **dentro** de su contenedor. Se tira y se arranca otro. ¿Y las fotos?
+  en: A program stores photos **inside** its container. It is thrown away and another started. What about
+    the photos?
+opciones:
+- texto:
+    es: Las guarda Docker en la nube
+    en: Docker stores them in the cloud
+  porque:
+    es: No lo hace.
+    en: It does not.
+- texto:
+    es: Están en la imagen
+    en: They are in the image
+  porque:
+    es: La imagen no cambia.
+    en: The image does not change.
+- texto:
+    es: Se han perdido
+    en: They are lost
+  correcta: true
+  porque:
+    es: Iban con el contenedor.
+    en: They went with the container.
+- texto:
+    es: Están en el nuevo
+    en: They are in the new one
+  porque:
+    es: Sale de la imagen, que no las tiene.
+    en: It comes from the image, which does not have them.
+pistas:
+- es: El contenedor es de usar y tirar.
+  en: The container is disposable.
+explicacion:
+  es: Las fotos van en un volumen o en otro servicio.
+  en: Photos go in a volume or another service.

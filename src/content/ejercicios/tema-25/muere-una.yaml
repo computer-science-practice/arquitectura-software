@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- estado-deseado
+enunciado:
+  es: Has pedido tres copias y una se cae. ¿Qué hace el orquestador?
+  en: You asked for three copies and one goes down. What does the orchestrator do?
+opciones:
+- texto:
+    es: Avisa y espera a que alguien venga
+    en: It warns and waits for someone to come
+  porque:
+    es: Lo arregla solo.
+    en: It fixes it by itself.
+- texto:
+    es: Para las otras dos
+    en: It stops the other two
+  porque:
+    es: No haría falta.
+    en: No need.
+- texto:
+    es: Pide solo dos desde entonces
+    en: It asks for just two from then on
+  porque:
+    es: El número lo pones tú.
+    en: You set the number.
+- texto:
+    es: Arranca otra
+    en: It starts another
+  correcta: true
+  porque:
+    es: Se querían tres.
+    en: Three were wanted.
+pistas:
+- es: ¿Cuántas hay y cuántas se quieren?
+  en: How many are there and how many are wanted?
+explicacion:
+  es: Compara sin parar y corrige.
+  en: It constantly compares and corrects.

@@ -1,0 +1,20 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- crecer-solo
+enunciado:
+  es: Un servicio necesita 20 copias durante 3 horas al día y 4 el resto. Antes tenía 20 siempre. Ahora
+    crece y mengua solo. ¿Cuántas **horas de copia** se ahorran al día?
+  en: A service needs 20 copies for 3 hours a day and 4 the rest. It used to have 20 always. Now it grows
+    and shrinks by itself. How many **copy-hours** are saved a day?
+respuestas:
+  es:
+  - '336'
+  en:
+  - '336'
+pistas:
+- es: Durante 21 horas sobran 16 copias.
+  en: For 21 hours, 16 copies are spare.
+explicacion:
+  es: 21 · 16 = 336. De 480 se pasa a 144.
+  en: 21 · 16 = 336. From 480 it drops to 144.

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- contenedor-desechable
+- crecer-solo
+enunciado:
+  es: Una tienda guarda el carrito **en la memoria** de la copia que te atiende. Al pasar de una a tres
+    copias, los carritos aparecen y desaparecen. ¿Cómo se arregla?
+  en: A shop keeps your basket **in the memory** of the copy serving you. On going from one copy to three,
+    baskets appear and vanish. How is it fixed?
+opciones:
+- texto:
+    es: Dando más memoria a cada copia
+    en: Giving each copy more memory
+  porque:
+    es: Cada una seguiría con lo suyo.
+    en: Each would still have its own.
+- texto:
+    es: Reiniciando las copias cada noche
+    en: Restarting the copies every night
+  porque:
+    es: Se perderían todos.
+    en: They would all be lost.
+- texto:
+    es: Con una imagen más pequeña
+    en: With a smaller image
+  porque:
+    es: No tiene que ver.
+    en: Unrelated.
+- texto:
+    es: Guardándolos fuera, donde los vean todas
+    en: Storing them outside, where all can see them
+  correcta: true
+  porque:
+    es: Da igual qué copia te toque.
+    en: It does not matter which copy you get.
+pistas:
+- es: ¿Te atiende siempre la misma copia?
+  en: Does the same copy always serve you?
+explicacion:
+  es: Para tener muchas copias, no pueden guardar nada dentro.
+  en: To have many copies, they cannot keep anything inside.

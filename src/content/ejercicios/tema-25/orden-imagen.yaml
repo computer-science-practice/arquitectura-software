@@ -1,0 +1,25 @@
+tipo: ordenar
+dificultad: baja
+conceptos:
+- dockerfile
+- imagen
+enunciado:
+  es: Ordena, desde el código hasta el programa en marcha.
+  en: Put in order, from the code to the running program.
+pasos:
+- es: Se compila y se prueba el programa
+  en: The program is built and tested
+- es: Se crea la imagen con el Dockerfile
+  en: The image is created with the Dockerfile
+- es: Se guarda en un registro, con su versión
+  en: It is stored in a registry, with its version
+- es: El servidor la descarga
+  en: The server downloads it
+- es: Arranca un contenedor con ella
+  en: It starts a container from it
+pistas:
+- es: Sin imagen no hay contenedor.
+  en: No image, no container.
+explicacion:
+  es: Un registro es el almacén de las imágenes.
+  en: A registry is the warehouse of images.

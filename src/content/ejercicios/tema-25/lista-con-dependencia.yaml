@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- vivo-o-listo
+- cortacircuitos
+enunciado:
+  es: La pregunta "¿estás lista?" de Billetes comprueba también que Descuentos conteste. Descuentos se
+    cae. ¿Qué verán los clientes?
+  en: The "are you ready?" question of Tickets also checks that Discounts answers. Discounts goes down.
+    What will customers see?
+opciones:
+- texto:
+    es: No se vende nada, ni sin descuento
+    en: Nothing is sold, not even without a discount
+  correcta: true
+  porque:
+    es: Ninguna copia de Billetes recibe llamadas.
+    en: No copy of Tickets gets calls.
+- texto:
+    es: Se reinician las copias de Billetes una y otra vez
+    en: Tickets' copies are restarted over and over
+  porque:
+    es: Eso es la otra pregunta.
+    en: That is the other question.
+- texto:
+    es: Se vende sin descuento, con el plan de reserva
+    en: Tickets are sold without discount, using the fallback
+  porque:
+    es: No llega ni a usarse.
+    en: It never gets used.
+- texto:
+    es: Solo fallan los que tienen un cupón
+    en: Only those with a coupon fail
+  porque:
+    es: Fallan todos.
+    en: Everyone fails.
+pistas:
+- es: ¿Cuántas copias quedan "listas"?
+  en: How many copies remain "ready"?
+explicacion:
+  es: '"Lista" quiere decir que puede atender, aunque sea a medias.'
+  en: '"Ready" means it can serve, even if only partly.'

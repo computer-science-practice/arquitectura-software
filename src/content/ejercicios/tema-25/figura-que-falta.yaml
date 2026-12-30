@@ -1,0 +1,49 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- estado-deseado
+enunciado:
+  es: Se han pedido cuatro copias de Chat. Según la figura, ¿cuántas tiene que arrancar el orquestador?
+  en: Four copies of Chat were asked for. According to the figure, how many must the orchestrator start?
+figura:
+  diagrama:
+    tipo: arquitectura
+    piezas:
+      c1:
+        nombre: Chat
+        en:
+        - 0.0
+        - 0.0
+      c2:
+        nombre: Chat
+        en:
+        - 1.3
+        - 0.0
+        falla: true
+      c3:
+        nombre: Chat
+        en:
+        - 2.6
+        - 0.0
+        falla: true
+    areas:
+    - nombre: Servidor 1|Server 1
+      piezas:
+      - c1
+    - nombre: Servidor 2|Server 2
+      piezas:
+      - c2
+    - nombre: Servidor 3|Server 3
+      piezas:
+      - c3
+respuestas:
+  es:
+  - '3'
+  en:
+  - '3'
+pistas:
+- es: Las que fallan no cuentan.
+  en: The failing ones do not count.
+explicacion:
+  es: 'Funciona una y se quieren cuatro: faltan tres.'
+  en: 'One works and four are wanted: three are missing.'

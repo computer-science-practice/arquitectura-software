@@ -1,0 +1,52 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- imagen
+- contenedor
+enunciado:
+  es: ¿Imagen o contenedor?
+  en: Image or container?
+grupos:
+- id: img
+  nombre:
+    es: Imagen
+    en: Image
+- id: con
+  nombre:
+    es: Contenedor
+    en: Container
+elementos:
+- texto:
+    es: Lo que se para y se tira
+    en: What is stopped and thrown away
+  grupo: con
+  porque:
+    es: La imagen sigue guardada.
+    en: The image stays stored.
+- texto:
+    es: Lo que sale de un Dockerfile
+    en: What comes out of a Dockerfile
+  grupo: img
+  porque:
+    es: El molde.
+    en: The mould.
+- texto:
+    es: Un programa que ahora mismo atiende llamadas
+    en: A program answering calls right now
+  grupo: con
+  porque:
+    es: En marcha.
+    en: Running.
+- texto:
+    es: Un paquete guardado en un registro
+    en: A package stored in a registry
+  grupo: img
+  porque:
+    es: No se está ejecutando.
+    en: It is not running.
+pistas:
+- es: ¿Molde o pieza?
+  en: Mould or piece?
+explicacion:
+  es: La imagen no cambia; los contenedores van y vienen.
+  en: The image does not change; containers come and go.

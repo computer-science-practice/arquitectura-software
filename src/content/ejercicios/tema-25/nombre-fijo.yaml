@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- servicio-con-nombre
+enunciado:
+  es: Las copias de Pagos cambian de dirección cada día. ¿Cómo las llama Billetes?
+  en: The copies of Payments change address every day. How does Tickets call them?
+opciones:
+- texto:
+    es: Con una lista escrita en el código
+    en: With a list written in the code
+  porque:
+    es: Mañana estaría mal.
+    en: Tomorrow it would be wrong.
+- texto:
+    es: Preguntando cada mañana a Iván
+    en: Asking Iván every morning
+  porque:
+    es: Poco práctico.
+    en: Hardly practical.
+- texto:
+    es: Probando direcciones al azar
+    en: Trying random addresses
+  porque:
+    es: No acertaría nunca.
+    en: It would never hit.
+- texto:
+    es: Por el nombre del servicio, `pagos`
+    en: By the service's name, `payments`
+  correcta: true
+  porque:
+    es: La plataforma elige una copia.
+    en: The platform picks a copy.
+pistas:
+- es: Los nombres no cambian.
+  en: Names do not change.
+explicacion:
+  es: En Kubernetes, ese nombre fijo es un Service.
+  en: In Kubernetes, that fixed name is a Service.

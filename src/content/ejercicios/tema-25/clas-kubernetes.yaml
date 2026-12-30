@@ -1,0 +1,48 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- nombres-de-kubernetes
+enunciado:
+  es: ¿Qué nombre de Kubernetes es?
+  en: Which Kubernetes name is it?
+grupos:
+- id: pod
+  nombre:
+    es: Pod
+    en: Pod
+- id: dep
+  nombre:
+    es: Deployment
+    en: Deployment
+- id: ser
+  nombre:
+    es: Service
+    en: Service
+elementos:
+- texto:
+    es: '"Quiero cuatro copias de la versión 3.1"'
+    en: '"I want four copies of version 3.1"'
+  grupo: dep
+  porque:
+    es: Cuántas y cuáles.
+    en: How many and which.
+- texto:
+    es: Una de las copias en marcha
+    en: One of the running copies
+  grupo: pod
+  porque:
+    es: Lo más pequeño que se arranca.
+    en: The smallest thing that is started.
+- texto:
+    es: Un nombre fijo que reparte llamadas
+    en: A fixed name that shares out calls
+  grupo: ser
+  porque:
+    es: Quien llama no ve las copias.
+    en: The caller does not see the copies.
+pistas:
+- es: ¿Copia, cuántas o nombre?
+  en: Copy, how many or name?
+explicacion:
+  es: El Deployment crea los Pods, y el Service los encuentra.
+  en: The Deployment creates the Pods, and the Service finds them.

@@ -1,0 +1,51 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- contenedor-desechable
+enunciado:
+  es: El contenedor se tira y arranca otro. ¿Importa?
+  en: The container is thrown away and another starts. Does it matter?
+grupos:
+- id: si
+  nombre:
+    es: Se pierde algo
+    en: Something is lost
+- id: 'no'
+  nombre:
+    es: Da igual
+    en: It does not matter
+elementos:
+- texto:
+    es: Contaba en memoria los votos de un concurso
+    en: It was counting a contest's votes in memory
+  grupo: si
+  porque:
+    es: La cuenta empieza de cero.
+    en: The count starts from zero.
+- texto:
+    es: Había leído su configuración al arrancar
+    en: It had read its configuration on starting
+  grupo: 'no'
+  porque:
+    es: La nueva la vuelve a leer.
+    en: The new one reads it again.
+- texto:
+    es: Tenía en un archivo los pedidos sin enviar
+    en: It had the unsent orders in a file
+  grupo: si
+  porque:
+    es: No están en otro sitio.
+    en: They are nowhere else.
+- texto:
+    es: Tenía una copia rápida de los horarios, que se vuelve a pedir
+    en: It had a quick copy of the timetables, which is requested again
+  grupo: 'no'
+  porque:
+    es: Se rehace.
+    en: It is rebuilt.
+pistas:
+- es: ¿Se puede rehacer lo que tenía?
+  en: Can what it had be rebuilt?
+explicacion:
+  es: Lo que se puede volver a pedir, puede estar dentro.
+  en: Whatever can be requested again may be kept inside.

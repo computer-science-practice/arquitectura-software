@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- contenedor-desechable
+- orquestador-no
+enunciado:
+  es: Un equipo que empieza con Kubernetes quiere meter también su **única** base de datos. ¿Qué le recomendarías?
+  en: A team new to Kubernetes wants to put its **only** database in it too. What would you recommend?
+opciones:
+- texto:
+    es: Dejarla fuera, o contratada, hasta saber más
+    en: Leaving it outside, or hired, until they know more
+  correcta: true
+  porque:
+    es: Los datos no se tiran y arrancan de nuevo.
+    en: Data is not thrown away and started afresh.
+- texto:
+    es: Meterla sin volumen, para que sea más rápida
+    en: Putting it in without a volume, to make it faster
+  porque:
+    es: Se perdería todo.
+    en: Everything would be lost.
+- texto:
+    es: Meterla con diez copias que escriban todas a la vez
+    en: Putting it in with ten copies all writing at once
+  porque:
+    es: No es tan fácil repartir una base.
+    en: Sharing out a database is not that easy.
+- texto:
+    es: Repartir los datos en la memoria de los servicios
+    en: Spreading the data over the services' memory
+  porque:
+    es: Peor todavía.
+    en: Worse still.
+pistas:
+- es: ¿Qué pasa si se mueve de máquina?
+  en: What happens if it is moved to another machine?
+explicacion:
+  es: Se puede hacer, y hay herramientas, pero no es por donde se empieza.
+  en: It can be done, and there are tools, but it is not where you start.

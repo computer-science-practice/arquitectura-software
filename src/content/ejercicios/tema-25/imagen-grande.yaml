@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- imagen-pequena
+enunciado:
+  es: 'Una imagen ocupa 1,4 GB: lleva el compilador, las pruebas y tres editores de texto. ¿Qué gana al
+    quitarlos?'
+  en: 'An image takes 1,4 GB: it carries the compiler, the tests and three text editors. What is gained
+    by removing them?'
+opciones:
+- texto:
+    es: El programa calcula más deprisa
+    en: The program calculates faster
+  porque:
+    es: El código es el mismo.
+    en: The code is the same.
+- texto:
+    es: Se puede usar `latest` sin peligro
+    en: '`latest` can be used safely'
+  porque:
+    es: No tiene que ver.
+    en: Unrelated.
+- texto:
+    es: Se descarga antes y hay menos que atacar
+    en: It downloads sooner and there is less to attack
+  correcta: true
+  porque:
+    es: Las dos cosas.
+    en: Both things.
+- texto:
+    es: Ya no hace falta lanzar las pruebas
+    en: Tests no longer need to be run
+  porque:
+    es: Se lanzan antes, en la línea.
+    en: They run earlier, in the pipeline.
+pistas:
+- es: ¿Quién usa esas herramientas en la calle?
+  en: Who uses those tools for real?
+explicacion:
+  es: Solo queda lo que hace falta para ejecutar.
+  en: Only what is needed to run remains.

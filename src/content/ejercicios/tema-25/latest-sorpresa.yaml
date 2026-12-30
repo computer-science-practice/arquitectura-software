@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- version-fijada
+enunciado:
+  es: Dos copias del mismo servicio se portan distinto. Las dos usan `tienda:latest`; una arrancó ayer
+    y otra hoy. ¿Qué ha pasado?
+  en: Two copies of the same service behave differently. Both use `shop:latest`; one started yesterday
+    and the other today. What happened?
+opciones:
+- texto:
+    es: Que `latest` era una imagen ayer y es otra hoy
+    en: '`latest` was one image yesterday and is another today'
+  correcta: true
+  porque:
+    es: Alguien publicó entre medias.
+    en: Someone released in between.
+- texto:
+    es: Que cada máquina ejecuta Java a su manera
+    en: Each machine runs Java its own way
+  porque:
+    es: Java va en la imagen.
+    en: Java is in the image.
+- texto:
+    es: Que una imagen se gasta con el uso y hay que renovarla
+    en: An image wears out with use and must be renewed
+  porque:
+    es: No cambia nunca.
+    en: It never changes.
+- texto:
+    es: Que dos copias nunca se portan igual
+    en: Two copies never behave alike
+  porque:
+    es: Con la misma imagen, sí.
+    en: With the same image, they do.
+pistas:
+- es: ¿Qué quiere decir "la última"?
+  en: What does "the latest" mean?
+explicacion:
+  es: Con versiones, se habría visto en el nombre.
+  en: With versions, the name would have shown it.

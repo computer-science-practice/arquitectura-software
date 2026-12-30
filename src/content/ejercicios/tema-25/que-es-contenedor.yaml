@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- contenedor
+enunciado:
+  es: ¿Qué lleva un **contenedor**?
+  en: What does a **container** carry?
+opciones:
+- texto:
+    es: Un programa y todo lo que necesita para funcionar
+    en: A program and everything it needs to work
+  correcta: true
+  porque:
+    es: Por eso arranca igual en todas partes.
+    en: That is why it starts the same everywhere.
+- texto:
+    es: Los dibujos de la arquitectura del sistema
+    en: The drawings of the system's architecture
+  porque:
+    es: Esos son los de C4.
+    en: Those are C4's.
+- texto:
+    es: Un ordenador entero, con su pantalla y su teclado
+    en: A whole computer, with its screen and keyboard
+  porque:
+    es: Es solo un programa aislado.
+    en: It is just an isolated program.
+- texto:
+    es: Una copia de los datos de todos los clientes
+    en: A copy of all the customers' data
+  porque:
+    es: Los datos van fuera.
+    en: Data goes outside.
+pistas:
+- es: Una caja con todo dentro.
+  en: A box with everything inside.
+explicacion:
+  es: Su Java, sus bibliotecas y sus archivos.
+  en: Its Java, its libraries and its files.

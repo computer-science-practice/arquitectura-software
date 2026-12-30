@@ -1,0 +1,20 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- pedir-y-limitar
+enunciado:
+  es: Una máquina tiene 8192 Mi de memoria, y 1024 los usa el sistema. Cada copia **pide** 512 Mi. ¿Cuántas
+    copias caben?
+  en: A machine has 8192 Mi of memory, and the system uses 1024. Each copy **requests** 512 Mi. How many
+    copies fit?
+respuestas:
+  es:
+  - '14'
+  en:
+  - '14'
+pistas:
+- es: Quita lo del sistema y divide.
+  en: Take away the system's share and divide.
+explicacion:
+  es: (8192 − 1024) / 512 = 14.
+  en: (8192 − 1024) / 512 = 14.

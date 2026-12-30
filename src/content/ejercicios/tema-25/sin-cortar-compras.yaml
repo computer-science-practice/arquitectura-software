@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- contenedor-desechable
+- vivo-o-listo
+enunciado:
+  es: Al quitar una copia, a veces se corta una compra a medias. ¿Qué falta?
+  en: When a copy is removed, a purchase is sometimes cut off halfway. What is missing?
+opciones:
+- texto:
+    es: Que las copias no se quiten nunca
+    en: Never removing copies
+  porque:
+    es: Se quitan en cada publicación.
+    en: They are removed at every release.
+- texto:
+    es: Que termine lo empezado antes de cerrarse
+    en: Finishing what it started before closing
+  correcta: true
+  porque:
+    es: Primero deja de recibir, acaba y se cierra.
+    en: First it stops receiving, then finishes and closes.
+- texto:
+    es: Preguntar más a menudo si está viva
+    en: Asking more often whether it is alive
+  porque:
+    es: Estaba viva.
+    en: It was alive.
+- texto:
+    es: Más memoria en cada copia
+    en: More memory in each copy
+  porque:
+    es: No es de memoria.
+    en: It is not about memory.
+pistas:
+- es: ¿Qué hacía la copia cuando le dijeron que se fuera?
+  en: What was the copy doing when told to leave?
+explicacion:
+  es: El orquestador avisa y da un rato; el programa tiene que aprovecharlo.
+  en: The orchestrator warns and gives some time; the program has to use it.

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- ajustes-y-claves
+- imagen
+enunciado:
+  es: Alguien copia la clave de la base en la imagen y, en el paso siguiente del Dockerfile, la borra.
+    ¿Está a salvo?
+  en: Someone copies the database password into the image and, in the next step of the Dockerfile, deletes
+    it. Is it safe?
+opciones:
+- texto:
+    es: No, porque hay que borrarla dos veces
+    en: No, because it must be deleted twice
+  porque:
+    es: Tampoco se iría.
+    en: It would not go away either.
+- texto:
+    es: 'Sí: en la imagen final ya no se ve'
+    en: 'Yes: it no longer shows in the final image'
+  porque:
+    es: No se ve, pero se puede sacar.
+    en: It does not show, but it can be extracted.
+- texto:
+    es: 'No: sigue en la capa anterior'
+    en: 'No: it is still in the earlier layer'
+  correcta: true
+  porque:
+    es: Cada paso guarda la suya.
+    en: Each step stores its own.
+- texto:
+    es: Sí, si la imagen es pequeña
+    en: Yes, if the image is small
+  porque:
+    es: El tamaño da igual.
+    en: Size does not matter.
+pistas:
+- es: ¿Qué queda guardado de cada paso?
+  en: What is stored from each step?
+explicacion:
+  es: Las claves se dan al arrancar. La que estuvo en una imagen se cambia.
+  en: Keys are given on starting. One that was in an image is changed.

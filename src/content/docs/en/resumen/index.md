@@ -46,5 +46,5 @@ A condensed version of each topic, for revision.
 ## Taking it to production
 
 24. [DevOps, continuous integration and delivery](tema-24/)
-25. Containers and orchestration
+25. [Containers and orchestration](tema-25/)
 26. Releasing without stopping the service and observing what happens

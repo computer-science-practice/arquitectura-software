@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- imagen-pequena
+enunciado:
+  es: ¿Por qué se ejecuta el programa con un usuario normal dentro del contenedor?
+  en: Why does the program run as an ordinary user inside the container?
+opciones:
+- texto:
+    es: Para que un intruso pueda hacer menos
+    en: So that an intruder can do less
+  correcta: true
+  porque:
+    es: El mínimo permiso.
+    en: Least privilege.
+- texto:
+    es: Para saber quién lo programó
+    en: To know who programmed it
+  porque:
+    es: No tiene que ver.
+    en: Unrelated.
+- texto:
+    es: Para que vaya más deprisa
+    en: To make it faster
+  porque:
+    es: No cambia la velocidad.
+    en: Speed does not change.
+- texto:
+    es: Porque Docker no arranca de otra manera
+    en: Because Docker will not start otherwise
+  porque:
+    es: Arranca igual.
+    en: It starts anyway.
+pistas:
+- es: 'Tema 21: solo los permisos justos.'
+  en: 'Topic 21: only the permissions needed.'
+explicacion:
+  es: Con el usuario que todo lo puede, un fallo pequeño se hace grande.
+  en: With the all-powerful user, a small hole becomes a big one.

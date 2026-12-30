@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- vivo-o-listo
+enunciado:
+  es: La pregunta "¿estás viva?" de Reservas consulta la base de datos. La base se para dos minutos. ¿Qué
+    ocurre?
+  en: The "are you alive?" question of Bookings queries the database. The database stops for two minutes.
+    What happens?
+opciones:
+- texto:
+    es: Se añaden copias para compensar
+    en: Copies are added to make up
+  porque:
+    es: Reinicia, no añade.
+    en: It restarts, it does not add.
+- texto:
+    es: Se reinician todas las copias a la vez
+    en: All the copies are restarted at once
+  correcta: true
+  porque:
+    es: Parece que han muerto todas.
+    en: They all seem dead.
+- texto:
+    es: Se reinicia la base de datos
+    en: The database is restarted
+  porque:
+    es: La pregunta es a Reservas.
+    en: The question is asked of Bookings.
+- texto:
+    es: Nada, hasta que vuelva la base
+    en: Nothing, until the database returns
+  porque:
+    es: El orquestador actúa.
+    en: The orchestrator acts.
+pistas:
+- es: ¿Qué contesta cada copia durante esos minutos?
+  en: What does each copy answer during those minutes?
+explicacion:
+  es: Y cuando la base vuelve, no hay nadie para atender.
+  en: And when the database returns, nobody is there to serve.

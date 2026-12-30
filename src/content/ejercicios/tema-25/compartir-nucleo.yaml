@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- contenedor-o-maquina-virtual
+enunciado:
+  es: Una empresa deja que **desconocidos** suban y ejecuten sus programas en sus servidores. ¿Qué diferencia
+    pesa más?
+  en: A company lets **strangers** upload and run their programs on its servers. Which difference matters
+    most?
+opciones:
+- texto:
+    es: Los contenedores comparten el núcleo del sistema
+    en: Containers share the system's kernel
+  correcta: true
+  porque:
+    es: Un fallo en el núcleo dejaría pasar de uno a otro.
+    en: A kernel hole would let one reach another.
+- texto:
+    es: Las máquinas virtuales arrancan más despacio
+    en: Virtual machines start more slowly
+  porque:
+    es: Es cierto, pero aquí manda la seguridad.
+    en: True, but security rules here.
+- texto:
+    es: Las imágenes de contenedor ocupan menos
+    en: Container images take up less
+  porque:
+    es: También cierto, y no es lo que preocupa.
+    en: Also true, and not the worry.
+- texto:
+    es: Los contenedores se describen en un archivo
+    en: Containers are described in a file
+  porque:
+    es: Da igual para esto.
+    en: Irrelevant here.
+pistas:
+- es: ¿Qué separa a un vecino malo de los demás?
+  en: What separates a bad neighbour from the rest?
+explicacion:
+  es: Con programas de los que no te fías, conviene una separación más fuerte.
+  en: With programs you do not trust, a stronger separation is best.

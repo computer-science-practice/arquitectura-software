@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- contenedor
+- crecer-solo
+- nombres-de-kubernetes
+enunciado:
+  es: Un equipo mete Pagos y Avisos en **el mismo** contenedor "para ahorrar". ¿Qué pierde?
+  en: A team puts Payments and Notices in **the same** container "to save". What does it lose?
+opciones:
+- texto:
+    es: La posibilidad de usar una base de datos para cada uno
+    en: The chance of using a database for each
+  porque:
+    es: Pueden seguir teniéndola.
+    en: They can still have one.
+- texto:
+    es: Poder publicar, multiplicar y reiniciar cada uno aparte
+    en: Releasing, multiplying and restarting each separately
+  correcta: true
+  porque:
+    es: Van siempre juntos.
+    en: They always go together.
+- texto:
+    es: Nada, si los dos programas caben en la memoria
+    en: Nothing, if both programs fit in memory
+  porque:
+    es: Caber no es lo único.
+    en: Fitting is not all.
+- texto:
+    es: Que los dos se puedan llamar entre sí por la red
+    en: The two being able to call each other over the network
+  porque:
+    es: Se llamarían aún mejor.
+    en: They would call each other even better.
+pistas:
+- es: Avisos necesita ocho copias. ¿Y Pagos?
+  en: Notices needs eight copies. And Payments?
+explicacion:
+  es: Un contenedor, un trabajo.
+  en: One container, one job.

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- vivo-o-listo
+enunciado:
+  es: Una copia está arrancando y aún carga datos. ¿Cómo está?
+  en: A copy is starting and still loading data. What state is it in?
+opciones:
+- texto:
+    es: Ni viva ni lista
+    en: Neither alive nor ready
+  porque:
+    es: Está trabajando.
+    en: It is working.
+- texto:
+    es: Viva y lista
+    en: Alive and ready
+  porque:
+    es: Aún no puede atender.
+    en: It cannot serve yet.
+- texto:
+    es: Viva, pero no lista
+    en: Alive, but not ready
+  correcta: true
+  porque:
+    es: No hay que reiniciarla ni mandarle llamadas.
+    en: Do not restart it or send it calls.
+- texto:
+    es: Lista, pero no viva
+    en: Ready, but not alive
+  porque:
+    es: No puede ser.
+    en: Impossible.
+pistas:
+- es: ¿Funciona? ¿Puede atender ya?
+  en: Does it work? Can it serve yet?
+explicacion:
+  es: Son dos preguntas distintas.
+  en: They are two different questions.

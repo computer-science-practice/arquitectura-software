@@ -1,0 +1,57 @@
+tipo: test
+dificultad: media
+conceptos:
+- capas-de-una-imagen
+enunciado:
+  es: Cambias una línea de tu programa y vuelves a crear la imagen con este Dockerfile. ¿Qué pasos se
+    repiten?
+  en: You change one line of your program and create the image again with this Dockerfile. Which steps
+    are repeated?
+figura:
+  codigo:
+    es: 'FROM eclipse-temurin:25-jre
+
+      WORKDIR /app
+
+      COPY lib/ lib/
+
+      COPY tienda.jar tienda.jar'
+    en: 'FROM eclipse-temurin:25-jre
+
+      WORKDIR /app
+
+      COPY lib/ lib/
+
+      COPY shop.jar shop.jar'
+opciones:
+- texto:
+    es: Los dos `COPY`
+    en: Both `COPY` steps
+  porque:
+    es: '`lib/` sigue igual.'
+    en: '`lib/` is the same.'
+- texto:
+    es: Todos
+    en: All of them
+  porque:
+    es: Se aprovechan las capas de antes.
+    en: The earlier layers are reused.
+- texto:
+    es: Ninguno
+    en: None
+  porque:
+    es: El programa sí ha cambiado.
+    en: The program has changed.
+- texto:
+    es: Solo el último
+    en: Only the last one
+  correcta: true
+  porque:
+    es: Lo de antes no ha cambiado.
+    en: Nothing before it has changed.
+pistas:
+- es: ¿Cuál es el primer paso que cambia?
+  en: Which is the first step that changes?
+explicacion:
+  es: Por eso las bibliotecas van antes.
+  en: That is why libraries go first.

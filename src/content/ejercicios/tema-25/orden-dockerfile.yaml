@@ -1,0 +1,23 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- capas-de-una-imagen
+- dockerfile
+enunciado:
+  es: Ordena los pasos para aprovechar al máximo las capas.
+  en: Put the steps in order to make the most of the layers.
+pasos:
+- es: Partir de la imagen de Java
+  en: Start from the Java image
+- es: Copiar las bibliotecas de fuera
+  en: Copy the outside libraries
+- es: Copiar las plantillas de los correos, que cambian una vez al mes
+  en: Copy the email templates, which change once a month
+- es: Copiar el programa, que cambia cada día
+  en: Copy the program, which changes every day
+pistas:
+- es: De lo que menos cambia a lo que más.
+  en: From what changes least to what changes most.
+explicacion:
+  es: Un cambio en el programa solo repite el último paso.
+  en: A change in the program only repeats the last step.

@@ -1,0 +1,46 @@
+tipo: test
+dificultad: media
+conceptos:
+- nombres-de-kubernetes
+- estado-deseado
+enunciado:
+  es: Se aplica este archivo cuando hay 5 copias de Rutas 1.4 en marcha. ¿Qué habrá al final?
+  en: This file is applied while 5 copies of Routes 1.4 are running. What will there be in the end?
+figura:
+  codigo:
+    es: "kind: Deployment\nmetadata:\n  name: rutas\nspec:\n  replicas: 3\n  template:\n    spec:\n  \
+      \    containers:\n        - name: rutas\n          image: registro.example/rutas:1.5"
+    en: "kind: Deployment\nmetadata:\n  name: routes\nspec:\n  replicas: 3\n  template:\n    spec:\n \
+      \     containers:\n        - name: routes\n          image: registry.example/routes:1.5"
+opciones:
+- texto:
+    es: 3 copias de la 1.5
+    en: 3 copies of 1.5
+  correcta: true
+  porque:
+    es: Es lo que se pide ahora.
+    en: It is what is asked for now.
+- texto:
+    es: '8 copias: cinco de la 1.4 y tres de la 1.5'
+    en: '8 copies: five of 1.4 and three of 1.5'
+  porque:
+    es: 'No se suman: se sustituye lo pedido.'
+    en: 'They are not added: the request is replaced.'
+- texto:
+    es: 5 copias de la 1.5
+    en: 5 copies of 1.5
+  porque:
+    es: Pide tres.
+    en: It asks for three.
+- texto:
+    es: 3 copias de la 1.4
+    en: 3 copies of 1.4
+  porque:
+    es: Pide la 1.5.
+    en: It asks for 1.5.
+pistas:
+- es: El archivo dice cómo tiene que quedar.
+  en: The file says how it must end up.
+explicacion:
+  es: No es "arranca tres más", es "que haya tres".
+  en: It is not "start three more", it is "let there be three".

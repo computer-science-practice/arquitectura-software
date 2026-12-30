@@ -1,0 +1,52 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- orquestador
+- dockerfile
+enunciado:
+  es: ¿Quién lo hace?
+  en: Who does it?
+grupos:
+- id: equ
+  nombre:
+    es: El equipo
+    en: The team
+- id: orq
+  nombre:
+    es: El orquestador
+    en: The orchestrator
+elementos:
+- texto:
+    es: Arrancar otra copia si una se cae
+    en: Starting another copy if one goes down
+  grupo: orq
+  porque:
+    es: Él solo, a cualquier hora.
+    en: By itself, at any time.
+- texto:
+    es: Elegir en qué máquina cabe cada contenedor
+    en: Choosing which machine each container fits on
+  grupo: orq
+  porque:
+    es: Mira lo que pide cada uno.
+    en: It looks at what each requests.
+- texto:
+    es: Escribir el Dockerfile
+    en: Writing the Dockerfile
+  grupo: equ
+  porque:
+    es: Son sus pasos.
+    en: They are its steps.
+- texto:
+    es: Decidir cuántas copias se quieren
+    en: Deciding how many copies are wanted
+  grupo: equ
+  porque:
+    es: Es una decisión.
+    en: It is a decision.
+pistas:
+- es: ¿Decidir o mantener?
+  en: Deciding or maintaining?
+explicacion:
+  es: Tú dices qué quieres; él lo mantiene.
+  en: You say what you want; it keeps it so.

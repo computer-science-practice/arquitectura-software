@@ -1,0 +1,28 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- contenedor
+- orquestador-no
+- varios-a-la-vez
+enunciado:
+  es: Una empresa pasa su monolito, instalado a mano, a contenedores. Ordena para tener siempre algo que
+    funcione.
+  en: A company moves its hand-installed monolith to containers. Order the steps so that something always
+    works.
+pasos:
+- es: Sacar la configuración y los archivos guardados fuera del programa
+  en: Take configuration and stored files out of the program
+- es: Escribir el Dockerfile y arrancarlo en un portátil
+  en: Write the Dockerfile and start it on a laptop
+- es: Que la línea cree la imagen y la pruebe
+  en: Have the pipeline create and test the image
+- es: Publicar esa imagen en una máquina
+  en: Release that image on one machine
+- es: Pensar en un orquestador, si hacen falta muchas copias
+  en: Consider an orchestrator, if many copies are needed
+pistas:
+- es: Con datos dentro, no se puede tirar.
+  en: With data inside, it cannot be thrown away.
+explicacion:
+  es: El último paso puede no llegar nunca, y no pasa nada.
+  en: The last step may never come, and that is fine.

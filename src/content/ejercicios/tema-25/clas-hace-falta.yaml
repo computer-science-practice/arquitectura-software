@@ -1,0 +1,53 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- orquestador-no
+- varios-a-la-vez
+- orquestador
+enunciado:
+  es: ¿Con qué lo ejecutarías?
+  en: What would you run it with?
+grupos:
+- id: com
+  nombre:
+    es: Una máquina con Compose
+    en: One machine with Compose
+- id: orq
+  nombre:
+    es: Un orquestador
+    en: An orchestrator
+elementos:
+- texto:
+    es: Veinte servicios con cuatro copias, que no pueden parar
+    en: Twenty services with four copies, which cannot stop
+  grupo: orq
+  porque:
+    es: Muchas copias en muchas máquinas.
+    en: Many copies on many machines.
+- texto:
+    es: Una venta de entradas que pasa de 5 a 80 copias en una hora
+    en: A ticket sale that goes from 5 to 80 copies in an hour
+  grupo: orq
+  porque:
+    es: Repartir y crecer solo.
+    en: Sharing out and growing by itself.
+- texto:
+    es: Probar el sistema en tu portátil
+    en: Trying the system on your laptop
+  grupo: com
+  porque:
+    es: Una sola máquina.
+    en: A single machine.
+- texto:
+    es: La web de un club de ajedrez, con su base
+    en: A chess club's website, with its database
+  grupo: com
+  porque:
+    es: Dos contenedores.
+    en: Two containers.
+pistas:
+- es: ¿Cuántas máquinas hacen falta?
+  en: How many machines are needed?
+explicacion:
+  es: Un orquestador se paga en trabajo.
+  en: An orchestrator is paid for in work.

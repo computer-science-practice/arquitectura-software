@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- version-fijada
+- estado-deseado
+enunciado:
+  es: En un mes se han publicado 14 versiones, todas con la etiqueta `billetes:produccion`. La de hoy
+    va mal. ¿Cuál es el problema para volver atrás?
+  en: In a month 14 versions were released, all tagged `tickets:production`. Today's goes wrong. What
+    is the problem with going back?
+opciones:
+- texto:
+    es: Kubernetes no deja volver a una versión anterior
+    en: Kubernetes does not allow returning to an earlier version
+  porque:
+    es: Sí, si la puedes nombrar.
+    en: It does, if you can name it.
+- texto:
+    es: Hay que volver a compilar las catorce, en orden
+    en: All fourteen must be built again, in order
+  porque:
+    es: Bastaría con una.
+    en: One would be enough.
+- texto:
+    es: Las imágenes viejas se estropean en el registro
+    en: Old images go bad in the registry
+  porque:
+    es: No cambian.
+    en: They do not change.
+- texto:
+    es: 'No se sabe pedir la de ayer: se llama igual'
+    en: 'Nobody can ask for yesterday''s: it has the same name'
+  correcta: true
+  porque:
+    es: El nombre siempre lleva a la última.
+    en: The name always leads to the latest.
+pistas:
+- es: ¿Cómo la pedirías?
+  en: How would you ask for it?
+explicacion:
+  es: 'Cada publicación, su etiqueta: `billetes:2.7`.'
+  en: 'Each release, its own tag: `tickets:2.7`.'

@@ -1,0 +1,25 @@
+tipo: ordenar
+dificultad: baja
+conceptos:
+- estado-deseado
+- vivo-o-listo
+enunciado:
+  es: Una copia deja de funcionar. Ordena lo que pasa.
+  en: A copy stops working. Put what happens in order.
+pasos:
+- es: El servidor donde estaba se estropea
+  en: The server it was on breaks down
+- es: El orquestador ve que falta una
+  en: The orchestrator sees that one is missing
+- es: Arranca otra en otra máquina
+  en: It starts another on another machine
+- es: La nueva dice que está lista
+  en: The new one says it is ready
+- es: Empieza a recibir llamadas
+  en: It starts receiving calls
+pistas:
+- es: Antes de atender, tiene que estar lista.
+  en: Before serving, it must be ready.
+explicacion:
+  es: Y todo sin despertar a nadie.
+  en: And all without waking anyone.
