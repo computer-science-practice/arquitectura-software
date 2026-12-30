@@ -1,0 +1,60 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- elegir-consulta
+- grados-de-cqrs
+enunciado:
+  es: ¿Qué elegirías?
+  en: What would you choose?
+grupos:
+- id: jun
+  nombre:
+    es: Juntar respuestas
+    en: Join answers
+- id: sql
+  nombre:
+    es: La misma base, con SQL directo
+    en: Same database, direct SQL
+- id: cop
+  nombre:
+    es: Una copia con eventos
+    en: A copy with events
+- id: uni
+  nombre:
+    es: Unir los dos servicios
+    en: Merge the two services
+elementos:
+- texto:
+    es: Un listado lento dentro de un solo servicio
+    en: A slow listing within a single service
+  grupo: sql
+  porque:
+    es: No hay que cruzar servicios.
+    en: No services to cross.
+- texto:
+    es: Dos servicios del mismo equipo que no saben contestar nada el uno sin el otro
+    en: Two services of the same team that cannot answer anything without each other
+  grupo: uni
+  porque:
+    es: La frontera sobra.
+    en: The boundary is unnecessary.
+- texto:
+    es: Un buscador que ordena por precio, distancia y nota, de tres servicios con equipos distintos
+    en: A search sorting by price, distance and rating, from three services with different teams
+  grupo: cop
+  porque:
+    es: Ordena con datos de los tres.
+    en: It sorts with data from all three.
+- texto:
+    es: La ficha de un paciente, con sus tres últimas citas, de dos servicios
+    en: A patient's record with their last three appointments, from two services
+  grupo: jun
+  porque:
+    es: Pocas cosas, por identificador.
+    en: A few things, by identifier.
+pistas:
+- es: ¿Cuántos dueños? ¿Qué hay que ordenar? ¿Hace falta la frontera?
+  en: How many owners? What must be sorted? Is the boundary needed?
+explicacion:
+  es: Cuatro remedios, y el más caro no es el mejor.
+  en: Four remedies, and the most expensive is not the best.

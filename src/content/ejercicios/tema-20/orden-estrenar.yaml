@@ -1,0 +1,27 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- copia-para-leer
+- vigilar-la-copia
+enunciado:
+  es: Ordena cómo se estrena una copia para leer.
+  en: Put in order how a read copy is launched.
+pasos:
+- es: Decidir qué pantalla va a servir
+  en: Decide which screen it will serve
+- es: Crear la tabla con esas columnas
+  en: Create the table with those columns
+- es: Cargar lo que ya existía
+  en: Load what already existed
+- es: Seguir los eventos desde ese punto
+  en: Follow the events from that point
+- es: Comparar con los dueños
+  en: Compare with the owners
+- es: Hacer que la pantalla lea de ella
+  en: Make the screen read from it
+pistas:
+- es: Nadie la usa hasta que se ha comprobado.
+  en: Nobody uses it until it has been checked.
+explicacion:
+  es: Empezar por la pantalla evita columnas que nadie lee.
+  en: Starting with the screen avoids columns nobody reads.

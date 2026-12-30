@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- leer-lo-que-acabas-de-escribir
+enunciado:
+  es: Tras guardar, la web espera a que la copia llegue al cambio 512, **sin tiempo límite**. Un día la
+    copia se para. ¿Qué pasa y qué falta?
+  en: After saving, the website waits for the copy to reach change 512, **with no timeout**. One day the
+    copy stops. What happens and what is missing?
+opciones:
+- texto:
+    es: Se pierde el cambio 512, y habría que repetirlo
+    en: Change 512 is lost, and would have to be repeated
+  porque:
+    es: El dueño lo tiene.
+    en: The owner has it.
+- texto:
+    es: El dueño deja de aceptar cambios nuevos
+    en: The owner stops accepting new changes
+  porque:
+    es: No depende de la copia.
+    en: It does not depend on the copy.
+- texto:
+    es: La gente se queda esperando, aunque se guardó bien
+    en: People are left waiting, although it was saved
+  correcta: true
+  porque:
+    es: Falta un límite, y decir que ya está guardado.
+    en: A limit is missing, and saying it is already saved.
+- texto:
+    es: 'Nada: la copia no hace falta para guardar'
+    en: 'Nothing: the copy is not needed for saving'
+  porque:
+    es: No, pero la web la espera.
+    en: It is not, but the website waits for it.
+pistas:
+- es: ¿Qué se guardó y qué se espera?
+  en: What was saved, and what is being waited for?
+explicacion:
+  es: 'Esperar a la copia es una comodidad: no puede bloquear a nadie.'
+  en: 'Waiting for the copy is a convenience: it must not block anyone.'

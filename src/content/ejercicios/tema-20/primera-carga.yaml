@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- vigilar-la-copia
+- copia-para-leer
+enunciado:
+  es: Se estrena una copia que escucha los eventos **desde hoy**. ¿Qué falta en ella?
+  en: A copy is launched that listens to events **from today**. What is missing from it?
+opciones:
+- texto:
+    es: Lo que ya existía
+    en: What already existed
+  correcta: true
+  porque:
+    es: Si no cambia, nadie publica eventos de ello.
+    en: If it does not change, nobody publishes events about it.
+- texto:
+    es: Los cambios de hoy
+    en: Today's changes
+  porque:
+    es: Esos sí los recibe.
+    en: It does get those.
+- texto:
+    es: Las reglas del negocio
+    en: The business rules
+  porque:
+    es: Una copia no las necesita.
+    en: A copy does not need them.
+- texto:
+    es: Nada
+    en: Nothing
+  porque:
+    es: Saldría casi vacía.
+    en: It would be almost empty.
+pistas:
+- es: ¿Qué se publicó ayer?
+  en: What was published yesterday?
+explicacion:
+  es: Se carga lo que hay en cada dueño y, desde ese punto, se siguen los eventos.
+  en: What each owner has is loaded and, from that point, the events are followed.

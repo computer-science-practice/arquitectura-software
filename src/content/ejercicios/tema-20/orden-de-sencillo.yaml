@@ -1,0 +1,23 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- elegir-consulta
+- grados-de-cqrs
+enunciado:
+  es: Ordena estas soluciones de la más sencilla a la más cara.
+  en: Put these solutions in order, from simplest to most expensive.
+pasos:
+- es: Preguntar al único servicio que tiene el dato
+  en: Asking the only service with the data
+- es: Juntar las respuestas de dos servicios
+  en: Joining two services' answers
+- es: Una tabla ya unida que escucha los eventos de los dos
+  en: An already joined table listening to both services' events
+- es: Otra base de datos para buscar, con su carga y su vigilancia
+  en: Another database for searching, with its loading and monitoring
+pistas:
+- es: ¿Cuántas piezas hay que cuidar?
+  en: How many pieces have to be looked after?
+explicacion:
+  es: Se sube un escalón solo cuando el de abajo no basta.
+  en: You climb a step only when the one below is not enough.

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- dueno-del-dato
+- vigilar-la-copia
+enunciado:
+  es: Informes tiene una copia de Clientes. Marketing hace la suya **a partir de la de Informes**. ¿Qué
+    problema trae?
+  en: Reports has a copy of Customers. Marketing makes its own **from the Reports one**. What problem
+    does it bring?
+opciones:
+- texto:
+    es: Que Clientes tendrá dos dueños
+    en: Customers will have two owners
+  porque:
+    es: El dueño sigue siendo uno.
+    en: There is still one owner.
+- texto:
+    es: Que Marketing podrá cambiar los datos
+    en: Marketing will be able to change the data
+  porque:
+    es: Solo los lee.
+    en: It only reads them.
+- texto:
+    es: Suma los dos retrasos y hereda sus errores
+    en: It adds both delays and inherits its errors
+  correcta: true
+  porque:
+    es: Mejor escuchar al dueño.
+    en: Better listen to the owner.
+- texto:
+    es: 'Ninguno: los datos son los mismos'
+    en: 'None: the data is the same'
+  porque:
+    es: Lo serán más tarde, y con los fallos de Informes.
+    en: It will be, but later and with Reports' faults.
+pistas:
+- es: El juego del teléfono estropeado.
+  en: The telephone game.
+explicacion:
+  es: Y si Informes quita una columna, Marketing se rompe.
+  en: And if Reports drops a column, Marketing breaks.

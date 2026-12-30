@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- leer-lo-que-acabas-de-escribir
+enunciado:
+  es: Borras una foto y, al volver al álbum, sigue ahí. Un segundo después desaparece. ¿Por qué?
+  en: You delete a photo and, on returning to the album, it is still there. A second later it disappears.
+    Why?
+opciones:
+- texto:
+    es: El álbum lee una copia que va por detrás
+    en: The album reads a copy that lags behind
+  correcta: true
+  porque:
+    es: Aún no sabía del borrado.
+    en: It did not know about the deletion yet.
+- texto:
+    es: Hay que borrarla dos veces
+    en: You have to delete it twice
+  porque:
+    es: Se borró a la primera.
+    en: It was deleted first time.
+- texto:
+    es: El borrado falló
+    en: The deletion failed
+  porque:
+    es: Entonces no desaparecería.
+    en: Then it would not disappear.
+- texto:
+    es: La foto se volvió a subir ella sola
+    en: The photo uploaded itself all over again
+  porque:
+    es: Nadie la subió.
+    en: Nobody uploaded it.
+pistas:
+- es: ¿De dónde lee el álbum?
+  en: Where does the album read from?
+explicacion:
+  es: Se puede esconder en la pantalla nada más borrarla.
+  en: It can be hidden on the screen as soon as it is deleted.

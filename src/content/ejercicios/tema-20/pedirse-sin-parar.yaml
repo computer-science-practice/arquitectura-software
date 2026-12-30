@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- elegir-consulta
+- motivos-para-juntar
+enunciado:
+  es: Clientes pregunta a Direcciones en el 98 % de sus peticiones. Alguien propone una copia de Direcciones
+    dentro de Clientes. Los lleva el mismo equipo. ¿Qué pregunta harías **antes**?
+  en: Customers asks Addresses in 98% of its requests. Someone proposes a copy of Addresses inside Customers.
+    The same team runs both. Which question would you ask **first**?
+opciones:
+- texto:
+    es: ¿Cada cuánto se refresca la copia?
+    en: How often is the copy refreshed?
+  porque:
+    es: Lo mismo.
+    en: Same again.
+- texto:
+    es: ¿REST o gRPC?
+    en: REST or gRPC?
+  porque:
+    es: No cambia lo que se piden.
+    en: It does not change what they request.
+- texto:
+    es: ¿Qué cola usamos para los eventos?
+    en: Which queue do we use for the events?
+  porque:
+    es: Da por hecho que hace falta la copia.
+    en: It assumes the copy is needed.
+- texto:
+    es: ¿Deberían ser un solo servicio?
+    en: Should they be a single service?
+  correcta: true
+  porque:
+    es: Van juntos casi siempre.
+    en: They nearly always go together.
+pistas:
+- es: La mejor copia es la que no hace falta.
+  en: The best copy is the one you do not need.
+explicacion:
+  es: Una frontera mal puesta se disimula con copias.
+  en: Copies hide a badly placed boundary.

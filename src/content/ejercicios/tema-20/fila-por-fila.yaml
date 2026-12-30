@@ -1,0 +1,20 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- una-llamada-por-fila
+enunciado:
+  es: Una lista enseña 25 alumnos, y de cada uno se piden, por separado, su nota y su foto a dos servicios.
+    Contando la de la lista, ¿cuántas llamadas se hacen?
+  en: A list shows 25 students, and for each one the mark and photo are requested separately from two
+    services. Counting the one for the list, how many calls are made?
+respuestas:
+  es:
+  - '51'
+  en:
+  - '51'
+pistas:
+- es: Dos por alumno, y una más.
+  en: Two per student, plus one.
+explicacion:
+  es: 1 + 25 · 2 = 51. Pidiendo las 25 notas juntas y las 25 fotos juntas serían 3.
+  en: 1 + 25 · 2 = 51. Requesting the 25 marks together and the 25 photos together, it would be 3.

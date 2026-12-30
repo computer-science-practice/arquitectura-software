@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- juntar-respuestas
+enunciado:
+  es: ¿Qué hace la pieza que **junta respuestas**?
+  en: What does the piece that **joins answers** do?
+opciones:
+- texto:
+    es: Llama a varios servicios y une lo que contestan
+    en: It calls several services and joins their answers
+  correcta: true
+  porque:
+    es: Devuelve una sola respuesta.
+    en: It returns a single answer.
+- texto:
+    es: Lee directamente las tablas de los demás
+    en: It reads the others' tables directly
+  porque:
+    es: Cada servicio guarda las suyas.
+    en: Each service keeps its own.
+- texto:
+    es: Guarda una copia de todo
+    en: It stores a copy of everything
+  porque:
+    es: Eso es la copia para leer.
+    en: That is the read copy.
+- texto:
+    es: Decide si se puede comprar
+    en: It decides whether something can be bought
+  porque:
+    es: Solo consulta.
+    en: It only queries.
+pistas:
+- es: Pregunta y une.
+  en: Ask and join.
+explicacion:
+  es: Es la manera más sencilla, y la primera que se prueba.
+  en: It is the simplest way, and the first to try.

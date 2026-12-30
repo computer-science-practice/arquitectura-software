@@ -1,0 +1,20 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- una-llamada-por-fila
+enunciado:
+  es: Se pide una lista de 30 libros y después **una llamada por cada libro** para saber su autor. ¿Cuántas
+    llamadas son en total?
+  en: A list of 30 books is requested and then **one call per book** to find its author. How many calls
+    is that in total?
+respuestas:
+  es:
+  - '31'
+  en:
+  - '31'
+pistas:
+- es: No olvides la de la lista.
+  en: Do not forget the one for the list.
+explicacion:
+  es: 1 + 30. Pidiendo los autores juntos serían 2.
+  en: 1 + 30. Requesting the authors together it would be 2.

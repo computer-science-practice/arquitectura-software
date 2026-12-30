@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- respuesta-incompleta
+- juntar-respuestas
+enunciado:
+  es: Una pantalla junta cinco servicios. Cada uno está disponible el 99 % del tiempo, sin relación entre
+    ellos. Si exige que contesten los cinco, ¿qué porcentaje funciona, más o menos?
+  en: A screen joins five services. Each is available 99% of the time, independently. If it demands that
+    all five answer, what percentage does it work, roughly?
+opciones:
+- texto:
+    es: 50 %
+    en: 50%
+  porque:
+    es: No baja tanto.
+    en: It does not drop that much.
+- texto:
+    es: 99 %
+    en: 99%
+  porque:
+    es: Eso es uno solo.
+    en: That is just one.
+- texto:
+    es: 99,99 %
+    en: 99,99%
+  porque:
+    es: 'No son copias: hacen falta todos.'
+    en: 'They are not copies: all are needed.'
+- texto:
+    es: 95 %
+    en: 95%
+  correcta: true
+  porque:
+    es: 0,99 multiplicado cinco veces.
+    en: 0,99 multiplied five times.
+pistas:
+- es: Los que hacen falta a la vez se multiplican.
+  en: Those needed at once are multiplied.
+explicacion:
+  es: Enseñando lo que hay cuando falta uno, la pantalla funciona casi siempre.
+  en: Showing what there is when one is missing, the screen nearly always works.

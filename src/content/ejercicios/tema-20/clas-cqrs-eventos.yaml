@@ -1,0 +1,56 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- cqrs
+- grados-de-cqrs
+enunciado:
+  es: ¿Qué se está usando?
+  en: What is being used?
+grupos:
+- id: cqr
+  nombre:
+    es: CQRS
+    en: CQRS
+- id: eve
+  nombre:
+    es: Guardar los eventos
+    en: Event sourcing
+- id: dos
+  nombre:
+    es: Los dos
+    en: Both
+elementos:
+- texto:
+    es: Una base para escribir y otra para buscar, que se llena con avisos de cambio
+    en: One database for writing and another for searching, filled by change notices
+  grupo: cqr
+  porque:
+    es: Se guarda el estado en las dos.
+    en: Both store the state.
+- texto:
+    es: Se apuntan todos los movimientos, y varias tablas para las pantallas salen de ellos
+    en: Every movement is noted, and several tables for the screens come from them
+  grupo: dos
+  porque:
+    es: Historia y vistas.
+    en: History and views.
+- texto:
+    es: Se apuntan los movimientos de una cuenta y se suman cada vez que se mira
+    en: An account's movements are noted and added up each time it is viewed
+  grupo: eve
+  porque:
+    es: No hay un modelo de leer aparte.
+    en: There is no separate reading model.
+- texto:
+    es: Una clase con reglas para escribir y consultas SQL aparte; se guarda el estado
+    en: A class with rules for writing and separate SQL queries; the state is stored
+  grupo: cqr
+  porque:
+    es: Hay dos modelos y ningún evento.
+    en: There are two models and no events.
+pistas:
+- es: ¿Dos modelos? ¿La historia es la verdad?
+  en: Two models? Is the history the truth?
+explicacion:
+  es: Son dos decisiones, y se toman por separado.
+  en: They are two decisions, made separately.

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- copia-para-leer
+- dueno-del-dato
+enunciado:
+  es: Una biblioteca tiene una copia para el buscador (título y autor) y otra para el mostrador (quién
+    tiene cada libro). ¿Está mal tener dos?
+  en: A library has one copy for the search (title and author) and another for the desk (who has each
+    book). Is it wrong to have two?
+opciones:
+- texto:
+    es: No, si las dos se pueden cambiar a mano
+    en: No, if both can be changed by hand
+  porque:
+    es: Solo se leen.
+    en: They are only read.
+- texto:
+    es: 'Sí: los datos tendrían dos dueños'
+    en: 'Yes: the data would have two owners'
+  porque:
+    es: Las copias no son dueñas.
+    en: Copies are not owners.
+- texto:
+    es: 'Sí: solo puede haber un modelo de leer'
+    en: 'Yes: there can only be one reading model'
+  porque:
+    es: Los que hagan falta.
+    en: As many as needed.
+- texto:
+    es: 'No: cada una sirve a una pantalla distinta'
+    en: 'No: each serves a different screen'
+  correcta: true
+  porque:
+    es: Las dos salen de los mismos dueños.
+    en: Both come from the same owners.
+pistas:
+- es: ¿Preguntan lo mismo las dos pantallas?
+  en: Do both screens ask the same thing?
+explicacion:
+  es: Cada una se rehace por su cuenta.
+  en: Each can be rebuilt on its own.

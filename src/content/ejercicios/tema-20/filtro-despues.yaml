@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- cuando-no-juntar
+- juntar-respuestas
+enunciado:
+  es: Una pantalla pide a Pisos los 10 primeros de una ciudad y después a Agentes si están activos; quita
+    los que no. A veces enseña 4. Un compañero propone pedir 50. ¿Qué pasa?
+  en: A screen requests a city's first 10 flats from Flats and then asks Agents whether they are active;
+    it removes those that are not. Sometimes it shows 4. A colleague proposes requesting 50. What happens?
+opciones:
+- texto:
+    es: Queda resuelto
+    en: It is solved
+  porque:
+    es: Los 50 pueden ser de agentes inactivos.
+    en: All 50 may belong to inactive agents.
+- texto:
+    es: Enseñará siempre 50
+    en: It will always show 50
+  porque:
+    es: Se siguen quitando.
+    en: Some are still removed.
+- texto:
+    es: A veces seguirá faltando
+    en: Sometimes it will still fall short
+  correcta: true
+  porque:
+    es: El filtro está en otro servicio.
+    en: The filter is in another service.
+- texto:
+    es: Agentes se negará a contestar
+    en: Agents will refuse to answer
+  porque:
+    es: Puede contestar.
+    en: It can answer.
+pistas:
+- es: ¿Quién sabe cuántos valen antes de pedirlos?
+  en: Who knows how many are valid before requesting them?
+explicacion:
+  es: Hace falta una tabla con el piso y el estado del agente juntos.
+  en: You need a table with the flat and the agent's state together.

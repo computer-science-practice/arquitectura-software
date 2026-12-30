@@ -1,0 +1,59 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- leer-lo-que-acabas-de-escribir
+- decidir-con-el-dueno
+enunciado:
+  es: La copia va 3 segundos por detrás. ¿Vale o hay que preguntar al dueño?
+  en: The copy is 3 seconds behind. Is it good enough or must you ask the owner?
+grupos:
+- id: cop
+  nombre:
+    es: Vale la copia
+    en: The copy is enough
+- id: due
+  nombre:
+    es: El dueño
+    en: The owner
+elementos:
+- texto:
+    es: El resumen de visitas de ayer
+    en: Yesterday's visit summary
+  grupo: cop
+  porque:
+    es: Ya no cambia.
+    en: It no longer changes.
+- texto:
+    es: Sacar dinero del cajero
+    en: Taking money from a cash machine
+  grupo: due
+  porque:
+    es: Hace falta el saldo exacto.
+    en: The exact balance is needed.
+- texto:
+    es: Buscar casas en venta
+    en: Searching for houses for sale
+  grupo: cop
+  porque:
+    es: Es para mirar.
+    en: It is for browsing.
+- texto:
+    es: Dar la última dosis de un medicamento
+    en: Giving the last dose of a medicine
+  grupo: due
+  porque:
+    es: No puede darse dos veces.
+    en: It cannot be given twice.
+- texto:
+    es: Los libros más leídos del mes
+    en: The month's most read books
+  grupo: cop
+  porque:
+    es: Tres segundos no cambian nada.
+    en: Three seconds change nothing.
+pistas:
+- es: ¿Se decide algo importante con ese dato?
+  en: Is something important decided with that data?
+explicacion:
+  es: Mirar aguanta el retraso; decidir, casi nunca.
+  en: Browsing copes with the delay; deciding hardly ever does.

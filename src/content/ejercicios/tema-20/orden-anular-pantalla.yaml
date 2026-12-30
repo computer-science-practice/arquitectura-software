@@ -1,0 +1,25 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- leer-lo-que-acabas-de-escribir
+- decidir-con-el-dueno
+enunciado:
+  es: Alguien anula una reserva en una web con una copia para leer. Ordena lo que ocurre.
+  en: Someone cancels a booking on a website with a read copy. Put what happens in order.
+pasos:
+- es: La web manda la orden "anular" al dueño
+  en: The website sends the "cancel" command to the owner
+- es: El dueño comprueba que se puede y lo guarda
+  en: The owner checks that it is allowed and stores it
+- es: La web, con ese "sí", la enseña ya tachada
+  en: The website, with that "yes", shows it crossed out
+- es: El evento "anulada" llega a la copia
+  en: The "cancelled" event reaches the copy
+- es: Al volver a entrar, la copia ya la da por anulada
+  en: On coming back, the copy now has it as cancelled
+pistas:
+- es: Primero, el dueño; la copia, la última.
+  en: First the owner; the copy, last.
+explicacion:
+  es: Se puede tachar antes del "sí", pero hay que saber deshacerlo si sale "no".
+  en: It can be crossed out before the "yes", but you must be able to undo it if the answer is "no".

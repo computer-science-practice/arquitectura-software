@@ -1,0 +1,21 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- vigilar-la-copia
+- cola-que-crece
+enunciado:
+  es: La copia trata 200 eventos por segundo. Tras una carga de datos hay 90 000 esperando, y siguen llegando
+    50 por segundo. ¿Cuántos **minutos** tardará en ponerse al día?
+  en: The copy handles 200 events per second. After a data load there are 90 000 waiting, and 50 per second
+    keep arriving. How many **minutes** will it take to catch up?
+respuestas:
+  es:
+  - '10'
+  en:
+  - '10'
+pistas:
+- es: Cada segundo baja la diferencia.
+  en: Each second it drops by the difference.
+explicacion:
+  es: 90 000 / (200 - 50) = 600 segundos, 10 minutos.
+  en: 90 000 / (200 - 50) = 600 seconds, 10 minutes.

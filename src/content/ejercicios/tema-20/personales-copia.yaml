@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- dueno-del-dato
+- datos-personales-en-eventos
+- copia-para-leer
+enunciado:
+  es: Hay nueve copias para leer, y siete guardan el correo de los clientes "por si acaso". Solo una pantalla
+    lo usa. ¿Qué haces?
+  en: There are nine read copies, and seven store customers' emails "just in case". Only one screen uses
+    it. What do you do?
+opciones:
+- texto:
+    es: Quitarlo de las seis que no lo usan
+    en: Remove it from the six that do not use it
+  correcta: true
+  porque:
+    es: Menos sitios que cuidar y que borrar.
+    en: Fewer places to protect and erase.
+- texto:
+    es: Añadirlo a las otras dos, para que sean iguales
+    en: Add it to the other two, so they match
+  porque:
+    es: Cada copia tiene lo que su pantalla pide.
+    en: Each copy has what its screen needs.
+- texto:
+    es: 'Dejarlo: copiar es gratis'
+    en: 'Leave it: copying is free'
+  porque:
+    es: Cada copia hay que protegerla.
+    en: Each copy must be protected.
+- texto:
+    es: Pasar el dueño del correo a las copias
+    en: Move ownership of the email to the copies
+  porque:
+    es: El dueño es uno.
+    en: There is one owner.
+pistas:
+- es: ¿Qué pasa el día que alguien pida que se borre?
+  en: What happens the day someone asks for it to be erased?
+explicacion:
+  es: Una copia lleva lo que enseña, y nada más.
+  en: A copy holds what it shows, and nothing more.

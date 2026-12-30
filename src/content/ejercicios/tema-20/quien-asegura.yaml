@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- decidir-con-el-dueno
+enunciado:
+  es: La búsqueda, que lee una copia, dice "queda 1 mesa". ¿Quién decide de verdad si se puede reservar?
+  en: The search, which reads a copy, says "1 table left". Who really decides whether it can be booked?
+opciones:
+- texto:
+    es: La copia de la búsqueda
+    en: The search copy
+  porque:
+    es: Puede ir por detrás.
+    en: It may lag behind.
+- texto:
+    es: El servicio dueño de las mesas
+    en: The service that owns the tables
+  correcta: true
+  porque:
+    es: Lo comprueba al reservar.
+    en: It checks on booking.
+- texto:
+    es: El primero que la mire
+    en: The first to look at it
+  porque:
+    es: Mirar no reserva.
+    en: Looking does not book.
+- texto:
+    es: La persona que la ve libre
+    en: The person who sees it free
+  porque:
+    es: Ve la copia.
+    en: They see the copy.
+pistas:
+- es: ¿Quién tiene el dato bueno?
+  en: Who has the true data?
+explicacion:
+  es: La copia informa; el dueño decide.
+  en: The copy informs; the owner decides.

@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- juntar-respuestas
+- datos-de-cada-servicio
+enunciado:
+  es: ¿Por qué no se pueden unir con una consulta SQL los datos de dos servicios?
+  en: Why can the data of two services not be joined with a SQL query?
+opciones:
+- texto:
+    es: Porque los servicios no tienen datos
+    en: Because services have no data
+  porque:
+    es: Tienen los suyos.
+    en: They have their own.
+- texto:
+    es: Porque es ilegal
+    en: Because it is illegal
+  porque:
+    es: No es cosa de leyes.
+    en: It has nothing to do with the law.
+- texto:
+    es: Porque SQL solo une dos columnas
+    en: Because SQL only joins two columns
+  porque:
+    es: Une las que hagan falta.
+    en: It joins as many as needed.
+- texto:
+    es: Porque cada uno tiene su propia base de datos
+    en: Because each has its own database
+  correcta: true
+  porque:
+    es: Nadie ve las dos a la vez.
+    en: Nobody sees both at once.
+pistas:
+- es: ¿Dónde están las tablas?
+  en: Where are the tables?
+explicacion:
+  es: Por eso hay que preguntar a cada uno o tener una copia ya unida.
+  en: That is why you ask each one or keep an already joined copy.

@@ -1,0 +1,83 @@
+tipo: test
+dificultad: media
+conceptos:
+- copia-para-leer
+enunciado:
+  es: En la figura, Ventas se cae. ¿Qué ve quien abre el Panel?
+  en: In the figure, Sales goes down. What does someone opening the Panel see?
+figura:
+  diagrama:
+    tipo: arquitectura
+    piezas:
+      v:
+        nombre: Ventas|Sales
+        en:
+        - 0.0
+        - 0.0
+        falla: true
+      e:
+        nombre: Envíos|Shipping
+        en:
+        - 0.0
+        - 1.0
+      q:
+        tipo: cola
+        nombre: Eventos|Events
+        en:
+        - 1.5
+        - 0.5
+      c:
+        nombre: Consultas|Queries
+        en:
+        - 3.0
+        - 0.5
+      p:
+        tipo: pantalla
+        nombre: Panel|Panel
+        en:
+        - 3.0
+        - 1.6
+    llamadas:
+    - de: v
+      a: q
+      tipo: mensaje
+    - de: e
+      a: q
+      tipo: mensaje
+    - de: q
+      a: c
+      tipo: mensaje
+    - de: p
+      a: c
+opciones:
+- texto:
+    es: Todo, con las ventas de hasta la caída
+    en: Everything, with sales up to the failure
+  correcta: true
+  porque:
+    es: La copia no necesita a Ventas para leer.
+    en: The copy does not need Sales to read.
+- texto:
+    es: Las ventas de ahora mismo
+    en: Sales right up to this moment
+  porque:
+    es: Nadie publica las nuevas.
+    en: Nobody publishes new ones.
+- texto:
+    es: Solo los envíos, con un hueco en las ventas
+    en: Only shipping, with a gap for sales
+  porque:
+    es: Eso pasa al juntar respuestas.
+    en: That happens when joining answers.
+- texto:
+    es: Nada, hasta que Ventas vuelva
+    en: Nothing, until Sales is back
+  porque:
+    es: El Panel no llama a Ventas.
+    en: The Panel does not call Sales.
+pistas:
+- es: ¿A quién llama el Panel?
+  en: Who does the Panel call?
+explicacion:
+  es: Conviene decir en la pantalla de cuándo son los datos.
+  en: It is wise to state on the screen how old the data is.

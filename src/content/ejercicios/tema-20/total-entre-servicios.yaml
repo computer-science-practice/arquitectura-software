@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- cuando-no-juntar
+- vigilar-la-copia
+enunciado:
+  es: 'Dirección pide el beneficio de **ayer**: ingresos (Ventas) menos gastos (Compras), por tienda.
+    Se mira una vez cada mañana. ¿Qué es lo más sencillo que sirve?'
+  en: 'Management wants **yesterday''s** profit: income (Sales) minus expenses (Purchases), by shop. It
+    is viewed once each morning. What is the simplest thing that works?'
+opciones:
+- texto:
+    es: Que Ventas lea las tablas de Compras
+    en: Letting Sales read the Purchases tables
+  porque:
+    es: Los ataría por dentro.
+    en: That would tie them together inside.
+- texto:
+    es: Pedir todas las ventas y compras cada vez que se abre la página
+    en: Requesting every sale and purchase each time the page is opened
+  porque:
+    es: Mover todo para una suma.
+    en: Moving everything for one sum.
+- texto:
+    es: Calcularlo de noche y guardar el resultado
+    en: Working it out at night and storing the result
+  correcta: true
+  porque:
+    es: Ayer ya no cambia.
+    en: Yesterday no longer changes.
+- texto:
+    es: Una copia al segundo, con sus eventos y su vigilancia
+    en: An up-to-the-second copy, with its events and monitoring
+  porque:
+    es: Nadie lo mira al segundo.
+    en: Nobody looks at it by the second.
+pistas:
+- es: ¿Cómo de recientes tienen que ser los datos?
+  en: How recent must the data be?
+explicacion:
+  es: La primera pregunta de una consulta es cuánto retraso se admite.
+  en: The first question about any query is how much delay is acceptable.

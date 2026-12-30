@@ -1,0 +1,26 @@
+tipo: ordenar
+dificultad: baja
+conceptos:
+- copia-para-leer
+enunciado:
+  es: Ordena cómo llega un cambio a la copia.
+  en: Put in order how a change reaches the copy.
+pasos:
+- es: Alguien cambia el precio de una lámpara
+  en: Someone changes a lamp's price
+- es: Catálogo lo guarda
+  en: Catalogue stores it
+- es: Catálogo publica "precio cambiado"
+  en: Catalogue publishes "price changed"
+- es: La copia recibe el evento
+  en: The copy receives the event
+- es: La copia cambia su tabla
+  en: The copy changes its table
+- es: La pantalla enseña el precio nuevo
+  en: The screen shows the new price
+pistas:
+- es: El dueño, siempre primero.
+  en: The owner, always first.
+explicacion:
+  es: Todo lo que hay en medio es el retraso.
+  en: Everything in between is the delay.

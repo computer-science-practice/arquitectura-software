@@ -1,0 +1,50 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- juntar-respuestas
+- copia-para-leer
+- respuesta-incompleta
+enunciado:
+  es: Pagos se cae una hora. ¿Qué pasa en cada pantalla?
+  en: Payments goes down for an hour. What happens on each screen?
+grupos:
+- id: igu
+  nombre:
+    es: Sigue igual, con los pagos de antes
+    en: It carries on, with the earlier payments
+- id: fal
+  nombre:
+    es: Sale sin los pagos
+    en: It shows without the payments
+- id: nad
+  nombre:
+    es: No sale nada
+    en: Nothing shows
+elementos:
+- texto:
+    es: Junta respuestas y exige que contesten todos
+    en: It joins answers and demands that all answer
+  grupo: nad
+  porque:
+    es: Uno la tumba.
+    en: One brings it down.
+- texto:
+    es: Lee una copia ya unida
+    en: It reads an already joined copy
+  grupo: igu
+  porque:
+    es: No llama a Pagos.
+    en: It does not call Payments.
+- texto:
+    es: Junta respuestas y tolera que falte una
+    en: It joins answers and copes with one missing
+  grupo: fal
+  porque:
+    es: Enseña el resto.
+    en: It shows the rest.
+pistas:
+- es: ¿Llama a Pagos? ¿Puede vivir sin él?
+  en: Does it call Payments? Can it live without it?
+explicacion:
+  es: Tres pantallas iguales por fuera y muy distintas por dentro.
+  en: Three screens alike outside and very different inside.

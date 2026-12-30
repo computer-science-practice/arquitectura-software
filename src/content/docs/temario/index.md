@@ -35,7 +35,7 @@ Explicación completa de cada tema de la asignatura.
 17. [Mensajes y colas](tema-17/)
 18. [Transacciones repartidas: sagas](tema-18/)
 19. [Guardar los eventos](tema-19/)
-20. Consultas entre servicios y CQRS
+20. [Consultas entre servicios y CQRS](tema-20/)
 21. La puerta de entrada y la seguridad
 
 ## Probar

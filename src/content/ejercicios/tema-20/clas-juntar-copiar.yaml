@@ -1,0 +1,59 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- juntar-respuestas
+- copia-para-leer
+enunciado:
+  es: ¿Junta respuestas o lee una copia?
+  en: Does it join answers or read a copy?
+grupos:
+- id: jun
+  nombre:
+    es: Junta respuestas
+    en: Joins answers
+- id: cop
+  nombre:
+    es: Lee una copia
+    en: Reads a copy
+elementos:
+- texto:
+    es: Llama a tres servicios cada vez
+    en: It calls three services each time
+  grupo: jun
+  porque:
+    es: Pregunta en el momento.
+    en: It asks at that moment.
+- texto:
+    es: Escucha eventos
+    en: It listens to events
+  grupo: cop
+  porque:
+    es: Para ponerse al día.
+    en: To stay up to date.
+- texto:
+    es: Lee una tabla y no llama a nadie
+    en: It reads a table and calls nobody
+  grupo: cop
+  porque:
+    es: Ya está unida.
+    en: It is already joined.
+- texto:
+    es: El dato es el de ahora mismo
+    en: The data is right up to date
+  grupo: jun
+  porque:
+    es: Lo da el dueño.
+    en: The owner gives it.
+- texto:
+    es: Sigue funcionando con los dueños caídos
+    en: It still works with the owners down
+  grupo: cop
+  porque:
+    es: No los necesita para leer.
+    en: It does not need them to read.
+pistas:
+- es: ¿Pregunta ahora o lo tenía preparado?
+  en: Does it ask now, or was it prepared?
+explicacion:
+  es: Una es más sencilla; la otra, más rápida para preguntas grandes.
+  en: One is simpler; the other, faster for big questions.

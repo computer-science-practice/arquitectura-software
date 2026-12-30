@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- copia-para-leer
+enunciado:
+  es: ¿Cómo se entera la copia para leer de que algo ha cambiado?
+  en: How does the read copy find out that something has changed?
+opciones:
+- texto:
+    es: Escucha los eventos del servicio dueño
+    en: It listens to the owning service's events
+  correcta: true
+  porque:
+    es: Y cambia su tabla.
+    en: And changes its table.
+- texto:
+    es: Se lo escribe el usuario
+    en: The user writes it in
+  porque:
+    es: El usuario no la toca.
+    en: The user does not touch it.
+- texto:
+    es: Mira cada minuto las tablas de los demás servicios
+    en: It looks at the other services' tables every minute
+  porque:
+    es: No tiene acceso.
+    en: It has no access.
+- texto:
+    es: No se entera nunca
+    en: It never finds out
+  porque:
+    es: No serviría.
+    en: It would be useless.
+pistas:
+- es: '"Precio cambiado".'
+  en: '"Price changed".'
+explicacion:
+  es: Por eso va un poco por detrás.
+  en: That is why it lags a little.

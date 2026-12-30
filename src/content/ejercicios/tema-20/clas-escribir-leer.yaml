@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- cqrs
+enunciado:
+  es: ¿De qué modelo es?
+  en: Which model is it?
+grupos:
+- id: esc
+  nombre:
+    es: De escribir
+    en: Writing
+- id: lee
+  nombre:
+    es: De leer
+    en: Reading
+elementos:
+- texto:
+    es: Comprueba que no se vende dos veces lo mismo
+    en: It checks the same thing is not sold twice
+  grupo: esc
+  porque:
+    es: Una regla.
+    en: A rule.
+- texto:
+    es: Tiene datos repetidos
+    en: It has repeated data
+  grupo: lee
+  porque:
+    es: 'No importa: se rehacen.'
+    en: 'It does not matter: they can be remade.'
+- texto:
+    es: Está siempre al día
+    en: It is always up to date
+  grupo: esc
+  porque:
+    es: Es el dueño del dato.
+    en: It owns the data.
+- texto:
+    es: Puede haber varios
+    en: There can be several
+  grupo: lee
+  porque:
+    es: Uno por necesidad.
+    en: One per need.
+- texto:
+    es: Una tabla hecha justo para una pantalla
+    en: A table made precisely for one screen
+  grupo: lee
+  porque:
+    es: Ya viene unida.
+    en: It comes already joined.
+pistas:
+- es: ¿Reglas o pantallas?
+  en: Rules or screens?
+explicacion:
+  es: Pedir a uno solo que haga las dos cosas bien es difícil.
+  en: Asking a single one to do both well is hard.

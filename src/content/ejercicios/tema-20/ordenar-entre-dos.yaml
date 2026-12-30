@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- cuando-no-juntar
+- copia-para-leer
+enunciado:
+  es: '"Los 20 restaurantes con mejor nota que abren ahora". Las notas están en Opiniones, y los horarios,
+    en Locales. Hay 90 000 restaurantes. ¿Qué conviene?'
+  en: '"The 20 best-rated restaurants open now". Ratings are in Reviews, and opening hours in Venues.
+    There are 90 000 restaurants. What is best?'
+opciones:
+- texto:
+    es: Pedir las 90 000 notas y los 90 000 horarios, y cruzarlos
+    en: Requesting the 90 000 ratings and 90 000 opening hours, and matching them
+  porque:
+    es: En cada visita.
+    en: On every visit.
+- texto:
+    es: Que Opiniones lea la tabla de Locales
+    en: Letting Reviews read the Venues table
+  porque:
+    es: Los ataría por dentro.
+    en: That would tie them together inside.
+- texto:
+    es: Una copia con la nota y el horario de cada uno
+    en: A copy with each one's rating and hours
+  correcta: true
+  porque:
+    es: Se busca en una sola tabla.
+    en: One table is searched.
+- texto:
+    es: Pedir las 20 mejores notas y quitar las que estén cerradas
+    en: Requesting the 20 best ratings and removing the closed ones
+  porque:
+    es: Podrían quedar 3.
+    en: That might leave 3.
+pistas:
+- es: Hay que filtrar por uno y ordenar por el otro.
+  en: You filter by one and sort by the other.
+explicacion:
+  es: Juntar respuestas no sirve cuando el orden depende de los dos.
+  en: Joining answers will not do when the sorting depends on both.

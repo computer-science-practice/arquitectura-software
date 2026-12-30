@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- decidir-con-el-dueno
+enunciado:
+  es: Una tienda rebaja el stock mirando la copia de la búsqueda, y a veces vende lo que no tiene. ¿Qué
+    se cambia?
+  en: A shop reduces stock by looking at the search copy, and sometimes sells what it does not have. What
+    is changed?
+opciones:
+- texto:
+    es: Que la copia se actualice cada segundo
+    en: Updating the copy every second
+  porque:
+    es: Seguiría yendo por detrás.
+    en: It would still lag.
+- texto:
+    es: Que decida Almacén, al reservar
+    en: Let Warehouse decide, on booking
+  correcta: true
+  porque:
+    es: Es el dueño del dato.
+    en: It owns the data.
+- texto:
+    es: Que se compren más unidades
+    en: Buying more units
+  porque:
+    es: No arregla la decisión.
+    en: It does not fix the decision.
+- texto:
+    es: Que la búsqueda esconda lo que queda poco
+    en: Having the search hide low stock
+  porque:
+    es: Se perderían ventas, y seguiría pasando.
+    en: Sales would be lost, and it would still happen.
+pistas:
+- es: ¿Quién sabe de verdad cuántas hay?
+  en: Who really knows how many there are?
+explicacion:
+  es: Acortar el retraso reduce los errores; no los quita.
+  en: Shortening the delay reduces errors; it does not remove them.

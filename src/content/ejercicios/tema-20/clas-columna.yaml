@@ -1,0 +1,61 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- copia-para-leer
+- dueno-del-dato
+enunciado:
+  es: Una copia sirve a la pantalla "envíos de hoy", con el nombre de la calle, el peso y si ha llegado.
+    ¿Metes este dato?
+  en: A copy serves the "today's deliveries" screen, with the street name, the weight and whether it has
+    arrived. Do you include this data?
+grupos:
+- id: si
+  nombre:
+    es: Sí
+    en: 'Yes'
+- id: 'no'
+  nombre:
+    es: 'No'
+    en: 'No'
+elementos:
+- texto:
+    es: La calle, aunque Direcciones también la tenga
+    en: The street, even if Addresses has it too
+  grupo: si
+  porque:
+    es: Repetir para leer está bien.
+    en: Repeating it for reading is fine.
+- texto:
+    es: El teléfono de quien lo envía, que no se enseña
+    en: The sender's phone, which is not shown
+  grupo: 'no'
+  porque:
+    es: Un dato personal de más.
+    en: One more piece of personal data.
+- texto:
+    es: El peso del paquete
+    en: The parcel's weight
+  grupo: si
+  porque:
+    es: Sale en la pantalla.
+    en: It is on the screen.
+- texto:
+    es: La regla que decide si se cobra el envío
+    en: The rule deciding whether delivery is charged
+  grupo: 'no'
+  porque:
+    es: Es del modelo de escribir.
+    en: It belongs to the writing model.
+- texto:
+    es: El número de cambio de cada envío
+    en: Each delivery's change number
+  grupo: si
+  porque:
+    es: Sirve para no hacer caso de eventos viejos.
+    en: It is used to ignore old events.
+pistas:
+- es: ¿Se enseña o hace falta para estar al día?
+  en: Is it shown, or needed to stay up to date?
+explicacion:
+  es: Ni reglas ni datos por si acaso.
+  en: Neither rules nor just-in-case data.

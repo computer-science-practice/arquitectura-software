@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- elegir-consulta
+- juntar-respuestas
+enunciado:
+  es: La ficha de un alumno enseña sus datos, sus 6 asignaturas y sus faltas, de tres servicios. La abren
+    unas 300 personas al día. ¿Por dónde empiezas?
+  en: A student's page shows their details, their 6 subjects and their absences, from three services.
+    About 300 people open it a day. Where do you start?
+opciones:
+- texto:
+    es: Con una copia que escuche a los tres servicios
+    en: With a copy listening to all three services
+  porque:
+    es: Mucho que cuidar para 300 visitas.
+    en: A lot to look after for 300 visits.
+- texto:
+    es: Juntando las respuestas de los tres
+    en: Joining the three answers
+  correcta: true
+  porque:
+    es: Un alumno, por su identificador, y pocas visitas.
+    en: One student, by identifier, and few visits.
+- texto:
+    es: Uniendo los tres servicios en uno
+    en: Merging the three services into one
+  porque:
+    es: Una pantalla no es motivo suficiente.
+    en: One screen is not reason enough.
+- texto:
+    es: Con CQRS y guardando los eventos de cada alumno
+    en: With CQRS and event sourcing for each student
+  porque:
+    es: Nadie lo ha pedido.
+    en: Nobody has asked for it.
+pistas:
+- es: Pocas cosas y con identificador.
+  en: A few things, with an identifier.
+explicacion:
+  es: Si un día hace falta la copia, la pantalla casi no cambia.
+  en: If a copy is needed one day, the screen hardly changes.

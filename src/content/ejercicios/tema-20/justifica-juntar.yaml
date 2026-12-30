@@ -1,0 +1,54 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- juntar-respuestas
+- una-llamada-por-fila
+enunciado:
+  es: Una pantalla enseña 40 películas con su nota, que está en otro servicio. Hoy hace 41 llamadas. Explica
+    de dónde salen y cómo las dejarías en 2.
+  en: A screen shows 40 films with their rating, which is in another service. Today it makes 41 calls.
+    Explain where they come from and how you would bring them down to 2.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 40
+  max: 90
+criterios:
+- es: Explica de dónde salen las 41
+  en: It explains where the 41 come from
+- es: Propone pedir las 40 notas juntas
+  en: It proposes requesting the 40 ratings together
+- es: Dice qué hacer si no llegan las notas, o por qué importa el número de llamadas
+  en: It says what to do if the ratings do not arrive, or why the number of calls matters
+ejemplo:
+  es: 'La primera llamada pide la lista de películas. Después se hace una por cada película para saber
+    su nota: 1 + 40 = 41.
+
+
+    Pediría la lista y, con los 40 identificadores, haría una sola llamada: "dame las notas de estas".
+    El servicio de notas tiene que admitirlo.
+
+
+    Importa porque cada llamada cruza la red y tarda. Con 400 películas sería diez veces peor.
+
+
+    Si las notas no llegan, enseñaría las películas sin ellas.'
+  en: 'The first call requests the list of films. Then one is made for each film to find its rating: 1
+    + 40 = 41.
+
+
+    I would request the list and, with the 40 identifiers, make a single call: "give me the ratings for
+    these". The ratings service has to support it.
+
+
+    It matters because each call crosses the network and takes time. With 400 films it would be ten times
+    worse.
+
+
+    If the ratings do not arrive, I would show the films without them.'
+pistas:
+- es: ¿Cuántas hay por cada película?
+  en: How many are there per film?
+explicacion:
+  es: El número de llamadas no debería depender de las filas.
+  en: The number of calls should not depend on the rows.

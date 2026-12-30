@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- orden-y-consulta
+enunciado:
+  es: Un método `buscaCliente(id)` crea el cliente si no existe. Una pantalla de estadísticas llama con
+    identificadores inventados. ¿Qué se ve al día siguiente?
+  en: A method `findCustomer(id)` creates the customer if it does not exist. A statistics screen calls
+    it with made-up identifiers. What is seen the next day?
+opciones:
+- texto:
+    es: Clientes borrados
+    en: Deleted customers
+  porque:
+    es: No borra.
+    en: It does not delete.
+- texto:
+    es: 'Nada: buscar no cambia nada'
+    en: 'Nothing: finding changes nothing'
+  porque:
+    es: No debería, pero este sí.
+    en: It should not, but this one does.
+- texto:
+    es: Un error de "no encontrado" en cada llamada
+    en: A "not found" error on every call
+  porque:
+    es: 'No falla: los crea.'
+    en: 'It does not fail: it creates them.'
+- texto:
+    es: Clientes vacíos que nadie dio de alta
+    en: Empty customers nobody signed up
+  correcta: true
+  porque:
+    es: La consulta también era una orden.
+    en: The query was also a command.
+pistas:
+- es: ¿Qué promete el nombre del método?
+  en: What does the method's name promise?
+explicacion:
+  es: 'Mejor dos métodos: uno busca y otro crea.'
+  en: 'Better two methods: one finds and one creates.'

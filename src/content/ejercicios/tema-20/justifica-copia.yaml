@@ -1,0 +1,64 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- copia-para-leer
+- cuando-no-juntar
+- decidir-con-el-dueno
+enunciado:
+  es: Una web de casas rurales quiere buscar por precio, distancia y opiniones, que están en tres servicios.
+    Propón cómo hacerlo, di cómo se pone al día y explica qué pasa si alguien intenta reservar una casa
+    que en la búsqueda salía libre y ya no lo está.
+  en: A holiday cottage website wants to search by price, distance and reviews, which are in three services.
+    Propose how to do it, say how it is kept up to date and explain what happens if someone tries to book
+    a cottage that showed as free in the search and no longer is.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 70
+  max: 140
+criterios:
+- es: Propone una copia para leer y dice por qué no basta con juntar respuestas
+  en: It proposes a read copy and says why joining answers is not enough
+- es: Dice que se llena con los eventos de los tres
+  en: It says it is filled with the events of all three
+- es: Reconoce que va por detrás
+  en: It admits that it lags behind
+- es: Dice que al reservar decide el dueño
+  en: It says the owner decides on booking
+ejemplo:
+  es: 'Haría una copia para leer: una tabla con el precio, el sitio y la nota de cada casa. Juntar respuestas
+    no sirve, porque hay que filtrar y ordenar con datos de los tres servicios, y habría que traer todas
+    las casas en cada búsqueda.
+
+
+    La copia escucha los eventos: "precio cambiado", "opinión publicada", "casa reservada". Al estrenarla
+    cargaría antes lo que ya existe.
+
+
+    Irá unos segundos por detrás. Por eso puede salir libre una casa que se acaba de reservar.
+
+
+    La copia no decide. Al pulsar "reservar" se le pregunta al servicio de reservas, que es el dueño y
+    no permite dos. La persona vería "acaban de reservarla" y otras casas parecidas. Es molesto, pero
+    pasa poco.'
+  en: 'I would make a read copy: a table with each cottage''s price, location and rating. Joining answers
+    will not do, because you have to filter and sort with data from all three services, and every search
+    would have to fetch all the cottages.
+
+
+    The copy listens to the events: "price changed", "review published", "cottage booked". On launching
+    it, I would first load what already exists.
+
+
+    It will be a few seconds behind. That is why a cottage that has just been booked may show as free.
+
+
+    The copy does not decide. On pressing "book", the bookings service is asked, which is the owner and
+    does not allow two. The person would see "it has just been booked" and other similar cottages. It
+    is annoying, but rare.'
+pistas:
+- es: ¿Quién filtra, quién ordena y quién decide?
+  en: Who filters, who sorts and who decides?
+explicacion:
+  es: Buscar con la copia; decidir con el dueño.
+  en: Search with the copy; decide with the owner.

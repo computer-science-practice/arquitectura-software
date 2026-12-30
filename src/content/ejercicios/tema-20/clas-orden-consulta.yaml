@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- orden-y-consulta
+enunciado:
+  es: ¿Orden o consulta?
+  en: Command or query?
+grupos:
+- id: ord
+  nombre:
+    es: Orden
+    en: Command
+- id: con
+  nombre:
+    es: Consulta
+    en: Query
+elementos:
+- texto:
+    es: Ver los perros que vienen hoy
+    en: Seeing the dogs coming today
+  grupo: con
+  porque:
+    es: Solo lee.
+    en: It only reads.
+- texto:
+    es: Matricular a un perro en la guardería
+    en: Enrolling a dog in day care
+  grupo: ord
+  porque:
+    es: Cambia algo.
+    en: It changes something.
+- texto:
+    es: Contar las plazas libres
+    en: Counting free places
+  grupo: con
+  porque:
+    es: Solo lee.
+    en: It only reads.
+- texto:
+    es: Cambiar la hora de recogida
+    en: Changing the pick-up time
+  grupo: ord
+  porque:
+    es: Cambia algo.
+    en: It changes something.
+- texto:
+    es: Buscar una ficha por el nombre
+    en: Searching for a record by name
+  grupo: con
+  porque:
+    es: Solo lee.
+    en: It only reads.
+pistas:
+- es: ¿Queda algo distinto después?
+  en: Is anything different afterwards?
+explicacion:
+  es: Una consulta que cambia algo es una trampa.
+  en: A query that changes something is a trap.

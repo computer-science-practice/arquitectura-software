@@ -1,0 +1,81 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- cqrs
+- grados-de-cqrs
+- copia-para-leer
+- vigilar-la-copia
+enunciado:
+  es: Una empresa de repartos tiene un servicio de Rutas con muchas reglas. Los encargados se quejan de
+    que el panel de rutas del día tarda 12 segundos. Un compañero propone "pasarnos a CQRS, con otra base
+    de datos y guardando los eventos". Todo lo que enseña el panel está en Rutas. Propón qué harías, en
+    qué orden, hasta dónde llegarías y qué te haría subir otro escalón.
+  en: A delivery company has a Routes service with many rules. Managers complain that the day's routes
+    panel takes 12 seconds. A colleague proposes "moving to CQRS, with another database and event sourcing".
+    Everything the panel shows is in Routes. Propose what you would do, in what order, how far you would
+    go and what would make you climb another step.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 120
+  max: 220
+criterios:
+- es: 'Separa las tres cosas: CQRS, otra base y guardar los eventos'
+  en: 'It separates the three things: CQRS, another database and event sourcing'
+- es: 'Empieza por lo más barato: medir y consultar directamente'
+  en: 'It starts with the cheapest: measuring and querying directly'
+- es: Dice por qué no necesita más, con datos del caso
+  en: It says why no more is needed, with facts from the case
+- es: Dice qué señal le haría subir de grado
+  en: It says which sign would make it climb a degree
+- es: Reconoce lo que costaría una copia
+  en: It admits what a copy would cost
+ejemplo:
+  es: 'Son tres propuestas distintas metidas en una. Separar leer y escribir, tener otra base de datos
+    y guardar los eventos se pueden hacer por separado.
+
+
+    Primero mediría en qué se van los 12 segundos. Sospecho que el panel reconstruye cada ruta entera,
+    con todas sus reglas, para enseñar cuatro columnas.
+
+
+    Después, el primer grado de CQRS: una clase de consultas que pida esas columnas con SQL a la misma
+    base. Los agregados se quedan para escribir, donde hacen falta las reglas. Leer no puede romper ninguna.
+    Es un trabajo de días, y el panel sigue estando al día.
+
+
+    No pondría otra base. Los datos están en un solo servicio, y no hay que cruzar nada. Tampoco guardaría
+    los eventos: nadie ha pedido la historia.
+
+
+    Subiría un escalón si, con la consulta bien hecha, siguiera lenta porque leen miles de personas y
+    estorban a quien escribe. Entonces haría una tabla preparada para el panel. Tendría que cargarla,
+    vigilar cuánto va por detrás y avisar a los encargados de que puede ir unos segundos retrasada. No
+    quiero pagar eso sin saber si hace falta.'
+  en: 'These are three different proposals rolled into one. Separating reading and writing, having another
+    database and event sourcing can each be done on its own.
+
+
+    First I would measure where the 12 seconds go. I suspect the panel rebuilds each whole route, with
+    all its rules, to show four columns.
+
+
+    Then, the first degree of CQRS: a query class that requests those columns with SQL from the same database.
+    The aggregates stay for writing, where the rules are needed. Reading cannot break any. It is a matter
+    of days, and the panel stays up to date.
+
+
+    I would not add another database. The data is in a single service, and there is nothing to cross.
+    Nor would I use event sourcing: nobody has asked for the history.
+
+
+    I would climb a step if, with the query done well, it were still slow because thousands of people
+    read and get in the way of those writing. Then I would make a table prepared for the panel. I would
+    have to load it, watch how far behind it is and tell the managers that it may be a few seconds late.
+    I do not want to pay for that without knowing whether it is needed.'
+pistas:
+- es: ¿Qué parte de la propuesta arregla los 12 segundos?
+  en: Which part of the proposal fixes the 12 seconds?
+explicacion:
+  es: El escalón más bajo que resuelva el problema.
+  en: The lowest step that solves the problem.

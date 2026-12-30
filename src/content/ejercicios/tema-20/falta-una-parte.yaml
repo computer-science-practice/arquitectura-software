@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- respuesta-incompleta
+enunciado:
+  es: En la ficha de un hotel, el servicio de opiniones no contesta. ¿Qué se enseña?
+  en: On a hotel's page, the reviews service does not answer. What is shown?
+opciones:
+- texto:
+    es: Opiniones de otro hotel
+    en: Another hotel's reviews
+  porque:
+    es: Engañaría.
+    en: That would mislead.
+- texto:
+    es: La ficha, sin las opiniones
+    en: The page, without the reviews
+  correcta: true
+  porque:
+    es: Diciendo que ahora no se pueden ver.
+    en: Saying they cannot be shown right now.
+- texto:
+    es: '"Este hotel no tiene opiniones"'
+    en: '"This hotel has no reviews"'
+  porque:
+    es: No es verdad.
+    en: That is not true.
+- texto:
+    es: Una página de error
+    en: An error page
+  porque:
+    es: Se pierde todo por una parte.
+    en: All is lost because of one part.
+pistas:
+- es: Útil y sincero.
+  en: Useful and honest.
+explicacion:
+  es: '"No se pueden ver" y "no hay" no son lo mismo.'
+  en: '"Cannot be shown" and "there are none" are not the same.'

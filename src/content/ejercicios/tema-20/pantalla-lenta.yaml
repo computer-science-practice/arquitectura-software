@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- una-llamada-por-fila
+enunciado:
+  es: Con 5 productos, la pantalla tarda 0,1 segundos; con 50, un segundo; con 500, diez. Los servicios
+    contestan bien. ¿Qué es lo más probable?
+  en: With 5 products the screen takes 0,1 seconds; with 50, one second; with 500, ten. The services answer
+    well. What is most likely?
+opciones:
+- texto:
+    es: La base de datos está llena
+    en: The database is full
+  porque:
+    es: Fallaría, no crecería así.
+    en: It would fail, not grow like this.
+- texto:
+    es: La copia va por detrás
+    en: The copy lags behind
+  porque:
+    es: Daría datos viejos, no lentitud.
+    en: It would give old data, not slowness.
+- texto:
+    es: Falta un cortacircuitos
+    en: A circuit breaker is missing
+  porque:
+    es: Nadie está fallando.
+    en: Nobody is failing.
+- texto:
+    es: Hay una llamada por fila
+    en: There is one call per row
+  correcta: true
+  porque:
+    es: El tiempo crece con las filas.
+    en: Time grows with the rows.
+pistas:
+- es: Divide el tiempo entre las filas.
+  en: Divide the time by the rows.
+explicacion:
+  es: Se piden todos en una sola llamada.
+  en: They are all requested in a single call.

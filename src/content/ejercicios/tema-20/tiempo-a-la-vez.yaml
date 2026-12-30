@@ -1,0 +1,20 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- juntar-respuestas
+enunciado:
+  es: Primero se pide la lista (80 ms). Después, **a la vez**, precios (50 ms), fotos (120 ms) y opiniones
+    (90 ms). ¿Cuántos ms tarda la pantalla?
+  en: First the list is requested (80 ms). Then, **at once**, prices (50 ms), photos (120 ms) and reviews
+    (90 ms). How many ms does the screen take?
+respuestas:
+  es:
+  - '200'
+  en:
+  - '200'
+pistas:
+- es: A la vez manda la más lenta.
+  en: At once, the slowest rules.
+explicacion:
+  es: 80 + 120 = 200. Una detrás de otra serían 340.
+  en: 80 + 120 = 200. One after another it would be 340.

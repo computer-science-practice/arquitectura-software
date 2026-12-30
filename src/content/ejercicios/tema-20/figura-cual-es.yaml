@@ -1,0 +1,72 @@
+tipo: test
+dificultad: baja
+conceptos:
+- juntar-respuestas
+- copia-para-leer
+enunciado:
+  es: ¿Qué manera de consultar enseña la figura?
+  en: Which way of querying does the figure show?
+figura:
+  diagrama:
+    tipo: arquitectura
+    piezas:
+      w:
+        tipo: pantalla
+        nombre: Mi curso|My course
+        en:
+        - 0.0
+        - 0.5
+      j:
+        nombre: Juntador|Composer
+        en:
+        - 1.7
+        - 0.5
+      n:
+        nombre: Notas|Marks
+        en:
+        - 3.4
+        - 0.0
+      h:
+        nombre: Horario|Schedule
+        en:
+        - 3.4
+        - 1.0
+    llamadas:
+    - de: w
+      a: j
+    - de: j
+      a: n
+    - de: j
+      a: h
+opciones:
+- texto:
+    es: Juntar respuestas
+    en: Joining answers
+  correcta: true
+  porque:
+    es: Una pieza llama a los dos servicios.
+    en: One piece calls both services.
+- texto:
+    es: Guardar los eventos
+    en: Event sourcing
+  porque:
+    es: No sale ningún evento.
+    en: No event appears.
+- texto:
+    es: Una copia para leer
+    en: A read copy
+  porque:
+    es: No hay ninguna tabla ya unida.
+    en: There is no already joined table.
+- texto:
+    es: Una saga
+    en: A saga
+  porque:
+    es: 'No cambia nada: solo lee.'
+    en: 'It changes nothing: it only reads.'
+pistas:
+- es: Sigue las flechas.
+  en: Follow the arrows.
+explicacion:
+  es: Notas y Horario se pueden pedir a la vez.
+  en: Marks and Schedule can be requested at once.

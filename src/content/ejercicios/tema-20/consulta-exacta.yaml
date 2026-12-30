@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- leer-lo-que-acabas-de-escribir
+- decidir-con-el-dueno
+enunciado:
+  es: Al pagar, la pantalla enseña el total leído de una copia y el cobro usa **otro**, el del dueño.
+    A veces no coinciden, y la gente protesta. ¿Qué arreglas?
+  en: On payment, the screen shows the total read from a copy, and the charge uses **another**, the owner's.
+    Sometimes they do not match, and people complain. What do you fix?
+opciones:
+- texto:
+    es: Que se cobre lo que diga la copia
+    en: Charge whatever the copy says
+  porque:
+    es: Se cobraría un precio viejo.
+    en: An old price would be charged.
+- texto:
+    es: Que la copia se compare una vez al mes
+    en: Compare the copy once a month
+  porque:
+    es: El retraso es de segundos.
+    en: The delay is of seconds.
+- texto:
+    es: Que el total salga más pequeño
+    en: Make the total smaller on screen
+  porque:
+    es: Esconde el problema.
+    en: It hides the problem.
+- texto:
+    es: Que la pantalla de pagar lea el total del dueño
+    en: Have the payment screen read the total from the owner
+  correcta: true
+  porque:
+    es: Lo que se enseña es lo que se cobra.
+    en: What is shown is what is charged.
+pistas:
+- es: ¿En qué pantalla importa que sea exacto?
+  en: On which screen does exactness matter?
+explicacion:
+  es: Las demás pantallas pueden seguir con la copia.
+  en: The other screens can keep using the copy.

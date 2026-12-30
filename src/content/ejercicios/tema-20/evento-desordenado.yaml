@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- copia-para-leer
+- orden-por-clave
+enunciado:
+  es: La copia recibe "precio 30" (cambio 8) y **después** "precio 25" (cambio 7), que llegó tarde. ¿Qué
+    tiene que hacer con el segundo?
+  en: The copy receives "price 30" (change 8) and **then** "price 25" (change 7), which arrived late.
+    What must it do with the second?
+opciones:
+- texto:
+    es: Parar hasta que alguien decida
+    en: Stop until somebody decides
+  porque:
+    es: El número ya lo dice.
+    en: The number already tells.
+- texto:
+    es: Poner 25, que es lo último que ha llegado
+    en: Set 25, the last to arrive
+  porque:
+    es: Lo último en llegar no es lo último que pasó.
+    en: Last to arrive is not last to happen.
+- texto:
+    es: 'No hacerle caso: ya tiene uno posterior'
+    en: 'Ignore it: it already has a later one'
+  correcta: true
+  porque:
+    es: El 7 es anterior al 8.
+    en: 7 comes before 8.
+- texto:
+    es: Poner la media
+    en: Set the average
+  porque:
+    es: Ese precio no ha existido nunca.
+    en: That price never existed.
+pistas:
+- es: Mira los números, no las llegadas.
+  en: Look at the numbers, not the arrivals.
+explicacion:
+  es: Por eso los eventos llevan la versión del dato.
+  en: That is why events carry the data's version.

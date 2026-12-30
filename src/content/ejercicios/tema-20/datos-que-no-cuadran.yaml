@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- vigilar-la-copia
+enunciado:
+  es: La copia no muestra retraso, pero al compararla con el dueño le faltan 40 filas **de hace un mes**.
+    ¿Qué hay que hacer?
+  en: The copy shows no delay, but comparing it with the owner, it lacks 40 rows **from a month ago**.
+    What has to be done?
+opciones:
+- texto:
+    es: Borrar esas 40 del dueño, para que cuadre
+    en: Delete those 40 from the owner, so it matches
+  porque:
+    es: Se perdería lo bueno.
+    en: The good data would be lost.
+- texto:
+    es: Rehacerla y averiguar qué evento se perdió
+    en: Rebuild it and find out which event was lost
+  correcta: true
+  porque:
+    es: Esperar no las traerá.
+    en: Waiting will not bring them.
+- texto:
+    es: 'Esperar: es la coherencia final'
+    en: 'Wait: it is eventual consistency'
+  porque:
+    es: Un mes es más que suficiente.
+    en: A month is more than enough.
+- texto:
+    es: Escribir las 40 a mano en el dueño
+    en: Write the 40 by hand in the owner
+  porque:
+    es: El dueño ya las tiene.
+    en: The owner already has them.
+pistas:
+- es: ¿Retraso o pérdida?
+  en: Delay or loss?
+explicacion:
+  es: Medir el retraso no descubre lo perdido; comparar, sí.
+  en: Measuring the delay does not reveal losses; comparing does.

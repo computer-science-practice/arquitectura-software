@@ -1,0 +1,62 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- vigilar-la-copia
+- una-llamada-por-fila
+- decidir-con-el-dueno
+- respuesta-incompleta
+enunciado:
+  es: ¿Qué ha fallado?
+  en: What has gone wrong?
+grupos:
+- id: fil
+  nombre:
+    es: Una llamada por fila
+    en: One call per row
+- id: dec
+  nombre:
+    es: Decidir con la copia
+    en: Deciding with the copy
+- id: per
+  nombre:
+    es: Se perdió un evento
+    en: An event was lost
+- id: exi
+  nombre:
+    es: Exigir todas las respuestas
+    en: Demanding every answer
+elementos:
+- texto:
+    es: Al pasar de 20 a 200 filas, la pantalla tarda diez veces más
+    en: Going from 20 to 200 rows, the screen takes ten times longer
+  grupo: fil
+  porque:
+    es: Crece con las filas.
+    en: It grows with the rows.
+- texto:
+    es: Dos personas alquilaron el mismo piso con un segundo de diferencia
+    en: Two people rented the same flat one second apart
+  grupo: dec
+  porque:
+    es: Las dos lo vieron libre en la copia.
+    en: Both saw it free in the copy.
+- texto:
+    es: Se cae el servicio de fotos de perfil y nadie puede leer su correo
+    en: The profile photo service goes down and nobody can read their email
+  grupo: exi
+  porque:
+    es: La foto no era imprescindible.
+    en: The photo was not essential.
+- texto:
+    es: Un precio lleva mal tres semanas, y los demás están bien
+    en: One price has been wrong for three weeks, and the rest are fine
+  grupo: per
+  porque:
+    es: Si fuera retraso, ya habría llegado.
+    en: If it were a delay, it would have arrived.
+pistas:
+- es: Fíjate en cuándo y a quién le pasa.
+  en: Look at when and to whom it happens.
+explicacion:
+  es: El síntoma casi siempre señala la causa.
+  en: The symptom almost always points to the cause.

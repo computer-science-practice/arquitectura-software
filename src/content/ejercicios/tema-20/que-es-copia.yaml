@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- copia-para-leer
+enunciado:
+  es: ¿Qué es una **copia para leer**?
+  en: What is a **read copy**?
+opciones:
+- texto:
+    es: Una copia de seguridad que se guarda en otra ciudad
+    en: A backup kept in another city
+  porque:
+    es: No es para recuperarse de un desastre.
+    en: It is not for disaster recovery.
+- texto:
+    es: El sitio donde se cambian los datos
+    en: The place where data is changed
+  porque:
+    es: Solo se lee.
+    en: It is only read.
+- texto:
+    es: Un papel impreso
+    en: A printed sheet
+  porque:
+    es: Es una tabla.
+    en: It is a table.
+- texto:
+    es: Una tabla con datos de varios servicios ya unidos
+    en: A table with several services' data already joined
+  correcta: true
+  porque:
+    es: La pantalla lee solo esa.
+    en: The screen reads only that one.
+pistas:
+- es: Preparada para una pantalla.
+  en: Prepared for a screen.
+explicacion:
+  es: Se pone al día con los eventos de cada dueño.
+  en: It is kept up to date with each owner's events.

@@ -1,0 +1,24 @@
+tipo: ordenar
+dificultad: baja
+conceptos:
+- juntar-respuestas
+enunciado:
+  es: Ordena cómo se junta la pantalla de un pedido.
+  en: Put in order how an order's screen is put together.
+pasos:
+- es: La pantalla pide el pedido 6
+  en: The screen requests order 6
+- es: Se pide a Pedidos el 6
+  en: Order 6 is requested from Orders
+- es: Con sus datos, se pide a la vez a Envíos y a Facturas
+  en: With its data, Shipping and Invoices are asked at once
+- es: Se unen las tres respuestas
+  en: The three answers are joined
+- es: Se devuelve una sola respuesta
+  en: A single answer is returned
+pistas:
+- es: Sin el pedido no se sabe qué envío pedir.
+  en: Without the order you do not know which shipment to request.
+explicacion:
+  es: Lo que no depende de nada se pide a la vez.
+  en: What depends on nothing is requested at once.

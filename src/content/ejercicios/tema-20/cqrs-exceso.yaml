@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- cqrs
+- grados-de-cqrs
+enunciado:
+  es: Una agenda de contactos para cinco personas usa dos bases de datos, una cola y un modelo de leer.
+    Casi todo es "guardar ficha" y "ver ficha". ¿Qué opinas?
+  en: A contacts book for five people uses two databases, a queue and a reading model. Almost everything
+    is "store record" and "view record". What do you think?
+opciones:
+- texto:
+    es: Que falta guardar los eventos de cada contacto
+    en: Event sourcing for each contact is missing
+  porque:
+    es: Más piezas para nada.
+    en: More pieces for nothing.
+- texto:
+    es: 'Que sobra: se lee lo mismo que se escribe'
+    en: 'It is too much: what is read is what is written'
+  correcta: true
+  porque:
+    es: No hay dos necesidades distintas.
+    en: There are not two different needs.
+- texto:
+    es: 'Que es lo correcto: CQRS se usa siempre'
+    en: 'It is right: CQRS is always used'
+  porque:
+    es: Solo donde leer y escribir piden cosas distintas.
+    en: Only where reading and writing need different things.
+- texto:
+    es: Que habría que añadir una tercera base
+    en: A third database should be added
+  porque:
+    es: Peor.
+    en: Worse.
+pistas:
+- es: ¿Se parecen lo que se guarda y lo que se ve?
+  en: Are what is stored and what is seen alike?
+explicacion:
+  es: Cada pieza que sobra se paga todos los días.
+  en: Every unnecessary piece is paid for daily.

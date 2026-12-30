@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- cqrs
+enunciado:
+  es: ¿Qué separa **CQRS**?
+  en: What does **CQRS** separate?
+opciones:
+- texto:
+    es: Los datos nuevos y los antiguos
+    en: New data and old
+  porque:
+    es: No va por fechas.
+    en: It is not about dates.
+- texto:
+    es: A los programadores de los probadores
+    en: Programmers from testers
+  porque:
+    es: No separa personas.
+    en: It does not separate people.
+- texto:
+    es: El modelo de escribir y el de leer
+    en: The writing model and the reading one
+  correcta: true
+  porque:
+    es: Cada uno hecho para lo suyo.
+    en: Each made for its purpose.
+- texto:
+    es: La web y el móvil
+    en: The web and the mobile
+  porque:
+    es: Los dos leen y escriben.
+    en: Both read and write.
+pistas:
+- es: Dos verbos.
+  en: Two verbs.
+explicacion:
+  es: Reglas a un lado y pantallas al otro.
+  en: Rules on one side and screens on the other.

@@ -1,0 +1,28 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- una-llamada-por-fila
+enunciado:
+  es: Se llama a `pantalla` con una lista de 4 discos. ¿Cuántas llamadas salen por la red?
+  en: '`screen` is called with a list of 4 records. How many calls go over the network?'
+figura:
+  java:
+    es: "record Tienda(Discos discos, Precios precios) {\n    void pantalla(int artista) {\n        List<Integer>\
+      \ lista = discos.deArtista(artista);           // red\n        Map<Integer, Integer> porDisco =\
+      \ precios.de(lista);        // red\n        for (int disco : lista) {\n            System.out.println(disco\
+      \ + \": \" + porDisco.get(disco));\n        }\n    }\n}"
+    en: "record Shop(Records records, Prices prices) {\n    void screen(int artist) {\n        List<Integer>\
+      \ list = records.byArtist(artist);             // network\n        Map<Integer, Integer> byRecord\
+      \ = prices.of(list);          // network\n        for (int record : list) {\n            System.out.println(record\
+      \ + \": \" + byRecord.get(record));\n        }\n    }\n}"
+respuestas:
+  es:
+  - '2'
+  en:
+  - '2'
+pistas:
+- es: ¿Qué hay dentro del bucle?
+  en: What is inside the loop?
+explicacion:
+  es: Los precios se piden juntos. Llamar a `precios.de(disco)` dentro del bucle habría hecho 5.
+  en: The prices are requested together. Calling `prices.of(record)` inside the loop would have made 5.

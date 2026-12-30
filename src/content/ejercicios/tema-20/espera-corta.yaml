@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- leer-lo-que-acabas-de-escribir
+enunciado:
+  es: Alguien cambia su nombre y vuelve a su perfil, que lee una copia con un segundo de retraso. ¿Cuál
+    es el remedio **más barato**?
+  en: Someone changes their name and goes back to their profile, which reads a copy one second behind.
+    What is the **cheapest** remedy?
+opciones:
+- texto:
+    es: Bloquear la aplicación un minuto
+    en: Locking the application for a minute
+  porque:
+    es: Peor que el problema.
+    en: Worse than the problem.
+- texto:
+    es: Pedir que lo escriba dos veces
+    en: Asking them to type it twice
+  porque:
+    es: No acelera nada.
+    en: It speeds nothing up.
+- texto:
+    es: Quitar la copia de todo el sistema
+    en: Removing the copy from the whole system
+  porque:
+    es: Muchísimo por un segundo.
+    en: A huge amount for one second.
+- texto:
+    es: Que la pantalla enseñe lo escrito
+    en: Having the screen show what was typed
+  correcta: true
+  porque:
+    es: Ya lo tiene.
+    en: It already has it.
+pistas:
+- es: ¿Quién sabe ya el nombre nuevo?
+  en: Who already knows the new name?
+explicacion:
+  es: La copia llegará un segundo después, y nadie notará nada.
+  en: The copy will arrive a second later, and nobody will notice.

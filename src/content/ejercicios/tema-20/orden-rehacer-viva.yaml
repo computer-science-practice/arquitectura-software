@@ -1,0 +1,27 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- vigilar-la-copia
+- copia-para-leer
+enunciado:
+  es: Hay que añadir una columna a una copia que usan miles de personas. Ordena los pasos, sin cortes.
+  en: A column has to be added to a copy used by thousands. Put the steps in order, without downtime.
+pasos:
+- es: Crear una tabla nueva, al lado de la vieja
+  en: Create a new table next to the old one
+- es: Cargarla con lo que tienen los dueños
+  en: Load it with what the owners have
+- es: Seguir los eventos hasta que alcance a la vieja
+  en: Follow the events until it catches up with the old one
+- es: Comparar las dos
+  en: Compare the two
+- es: Pasar las pantallas a la nueva
+  en: Switch the screens to the new one
+- es: Borrar la vieja
+  en: Delete the old one
+pistas:
+- es: La vieja sirve hasta que la nueva está probada.
+  en: The old one serves until the new one is checked.
+explicacion:
+  es: Si algo va mal, se vuelve a la vieja en un momento.
+  en: If something goes wrong, you go back to the old one at once.

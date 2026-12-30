@@ -1,0 +1,21 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- una-llamada-por-fila
+- juntar-respuestas
+enunciado:
+  es: Una lista de 240 productos necesita precio y stock, de dos servicios. Cada uno admite hasta 100
+    identificadores por llamada. Contando la de la lista, ¿cuántas llamadas hacen falta?
+  en: A list of 240 products needs price and stock, from two services. Each accepts up to 100 identifiers
+    per call. Counting the one for the list, how many calls are needed?
+respuestas:
+  es:
+  - '7'
+  en:
+  - '7'
+pistas:
+- es: ¿Cuántos grupos de 100 salen?
+  en: How many groups of 100 are there?
+explicacion:
+  es: '240 son 3 grupos; 3 para cada servicio, 6, y la de la lista: 7. De uno en uno serían 481.'
+  en: '240 makes 3 groups; 3 for each service, 6, plus the list: 7. One by one it would be 481.'

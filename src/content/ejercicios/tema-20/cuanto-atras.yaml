@@ -1,0 +1,19 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- vigilar-la-copia
+enunciado:
+  es: Un dato se cambió a las 10:00:00 y la copia lo mostró a las 10:00:07. ¿Cuántos segundos iba por
+    detrás?
+  en: Some data changed at 10:00:00 and the copy showed it at 10:00:07. How many seconds behind was it?
+respuestas:
+  es:
+  - '7'
+  en:
+  - '7'
+pistas:
+- es: Resta las dos horas.
+  en: Subtract the two times.
+explicacion:
+  es: Se mide siempre, y se avisa si pasa de lo normal.
+  en: It is measured all the time, with an alert if it goes beyond normal.

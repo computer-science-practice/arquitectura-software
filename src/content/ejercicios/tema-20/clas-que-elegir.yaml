@@ -1,0 +1,55 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- elegir-consulta
+enunciado:
+  es: ¿Qué usarías?
+  en: What would you use?
+grupos:
+- id: uno
+  nombre:
+    es: Preguntar a un servicio
+    en: Ask one service
+- id: jun
+  nombre:
+    es: Juntar respuestas
+    en: Join answers
+- id: cop
+  nombre:
+    es: Una copia para leer
+    en: A read copy
+elementos:
+- texto:
+    es: Los 50 clientes con más pedidos retrasados
+    en: The 50 customers with the most delayed orders
+  grupo: cop
+  porque:
+    es: Hay que sumar y ordenar entre varios.
+    en: It adds up and sorts across several.
+- texto:
+    es: El teléfono de un cliente, que tiene Clientes
+    en: A customer's phone, held by Customers
+  grupo: uno
+  porque:
+    es: Lo tiene todo él.
+    en: It has it all.
+- texto:
+    es: Un pedido concreto, con su envío y su factura
+    en: One particular order, with its shipment and invoice
+  grupo: jun
+  porque:
+    es: Pocas cosas, por identificador.
+    en: A few things, by identifier.
+- texto:
+    es: Las fotos de un producto, que tiene Catálogo
+    en: A product's photos, held by Catalogue
+  grupo: uno
+  porque:
+    es: Basta con uno.
+    en: One is enough.
+pistas:
+- es: ¿Cuántos dueños? ¿Hay que buscar u ordenar?
+  en: How many owners? Any searching or sorting?
+explicacion:
+  es: Se empieza por lo más sencillo que sirva.
+  en: Start with the simplest that works.

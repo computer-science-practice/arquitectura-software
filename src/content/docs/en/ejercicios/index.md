@@ -39,3 +39,4 @@ At the end of each topic there are a few to justify a decision in writing, which
 17. [Messages and queues](tema-17/) · [exam](tema-17/examen/)
 18. [Distributed transactions: sagas](tema-18/) · [exam](tema-18/examen/)
 19. [Storing the events](tema-19/) · [exam](tema-19/examen/)
+20. [Queries across services and CQRS](tema-20/) · [exam](tema-20/examen/)

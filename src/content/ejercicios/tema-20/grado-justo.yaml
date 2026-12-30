@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- grados-de-cqrs
+enunciado:
+  es: Una aplicación con una base de datos tiene pantallas de consulta lentas, porque reconstruyen agregados
+    enteros para enseñar tres columnas. ¿Cuál es el **primer** paso?
+  en: An application with one database has slow query screens, because they rebuild whole aggregates to
+    show three columns. What is the **first** step?
+opciones:
+- texto:
+    es: Consultar esas tres columnas directamente con SQL
+    en: Querying those three columns directly with SQL
+  correcta: true
+  porque:
+    es: Mismo dato, sin copias.
+    en: Same data, no copies.
+- texto:
+    es: Quitar los agregados de todo el programa
+    en: Removing the aggregates from the whole program
+  porque:
+    es: Las reglas los necesitan al escribir.
+    en: The rules need them when writing.
+- texto:
+    es: Una segunda base de datos que se llene con eventos
+    en: A second database filled by events
+  porque:
+    es: Mucho antes de saber si hace falta.
+    en: Long before knowing whether it is needed.
+- texto:
+    es: Guardar los eventos
+    en: Event sourcing
+  porque:
+    es: No es lo que falla.
+    en: That is not the problem.
+pistas:
+- es: El grado más bajo que lo arregle.
+  en: The lowest degree that fixes it.
+explicacion:
+  es: Leer no necesita reglas.
+  en: Reading needs no rules.

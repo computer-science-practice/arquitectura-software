@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- orden-y-consulta
+enunciado:
+  es: La orden "crear pedido" devuelve el número del pedido nuevo. Un compañero dice que eso rompe CQRS.
+    ¿Qué le contestas?
+  en: The "create order" command returns the new order's number. A colleague says that breaks CQRS. What
+    do you answer?
+opciones:
+- texto:
+    es: Que las órdenes tienen que devolver siempre un error
+    en: That commands must always return an error
+  porque:
+    es: Solo si falla.
+    en: Only if it fails.
+- texto:
+    es: 'Que no pasa nada: dice qué ha hecho, no consulta'
+    en: 'That it is fine: it says what it did, it is not a query'
+  correcta: true
+  porque:
+    es: Lo importante es que las consultas no cambien nada.
+    en: What matters is that queries change nothing.
+- texto:
+    es: Que tiene razón, y hay que adivinar el número
+    en: That they are right, and the number must be guessed
+  porque:
+    es: No ayuda a nadie.
+    en: That helps nobody.
+- texto:
+    es: Que entonces hay que devolver todo el historial del cliente
+    en: That then the customer's whole history must be returned
+  porque:
+    es: Eso sí es una consulta.
+    en: That is a query.
+pistas:
+- es: ¿Para qué se separan?
+  en: What are they separated for?
+explicacion:
+  es: Otra manera es que el número lo elija quien envía la orden.
+  en: Another way is for the sender to choose the number.

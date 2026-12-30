@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- orden-y-consulta
+enunciado:
+  es: ¿Cuál es una **consulta**?
+  en: Which one is a **query**?
+opciones:
+- texto:
+    es: '"Cambia mi clave"'
+    en: '"Change my password"'
+  porque:
+    es: Una orden.
+    en: A command.
+- texto:
+    es: '"Borra mi cuenta"'
+    en: '"Delete my account"'
+  porque:
+    es: Una orden.
+    en: A command.
+- texto:
+    es: '"Apúntame a la clase de yoga"'
+    en: '"Sign me up for the yoga class"'
+  porque:
+    es: 'Cambia algo: es una orden.'
+    en: 'It changes something: it is a command.'
+- texto:
+    es: '"¿Qué clases hay hoy?"'
+    en: '"What classes are on today?"'
+  correcta: true
+  porque:
+    es: Devuelve datos y no cambia nada.
+    en: It returns data and changes nothing.
+pistas:
+- es: ¿Cuál se puede repetir sin que pase nada?
+  en: Which can be repeated without consequences?
+explicacion:
+  es: Preguntar no cambia nada; pedir, sí.
+  en: Asking changes nothing; requesting does.

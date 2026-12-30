@@ -1,0 +1,59 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- leer-lo-que-acabas-de-escribir
+enunciado:
+  es: ¿Qué remedio se usa?
+  en: Which remedy is used?
+grupos:
+- id: pan
+  nombre:
+    es: Enseñar lo hecho
+    en: Show what was done
+- id: ver
+  nombre:
+    es: Decir la verdad
+    en: Tell the truth
+- id: esp
+  nombre:
+    es: Esperar a la copia
+    en: Wait for the copy
+- id: due
+  nombre:
+    es: Leer del dueño
+    en: Read from the owner
+elementos:
+- texto:
+    es: '"Tu reseña saldrá en unos minutos"'
+    en: '"Your review will appear in a few minutes"'
+  grupo: ver
+  porque:
+    es: Avisa del retraso.
+    en: It warns of the delay.
+- texto:
+    es: La página de confirmar el pago pide el saldo al banco
+    en: The payment confirmation page requests the balance from the bank
+  grupo: due
+  porque:
+    es: Tiene que ser exacto.
+    en: It must be exact.
+- texto:
+    es: La copia dice hasta qué cambio ha llegado, y se aguarda al tuyo dos segundos como mucho
+    en: The copy says which change it has reached, and waits up to two seconds for yours
+  grupo: esp
+  porque:
+    es: Con tiempo límite.
+    en: With a timeout.
+- texto:
+    es: Se tacha la tarea en la pantalla nada más pulsar
+    en: The task is crossed out on screen as soon as you tap
+  grupo: pan
+  porque:
+    es: Sin preguntar a nadie.
+    en: Without asking anyone.
+pistas:
+- es: ¿Quién pone el dato en la pantalla?
+  en: Who puts the data on the screen?
+explicacion:
+  es: A menudo se combinan dos.
+  en: Two are often combined.

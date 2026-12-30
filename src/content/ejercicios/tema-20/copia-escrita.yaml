@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- dueno-del-dato
+enunciado:
+  es: Un equipo corrige a mano el teléfono de un cliente **en la copia**. A la semana vuelve a estar mal.
+    ¿Por qué?
+  en: A team corrects a customer's phone by hand **in the copy**. A week later it is wrong again. Why?
+opciones:
+- texto:
+    es: El cliente cambió de teléfono
+    en: The customer changed phones
+  porque:
+    es: Volvió justo al de antes.
+    en: It went back to exactly the old one.
+- texto:
+    es: Alguien borró la copia por error y nadie lo dijo
+    en: Someone deleted the copy by mistake and nobody said so
+  porque:
+    es: Aunque así fuera, se rehace con el dato del dueño.
+    en: Even so, it is rebuilt with the owner's data.
+- texto:
+    es: Las copias caducan cada semana
+    en: Copies expire every week
+  porque:
+    es: No caducan.
+    en: They do not expire.
+- texto:
+    es: La copia volvió a tomar el dato del dueño
+    en: The copy took the data from the owner again
+  correcta: true
+  porque:
+    es: Allí seguía mal.
+    en: It was still wrong there.
+pistas:
+- es: ¿De dónde sale lo que hay en la copia?
+  en: Where does the copy's content come from?
+explicacion:
+  es: Se corrige en el dueño, y la copia se entera sola.
+  en: Correct it at the owner, and the copy finds out by itself.

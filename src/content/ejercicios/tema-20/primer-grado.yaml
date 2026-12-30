@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- grados-de-cqrs
+enunciado:
+  es: ¿Cuál es la manera **más barata** de empezar con CQRS?
+  en: What is the **cheapest** way to start with CQRS?
+opciones:
+- texto:
+    es: Poner dos bases de datos y una cola
+    en: Adding two databases and a queue
+  porque:
+    es: Es el último grado.
+    en: That is the last degree.
+- texto:
+    es: Separar las clases, con la misma base de datos
+    en: Separating the classes, with the same database
+  correcta: true
+  porque:
+    es: No hay copias que cuidar.
+    en: There are no copies to look after.
+- texto:
+    es: Guardar todos los eventos
+    en: Storing every event
+  porque:
+    es: Es otra decisión.
+    en: That is another decision.
+- texto:
+    es: Rehacer el sistema en microservicios
+    en: Rebuilding the system as microservices
+  porque:
+    es: No hace falta.
+    en: Not needed.
+pistas:
+- es: Lo que menos cambia.
+  en: What changes least.
+explicacion:
+  es: A menudo no hay que pasar de ahí.
+  en: Often there is no need to go further.

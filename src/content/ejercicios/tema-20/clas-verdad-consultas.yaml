@@ -1,0 +1,53 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- dueno-del-dato
+- cqrs
+- copia-para-leer
+enunciado:
+  es: ¿Es cierto?
+  en: Is it true?
+grupos:
+- id: cie
+  nombre:
+    es: Cierto
+    en: 'True'
+- id: fal
+  nombre:
+    es: Falso
+    en: 'False'
+elementos:
+- texto:
+    es: Una copia se puede tirar y rehacer
+    en: A copy can be thrown away and rebuilt
+  grupo: cie
+  porque:
+    es: No es la dueña de nada.
+    en: It owns nothing.
+- texto:
+    es: CQRS obliga a tener dos bases de datos
+    en: CQRS forces you to have two databases
+  grupo: fal
+  porque:
+    es: Es solo un grado.
+    en: That is just one degree.
+- texto:
+    es: Una copia puede tener datos de cuatro servicios
+    en: A copy can hold data from four services
+  grupo: cie
+  porque:
+    es: Escucha a los cuatro.
+    en: It listens to all four.
+- texto:
+    es: Para cambiar un dato se escribe en la copia
+    en: To change data you write to the copy
+  grupo: fal
+  porque:
+    es: Se le pide al dueño.
+    en: You ask the owner.
+pistas:
+- es: La copia solo se lee.
+  en: The copy is only read.
+explicacion:
+  es: Si se escribiera en los dos sitios, nadie sabría cuál es el bueno.
+  en: If both were written to, nobody would know which is right.

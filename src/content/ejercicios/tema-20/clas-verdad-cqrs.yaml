@@ -1,0 +1,60 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- cqrs
+- copia-para-leer
+- orden-y-consulta
+enunciado:
+  es: ¿Es cierto?
+  en: Is it true?
+grupos:
+- id: cie
+  nombre:
+    es: Cierto
+    en: 'True'
+- id: fal
+  nombre:
+    es: Falso
+    en: 'False'
+elementos:
+- texto:
+    es: Hace falta un microservicio para usar CQRS
+    en: You need a microservice to use CQRS
+  grupo: fal
+  porque:
+    es: Vale dentro de un monolito.
+    en: It works inside a monolith.
+- texto:
+    es: Se puede usar CQRS en una sola parte del sistema
+    en: CQRS can be used in just one part of the system
+  grupo: cie
+  porque:
+    es: Es lo recomendable.
+    en: That is what is advisable.
+- texto:
+    es: Con una copia, la pantalla es siempre más exacta
+    en: With a copy, the screen is always more accurate
+  grupo: fal
+  porque:
+    es: Es más rápida, y algo menos exacta.
+    en: It is faster, and slightly less accurate.
+- texto:
+    es: El modelo de leer también comprueba las reglas, por seguridad
+    en: The reading model checks the rules too, for safety
+  grupo: fal
+  porque:
+    es: 'No cambia nada: no puede romperlas.'
+    en: 'It changes nothing: it cannot break them.'
+- texto:
+    es: En una copia se puede repetir el nombre de la ciudad en un millón de filas
+    en: In a copy, the city's name can be repeated in a million rows
+  grupo: cie
+  porque:
+    es: Está hecha para leer, no para cambiar.
+    en: It is made for reading, not for changing.
+pistas:
+- es: Leer y escribir piden cosas distintas.
+  en: Reading and writing ask for different things.
+explicacion:
+  es: Repetir datos asusta solo donde se escriben.
+  en: Repeating data is scary only where it is written.

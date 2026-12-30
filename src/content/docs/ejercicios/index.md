@@ -39,3 +39,4 @@ Al final de cada tema hay unos pocos para justificar una decisión por escrito, 
 17. [Mensajes y colas](tema-17/) · [examen](tema-17/examen/)
 18. [Transacciones repartidas: sagas](tema-18/) · [examen](tema-18/examen/)
 19. [Guardar los eventos](tema-19/) · [examen](tema-19/examen/)
+20. [Consultas entre servicios y CQRS](tema-20/) · [examen](tema-20/examen/)
