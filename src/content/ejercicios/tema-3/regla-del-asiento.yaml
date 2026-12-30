@@ -1,0 +1,33 @@
+tipo: test
+dificultad: baja
+conceptos:
+- caracteristica-de-arquitectura
+enunciado:
+  es: '"Dos personas no pueden tener el mismo asiento." ¿Qué es esta frase?'
+  en: '"Two people cannot have the same seat." What is this sentence?'
+opciones:
+- texto:
+    es: Una regla del negocio
+    en: A business rule
+  correcta: true
+  porque:
+    es: Dice qué tiene que hacer el programa siempre.
+    en: It says what the program must always do.
+- texto:
+    es: Una característica implícita
+    en: An implicit characteristic
+  porque:
+    es: Está escrita y dice qué hace, no cómo.
+    en: It is written down and says what, not how.
+- texto:
+    es: Una característica de elasticidad
+    en: An elasticity characteristic
+  porque:
+    es: No habla de usuarios que llegan de golpe.
+    en: It is not about users arriving suddenly.
+pistas:
+- es: ¿Qué hace o cómo lo hace?
+  en: What it does or how it does it?
+explicacion:
+  es: Es imprescindible, y limita cómo se consiguen las características.
+  en: It is essential, and it limits how the characteristics are achieved.

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- disponibilidad
+enunciado:
+  es: 'Un sistema de reservas nunca se cae, pero una de cada cien veces da la misma mesa a dos clientes.
+    La dirección dice: "Tenemos un 100 % de disponibilidad, todo va bien". ¿Qué le contestas?'
+  en: 'A booking system never goes down, but one time in a hundred it gives the same table to two customers.
+    Management says: "We have 100% availability, everything is fine". What do you answer?'
+opciones:
+- texto:
+    es: Que hace falta más elasticidad
+    en: That more elasticity is needed
+  porque:
+    es: No se sabe que falle por muchos usuarios.
+    en: We do not know it fails because of many users.
+- texto:
+    es: 'Que tiene razón: lo importante es no caerse'
+    en: 'That they are right: not going down is what matters'
+  porque:
+    es: Dos clientes con la misma mesa no opinan igual.
+    en: Two customers with the same table disagree.
+- texto:
+    es: Que se puede usar siempre, pero incumple una regla
+    en: That it can always be used, but it breaks a rule
+  correcta: true
+  porque:
+    es: La disponibilidad no dice si lo que hace está bien.
+    en: Availability does not say whether what it does is right.
+- texto:
+    es: Que la disponibilidad es en realidad del 99 %
+    en: That availability is really 99%
+  porque:
+    es: Se puede usar todo el tiempo; el fallo es otro.
+    en: It can be used all the time; the failure is another one.
+pistas:
+- es: ¿Estar abierto es lo mismo que hacerlo bien?
+  en: Is being open the same as doing it right?
+explicacion:
+  es: Una característica no tapa una función que falla.
+  en: A characteristic does not cover up a failing function.

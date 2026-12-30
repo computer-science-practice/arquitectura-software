@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- pocas-caracteristicas
+- sencillez-y-coste
+enunciado:
+  es: Un sistema ya se diseña para seis características que mandan. Piden una séptima "porque no cuesta
+    nada apuntarla". ¿Cuál es la mejor respuesta?
+  en: A system is already being designed for six ruling characteristics. A seventh is requested "because
+    it costs nothing to add it to the list". What is the best answer?
+opciones:
+- texto:
+    es: '"De acuerdo: cuantas más tenga, mejor será el sistema"'
+    en: '"Fine: the more it has, the better the system"'
+  porque:
+    es: Cada una complica las demás.
+    en: Each one complicates the others.
+- texto:
+    es: '"Sí, pero la haremos la última, cuando sobre tiempo"'
+    en: '"Yes, but we will do it last, when there is time"'
+  porque:
+    es: Una que influye en la estructura no se añade al final.
+    en: One that influences the structure is not added at the end.
+- texto:
+    es: '"Entonces, ¿cuál de las seis dejamos de priorizar?"'
+    en: '"Then which of the six do we stop prioritising?"'
+  correcta: true
+  porque:
+    es: Obliga a ver que cada una tiene un precio.
+    en: It forces them to see that each one has a price.
+- texto:
+    es: '"No: las características no se pueden cambiar nunca"'
+    en: '"No: characteristics can never be changed"'
+  porque:
+    es: Se revisan; lo que no se puede es tenerlas todas.
+    en: They are reviewed; what you cannot do is have them all.
+pistas:
+- es: Apuntarla es gratis. ¿Y construirla?
+  en: Writing it down is free. What about building it?
+explicacion:
+  es: 'Con seis ya sobran: tres es una buena meta.'
+  en: 'Six are already too many: three is a good target.'

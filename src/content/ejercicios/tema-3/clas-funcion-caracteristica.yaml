@@ -1,0 +1,65 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- caracteristica-de-arquitectura
+enunciado:
+  es: Un sistema de citas médicas. ¿Función o característica?
+  en: A medical appointments system. Function or characteristic?
+grupos:
+- id: fun
+  nombre:
+    es: Función
+    en: Function
+- id: car
+  nombre:
+    es: Característica
+    en: Characteristic
+elementos:
+- texto:
+    es: Anular una cita
+    en: Cancelling an appointment
+  grupo: fun
+  porque:
+    es: Dice qué hace.
+    en: It says what it does.
+- texto:
+    es: Un cambio pequeño se publica en un día
+    en: A small change is released in a day
+  grupo: car
+  porque:
+    es: Dice lo fácil que es cambiarlo.
+    en: It says how easy it is to change.
+- texto:
+    es: Pedir cita con un médico concreto
+    en: Booking an appointment with a specific doctor
+  grupo: fun
+  porque:
+    es: Dice qué hace.
+    en: It says what it does.
+- texto:
+    es: Aguanta el lunes por la mañana, cuando llama todo el mundo
+    en: It copes with Monday morning, when everyone calls
+  grupo: car
+  porque:
+    es: Dice cuánta gente soporta.
+    en: It says how many people it can handle.
+- texto:
+    es: Avisar el día antes
+    en: Sending a reminder the day before
+  grupo: fun
+  porque:
+    es: Dice qué hace.
+    en: It says what it does.
+- texto:
+    es: Funciona aunque se rompa un servidor
+    en: It works even if a server breaks
+  grupo: car
+  porque:
+    es: Dice cómo aguanta.
+    en: It says how it endures.
+pistas:
+- es: ¿Aparecería como un botón?
+  en: Would it appear as a button?
+explicacion:
+  es: Los botones son funciones; las cualidades, características.
+  en: Buttons are functions; qualities are characteristics.

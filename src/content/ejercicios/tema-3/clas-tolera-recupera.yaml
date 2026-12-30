@@ -1,0 +1,52 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- tolerancia-a-fallos
+- recuperacion
+enunciado:
+  es: ¿Tolera el fallo o se recupera de él?
+  en: Does it tolerate the fault or recover from it?
+grupos:
+- id: tol
+  nombre:
+    es: Tolerancia a fallos
+    en: Fault tolerance
+- id: rec
+  nombre:
+    es: Recuperación
+    en: Recoverability
+elementos:
+- texto:
+    es: Sin mapas, la aplicación enseña las direcciones en texto
+    en: Without maps, the app shows the addresses as text
+  grupo: tol
+  porque:
+    es: Sigue, con menos funciones.
+    en: It carries on, with fewer functions.
+- texto:
+    es: Tras un incendio, se restauran los datos de ayer
+    en: After a fire, yesterday's data is restored
+  grupo: rec
+  porque:
+    es: Vuelve con los datos de la copia.
+    en: It comes back with the backup data.
+- texto:
+    es: Falla un disco y nadie lo nota, porque hay otro igual
+    en: A disk fails and nobody notices, because there is an identical one
+  grupo: tol
+  porque:
+    es: No ha parado.
+    en: It did not stop.
+- texto:
+    es: Se cae el sistema y vuelve en un minuto
+    en: The system goes down and is back in a minute
+  grupo: rec
+  porque:
+    es: Ha parado y ha vuelto.
+    en: It stopped and came back.
+pistas:
+- es: ¿Llegó a pararse?
+  en: Did it ever stop?
+explicacion:
+  es: Las dos mejoran la disponibilidad.
+  en: Both improve availability.

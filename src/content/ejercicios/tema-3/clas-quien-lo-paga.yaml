@@ -1,0 +1,55 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- tolerancia-a-fallos
+- disponibilidad
+- sencillez-y-coste
+enunciado:
+  es: Una biblioteca municipal pide mejoras. ¿Compensan, si se puede estar un día sin sistema apuntando
+    a mano?
+  en: A town library asks for improvements. Are they worth it, if it can manage a day without the system
+    by writing things down?
+grupos:
+- id: si
+  nombre:
+    es: Compensa
+    en: Worth it
+- id: 'no'
+  nombre:
+    es: No compensa
+    en: Not worth it
+elementos:
+- texto:
+    es: Técnicos de guardia de madrugada
+    en: Technicians on call in the small hours
+  grupo: 'no'
+  porque:
+    es: De noche está cerrada.
+    en: It is closed at night.
+- texto:
+    es: Un segundo servidor encendido por si falla el primero
+    en: A second server always on in case the first fails
+  grupo: 'no'
+  porque:
+    es: Un día a mano se aguanta.
+    en: A day by hand is bearable.
+- texto:
+    es: Que un informático sepa volver a montarlo en unas horas
+    en: Having a technician who can rebuild it in a few hours
+  grupo: si
+  porque:
+    es: Vuelve en el día.
+    en: It is back within the day.
+- texto:
+    es: Una copia de los datos cada noche
+    en: A backup of the data every night
+  grupo: si
+  porque:
+    es: Barato, y perder los préstamos sería grave.
+    en: Cheap, and losing the loans would be serious.
+pistas:
+- es: ¿Cuánto pierde con un día parado?
+  en: How much does it lose with a day's stoppage?
+explicacion:
+  es: Recuperarse le basta; tolerar fallos sería tirar el dinero.
+  en: Recovering is enough; tolerating faults would be wasting money.

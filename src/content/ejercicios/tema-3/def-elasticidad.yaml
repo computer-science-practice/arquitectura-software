@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- elasticidad-del-sistema
+enunciado:
+  es: ¿Qué característica es aguantar subidas bruscas de usuarios y encoger cuando pasan?
+  en: Which characteristic is coping with sudden rises in users and shrinking when they pass?
+opciones:
+- texto:
+    es: Rendimiento
+    en: Performance
+  porque:
+    es: Habla de rapidez al responder.
+    en: It is about how fast it answers.
+- texto:
+    es: Disponibilidad
+    en: Availability
+  porque:
+    es: Habla de cuánto tiempo se puede usar.
+    en: It is about how much of the time it can be used.
+- texto:
+    es: Escalabilidad
+    en: Scalability
+  porque:
+    es: Habla de más usuarios, no de golpes.
+    en: It is about more users, not sudden waves.
+- texto:
+    es: Elasticidad
+    en: Elasticity
+  correcta: true
+  porque:
+    es: Crece deprisa y luego suelta lo que sobra.
+    en: It grows quickly and then lets go of what is spare.
+pistas:
+- es: Como una goma.
+  en: Like a rubber band.
+explicacion:
+  es: Lo importante es que sea rápido, hacia arriba y hacia abajo.
+  en: What matters is that it is fast, up and down.

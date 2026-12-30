@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- tolerancia-a-fallos
+enunciado:
+  es: Una aplicación de mapas pierde la conexión con el servicio de tráfico. ¿Qué respuesta muestra mejor
+    tolerancia a fallos?
+  en: A map app loses its connection to the traffic service. Which response shows better fault tolerance?
+opciones:
+- texto:
+    es: Enseña el tráfico de ayer sin decir nada
+    en: It shows yesterday's traffic without saying so
+  porque:
+    es: Sigue, pero con datos falsos.
+    en: It carries on, but with false data.
+- texto:
+    es: Calcula la ruta sin tráfico y lo avisa
+    en: It calculates the route without traffic and says so
+  correcta: true
+  porque:
+    es: Sigue, con menos, y no engaña.
+    en: It carries on with less, and does not mislead.
+- texto:
+    es: Enseña un error y pide probar dentro de una hora
+    en: It shows an error and asks you to try in an hour
+  porque:
+    es: Un fallo pequeño lo ha parado todo.
+    en: A small failure has stopped everything.
+- texto:
+    es: Se cierra y se vuelve a abrir sola en un segundo
+    en: It closes and reopens by itself in a second
+  porque:
+    es: Eso es recuperarse; y volvería a fallar.
+    en: That is recovering; and it would fail again.
+pistas:
+- es: Lo principal es llegar.
+  en: The main thing is getting there.
+explicacion:
+  es: Se pierde lo secundario y se salva lo principal.
+  en: The secondary part is lost and the main one saved.

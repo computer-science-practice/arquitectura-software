@@ -1,0 +1,35 @@
+tipo: test
+dificultad: baja
+conceptos:
+- explicita-o-implicita
+enunciado:
+  es: Nadie ha escrito que la web del banco tenga que ser segura, pero todos lo dan por hecho. ¿Qué tipo
+    de característica es?
+  en: Nobody has written that the bank's website must be secure, but everyone takes it for granted. What
+    kind of characteristic is it?
+opciones:
+- texto:
+    es: Implícita
+    en: Implicit
+  correcta: true
+  porque:
+    es: No está en los requisitos, y hace falta igual.
+    en: It is not in the requirements, and it is needed anyway.
+- texto:
+    es: Explícita
+    en: Explicit
+  porque:
+    es: Lo sería si estuviera escrita.
+    en: It would be if it were written down.
+- texto:
+    es: Opcional
+    en: Optional
+  porque:
+    es: Sin ella el banco no puede funcionar.
+    en: Without it the bank cannot work.
+pistas:
+- es: ¿Está en los requisitos?
+  en: Is it in the requirements?
+explicacion:
+  es: Descubrir las implícitas exige conocer el negocio.
+  en: Finding implicit ones requires knowing the business.

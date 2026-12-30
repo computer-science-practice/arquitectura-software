@@ -1,0 +1,33 @@
+tipo: test
+dificultad: baja
+conceptos:
+- sencillez-y-coste
+enunciado:
+  es: Casi todas las características se consiguen a cambio de lo mismo. ¿De qué?
+  en: Almost every characteristic is obtained in exchange for the same thing. What?
+opciones:
+- texto:
+    es: De sencillez y de dinero
+    en: Simplicity and money
+  correcta: true
+  porque:
+    es: Más piezas, más trabajo y más coste.
+    en: More pieces, more work and more cost.
+- texto:
+    es: De seguridad y de privacidad
+    en: Security and privacy
+  porque:
+    es: A veces sí, pero no es lo general.
+    en: Sometimes, but not in general.
+- texto:
+    es: De funciones para el usuario
+    en: Functions for the user
+  porque:
+    es: Se pueden tener las mismas funciones.
+    en: You can have the same functions.
+pistas:
+- es: ¿Qué pasa al añadir copias y piezas?
+  en: What happens when you add copies and pieces?
+explicacion:
+  es: Un sistema sencillo y barato no puede ser también elástico, tolerante y rapidísimo.
+  en: A simple, cheap system cannot also be elastic, tolerant and extremely fast.

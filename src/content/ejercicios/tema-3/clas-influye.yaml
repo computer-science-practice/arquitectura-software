@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- caracteristica-de-arquitectura
+enunciado:
+  es: ¿Cada necesidad cambia la estructura o se resuelve dentro de un módulo?
+  en: Does each need change the structure or is it solved inside a module?
+grupos:
+- id: est
+  nombre:
+    es: Cambia la estructura
+    en: Changes the structure
+- id: den
+  nombre:
+    es: Se resuelve dentro
+    en: Solved inside
+elementos:
+- texto:
+    es: Los precios se muestran con dos decimales
+    en: Prices are shown with two decimals
+  grupo: den
+  porque:
+    es: Es un formato.
+    en: It is a format.
+- texto:
+    es: La búsqueda recibe cien veces más visitas que el resto
+    en: Search gets a hundred times more visits than the rest
+  grupo: est
+  porque:
+    es: Conviene ampliarla sola.
+    en: It is worth enlarging on its own.
+- texto:
+    es: La venta debe seguir aunque se caigan los avisos
+    en: Sales must carry on even if notices go down
+  grupo: est
+  porque:
+    es: No pueden ir en la misma pieza.
+    en: They cannot be in the same piece.
+- texto:
+    es: Las contraseñas se guardan cifradas
+    en: Passwords are stored encrypted
+  grupo: den
+  porque:
+    es: Lo hace una clase.
+    en: One class does it.
+- texto:
+    es: La ley exige que los pagos estén en otra máquina
+    en: The law requires payments to be on another machine
+  grupo: est
+  porque:
+    es: Obliga a separarlos.
+    en: It forces them apart.
+pistas:
+- es: ¿Hay que mover o separar algo del dibujo?
+  en: Does something in the drawing have to be moved or separated?
+explicacion:
+  es: Solo las que cambian la estructura son de arquitectura.
+  en: Only the ones that change the structure are architectural.

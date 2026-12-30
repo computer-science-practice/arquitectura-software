@@ -1,0 +1,66 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- traducir-a-caracteristicas
+enunciado:
+  es: ¿Qué característica hay detrás de cada frase?
+  en: Which characteristic is behind each sentence?
+grupos:
+- id: ela
+  nombre:
+    es: Elasticidad
+    en: Elasticity
+- id: dis
+  nombre:
+    es: Disponibilidad
+    en: Availability
+- id: cam
+  nombre:
+    es: Facilidad de cambio
+    en: Ease of change
+- id: cos
+  nombre:
+    es: Sencillez y coste
+    en: Simplicity and cost
+elementos:
+- texto:
+    es: '"Media ciudad hará la declaración el último día"'
+    en: '"Half the city will file on the last day"'
+  grupo: ela
+  porque:
+    es: Un golpe de usuarios.
+    en: A sudden wave of users.
+- texto:
+    es: '"Los de marketing inventan una promoción cada lunes"'
+    en: '"Marketing invents a promotion every Monday"'
+  grupo: cam
+  porque:
+    es: Cambios seguidos.
+    en: Constant changes.
+- texto:
+    es: '"Las ambulancias lo consultan a cualquier hora"'
+    en: '"Ambulances check it at any hour"'
+  grupo: dis
+  porque:
+    es: No puede faltar.
+    en: It cannot be missing.
+- texto:
+    es: '"Cada mes Hacienda modifica el formulario"'
+    en: '"The tax office changes the form every month"'
+  grupo: cam
+  porque:
+    es: Hay que modificarlo a menudo.
+    en: It has to be modified often.
+- texto:
+    es: '"Es una prueba; si no gusta, se tira"'
+    en: '"It is a trial; if people do not like it, it goes in the bin"'
+  grupo: cos
+  porque:
+    es: No compensa gastar mucho.
+    en: It is not worth spending much.
+pistas:
+- es: ¿Qué se repite, qué no puede faltar, qué escasea?
+  en: What repeats, what cannot be missing, what is scarce?
+explicacion:
+  es: Casi nadie usa el nombre técnico.
+  en: Hardly anyone uses the technical name.

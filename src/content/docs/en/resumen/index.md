@@ -12,7 +12,7 @@ A condensed version of each topic, for revision.
 
 1. [What architecture is and what an architect decides](tema-1/)
 2. [Modules, coupling and cohesion](tema-2/)
-3. Which characteristics a system needs
+3. [Which characteristics a system needs](tema-3/)
 4. Measuring and guarding the characteristics
 5. Dividing a system into components
 6. Deciding, documenting and assessing risks

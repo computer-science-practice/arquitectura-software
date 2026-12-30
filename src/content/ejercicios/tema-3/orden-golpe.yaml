@@ -1,0 +1,26 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- elasticidad-del-sistema
+enunciado:
+  es: Ordena lo que hace un sistema elástico durante una venta relámpago.
+  en: Put in order what an elastic system does during a flash sale.
+pasos:
+- es: Funciona con dos servidores
+  en: It runs with two servers
+- es: Empiezan a llegar muchas visitas
+  en: Many visits start to arrive
+- es: Arranca servidores nuevos en unos segundos
+  en: It starts new servers in a few seconds
+- es: Reparte las visitas entre todos
+  en: It shares the visits among all of them
+- es: Las visitas bajan
+  en: Visits go down
+- es: Apaga los que sobran
+  en: It switches off the spare ones
+pistas:
+- es: Sube con el golpe y baja con él.
+  en: It rises with the wave and falls with it.
+explicacion:
+  es: 'Apagar también cuenta: si no, se paga todo el año lo que se usó una hora.'
+  en: 'Switching off counts too: otherwise you pay all year for what was used for an hour.'

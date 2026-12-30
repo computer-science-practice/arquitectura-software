@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- caracteristica-de-arquitectura
+- compromiso
+enunciado:
+  es: Para aguantar el pico de Navidad, alguien propone no mirar si el asiento está libre y arreglar después
+    los repetidos. La empresa ha dicho que un asiento repetido es **inaceptable**. ¿Qué decides?
+  en: To survive the Christmas peak, someone suggests not checking whether the seat is free and fixing
+    duplicates later. The company has said that a duplicated seat is **unacceptable**. What do you decide?
+opciones:
+- texto:
+    es: 'Que no: comprobarlo no cuesta tiempo'
+    en: 'No: checking it takes no time'
+  porque:
+    es: Sí cuesta; por eso hay que pensarlo.
+    en: It does; that is why it needs thought.
+- texto:
+    es: 'Que sí: la elasticidad está entre las tres elegidas'
+    en: 'Yes: elasticity is among the three chosen'
+  porque:
+    es: Las características no autorizan a romper una regla.
+    en: Characteristics do not authorise breaking a rule.
+- texto:
+    es: Que sí, pero solo durante los días de Navidad
+    en: Yes, but only on the days around Christmas
+  porque:
+    es: '"Inaceptable" vale también esos días.'
+    en: '"Unacceptable" applies on those days too.'
+- texto:
+    es: 'Que no: la regla limita cómo se consigue la elasticidad'
+    en: 'No: the rule limits how elasticity is achieved'
+  correcta: true
+  porque:
+    es: Hay que buscar otra forma.
+    en: Another way must be found.
+pistas:
+- es: ¿Se puede negociar la regla?
+  en: Is the rule negotiable?
+explicacion:
+  es: En otros negocios, vender de más y compensar es aceptable. Aquí el dato lo descarta.
+  en: In other businesses, overselling and compensating is acceptable. Here the fact rules it out.

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- facilidad-de-probar
+- facilidad-de-publicar
+enunciado:
+  es: Cambiar una línea lleva diez minutos. Comprobar a mano que todo sigue bien, dos semanas. Publicarlo,
+    un minuto. ¿Qué frena la agilidad?
+  en: Changing one line takes ten minutes. Checking by hand that everything still works, two weeks. Releasing
+    it, one minute. What holds agility back?
+opciones:
+- texto:
+    es: Lo difícil que es cambiar
+    en: How hard it is to change
+  porque:
+    es: Solo son diez minutos.
+    en: It only takes ten minutes.
+- texto:
+    es: Lo difícil que es publicar
+    en: How hard it is to release
+  porque:
+    es: Solo es un minuto.
+    en: It only takes a minute.
+- texto:
+    es: Lo difícil que es probar
+    en: How hard it is to test
+  correcta: true
+  porque:
+    es: Las dos semanas se van ahí.
+    en: That is where the two weeks go.
+- texto:
+    es: Lo poco escalable que es
+    en: How little it scales
+  porque:
+    es: No va de usuarios.
+    en: It is not about users.
+pistas:
+- es: ¿Dónde se va el tiempo?
+  en: Where does the time go?
+explicacion:
+  es: Una cadena va tan rápido como su parte más lenta.
+  en: A chain goes as fast as its slowest part.

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- pocas-caracteristicas
+- rendimiento
+enunciado:
+  es: Una empresa quiere que el mapa de sus autobuses se actualice cada segundo. Los viajeros lo miran
+    para saber si llega en cinco o en diez minutos. ¿Qué le dices?
+  en: A company wants its bus map to update every second. Travellers look at it to see whether the bus
+    arrives in five or ten minutes. What do you say?
+opciones:
+- texto:
+    es: Que el rendimiento no es una característica
+    en: That performance is not a characteristic
+  porque:
+    es: Lo es; aquí no tiene que mandar.
+    en: It is; it just should not rule here.
+- texto:
+    es: Que cada treinta segundos basta y sale más barato
+    en: That every thirty seconds is enough and cheaper
+  correcta: true
+  porque:
+    es: Nadie nota la diferencia.
+    en: Nobody notices the difference.
+- texto:
+    es: 'Que cada segundo es poco: hace falta al instante'
+    en: 'That every second is not enough: it must be instant'
+  porque:
+    es: Se pagaría por algo que no se usa.
+    en: You would pay for something unused.
+- texto:
+    es: Que quiten el mapa, porque gasta mucho
+    en: That they remove the map, because it costs a lot
+  porque:
+    es: El mapa es útil; sobra la rapidez.
+    en: The map is useful; the speed is unnecessary.
+pistas:
+- es: ¿Qué decisión toma el viajero con ese dato?
+  en: What does the traveller decide with that data?
+explicacion:
+  es: Se pide la cantidad que hace falta, no la máxima.
+  en: Ask for as much as needed, not the maximum.

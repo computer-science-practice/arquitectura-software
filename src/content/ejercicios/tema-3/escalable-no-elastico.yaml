@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- escalabilidad
+- elasticidad-del-sistema
+enunciado:
+  es: 'Una web soporta cien mil usuarios si se avisa con tres días para montar servidores. Un famoso la
+    menciona y entran cien mil en una hora: se cae. ¿Cómo es?'
+  en: 'A website supports a hundred thousand users given three days'' notice to set up servers. A celebrity
+    mentions it and a hundred thousand arrive in an hour: it goes down. What is it like?'
+opciones:
+- texto:
+    es: Ni escalable ni elástica
+    en: Neither scalable nor elastic
+  porque:
+    es: Con tiempo, llega a cien mil.
+    en: Given time, it reaches a hundred thousand.
+- texto:
+    es: Escalable, pero no elástica
+    en: Scalable, but not elastic
+  correcta: true
+  porque:
+    es: Puede crecer, pero no deprisa.
+    en: It can grow, but not quickly.
+- texto:
+    es: Escalable y elástica, pero con poca suerte
+    en: Scalable and elastic, but unlucky
+  porque:
+    es: Los golpes son justo lo que mide la elasticidad.
+    en: Sudden waves are exactly what elasticity measures.
+- texto:
+    es: Elástica, pero no escalable
+    en: Elastic, but not scalable
+  porque:
+    es: Elástica sería crecer en minutos.
+    en: Elastic would be growing in minutes.
+pistas:
+- es: ¿Le faltó tamaño o rapidez?
+  en: Did it lack size or speed?
+explicacion:
+  es: La elasticidad añade el tiempo a la pregunta.
+  en: Elasticity adds time to the question.

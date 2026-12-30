@@ -1,0 +1,24 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- pocas-caracteristicas
+enunciado:
+  es: Un sistema de voto del ayuntamiento se usa una vez cada cuatro años, durante doce horas. Ordena,
+    de la que **más** debe mandar a la que menos.
+  en: A town council voting system is used once every four years, for twelve hours. Put in order, from
+    the one that should rule **most** to the least.
+pasos:
+- es: Que nadie pueda cambiar ni conocer un voto
+  en: Nobody being able to change or see a vote
+- es: Que no se caiga en esas doce horas
+  en: Not going down during those twelve hours
+- es: Que el resultado salga en minutos y no en horas
+  en: The result being ready in minutes rather than hours
+- es: Que se puedan añadir funciones cada semana
+  en: Being able to add functions every week
+pistas:
+- es: ¿Qué arruinaría la votación? ¿Qué solo molestaría? ¿Qué no se usaría nunca?
+  en: What would ruin the vote? What would only be annoying? What would never be used?
+explicacion:
+  es: Sin confianza no hay votación; sin rapidez, solo se espera un rato.
+  en: Without trust there is no vote; without speed, you just wait a while.

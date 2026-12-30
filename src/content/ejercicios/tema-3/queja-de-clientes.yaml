@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- traducir-a-caracteristicas
+- facilidad-de-cambio
+enunciado:
+  es: Los clientes se quejan de un error en las facturas. Se sabe arreglar, pero publicar el arreglo tarda
+    dos meses. La dirección pide "más rendimiento". ¿Qué hace falta de verdad?
+  en: Customers complain about an error in invoices. The fix is known, but releasing it takes two months.
+    Management asks for "more performance". What is really needed?
+opciones:
+- texto:
+    es: Que las facturas se calculen más rápido
+    en: Calculating invoices faster
+  porque:
+    es: Saldrían mal, pero antes.
+    en: They would come out wrong, but sooner.
+- texto:
+    es: Que aguante más clientes a la vez
+    en: Coping with more customers at once
+  porque:
+    es: Nadie se queja de eso.
+    en: Nobody complains about that.
+- texto:
+    es: Que vuelva antes después de una caída
+    en: Coming back sooner after going down
+  porque:
+    es: No se cae.
+    en: It does not go down.
+- texto:
+    es: Que sea fácil de probar y de publicar
+    en: Being easy to test and release
+  correcta: true
+  porque:
+    es: El arreglo existe; no llega.
+    en: The fix exists; it does not arrive.
+pistas:
+- es: ¿Dónde se quedan los dos meses?
+  en: Where do the two months go?
+explicacion:
+  es: Lo que pide la dirección y lo que necesita no siempre coinciden.
+  en: What management asks for and what it needs do not always match.

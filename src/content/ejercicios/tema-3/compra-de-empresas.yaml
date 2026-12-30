@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- traducir-a-caracteristicas
+enunciado:
+  es: '"Este año compraremos dos competidores y uniremos sus sistemas al nuestro." ¿Qué característica
+    es la más importante?'
+  en: '"This year we will buy two competitors and join their systems to ours." Which characteristic matters
+    most?'
+opciones:
+- texto:
+    es: Elasticidad ante subidas bruscas
+    en: Elasticity for sudden rises
+  porque:
+    es: Los clientes nuevos se conocen de antemano.
+    en: The new customers are known in advance.
+- texto:
+    es: Entenderse con otros sistemas
+    en: Working with other systems
+  correcta: true
+  porque:
+    es: Habrá que unir programas distintos.
+    en: Different programs will have to be joined.
+- texto:
+    es: Accesibilidad de las pantallas
+    en: Accessibility of the screens
+  porque:
+    es: No lo dice la frase.
+    en: The sentence does not say so.
+- texto:
+    es: Rapidez para recuperarse de una caída
+    en: Quick recovery from going down
+  porque:
+    es: No es lo que cambia con la compra.
+    en: That is not what the purchase changes.
+pistas:
+- es: ¿Qué es lo primero que habrá que hacer?
+  en: What is the first thing to do?
+explicacion:
+  es: También necesitará escalabilidad, pero unir sistemas es lo que pide la frase.
+  en: It will also need scalability, but joining systems is what the sentence asks for.

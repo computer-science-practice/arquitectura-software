@@ -1,0 +1,34 @@
+tipo: test
+dificultad: baja
+conceptos:
+- caracteristicas-transversales
+enunciado:
+  es: La ley obliga a borrar los datos de quien lo pida, estén donde estén. ¿De qué grupo es esta característica?
+  en: The law requires deleting the data of anyone who asks, wherever it is. Which group does this characteristic
+    belong to?
+opciones:
+- texto:
+    es: Transversal
+    en: Cross-cutting
+  correcta: true
+  porque:
+    es: Afecta a todas las partes con datos personales.
+    en: It affects every part holding personal data.
+- texto:
+    es: Del equipo, como la facilidad de probar
+    en: Team, like testability
+  porque:
+    es: No va de lo fácil que es trabajar en él.
+    en: It is not about how easy it is to work on.
+- texto:
+    es: De funcionamiento, como el rendimiento
+    en: Running, like performance
+  porque:
+    es: No va de cómo responde en marcha.
+    en: It is not about how it responds while running.
+pistas:
+- es: ¿Se resuelve en una sola parte?
+  en: Is it solved in a single part?
+explicacion:
+  es: Leyes, seguridad, privacidad y accesibilidad lo cruzan todo.
+  en: Laws, security, privacy and accessibility cut across everything.

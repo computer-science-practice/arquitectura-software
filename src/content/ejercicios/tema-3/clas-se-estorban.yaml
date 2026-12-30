@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- pocas-caracteristicas
+enunciado:
+  es: Se guarda una copia de cada servidor en otro país. ¿Qué mejora y qué empeora?
+  en: A copy of each server is kept in another country. What improves and what gets worse?
+grupos:
+- id: mej
+  nombre:
+    es: Mejora
+    en: Improves
+- id: emp
+  nombre:
+    es: Empeora
+    en: Gets worse
+elementos:
+- texto:
+    es: Sencillez
+    en: Simplicity
+  grupo: emp
+  porque:
+    es: Hay que mantener las copias iguales.
+    en: The copies must be kept the same.
+- texto:
+    es: Recuperación tras un incendio
+    en: Recovery after a fire
+  grupo: mej
+  porque:
+    es: Los datos están en otro sitio.
+    en: The data is somewhere else.
+- texto:
+    es: Coste
+    en: Cost
+  grupo: emp
+  porque:
+    es: Se paga todo dos veces.
+    en: Everything is paid for twice.
+- texto:
+    es: Disponibilidad
+    en: Availability
+  grupo: mej
+  porque:
+    es: Se puede usar más tiempo.
+    en: It can be used more of the time.
+- texto:
+    es: Tolerancia a fallos
+    en: Fault tolerance
+  grupo: mej
+  porque:
+    es: Si cae uno, queda el otro.
+    en: If one goes down, the other remains.
+pistas:
+- es: Pregúntate por la factura y por quien lo mantiene.
+  en: Think about the bill and whoever maintains it.
+explicacion:
+  es: Con una sola decisión se mueven varias características.
+  en: A single decision moves several characteristics.

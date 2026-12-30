@@ -1,0 +1,43 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- escalabilidad
+- elasticidad-del-sistema
+enunciado:
+  es: Una plataforma de cursos gana unos mil alumnos nuevos al mes, repartidos por igual, y quiere seguir
+    así tres años. ¿Necesita escalabilidad o elasticidad? Explica la diferencia con su caso.
+  en: A course platform gains about a thousand new students a month, evenly spread, and wants to continue
+    like that for three years. Does it need scalability or elasticity? Explain the difference using its
+    case.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 40
+  max: 90
+criterios:
+- es: Elige escalabilidad
+  en: It chooses scalability
+- es: Usa el dato de que el crecimiento es repartido y previsto
+  en: It uses the fact that growth is even and planned
+- es: Dice qué tendría que pasar para necesitar elasticidad
+  en: It says what would have to happen to need elasticity
+ejemplo:
+  es: 'Necesita escalabilidad. Cada mes habrá mil alumnos más, y el sistema tiene que seguir respondiendo
+    bien con todos. Pero llegan poco a poco y se sabe de antemano, así que hay tiempo para añadir máquinas.
+
+
+    Necesitaría elasticidad si todos entraran de golpe, por ejemplo si un curso gratuito se abriera a
+    una hora fija y al rato se quedara vacío.'
+  en: 'It needs scalability. Every month there will be a thousand more students, and the system must keep
+    answering well with all of them. But they come little by little and it is known in advance, so there
+    is time to add machines.
+
+
+    It would need elasticity if everyone came in at once, for example if a free course opened at a fixed
+    time and emptied a while later.'
+pistas:
+- es: ¿Hay tiempo de prepararse?
+  en: Is there time to get ready?
+explicacion:
+  es: La diferencia está en lo deprisa que llegan y se van los usuarios.
+  en: The difference lies in how quickly users come and go.

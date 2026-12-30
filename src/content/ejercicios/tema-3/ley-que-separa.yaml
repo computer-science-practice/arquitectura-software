@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- caracteristicas-transversales
+- caracteristica-de-arquitectura
+enunciado:
+  es: Una ley nueva exige que los datos de salud no salgan del país. La empresa tiene un solo sistema
+    para cinco países. ¿Es un asunto de arquitectura?
+  en: A new law requires health data not to leave the country. The company has a single system for five
+    countries. Is it an architectural matter?
+opciones:
+- texto:
+    es: 'No: es una función para el usuario'
+    en: 'No: it is a function for the user'
+  porque:
+    es: El usuario no hace nada nuevo.
+    en: The user does nothing new.
+- texto:
+    es: 'No: las leyes las llevan los abogados'
+    en: 'No: laws are for lawyers'
+  porque:
+    es: Ellos dicen qué se exige; alguien tiene que construirlo.
+    en: They say what is required; someone has to build it.
+- texto:
+    es: 'Sí: obliga a repartir los datos de otra forma'
+    en: 'Yes: it forces the data to be spread differently'
+  correcta: true
+  porque:
+    es: Cambia la estructura y es obligatorio.
+    en: It changes the structure and it is mandatory.
+- texto:
+    es: Sí, pero solo si los usuarios la notan
+    en: Yes, but only if users notice it
+  porque:
+    es: Que se note no es la condición.
+    en: Being noticed is not the condition.
+pistas:
+- es: ¿Se puede arreglar dentro de una clase?
+  en: Can it be fixed inside one class?
+explicacion:
+  es: 'Cumple las tres condiciones: cualidad, estructura e importancia.'
+  en: 'It meets the three conditions: quality, structure and importance.'

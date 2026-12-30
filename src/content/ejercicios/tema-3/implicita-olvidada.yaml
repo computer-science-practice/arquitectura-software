@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- explicita-o-implicita
+- facilidad-de-probar
+enunciado:
+  es: 'Un equipo entrega un sistema que cumple los cuarenta requisitos. Al mes, el cliente protesta: añadir
+    un campo a un formulario cuesta tres semanas. "No estaba en los requisitos", dice el equipo. ¿Qué
+    pasó?'
+  en: 'A team delivers a system that meets all forty requirements. A month later the customer protests:
+    adding a field to a form takes three weeks. "It was not in the requirements", says the team. What
+    happened?'
+opciones:
+- texto:
+    es: Faltó descubrir una característica implícita
+    en: An implicit characteristic was not discovered
+  correcta: true
+  porque:
+    es: El cliente daba por hecho que se podría cambiar.
+    en: The customer took for granted that it could be changed.
+- texto:
+    es: El cliente ha cambiado de idea y debe pagarlo
+    en: The customer changed their mind and must pay
+  porque:
+    es: 'No pide otra cosa: pide que se pueda modificar.'
+    en: 'They are not asking for something else: just to be able to modify it.'
+- texto:
+    es: Faltaba una función que añade campos
+    en: A function that adds fields was missing
+  porque:
+    es: No quiere un botón, quiere que cambiarlo no duela.
+    en: They do not want a button, they want changes not to hurt.
+- texto:
+    es: 'Nada: cuarenta requisitos cumplidos bastan'
+    en: 'Nothing: forty requirements met are enough'
+  porque:
+    es: El sistema no sirve para lo que se esperaba.
+    en: The system is not fit for what was expected.
+pistas:
+- es: ¿Quién debía haberlo preguntado?
+  en: Who should have asked?
+explicacion:
+  es: Preguntar por lo que nadie dice es trabajo del arquitecto.
+  en: Asking about what nobody says is the architect's job.

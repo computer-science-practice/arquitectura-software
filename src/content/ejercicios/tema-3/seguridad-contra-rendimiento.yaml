@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- pocas-caracteristicas
+- compromiso
+enunciado:
+  es: Se añaden tres comprobaciones de seguridad a cada petición. ¿Qué característica empeora casi seguro?
+  en: Three security checks are added to each request. Which characteristic almost certainly gets worse?
+opciones:
+- texto:
+    es: La accesibilidad
+    en: Accessibility
+  porque:
+    es: No depende de esas comprobaciones.
+    en: It does not depend on those checks.
+- texto:
+    es: El cumplimiento de la ley
+    en: Compliance with the law
+  porque:
+    es: No empeora por comprobar más.
+    en: Checking more does not make it worse.
+- texto:
+    es: La privacidad
+    en: Privacy
+  porque:
+    es: Suele mejorar o quedarse igual.
+    en: It usually improves or stays the same.
+- texto:
+    es: El rendimiento
+    en: Performance
+  correcta: true
+  porque:
+    es: Cada comprobación lleva tiempo.
+    en: Each check takes time.
+pistas:
+- es: ¿Qué nota quien espera la respuesta?
+  en: What does someone waiting for the answer notice?
+explicacion:
+  es: Dos características buenas pueden tirar en sentidos contrarios.
+  en: Two good characteristics can pull in opposite directions.

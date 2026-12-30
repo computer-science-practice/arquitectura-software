@@ -1,0 +1,33 @@
+tipo: test
+dificultad: baja
+conceptos:
+- facilidad-de-cambio
+enunciado:
+  es: ¿Quién nota sobre todo que un sistema es fácil de cambiar?
+  en: Who mostly notices that a system is easy to change?
+opciones:
+- texto:
+    es: El equipo que lo mantiene
+    en: The team that maintains it
+  correcta: true
+  porque:
+    es: Hace los cambios antes y con menos miedo.
+    en: It makes changes sooner and with less fear.
+- texto:
+    es: La persona que lo usa un momento
+    en: The person who uses it for a moment
+  porque:
+    es: Solo lo nota porque llegan antes las novedades.
+    en: They only notice because new things arrive sooner.
+- texto:
+    es: El servidor en el que funciona
+    en: The server it runs on
+  porque:
+    es: Al servidor le da igual.
+    en: The server does not care.
+pistas:
+- es: ¿Quién toca el código?
+  en: Who touches the code?
+explicacion:
+  es: Es del grupo que se nota al cambiar, no al usar.
+  en: It belongs to the group noticed when changing, not when using.

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- disponibilidad
+- recuperacion
+enunciado:
+  es: El sistema A se cae una vez al año y tarda ocho horas en volver. El B se cae ocho veces al año y
+    vuelve en un minuto. ¿Qué es cierto?
+  en: System A goes down once a year and takes eight hours to come back. System B goes down eight times
+    a year and is back in a minute. What is true?
+opciones:
+- texto:
+    es: Los dos están disponibles lo mismo
+    en: Both are equally available
+  porque:
+    es: 8 minutos y 8 horas no son iguales.
+    en: 8 minutes and 8 hours are not equal.
+- texto:
+    es: No se puede saber sin conocer sus usuarios
+    en: It cannot be known without knowing their users
+  porque:
+    es: El tiempo parado basta.
+    en: The time stopped is enough.
+- texto:
+    es: A está disponible más tiempo, porque se cae menos
+    en: A is available for longer, because it goes down less
+  porque:
+    es: Cuenta el tiempo parado, no las veces.
+    en: What counts is the time stopped, not the number of times.
+- texto:
+    es: B está disponible más tiempo en total
+    en: B is available for more time in total
+  correcta: true
+  porque:
+    es: Para 8 minutos; A, 8 horas.
+    en: It stops for 8 minutes; A, for 8 hours.
+pistas:
+- es: Suma el tiempo parado de cada uno.
+  en: Add up each one's stopped time.
+explicacion:
+  es: Recuperarse deprisa también da disponibilidad.
+  en: Recovering quickly also gives availability.

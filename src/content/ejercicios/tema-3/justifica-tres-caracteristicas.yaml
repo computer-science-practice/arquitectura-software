@@ -1,0 +1,55 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- pocas-caracteristicas
+- traducir-a-caracteristicas
+enunciado:
+  es: Un banco de alimentos coordina a doscientos voluntarios. Casi no tiene dinero. Lo lleva una sola
+    persona que programa los fines de semana. Cada campaña cambia lo que se pide y cómo se reparte. Entre
+    semana casi nadie entra. Elige las tres características que deben mandar y di cuál descartas.
+  en: A food bank coordinates two hundred volunteers. It has almost no money. It is run by one person
+    who programs at weekends. Each campaign changes what is requested and how it is shared out. On weekdays
+    hardly anyone logs in. Choose the three characteristics that should rule and say which one you discard.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 70
+  max: 140
+criterios:
+- es: Elige tres, no más
+  en: It chooses three, no more
+- es: Cada una sale de un dato del caso
+  en: Each one comes from a fact in the case
+- es: Descarta una que suene bien y explica por qué no hace falta
+  en: It discards one that sounds good and explains why it is not needed
+- es: Reconoce algo que se pierde
+  en: It acknowledges something that is lost
+ejemplo:
+  es: 'Elegiría sencillez, bajo coste y facilidad de cambio. Sencillez, porque lo lleva una sola persona
+    los fines de semana y tiene que entenderlo entero. Bajo coste, porque casi no hay dinero. Y facilidad
+    de cambio, porque cada campaña pide cosas distintas.
+
+
+    Descartaría la elasticidad: son doscientos voluntarios y entre semana casi no entra nadie, así que
+    un servidor pequeño basta.
+
+
+    A cambio, si el servidor falla, quizá esté parado hasta el sábado. Para un banco de alimentos es molesto,
+    pero se puede resolver por teléfono. Aun así, haría una copia de los datos cada noche.'
+  en: 'I would choose simplicity, low cost and ease of change. Simplicity, because a single person runs
+    it at weekends and has to understand all of it. Low cost, because there is hardly any money. And ease
+    of change, because each campaign asks for different things.
+
+
+    I would discard elasticity: there are two hundred volunteers and on weekdays hardly anyone logs in,
+    so a small server is enough.
+
+
+    In exchange, if the server fails, it may be down until Saturday. For a food bank that is annoying,
+    but it can be sorted out by phone. Even so, I would back up the data every night.'
+pistas:
+- es: 'Subraya los datos: dinero, personas, cambios, visitas.'
+  en: 'Underline the facts: money, people, changes, visits.'
+explicacion:
+  es: Otra terna puede valer si cada característica se apoya en un dato.
+  en: Another trio may be fine if each characteristic rests on a fact.

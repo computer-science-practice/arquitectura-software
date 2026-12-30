@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- caracteristica-de-arquitectura
+enunciado:
+  es: Una web guarda las contraseñas cifradas con una biblioteca, dentro de una clase. ¿Por qué ahí la
+    seguridad **no** decide la arquitectura?
+  en: A website stores passwords encrypted with a library, inside one class. Why does security **not**
+    decide the architecture there?
+opciones:
+- texto:
+    es: Porque la seguridad nunca es una característica
+    en: Because security is never a characteristic
+  porque:
+    es: Lo es, y muchas veces decide.
+    en: It is, and it often decides.
+- texto:
+    es: Porque es una función que ve el usuario
+    en: Because it is a function the user sees
+  porque:
+    es: El cifrado no es algo que el usuario haga.
+    en: Encryption is not something the user does.
+- texto:
+    es: Porque no cambia cómo se divide el sistema
+    en: Because it does not change how the system is divided
+  correcta: true
+  porque:
+    es: Se resuelve en una clase.
+    en: It is solved in one class.
+- texto:
+    es: Porque las contraseñas no son importantes
+    en: Because passwords are not important
+  porque:
+    es: Lo son; pero no obligan a cambiar la estructura.
+    en: They are; but they do not force a change of structure.
+pistas:
+- es: ¿Qué parte del dibujo del sistema cambiaría?
+  en: Which part of the system's drawing would change?
+explicacion:
+  es: Si la ley exigiera una máquina aparte, sí cambiaría la estructura.
+  en: If the law required a separate machine, the structure would change.

@@ -1,0 +1,52 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- escalabilidad
+- elasticidad-del-sistema
+enunciado:
+  es: ¿Pide sobre todo escalabilidad o elasticidad?
+  en: Does it mainly ask for scalability or elasticity?
+grupos:
+- id: esc
+  nombre:
+    es: Escalabilidad
+    en: Scalability
+- id: ela
+  nombre:
+    es: Elasticidad
+    en: Elasticity
+elementos:
+- texto:
+    es: Un gol dispara las visitas durante cinco minutos
+    en: A goal makes visits soar for five minutes
+  grupo: ela
+  porque:
+    es: Sube y baja enseguida.
+    en: Up and down at once.
+- texto:
+    es: Cada año se apuntan un 30 % más de alumnos
+    en: Each year 30% more students sign up
+  grupo: esc
+  porque:
+    es: Sube poco a poco y se queda.
+    en: It rises little by little and stays.
+- texto:
+    es: La empresa abre una ciudad nueva cada trimestre
+    en: The company opens a new city every quarter
+  grupo: esc
+  porque:
+    es: Crecimiento previsto y estable.
+    en: Planned, steady growth.
+- texto:
+    es: A las nueve en punto salen a la venta las entradas de un concierto
+    en: Concert tickets go on sale at nine o'clock sharp
+  grupo: ela
+  porque:
+    es: Una subida de golpe.
+    en: A sudden rise.
+pistas:
+- es: ¿Hay tiempo de prepararse?
+  en: Is there time to get ready?
+explicacion:
+  es: Si llega de golpe, elasticidad.
+  en: If it comes suddenly, elasticity.

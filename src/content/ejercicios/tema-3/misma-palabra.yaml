@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- caracteristica-de-arquitectura
+enunciado:
+  es: Ventas dice que el sistema es "fiable" porque los datos nunca están mal. Sistemas dice que no lo
+    es porque se cae los lunes. ¿Qué hay que hacer?
+  en: Sales says the system is "reliable" because the data is never wrong. IT says it is not, because
+    it goes down on Mondays. What should be done?
+opciones:
+- texto:
+    es: Escribir qué quiere decir cada palabra aquí
+    en: Write down what each word means here
+  correcta: true
+  porque:
+    es: Hablan de dos cosas distintas.
+    en: They are talking about two different things.
+- texto:
+    es: Dejar de usar características y hablar de funciones
+    en: Stop using characteristics and talk about functions
+  porque:
+    es: Ninguna función explica las caídas.
+    en: No function explains the outages.
+- texto:
+    es: Darle la razón a sistemas, que sabe más
+    en: Agree with IT, who know more
+  porque:
+    es: Los dos dicen algo cierto.
+    en: Both say something true.
+- texto:
+    es: Buscar la lista oficial de características
+    en: Look up the official list of characteristics
+  porque:
+    es: No hay una que use todo el mundo.
+    en: There is none that everyone uses.
+pistas:
+- es: ¿Usan la palabra para lo mismo?
+  en: Do they use the word for the same thing?
+explicacion:
+  es: Uno habla de datos correctos; el otro, de disponibilidad.
+  en: One is talking about correct data; the other, about availability.

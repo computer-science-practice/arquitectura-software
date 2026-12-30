@@ -1,0 +1,71 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- caracteristica-de-arquitectura
+- rendimiento
+- facilidad-de-cambio
+enunciado:
+  es: En una tienda en línea hay seis quejas. ¿Qué hay que revisar?
+  en: There are six complaints in an online shop. What needs looking at?
+grupos:
+- id: fun
+  nombre:
+    es: Una función
+    en: A function
+- id: mar
+  nombre:
+    es: Una característica en marcha
+    en: A running characteristic
+- id: equ
+  nombre:
+    es: Una característica del equipo
+    en: A team characteristic
+elementos:
+- texto:
+    es: '"Nadie se atreve a publicar un viernes"'
+    en: '"Nobody dares release on a Friday"'
+  grupo: equ
+  porque:
+    es: Publicar es arriesgado.
+    en: Releasing is risky.
+- texto:
+    es: '"Si falla el buscador, no carga nada"'
+    en: '"If the search fails, nothing loads"'
+  grupo: mar
+  porque:
+    es: Falta tolerancia.
+    en: Tolerance is missing.
+- texto:
+    es: '"En rebajas no se abre"'
+    en: '"It does not open during the sales"'
+  grupo: mar
+  porque:
+    es: No aguanta el golpe.
+    en: It does not cope with the wave.
+- texto:
+    es: '"Me cobran dos veces el envío"'
+    en: '"I am charged for delivery twice"'
+  grupo: fun
+  porque:
+    es: Una función hace mal la cuenta.
+    en: A function gets the sum wrong.
+- texto:
+    es: '"No puedo pagar con transferencia"'
+    en: '"I cannot pay by bank transfer"'
+  grupo: fun
+  porque:
+    es: Falta una forma de pagar.
+    en: A way of paying is missing.
+- texto:
+    es: '"Añadir una talla nos lleva un mes"'
+    en: '"Adding a size takes us a month"'
+  grupo: equ
+  porque:
+    es: Cuesta cambiarlo.
+    en: It is hard to change.
+pistas:
+- es: ¿Hace mal algo, aguanta mal o se trabaja mal con él?
+  en: Does it do something wrong, endure badly or is it hard to work with?
+explicacion:
+  es: Cada grupo se arregla en un sitio distinto.
+  en: Each group is fixed in a different place.

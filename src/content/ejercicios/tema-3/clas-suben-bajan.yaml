@@ -1,0 +1,71 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- pocas-caracteristicas
+- compromiso
+enunciado:
+  es: Se quitan todas las copias de seguridad y los servidores de reserva para ahorrar. ¿Qué pasa con
+    cada característica?
+  en: All backups and spare servers are removed to save money. What happens to each characteristic?
+grupos:
+- id: mej
+  nombre:
+    es: Mejora
+    en: Improves
+- id: emp
+  nombre:
+    es: Empeora
+    en: Gets worse
+- id: igu
+  nombre:
+    es: Casi igual
+    en: Almost the same
+elementos:
+- texto:
+    es: Tolerancia a fallos
+    en: Fault tolerance
+  grupo: emp
+  porque:
+    es: Nadie sustituye a lo que se rompe.
+    en: Nothing replaces what breaks.
+- texto:
+    es: Facilidad de leer el código
+    en: Ease of reading the code
+  grupo: igu
+  porque:
+    es: El código no cambia.
+    en: The code does not change.
+- texto:
+    es: Recuperación
+    en: Recoverability
+  grupo: emp
+  porque:
+    es: No hay de dónde recuperar.
+    en: There is nothing to recover from.
+- texto:
+    es: Accesibilidad
+    en: Accessibility
+  grupo: igu
+  porque:
+    es: No depende de los servidores.
+    en: It does not depend on the servers.
+- texto:
+    es: Coste
+    en: Cost
+  grupo: mej
+  porque:
+    es: Es lo que se buscaba.
+    en: That was the aim.
+- texto:
+    es: Sencillez
+    en: Simplicity
+  grupo: mej
+  porque:
+    es: Hay menos piezas.
+    en: There are fewer pieces.
+pistas:
+- es: 'Tres grupos: lo que se buscaba, lo que se pierde y lo que no tiene que ver.'
+  en: 'Three groups: the aim, what is lost and what is unrelated.'
+explicacion:
+  es: Puede ser razonable en una prueba de dos semanas, y una locura en un banco.
+  en: It may be reasonable in a two-week trial, and madness in a bank.

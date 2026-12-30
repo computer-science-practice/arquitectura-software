@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- facilidad-de-publicar
+enunciado:
+  es: Un equipo pone en marcha versiones nuevas cinco veces al día, en minutos y sin sustos. ¿Qué característica
+    tiene su sistema?
+  en: A team puts new versions into service five times a day, in minutes and without scares. Which characteristic
+    does its system have?
+opciones:
+- texto:
+    es: Accesibilidad
+    en: Accessibility
+  porque:
+    es: Es que lo puedan usar personas con discapacidad.
+    en: That is about people with disabilities being able to use it.
+- texto:
+    es: Facilidad de publicar
+    en: Deployability
+  correcta: true
+  porque:
+    es: Publica a menudo, rápido y con poco riesgo.
+    en: It releases often, quickly and with little risk.
+- texto:
+    es: Rendimiento
+    en: Performance
+  porque:
+    es: No dice si el sistema es rápido al usarlo.
+    en: It does not say whether the system is fast to use.
+- texto:
+    es: Elasticidad
+    en: Elasticity
+  porque:
+    es: No va de usuarios.
+    en: It is not about users.
+pistas:
+- es: ¿Qué hace el equipo con tanta facilidad?
+  en: What does the team do so easily?
+explicacion:
+  es: Con cambiar y probar, forma la agilidad.
+  en: Together with changing and testing, it makes up agility.

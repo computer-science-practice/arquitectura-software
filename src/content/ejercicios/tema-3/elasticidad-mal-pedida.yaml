@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- elasticidad-del-sistema
+- traducir-a-caracteristicas
+enunciado:
+  es: Un colegio tiene ochocientos alumnos. Todos eligen optativas el mismo martes, avisado con un mes.
+    La web se cae cada año. ¿Qué solución es la más sencilla?
+  en: A school has eight hundred students. They all choose electives on the same Tuesday, announced a
+    month ahead. The website goes down every year. Which solution is simplest?
+opciones:
+- texto:
+    es: Alquilar un servidor mayor para esa semana
+    en: Renting a bigger server for that week
+  correcta: true
+  porque:
+    es: 'El pico se conoce: no hace falta crecer solo.'
+    en: 'The peak is known: it does not need to grow by itself.'
+- texto:
+    es: Hacer el sistema elástico, que crezca en segundos
+    en: Making the system elastic, growing in seconds
+  porque:
+    es: Es caro para un pico que sale en el calendario.
+    en: It is expensive for a peak that is on the calendar.
+- texto:
+    es: Partir la web en doce servicios independientes
+    en: Splitting the website into twelve independent services
+  porque:
+    es: No arregla el pico por sí solo, y complica todo.
+    en: It does not fix the peak by itself, and complicates everything.
+- texto:
+    es: Dejar un servidor enorme funcionando todo el año
+    en: Leaving a huge server running all year
+  porque:
+    es: Se paga el año por un día.
+    en: You pay for the year for one day.
+pistas:
+- es: ¿El golpe llega por sorpresa?
+  en: Does the wave come as a surprise?
+explicacion:
+  es: Si el pico tiene fecha, no hace falta elasticidad automática.
+  en: If the peak has a date, automatic elasticity is not needed.

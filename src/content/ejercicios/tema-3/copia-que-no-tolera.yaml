@@ -1,0 +1,76 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tolerancia-a-fallos
+enunciado:
+  es: Una tienda tiene dos servidores iguales. Los dos usan la misma base de datos, que está en una sola
+    máquina. ¿Qué tolera?
+  en: A shop has two identical servers. Both use the same database, which is on a single machine. What
+    does it tolerate?
+figura:
+  diagrama:
+    tipo: arquitectura
+    piezas:
+      web:
+        tipo: pantalla
+        nombre: Web|Web
+        en:
+        - 0.0
+        - 0.5
+      s1:
+        nombre: Tienda 1|Shop 1
+        en:
+        - 1.4
+        - 0.0
+      s2:
+        nombre: Tienda 2|Shop 2
+        en:
+        - 1.4
+        - 1.0
+      bd:
+        tipo: base
+        nombre: Pedidos|Orders
+        en:
+        - 2.8
+        - 0.5
+    llamadas:
+    - de: web
+      a: s1
+    - de: web
+      a: s2
+    - de: s1
+      a: bd
+    - de: s2
+      a: bd
+opciones:
+- texto:
+    es: Nada, porque los dos servidores son iguales
+    en: Nothing, because the two servers are identical
+  porque:
+    es: Por eso uno puede sustituir al otro.
+    en: That is why one can replace the other.
+- texto:
+    es: Que se rompa cualquiera de las tres máquinas
+    en: Any of the three machines breaking
+  porque:
+    es: La base de datos no tiene copia.
+    en: The database has no copy.
+- texto:
+    es: Que se rompa la base de datos, pero no un servidor
+    en: The database breaking, but not a server
+  porque:
+    es: Es al revés.
+    en: It is the other way round.
+- texto:
+    es: Que se rompa un servidor, pero no la base de datos
+    en: A server breaking, but not the database
+  correcta: true
+  porque:
+    es: Sin la base de datos paran los dos.
+    en: Without the database both stop.
+pistas:
+- es: Tacha cada pieza y mira si queda camino.
+  en: Cross out each piece and see whether a path remains.
+explicacion:
+  es: La pieza sin copia es la que decide.
+  en: The piece without a copy is the one that decides.

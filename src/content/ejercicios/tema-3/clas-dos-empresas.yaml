@@ -1,0 +1,62 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- escalabilidad
+- elasticidad-del-sistema
+- sencillez-y-coste
+enunciado:
+  es: 'A: un periódico local con visitas constantes y poco dinero. B: una web de resultados de fútbol
+    que se llena los domingos de cinco a siete. ¿A cuál le conviene cada decisión?'
+  en: 'A: a local newspaper with steady visits and little money. B: a football results website that fills
+    up on Sundays from five to seven. Which one does each decision suit?'
+grupos:
+- id: a
+  nombre:
+    es: El periódico
+    en: The newspaper
+- id: b
+  nombre:
+    es: Los resultados
+    en: The results website
+elementos:
+- texto:
+    es: Separar la página de resultados para ampliarla sola
+    en: Separating the results page to enlarge it alone
+  grupo: b
+  porque:
+    es: Es la que recibe el golpe.
+    en: It is the one hit by the wave.
+- texto:
+    es: Un servidor fijo del tamaño justo
+    en: One fixed server of the right size
+  grupo: a
+  porque:
+    es: Sus visitas no cambian.
+    en: Its visits do not change.
+- texto:
+    es: Ensayar cada mes con visitas falsas
+    en: Rehearsing every month with fake visits
+  grupo: b
+  porque:
+    es: Hay que saber si aguanta el domingo.
+    en: You must know whether it copes on Sunday.
+- texto:
+    es: Un solo programa sencillo de mantener
+    en: A single program, simple to maintain
+  grupo: a
+  porque:
+    es: Tiene poco dinero.
+    en: It has little money.
+- texto:
+    es: Servidores que se encienden y se apagan solos
+    en: Servers that switch on and off by themselves
+  grupo: b
+  porque:
+    es: Solo los necesita dos horas.
+    en: It only needs them for two hours.
+pistas:
+- es: ¿Quién tiene picos?
+  en: Who has peaks?
+explicacion:
+  es: La misma decisión es buena para una y un gasto para la otra.
+  en: The same decision is good for one and a waste for the other.

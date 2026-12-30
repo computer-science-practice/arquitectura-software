@@ -1,0 +1,53 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- explicita-o-implicita
+enunciado:
+  es: 'Estos son los requisitos escritos de una web de recetas: "La portada carga en dos segundos. Se
+    podrá añadir otro idioma en una semana. Los comentarios se revisan". ¿Está escrita o se da por hecha?'
+  en: 'These are the written requirements of a recipe website: "The home page loads in two seconds. Another
+    language can be added in a week. Comments are reviewed". Is it written down or taken for granted?'
+grupos:
+- id: exp
+  nombre:
+    es: Explícita
+    en: Explicit
+- id: imp
+  nombre:
+    es: Implícita
+    en: Implicit
+elementos:
+- texto:
+    es: Facilidad para añadir idiomas
+    en: Ease of adding languages
+  grupo: exp
+  porque:
+    es: '"En una semana."'
+    en: '"In a week."'
+- texto:
+    es: Que nadie lea las contraseñas
+    en: Nobody reading the passwords
+  grupo: imp
+  porque:
+    es: No lo dice ninguna frase.
+    en: No sentence says so.
+- texto:
+    es: Que la web no esté caída cada tarde
+    en: The website not being down every afternoon
+  grupo: imp
+  porque:
+    es: Nadie lo ha escrito.
+    en: Nobody wrote it down.
+- texto:
+    es: Rendimiento de la portada
+    en: Performance of the home page
+  grupo: exp
+  porque:
+    es: '"Carga en dos segundos."'
+    en: '"Loads in two seconds."'
+pistas:
+- es: Busca cada una en el texto.
+  en: Look for each one in the text.
+explicacion:
+  es: Las implícitas hay que preguntarlas y apuntarlas.
+  en: Implicit ones must be asked about and written down.

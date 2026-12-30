@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- pocas-caracteristicas
+enunciado:
+  es: ¿Cuántas características conviene que manden en una arquitectura?
+  en: How many characteristics should rule an architecture?
+opciones:
+- texto:
+    es: Todas las que se le ocurran a la dirección
+    en: All the ones management can think of
+  porque:
+    es: Sale caro y no destaca en nada.
+    en: It is expensive and excels at nothing.
+- texto:
+    es: Ninguna, porque limitan al equipo
+    en: None, because they limit the team
+  porque:
+    es: Sin ellas no hay con qué decidir.
+    en: Without them there is nothing to decide with.
+- texto:
+    es: Una por cada módulo del sistema
+    en: One for each module of the system
+  porque:
+    es: No tiene que ver con cuántos módulos hay.
+    en: It has nothing to do with how many modules there are.
+- texto:
+    es: Pocas, unas tres
+    en: A few, around three
+  correcta: true
+  porque:
+    es: Cada una complica el diseño.
+    en: Each one complicates the design.
+pistas:
+- es: Unas estorban a otras.
+  en: Some get in the way of others.
+explicacion:
+  es: Se eligen las que deciden el éxito.
+  en: You choose the ones that decide success.

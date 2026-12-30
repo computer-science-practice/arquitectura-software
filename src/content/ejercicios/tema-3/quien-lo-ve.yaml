@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- caracteristicas-transversales
+enunciado:
+  es: En un hospital, cualquier empleado puede ver el historial de cualquier paciente. Nadie de fuera
+    puede entrar. ¿Qué falla?
+  en: In a hospital, any employee can see any patient's record. Nobody from outside can get in. What fails?
+opciones:
+- texto:
+    es: La recuperación
+    en: Recoverability
+  porque:
+    es: No se ha caído nada.
+    en: Nothing has gone down.
+- texto:
+    es: La privacidad
+    en: Privacy
+  correcta: true
+  porque:
+    es: Dentro también hay quien no debe verlo.
+    en: Inside there are also people who should not see it.
+- texto:
+    es: La disponibilidad
+    en: Availability
+  porque:
+    es: El sistema se puede usar.
+    en: The system can be used.
+- texto:
+    es: La elasticidad
+    en: Elasticity
+  porque:
+    es: No va de subidas de usuarios.
+    en: It is not about rises in users.
+pistas:
+- es: ¿Todos los empleados necesitan ver todos los historiales?
+  en: Do all employees need to see every record?
+explicacion:
+  es: Protegerse de fuera no basta.
+  en: Protecting yourself from the outside is not enough.

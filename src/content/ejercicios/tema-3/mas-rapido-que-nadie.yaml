@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- rendimiento
+- escalabilidad
+enunciado:
+  es: Con diez usuarios, una web responde en 0,1 s. Con diez mil, en 30 s. Con una máquina el doble de
+    buena, en 15 s. ¿Qué le falta?
+  en: With ten users, a website answers in 0,1 s. With ten thousand, in 30 s. With a machine twice as
+    good, in 15 s. What is it missing?
+opciones:
+- texto:
+    es: 'Rendimiento: siempre responde despacio'
+    en: 'Performance: it always answers slowly'
+  porque:
+    es: Con diez usuarios es muy rápida.
+    en: With ten users it is very fast.
+- texto:
+    es: 'Disponibilidad: no se puede usar'
+    en: 'Availability: it cannot be used'
+  porque:
+    es: Contesta, aunque tarde.
+    en: It answers, even if late.
+- texto:
+    es: 'Escalabilidad: va bien con pocos y mal con muchos'
+    en: 'Scalability: fine with few and bad with many'
+  correcta: true
+  porque:
+    es: El problema crece con los usuarios.
+    en: The problem grows with the users.
+- texto:
+    es: 'Tolerancia: se ha roto una parte'
+    en: 'Tolerance: a part has broken'
+  porque:
+    es: No se ha roto nada.
+    en: Nothing has broken.
+pistas:
+- es: Compara el primer dato con el segundo.
+  en: Compare the first figure with the second.
+explicacion:
+  es: Una máquina mejor alivia, pero habría que poder repartir el trabajo entre varias.
+  en: A better machine helps, but the work should be shared among several.

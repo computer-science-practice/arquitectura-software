@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- sencillez-y-coste
+- tolerancia-a-fallos
+enunciado:
+  es: Una panadería con dos tiendas usa un programa para los encargos. Le ofrecen tenerlo repetido en
+    tres centros de datos. ¿Cuál es la mejor respuesta?
+  en: A bakery with two shops uses a program for its orders. It is offered three data centres with a copy
+    in each. What is the best answer?
+opciones:
+- texto:
+    es: Que sí, pero solo si aumenta la sencillez
+    en: Yes, but only if it increases simplicity
+  porque:
+    es: Tres centros nunca son más sencillos.
+    en: Three centres are never simpler.
+- texto:
+    es: 'Que sí: cuantas más copias, mejor siempre'
+    en: 'Yes: the more copies, the better, always'
+  porque:
+    es: Hay que pagarlas y mantenerlas.
+    en: They must be paid for and maintained.
+- texto:
+    es: 'Que no: si falla, se apuntan en una libreta'
+    en: 'No: if it fails, orders go in a notebook'
+  correcta: true
+  porque:
+    es: Lo que evita cuesta menos que lo que vale.
+    en: What it prevents costs less than its price.
+- texto:
+    es: 'Que no: las copias empeoran la disponibilidad'
+    en: 'No: copies make availability worse'
+  porque:
+    es: La mejoran; aquí no hace falta tanta.
+    en: They improve it; it is just not needed here.
+pistas:
+- es: ¿Qué pierde la panadería en una hora sin programa?
+  en: What does the bakery lose in an hour without the program?
+explicacion:
+  es: Se paga tolerancia cuando parar sale más caro.
+  en: You pay for tolerance when stopping costs more.

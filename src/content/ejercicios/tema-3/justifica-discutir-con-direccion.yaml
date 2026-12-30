@@ -1,0 +1,80 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- pocas-caracteristicas
+- compromiso
+- traducir-a-caracteristicas
+enunciado:
+  es: La dirección de una cadena de farmacias quiere un sistema de recetas "rapidísimo, segurísimo, baratísimo,
+    que no se caiga nunca y listo en tres meses". Sin sistema, las farmacias pueden apuntar recetas en
+    papel durante una mañana. La ley castiga con dureza cualquier fuga de datos de salud. Escribe la respuesta
+    que darías en la reunión.
+  en: The management of a pharmacy chain wants a prescription system that is "extremely fast, extremely
+    secure, extremely cheap, never goes down and is ready in three months". Without the system, pharmacies
+    can write prescriptions on paper for a morning. The law severely punishes any leak of health data.
+    Write the answer you would give at the meeting.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 110
+  max: 200
+criterios:
+- es: Explica que no se puede tener todo y por qué
+  en: It explains that not everything is possible, and why
+- es: Pone la seguridad por delante y la une a la ley
+  en: It puts security first and links it to the law
+- es: Usa el dato del papel para rebajar la disponibilidad
+  en: It uses the paper fact to lower availability
+- es: Dice qué se pierde con su propuesta
+  en: It says what is lost with its proposal
+- es: Está escrito para la dirección, con respeto y sin palabras técnicas
+  en: It is written for management, respectfully and without technical words
+ejemplo:
+  es: 'Las cinco cosas juntas no son posibles, porque tiran unas de otras. Más seguridad quiere decir
+    más comprobaciones, y eso cuesta tiempo y dinero. No caerse nunca exige tener todo por duplicado,
+    y eso no es barato ni se monta en tres meses. Así que propongo elegir.
+
+
+    Lo primero es la seguridad. Una fuga de datos de salud nos costaría una multa enorme y la confianza
+    de los clientes. Ahí no ahorraría.
+
+
+    Lo segundo es el plazo. Para cumplirlo, empezaríamos con un sistema sencillo que solo gestione recetas.
+
+
+    En lo que sí podemos ceder es en las paradas. Si un día falla, las farmacias pueden apuntar en papel
+    una mañana. No es agradable, pero no compensa pagar el doble por evitarlo. Eso sí: tiene que volver
+    ese mismo día, y sin perder recetas.
+
+
+    Tampoco será rapidísimo. Un segundo o dos por receta no los nota nadie en el mostrador.
+
+
+    Dentro de un año, con datos reales, revisamos si conviene invertir en que no se pare nunca.'
+  en: 'All five things together are not possible, because they pull against each other. More security
+    means more checks, and that costs time and money. Never going down requires having everything twice,
+    and that is neither cheap nor ready in three months. So I suggest we choose.
+
+
+    First comes security. A leak of health data would cost us a huge fine and our customers'' trust. I
+    would not save money there.
+
+
+    Second comes the deadline. To meet it, we would start with a simple system that only handles prescriptions.
+
+
+    Where we can give way is stoppages. If it fails one day, pharmacies can write on paper for a morning.
+    It is not pleasant, but paying double to avoid it is not worth it. It does have to be back that same
+    day, though, and without losing prescriptions.
+
+
+    Nor will it be extremely fast. Nobody at the counter notices a second or two per prescription.
+
+
+    In a year, with real data, we can review whether it is worth investing in never stopping.'
+pistas:
+- es: ¿Qué no se puede negociar? ¿Qué dato te deja ceder en algo?
+  en: What is not negotiable? Which fact lets you give way on something?
+explicacion:
+  es: Decir que no es más fácil si explicas qué se gana a cambio.
+  en: Saying no is easier if you explain what is gained in exchange.

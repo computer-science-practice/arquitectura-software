@@ -12,7 +12,7 @@ Versión condensada de cada tema, pensada para repasar.
 
 1. [Qué es la arquitectura y qué decide un arquitecto](tema-1/)
 2. [Módulos, acoplamiento y cohesión](tema-2/)
-3. Qué características necesita un sistema
+3. [Qué características necesita un sistema](tema-3/)
 4. Medir y vigilar las características
 5. Dividir un sistema en componentes
 6. Decidir, documentar y valorar riesgos

@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- traducir-a-caracteristicas
+- pocas-caracteristicas
+enunciado:
+  es: '"Queremos crecer mucho." Lo dice una red social con un millón de usuarios nuevos previstos, y también
+    una gestoría que quiere ofrecer veinte trámites en vez de cinco a sus mismos clientes. ¿Qué necesita
+    la **gestoría**?'
+  en: '"We want to grow a lot." A social network says it, expecting a million new users, and so does an
+    admin agency that wants to offer its same customers twenty procedures instead of five. What does the
+    **agency** need?'
+opciones:
+- texto:
+    es: 'Facilidad de cambio: crecerán las funciones'
+    en: 'Ease of change: the functions will grow'
+  correcta: true
+  porque:
+    es: Los clientes son los mismos.
+    en: The customers are the same.
+- texto:
+    es: 'Recuperación: con más trámites habrá más caídas'
+    en: 'Recoverability: more procedures will mean more outages'
+  porque:
+    es: No se deduce del caso.
+    en: The case does not say so.
+- texto:
+    es: 'Escalabilidad: crecerán los usuarios a la vez'
+    en: 'Scalability: simultaneous users will grow'
+  porque:
+    es: Eso es la red social.
+    en: That is the social network.
+- texto:
+    es: 'Elasticidad: crecerán y bajarán de golpe'
+    en: 'Elasticity: they will rise and fall suddenly'
+  porque:
+    es: No se habla de golpes.
+    en: Sudden waves are not mentioned.
+pistas:
+- es: ¿Qué es lo que crece?
+  en: What is it that grows?
+explicacion:
+  es: La misma palabra puede pedir características distintas.
+  en: The same word may ask for different characteristics.

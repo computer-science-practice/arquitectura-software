@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- pocas-caracteristicas
+- facilidad-de-publicar
+enunciado:
+  es: Una empresa nueva duda entre ser la que publica novedades más rápido o la que no falla nunca. Vende
+    juegos de móvil que se usan una semana. ¿Qué característica pesa más y por qué?
+  en: A new company hesitates between being the one that releases new things fastest or the one that never
+    fails. It sells mobile games people play for a week. Which characteristic weighs more and why?
+opciones:
+- texto:
+    es: 'Publicar rápido: un fallo allí cuesta poco'
+    en: 'Releasing fast: a failure there costs little'
+  correcta: true
+  porque:
+    es: Y llegar tarde lo cuesta todo.
+    en: And being late costs everything.
+- texto:
+    es: Las dos por igual, porque no se estorban
+    en: Both equally, because they do not get in the way
+  porque:
+    es: No fallar nunca exige más pruebas y más tiempo.
+    en: Never failing requires more tests and more time.
+- texto:
+    es: 'Ninguna: en un juego solo cuentan las funciones'
+    en: 'Neither: in a game only functions count'
+  porque:
+    es: Con cualquiera de las dos cambia el diseño.
+    en: Either of them changes the design.
+- texto:
+    es: 'No fallar nunca: es lo mejor en cualquier sistema'
+    en: 'Never failing: it is best in any system'
+  porque:
+    es: Nada es lo mejor en cualquier sistema.
+    en: Nothing is best in any system.
+pistas:
+- es: ¿Qué pierde si falla? ¿Y si llega tarde?
+  en: What does it lose if it fails? And if it is late?
+explicacion:
+  es: En un marcapasos la respuesta sería la contraria.
+  en: In a pacemaker the answer would be the opposite.

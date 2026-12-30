@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- pocas-caracteristicas
+- traducir-a-caracteristicas
+enunciado:
+  es: Un sistema de urgencias se usa día y noche, siempre con unas cincuenta personas. Un fallo puede
+    costar una vida. Cambia una vez al año. ¿Qué característica **no** elegirías entre las que mandan?
+  en: An emergency room system is used day and night, always by about fifty people. A failure may cost
+    a life. It changes once a year. Which characteristic would you **not** choose among the ruling ones?
+opciones:
+- texto:
+    es: Elasticidad
+    en: Elasticity
+  correcta: true
+  porque:
+    es: Siempre son unas cincuenta personas.
+    en: It is always about fifty people.
+- texto:
+    es: Disponibilidad
+    en: Availability
+  porque:
+    es: Se usa día y noche.
+    en: It is used day and night.
+- texto:
+    es: Tolerancia a fallos
+    en: Fault tolerance
+  porque:
+    es: Un fallo no puede pararlo.
+    en: A failure cannot stop it.
+- texto:
+    es: Recuperación
+    en: Recoverability
+  porque:
+    es: Si se cae, tiene que volver ya.
+    en: If it goes down, it must come back at once.
+pistas:
+- es: ¿Qué dato del caso la hace innecesaria?
+  en: Which fact in the case makes it unnecessary?
+explicacion:
+  es: Pedir elasticidad complicaría el sistema sin ayudar a nadie.
+  en: Asking for elasticity would complicate the system without helping anyone.

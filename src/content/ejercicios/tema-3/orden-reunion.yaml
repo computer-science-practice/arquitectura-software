@@ -1,0 +1,25 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- traducir-a-caracteristicas
+- explicita-o-implicita
+enunciado:
+  es: De una queja a una característica con la que se pueda decidir. Ordena.
+  en: From a complaint to a characteristic you can decide with. Put in order.
+pasos:
+- es: '"Los clientes dicen que la web va fatal"'
+  en: '"Customers say the website is awful"'
+- es: Preguntar cuándo y qué pasa exactamente
+  en: Ask when and what happens exactly
+- es: '"Los domingos por la tarde tarda y a veces no abre"'
+  en: '"On Sunday afternoons it is slow and sometimes does not open"'
+- es: 'Nombrar: elasticidad, y después rendimiento'
+  en: 'Name them: elasticity, and then performance'
+- es: 'Escribir cuánto: mil personas a la vez, en dos segundos'
+  en: 'Write how much: a thousand people at once, in two seconds'
+pistas:
+- es: De lo vago a lo concreto.
+  en: From vague to concrete.
+explicacion:
+  es: '"Va fatal" no sirve para decidir; una cantidad, sí.'
+  en: '"Awful" is no use for deciding; an amount is.'

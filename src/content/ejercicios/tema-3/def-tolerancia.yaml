@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tolerancia-a-fallos
+enunciado:
+  es: Se rompe el servidor de recomendaciones de una tienda, y la gente sigue comprando sin verlas. ¿Qué
+    característica se nota?
+  en: A shop's recommendations server breaks, and people keep buying without seeing them. Which characteristic
+    shows?
+opciones:
+- texto:
+    es: Recuperación
+    en: Recoverability
+  porque:
+    es: No ha llegado a pararse.
+    en: It never stopped.
+- texto:
+    es: Facilidad de cambio
+    en: Maintainability
+  porque:
+    es: Nadie ha modificado el sistema.
+    en: Nobody has modified the system.
+- texto:
+    es: Tolerancia a fallos
+    en: Fault tolerance
+  correcta: true
+  porque:
+    es: Sigue funcionando con una parte rota.
+    en: It carries on with one part broken.
+- texto:
+    es: Elasticidad
+    en: Elasticity
+  porque:
+    es: No han subido los usuarios.
+    en: The number of users has not gone up.
+pistas:
+- es: ¿Se ha llegado a parar la venta?
+  en: Did sales ever stop?
+explicacion:
+  es: Con menos funciones, pero sin pararse.
+  en: With fewer functions, but without stopping.

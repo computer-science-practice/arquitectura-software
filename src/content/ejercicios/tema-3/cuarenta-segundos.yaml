@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- rendimiento
+enunciado:
+  es: Una web hace bien todas sus funciones, pero tarda cuarenta segundos en cada una. ¿Qué característica
+    le falta?
+  en: A website does all its functions correctly, but takes forty seconds for each. Which characteristic
+    is it missing?
+opciones:
+- texto:
+    es: Recuperación
+    en: Recoverability
+  porque:
+    es: No se ha caído.
+    en: It has not gone down.
+- texto:
+    es: Sencillez
+    en: Simplicity
+  porque:
+    es: No se sabe si es complicada por dentro.
+    en: We do not know whether it is complicated inside.
+- texto:
+    es: Privacidad
+    en: Privacy
+  porque:
+    es: No se dice nada de datos personales.
+    en: Nothing is said about personal data.
+- texto:
+    es: Rendimiento
+    en: Performance
+  correcta: true
+  porque:
+    es: Responde muy despacio.
+    en: It answers very slowly.
+pistas:
+- es: Hace lo que debe, pero…
+  en: It does what it should, but…
+explicacion:
+  es: Tener las funciones no basta.
+  en: Having the functions is not enough.

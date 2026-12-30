@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- caracteristica-de-arquitectura
+enunciado:
+  es: ¿Cuál de estas frases describe una **característica** de arquitectura?
+  en: Which of these sentences describes an architecture **characteristic**?
+opciones:
+- texto:
+    es: Se guarda la fecha de cada devolución
+    en: The date of each return is stored
+  porque:
+    es: Es una función.
+    en: It is a function.
+- texto:
+    es: El socio puede renovar un libro prestado
+    en: Members can renew a book on loan
+  porque:
+    es: 'Es una función: dice qué hace.'
+    en: 'It is a function: it says what it does.'
+- texto:
+    es: El carné se puede pedir por Internet
+    en: The card can be requested online
+  porque:
+    es: Es una función.
+    en: It is a function.
+- texto:
+    es: La búsqueda contesta en un segundo
+    en: The search answers in one second
+  correcta: true
+  porque:
+    es: Dice cómo tiene que hacerlo.
+    en: It says how it has to do it.
+pistas:
+- es: ¿Qué hace o cómo lo hace?
+  en: What it does or how it does it?
+explicacion:
+  es: Las características hablan de rapidez, aguante, seguridad, facilidad…
+  en: Characteristics are about speed, endurance, security, ease…

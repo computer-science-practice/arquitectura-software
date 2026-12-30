@@ -1,0 +1,26 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- traducir-a-caracteristicas
+- pocas-caracteristicas
+- compromiso
+enunciado:
+  es: Vencejo prepara la próxima Navidad. Ordena el razonamiento.
+  en: Vencejo is preparing for next Christmas. Put the reasoning in order.
+pasos:
+- es: '"El año pasado la web se cayó el día 22"'
+  en: '"Last year the website went down on the 22nd"'
+- es: Ese día entró treinta veces más gente en diez minutos
+  en: That day thirty times more people came in within ten minutes
+- es: Es un problema de elasticidad
+  en: It is an elasticity problem
+- es: Está entre las tres que deciden el éxito
+  en: It is among the three that decide success
+- es: Aceptamos un sistema algo más caro y complicado
+  en: We accept a somewhat more expensive and complicated system
+pistas:
+- es: Hecho, dato, nombre, prioridad, precio.
+  en: Fact, figure, name, priority, price.
+explicacion:
+  es: El precio se acepta porque antes se ha decidido que esa característica manda.
+  en: The price is accepted because it was first decided that this characteristic rules.

@@ -1,0 +1,62 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- traducir-a-caracteristicas
+enunciado:
+  es: Cada frase esconde dos características. ¿Qué **pareja** es?
+  en: Each sentence hides two characteristics. Which **pair** is it?
+grupos:
+- id: ed
+  nombre:
+    es: Elasticidad y disponibilidad
+    en: Elasticity and availability
+- id: cp
+  nombre:
+    es: Cambiar y publicar fácil
+    en: Easy to change and release
+- id: rr
+  nombre:
+    es: Recuperación y rendimiento
+    en: Recoverability and performance
+elementos:
+- texto:
+    es: '"El día de las notas entran todos a las nueve, y ese día no puede fallar"'
+    en: '"On results day everyone logs in at nine, and that day it cannot fail"'
+  grupo: ed
+  porque:
+    es: Golpe conocido por todos y sin fallos.
+    en: A wave everyone knows about, with no failures.
+- texto:
+    es: '"Lo que inventa la competencia el lunes lo quiero el viernes"'
+    en: '"What our competitors invent on Monday I want on Friday"'
+  grupo: cp
+  porque:
+    es: Modificar y poner en marcha deprisa.
+    en: Modifying and putting into service quickly.
+- texto:
+    es: '"El recuento tiene que acabar esta noche, aunque se vaya la luz"'
+    en: '"The count must finish tonight, even if the power goes"'
+  grupo: rr
+  porque:
+    es: Rápido, y levantarse si se cae.
+    en: Fast, and getting up if it goes down.
+- texto:
+    es: '"La final se ve en directo una noche, por millones, y no se puede cortar"'
+    en: '"The final is watched live one night, by millions, and it cannot be interrupted"'
+  grupo: ed
+  porque:
+    es: Un golpe enorme y sin paradas.
+    en: A huge wave with no stops.
+- texto:
+    es: '"Las normas cambian y tenemos diez días para adaptarnos"'
+    en: '"The rules change and we have ten days to adapt"'
+  grupo: cp
+  porque:
+    es: Cambios con plazo corto.
+    en: Changes on a short deadline.
+pistas:
+- es: ¿Van de usuarios, de cambios o de acabar a tiempo?
+  en: Are they about users, changes or finishing on time?
+explicacion:
+  es: Quedarse con la primera característica que se oye es el error típico.
+  en: Settling for the first characteristic you hear is the typical mistake.

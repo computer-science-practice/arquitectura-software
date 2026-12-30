@@ -1,0 +1,64 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- disponibilidad
+- rendimiento
+- recuperacion
+enunciado:
+  es: ¿Qué característica ha fallado sobre todo?
+  en: Which characteristic has mainly failed?
+grupos:
+- id: ren
+  nombre:
+    es: Rendimiento
+    en: Performance
+- id: rec
+  nombre:
+    es: Recuperación
+    en: Recoverability
+- id: seg
+  nombre:
+    es: Seguridad
+    en: Security
+elementos:
+- texto:
+    es: Con diez usuarios, cada pantalla tarda medio minuto
+    en: With ten users, each screen takes half a minute
+  grupo: ren
+  porque:
+    es: Es lento incluso con pocos.
+    en: It is slow even with few.
+- texto:
+    es: El informe diario tarda veintiséis horas
+    en: The daily report takes twenty-six hours
+  grupo: ren
+  porque:
+    es: No da tiempo a acabarlo cada día.
+    en: It cannot be finished each day.
+- texto:
+    es: Tras una caída de un minuto, tardaron dos días en volver
+    en: After a one-minute outage, it took two days to come back
+  grupo: rec
+  porque:
+    es: El problema fue levantarse.
+    en: The problem was getting up.
+- texto:
+    es: Al volver, faltaban los pedidos de toda la mañana
+    en: When it came back, the whole morning's orders were missing
+  grupo: rec
+  porque:
+    es: Perdió datos.
+    en: It lost data.
+- texto:
+    es: Un antiguo empleado seguía entrando con su clave
+    en: A former employee was still logging in with their password
+  grupo: seg
+  porque:
+    es: Entraba quien no debía.
+    en: Someone was getting in who should not.
+pistas:
+- es: Lento, no vuelve bien o entra quien no debe.
+  en: Slow, does not come back well or lets the wrong people in.
+explicacion:
+  es: Poner nombre al problema es el primer paso para arreglarlo.
+  en: Naming the problem is the first step to fixing it.

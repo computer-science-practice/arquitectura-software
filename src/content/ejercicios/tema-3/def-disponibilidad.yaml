@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- disponibilidad
+enunciado:
+  es: '"El sistema se puede usar el 99 % del tiempo." ¿De qué característica habla?'
+  en: '"The system can be used 99% of the time." Which characteristic is this about?'
+opciones:
+- texto:
+    es: Disponibilidad
+    en: Availability
+  correcta: true
+  porque:
+    es: Es la parte del tiempo en que se puede usar.
+    en: It is the share of the time it can be used.
+- texto:
+    es: Rendimiento
+    en: Performance
+  porque:
+    es: No dice lo rápido que va.
+    en: It does not say how fast it is.
+- texto:
+    es: Escalabilidad
+    en: Scalability
+  porque:
+    es: No dice cuántos usuarios aguanta.
+    en: It does not say how many users it copes with.
+- texto:
+    es: Facilidad de probar
+    en: Testability
+  porque:
+    es: No habla de pruebas.
+    en: It is not about tests.
+pistas:
+- es: Parte del tiempo.
+  en: Share of the time.
+explicacion:
+  es: En el tema 4 se mide con porcentajes.
+  en: In topic 4 it is measured with percentages.

@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- pocas-caracteristicas
+enunciado:
+  es: La dirección lleva dos horas discutiendo el orden de dieciocho características. ¿Qué propones?
+  en: Management has spent two hours arguing about the order of eighteen characteristics. What do you
+    suggest?
+opciones:
+- texto:
+    es: Que elijan solo las tres más importantes
+    en: That they choose only the three most important
+  correcta: true
+  porque:
+    es: Es lo que decide; el resto del orden no aporta.
+    en: That is what decides; the rest of the order adds nothing.
+- texto:
+    es: Que se diseñe sin ellas y ya se verá después
+    en: Designing without them and seeing later
+  porque:
+    es: Cambiar la estructura después sale caro.
+    en: Changing the structure later is expensive.
+- texto:
+    es: Que lo decida quien lleve más años en la empresa
+    en: That whoever has been there longest decides
+  porque:
+    es: Los años no sustituyen a los motivos del negocio.
+    en: Years do not replace business drivers.
+- texto:
+    es: Que las voten y se diseñe para las dieciocho
+    en: That they vote and all eighteen are designed for
+  porque:
+    es: Muchas se estorban entre ellas.
+    en: Many get in each other's way.
+pistas:
+- es: ¿De qué sirve saber cuál es la decimoquinta?
+  en: What use is knowing which one is fifteenth?
+explicacion:
+  es: Elegir obliga a pensar en qué se gana y qué se pierde.
+  en: Choosing forces you to think about what is gained and lost.

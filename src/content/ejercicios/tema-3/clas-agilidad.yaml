@@ -1,0 +1,64 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- facilidad-de-cambio
+- facilidad-de-probar
+- facilidad-de-publicar
+enunciado:
+  es: La agilidad se compone de tres características. ¿Cuál mejora con cada cosa?
+  en: Agility is made up of three characteristics. Which one does each thing improve?
+grupos:
+- id: cam
+  nombre:
+    es: Fácil de cambiar
+    en: Easy to change
+- id: pro
+  nombre:
+    es: Fácil de probar
+    en: Easy to test
+- id: pub
+  nombre:
+    es: Fácil de publicar
+    en: Easy to release
+elementos:
+- texto:
+    es: Poner una versión en marcha es pulsar un botón
+    en: Putting a version into service is pressing a button
+  grupo: pub
+  porque:
+    es: Rápido y sin pasos a mano.
+    en: Quick and with no manual steps.
+- texto:
+    es: Las reglas de precios están en un solo sitio
+    en: The price rules are in one place
+  grupo: cam
+  porque:
+    es: Solo se modifica ahí.
+    en: They are only modified there.
+- texto:
+    es: Las comprobaciones se hacen solas en cinco minutos
+    en: Checks run by themselves in five minutes
+  grupo: pro
+  porque:
+    es: Se comprueba antes y mejor.
+    en: Checking is quicker and better.
+- texto:
+    es: Cada módulo hace una sola cosa
+    en: Each module does one thing
+  grupo: cam
+  porque:
+    es: Se sabe dónde tocar.
+    en: You know where to touch.
+- texto:
+    es: Si la versión nueva falla, se vuelve a la anterior en un minuto
+    en: If the new version fails, the old one is back in a minute
+  grupo: pub
+  porque:
+    es: Publicar da menos miedo.
+    en: Releasing is less scary.
+pistas:
+- es: Modificar, comprobar, poner en marcha.
+  en: Modify, check, put into service.
+explicacion:
+  es: Si falla una de las tres, no hay agilidad.
+  en: If one of the three fails, there is no agility.

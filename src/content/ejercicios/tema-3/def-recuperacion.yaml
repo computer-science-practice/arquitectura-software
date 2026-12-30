@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- recuperacion
+enunciado:
+  es: Un sistema se cae por un apagón. A los tres minutos vuelve, con todos los datos. ¿Qué característica
+    se nota?
+  en: A system goes down because of a power cut. Three minutes later it is back, with all its data. Which
+    characteristic shows?
+opciones:
+- texto:
+    es: Escalabilidad
+    en: Scalability
+  porque:
+    es: No va de más usuarios.
+    en: It is not about more users.
+- texto:
+    es: Tolerancia a fallos
+    en: Fault tolerance
+  porque:
+    es: 'Se paró: no siguió funcionando.'
+    en: 'It stopped: it did not carry on.'
+- texto:
+    es: Privacidad
+    en: Privacy
+  porque:
+    es: No va de quién ve los datos.
+    en: It is not about who sees the data.
+- texto:
+    es: Recuperación
+    en: Recoverability
+  correcta: true
+  porque:
+    es: Ha vuelto pronto y sin perder datos.
+    en: It came back soon and without losing data.
+pistas:
+- es: Se ha caído y ha vuelto.
+  en: It went down and came back.
+explicacion:
+  es: Tolerar es no caerse; recuperarse es levantarse.
+  en: Tolerating is not falling; recovering is getting up.

@@ -1,0 +1,60 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- pocas-caracteristicas
+enunciado:
+  es: Una web vende entradas de un festival que se agotan en ocho minutos, una vez al año. ¿Tiene que
+    mandar en la arquitectura?
+  en: A website sells tickets for a festival that sell out in eight minutes, once a year. Should it rule
+    the architecture?
+grupos:
+- id: man
+  nombre:
+    es: Manda
+    en: Rules
+- id: 'no'
+  nombre:
+    es: No manda
+    en: Does not rule
+elementos:
+- texto:
+    es: Que no se caiga en esos ocho minutos
+    en: Not going down during those eight minutes
+  grupo: man
+  porque:
+    es: Es el único momento de venta.
+    en: It is the only time it sells.
+- texto:
+    es: Que el informe final tarde menos de un segundo
+    en: The final report taking under a second
+  grupo: 'no'
+  porque:
+    es: Se puede esperar.
+    en: It can wait.
+- texto:
+    es: Que crezca un poco cada año durante diez años
+    en: Growing a little each year for ten years
+  grupo: 'no'
+  porque:
+    es: Lo que aprieta es el golpe.
+    en: The sudden wave is the real pressure.
+- texto:
+    es: Que se puedan añadir idiomas cada semana
+    en: Being able to add languages every week
+  grupo: 'no'
+  porque:
+    es: El festival es una vez al año.
+    en: The festival is once a year.
+- texto:
+    es: Elasticidad
+    en: Elasticity
+  grupo: man
+  porque:
+    es: Todo llega en ocho minutos.
+    en: Everything arrives in eight minutes.
+pistas:
+- es: Mira qué pasa en los ocho minutos.
+  en: Look at what happens in the eight minutes.
+explicacion:
+  es: Las demás se cuidan, pero no deciden la forma.
+  en: The others are looked after, but do not decide the shape.

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- traducir-a-caracteristicas
+- recuperacion
+enunciado:
+  es: '"Las cuentas del día tienen que estar cerradas a medianoche, pase lo que pase." El arquitecto solo
+    piensa en que el cálculo sea rápido. ¿Qué olvida?'
+  en: '"The day''s accounts must be closed by midnight, whatever happens." The architect only thinks about
+    making the calculation fast. What is being forgotten?'
+opciones:
+- texto:
+    es: Que quizá haya que cambiar de lenguaje
+    en: That the language may have to change
+  porque:
+    es: No lo pide nadie.
+    en: Nobody asks for it.
+- texto:
+    es: Qué pasa si se cae a las doce menos cuarto
+    en: What happens if it goes down at a quarter to twelve
+  correcta: true
+  porque:
+    es: Hace falta no caerse y recuperarse rápido.
+    en: It must not go down and must recover quickly.
+- texto:
+    es: Que las pantallas de cuentas sean bonitas
+    en: Making the accounts screens look nice
+  porque:
+    es: No tiene que ver con el cierre.
+    en: It has nothing to do with the closing.
+- texto:
+    es: Que por la noche hay menos usuarios
+    en: That there are fewer users at night
+  porque:
+    es: Eso ayuda; no es un problema.
+    en: That helps; it is not a problem.
+pistas:
+- es: '"Pase lo que pase."'
+  en: '"Whatever happens."'
+explicacion:
+  es: Una frase puede esconder varias características.
+  en: One sentence can hide several characteristics.

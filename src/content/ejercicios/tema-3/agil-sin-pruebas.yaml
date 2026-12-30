@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- facilidad-de-probar
+- facilidad-de-publicar
+- compromiso
+enunciado:
+  es: Un equipo quita las pruebas para publicar cada día en vez de cada mes. ¿Qué es lo más probable a
+    los tres meses?
+  en: A team removes the tests to release every day instead of every month. What is most likely three
+    months later?
+opciones:
+- texto:
+    es: Que sea el triple de ágil que al empezar
+    en: That it is three times as agile as at the start
+  porque:
+    es: La agilidad necesita las tres patas.
+    en: Agility needs all three legs.
+- texto:
+    es: Que no se note, porque probar no es una característica
+    en: That nothing is noticed, because testing is not a characteristic
+  porque:
+    es: La facilidad de probar lo es.
+    en: Testability is.
+- texto:
+    es: Que el sistema sea más fácil de cambiar
+    en: That the system is easier to change
+  porque:
+    es: Sin pruebas, cambiar da más miedo.
+    en: Without tests, changing is scarier.
+- texto:
+    es: Que publique menos, por miedo a romper algo
+    en: That it releases less, for fear of breaking something
+  correcta: true
+  porque:
+    es: Sin comprobar, cada cambio es un riesgo.
+    en: Without checking, every change is a risk.
+pistas:
+- es: ¿Qué pasa la primera vez que un cambio rompe los pagos?
+  en: What happens the first time a change breaks payments?
+explicacion:
+  es: Cambiar, probar y publicar van juntas.
+  en: Changing, testing and releasing go together.

@@ -1,0 +1,71 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- rendimiento
+- facilidad-de-probar
+- caracteristicas-transversales
+enunciado:
+  es: ¿Cuándo o dónde se nota cada característica?
+  en: When or where is each characteristic noticed?
+grupos:
+- id: mar
+  nombre:
+    es: Con el sistema en marcha
+    en: With the system running
+- id: equ
+  nombre:
+    es: Al trabajar en él
+    en: When working on it
+- id: tra
+  nombre:
+    es: Lo cruza todo
+    en: Cuts across everything
+elementos:
+- texto:
+    es: Disponibilidad
+    en: Availability
+  grupo: mar
+  porque:
+    es: Se nota cuando no está.
+    en: It is noticed when it is missing.
+- texto:
+    es: Accesibilidad
+    en: Accessibility
+  grupo: tra
+  porque:
+    es: Afecta a todas las pantallas.
+    en: It affects every screen.
+- texto:
+    es: Facilidad de probar
+    en: Testability
+  grupo: equ
+  porque:
+    es: La nota el equipo.
+    en: The team notices it.
+- texto:
+    es: Privacidad
+    en: Privacy
+  grupo: tra
+  porque:
+    es: Afecta a cada dato personal.
+    en: It affects every piece of personal data.
+- texto:
+    es: Rendimiento
+    en: Performance
+  grupo: mar
+  porque:
+    es: Se nota al usarlo.
+    en: It is noticed when using it.
+- texto:
+    es: Facilidad de publicar
+    en: Deployability
+  grupo: equ
+  porque:
+    es: La nota quien publica.
+    en: Whoever releases notices it.
+pistas:
+- es: ¿Usuario, equipo o todos?
+  en: User, team or everyone?
+explicacion:
+  es: Agruparlas ayuda a no olvidarse de ninguna.
+  en: Grouping them helps not to forget any.
