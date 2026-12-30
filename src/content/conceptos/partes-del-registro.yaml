@@ -1,0 +1,9 @@
+nombre: { es: "Partes de un registro de decisión", en: "Parts of a decision record" }
+tipo: definicion
+definicion:
+  es: "Título, estado, contexto, decisión, consecuencias y cómo se vigila."
+  en: "Title, status, context, decision, consequences and how it is checked."
+relacionados: [registro-de-decision, funcion-de-aptitud]
+errores:
+  - es: "Escribir solo consecuencias buenas."
+    en: "Writing only good consequences."

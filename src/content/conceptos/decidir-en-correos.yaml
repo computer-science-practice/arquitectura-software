@@ -1,0 +1,6 @@
+nombre: { es: "Decidir en correos sueltos", en: "Deciding in scattered emails" }
+tipo: definicion
+definicion:
+  es: "Las decisiones están repartidas en mensajes y nadie sabe cuál es la última."
+  en: "Decisions are scattered over messages and nobody knows which is the latest."
+relacionados: [registro-de-decision]

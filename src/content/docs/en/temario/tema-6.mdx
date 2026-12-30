@@ -1,0 +1,191 @@
+---
+title: 'Topic 6. Deciding, documenting and assessing risks'
+description: 'Why decisions get stuck, the decision record, how much can be decided without asking, the C4 model for drawing and how to find and score risks as a team.'
+sidebar:
+  label: '6. Deciding, documenting and assessing risks'
+  order: 6
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+A year ago Vencejo decided that notices would be sent by messages and not with a direct call. They talked about it in the corridor. Today Iván wants to change it, because it seems complicated. Nora remembers there was a reason, but not which one. They spend the afternoon having the same argument again.
+
+A decision is not finished when it is made. It is finished when someone else, a year from now, can understand **what was decided and why**. In this topic you will see how to decide, how to write it down, how to draw it and how to look for what may go wrong.
+
+## Three ways of deciding badly
+
+<Explica concepto="decidir-tarde-por-miedo">
+
+**Not deciding out of fear**: it is put off again and again in case the decision turns out badly. Meanwhile, the team is stuck or each one does what they like.
+
+</Explica>
+
+In topic 1 you saw that it is worth waiting for the last responsible moment. But *responsible* means that it has an end: when waiting costs more than being wrong. To lose the fear it helps to decide **with the team**, who will spot problems in time, and to change the decision if it does not work.
+
+<Explica concepto="discutir-lo-mismo">
+
+**Always having the same argument**: something is decided without giving the reason, or the reason is forgotten, and the argument comes back every few months.
+
+</Explica>
+
+The cure is two reasons, in writing: the **technical** one and the **business** one. "We will use messages because they separate things better" is half a reason. Missing: "so sales do not stop if email fails, and at Christmas that is thousands of euros".
+
+<Explica concepto="decidir-en-correos">
+
+**Deciding in scattered emails**: the decision is in a message that some never got and others cannot find. Nobody knows which is the latest.
+
+</Explica>
+
+The cure is having **a single place** for decisions. The email carries the link, not the decision.
+
+## The decision record
+
+<Explica concepto="registro-de-decision">
+
+A **decision record** (*ADR*, *architecture decision record*) is a short text, one or two pages long, that explains **one** architecture decision. They are numbered and kept together.
+
+</Explica>
+
+<Explica concepto="partes-del-registro">
+
+| Part | What it says |
+|---|---|
+| **Title** | A number and the decision in a few words |
+| **Status** | Proposed, accepted or superseded |
+| **Context** | What the problem is and which options were looked at |
+| **Decision** | What will be done, stated positively, and **why** |
+| **Consequences** | What is gained and what is lost |
+| **How it is checked** | The fitness function or who reviews it |
+
+</Explica>
+
+Vencejo's would have saved the wasted afternoon:
+
+> **7. Notices are sent by messages**
+>
+> **Status:** accepted.
+>
+> **Context:** when a ticket is sold, an email must be sent. We can call Notices and wait, or leave it a message in a queue. The email service goes down several times a month.
+>
+> **Decision:** Tickets will leave a message and carry on. That way it sells even if email is not working. On a day at Christmas, an hour without selling costs more than everything else.
+>
+> **Consequences:** sales do not depend on email and answer sooner. In exchange, there is a queue to look after and the email may arrive a few minutes late.
+>
+> **How it is checked:** a test fails if `tickets` uses anything from `notices`.
+
+The most read part is the decision. The most important is the **why**: the *how* is already in the code. And consequences with nothing bad in them are a bad sign, because everything has a price.
+
+<Explica concepto="estado-de-una-decision">
+
+An accepted record is **neither deleted nor rewritten**. If you change your mind, a new one is written, and the old one becomes **superseded by** the new one, with a link in both.
+
+</Explica>
+
+This keeps the history. Anyone who wants to go back to the old idea will see why it was dropped.
+
+### What deserves a record
+
+Not every detail. What deserves a record is whatever affects the **structure**, the **characteristics**, the **dependencies** between parts, the **way of communicating** or the **tools** that shape all that. Choosing a variable's name, no. Choosing the database, yes.
+
+### Who has to approve it
+
+<Explica concepto="hasta-donde-decide">
+
+Before starting, it is worth agreeing **what the team can decide without asking**. Three measures help: how much it **costs**, how many **teams** it affects and whether it touches **security**.
+
+</Explica>
+
+At Vencejo, anything that costs under a thousand euros, affects a single team and does not touch security is decided without permission. Everything else is marked "proposed" and more people look at it.
+
+## Drawing at four levels
+
+Nobody understands a drawing with everything in it. It is like a world map showing the streets.
+
+<Explica concepto="modelo-c4">
+
+The **C4 model** draws a system at four levels, each closer than the one before:
+
+1. **Context**: the system as a single box, who uses it and which other systems it talks to.
+2. **Containers**: what runs separately: programs, databases, queues.
+3. **Components**: the pieces inside **one** container.
+4. **Code**: the classes of a component. It is hardly ever drawn: you look at the code.
+
+</Explica>
+
+Anyone understands the first one, including management:
+
+<Diagrama nombre="tema-6/contexto" />
+
+The second opens Vencejo's box:
+
+<Diagrama nombre="tema-6/contenedores" />
+
+<Explica concepto="contenedor-de-c4">
+
+In C4, a **container** is something that runs or stores data **separately**. It has nothing to do with Docker containers, which you will see in topic 25, although they often coincide.
+
+</Explica>
+
+The third would be the drawing of the components in topic 5: what is inside "Program".
+
+<Explica concepto="reglas-de-un-dibujo">
+
+A good architecture drawing has:
+
+- a **title** that says what is shown and at which level;
+- a **key**, if it uses different shapes, colours or lines;
+- every **arrow** with a direction and a verb: "charges", "asks";
+- **a single level**: it does not mix people, services and classes.
+
+</Explica>
+
+For classes and messages over time, [UML](https://computer-science-practice.github.io/diseno-software/en/temario/tema-2/) is still the way.
+
+## What may go wrong
+
+<Explica concepto="puntuar-un-riesgo">
+
+A **risk** is something bad that may happen. It is scored with two questions, from 1 (little) to 3 (a lot), and multiplied:
+
+$$
+\text{risk} = \text{impact} · \text{likelihood}
+$$
+
+From 1 to 2 is **low**; 3 or 4, **medium**; 6 or 9, **high**.
+
+</Explica>
+
+| Impact ↓ · Likelihood → | 1 | 2 | 3 |
+|---|---|---|---|
+| **1** | 1 low | 2 low | 3 medium |
+| **2** | 2 low | 4 medium | 6 high |
+| **3** | 3 medium | 6 high | 9 high |
+
+**Impact** is looked at first, without thinking about whether it will happen. Then, likelihood. If it involves a technology nobody in the team knows, the highest likelihood is given: you do not know what you do not know.
+
+| Vencejo's risk | Impact | Likelihood | Total |
+|---|---|---|---|
+| The database is flooded with visits at Christmas | 3 | 3 | 9 high |
+| Email goes down for an hour | 1 | 3 | 3 medium |
+| The bank does not answer | 3 | 1 | 3 medium |
+
+The last two tie and are very different: one is a frequent nuisance, and the other hardly ever happens, but stops sales. The number **sorts**, it does not replace reading.
+
+<Explica concepto="buscar-riesgos-en-equipo">
+
+Looking for risks **as a team** (*risk storming*) has three steps:
+
+1. **Each person alone** looks at the drawing and puts numbered notes where they see a risk.
+2. **All together** compare the notes and reach an agreement.
+3. They look for ways to **reduce** the highest ones and what it would cost.
+
+</Explica>
+
+The first step is done in silence for a reason: if the most senior person speaks first, the others copy them. The interesting part comes when two people do not agree. If everyone puts a 2 on the bank and Iván puts a 9, perhaps he knows something: last month it was down for two days.
+
+Reducing costs money, so it is negotiated. A second database that follows the first costs 6000 euros. Another option is keeping search results for a while, and it costs 500. The risk goes from 9 to 3 with the first and from 9 to 4 with the second. Management chooses the second. And it is written down, of course, in record 8.
+
+## Practice
+
+In the exercises you will complete decision records, recognise bad habits, put each thing at its C4 level and score risks. There are also decisions to write.

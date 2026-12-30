@@ -1,0 +1,9 @@
+nombre: { es: "No decidir por miedo", en: "Not deciding out of fear" }
+tipo: definicion
+definicion:
+  es: "Aplazar una decisión por si sale mal, mientras el equipo está parado."
+  en: "Putting off a decision in case it turns out badly, while the team is stuck."
+relacionados: [ultimo-momento-razonable, discutir-lo-mismo]
+errores:
+  - es: "Confundirlo con esperar al último momento razonable, que sí tiene un final."
+    en: "Confusing it with waiting for the last responsible moment, which does have an end."

@@ -1,0 +1,6 @@
+nombre: { es: "Modelo C4", en: "C4 model" }
+tipo: definicion
+definicion:
+  es: "Cuatro niveles para dibujar un sistema: contexto, contenedores, componentes y código."
+  en: "Four levels for drawing a system: context, containers, components and code."
+relacionados: [contenedor-de-c4, reglas-de-un-dibujo, componente-de-arquitectura]

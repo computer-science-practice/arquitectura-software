@@ -1,0 +1,10 @@
+nombre: { es: "Puntuar un riesgo", en: "Scoring a risk" }
+tipo: metodo
+definicion:
+  es: "Impacto por probabilidad, de 1 a 3 cada uno."
+  en: "Impact times likelihood, from 1 to 3 each."
+formula: "\\text{riesgo} = \\text{impacto} · \\text{probabilidad} || \\text{risk} = \\text{impact} · \\text{likelihood}"
+relacionados: [buscar-riesgos-en-equipo]
+errores:
+  - es: "Creer que dos riesgos con el mismo número son iguales."
+    en: "Believing that two risks with the same number are the same."

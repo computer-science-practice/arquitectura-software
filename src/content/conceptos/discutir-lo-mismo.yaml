@@ -1,0 +1,6 @@
+nombre: { es: "Discutir siempre lo mismo", en: "Always having the same argument" }
+tipo: definicion
+definicion:
+  es: "Una decisión sin motivo escrito se vuelve a discutir cada pocos meses."
+  en: "A decision without a written reason is argued about again every few months."
+relacionados: [el-porque, registro-de-decision, motivos-del-negocio]

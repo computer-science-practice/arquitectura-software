@@ -1,0 +1,7 @@
+nombre: { es: "Registro de decisión", en: "Decision record" }
+tipo: definicion
+definicion:
+  es: "Texto corto que explica una decisión de arquitectura y su porqué."
+  en: "A short text that explains one architecture decision and its why."
+alias: { es: ["ADR", "architecture decision record"], en: ["ADR", "architecture decision record"] }
+relacionados: [partes-del-registro, estado-de-una-decision, el-porque]

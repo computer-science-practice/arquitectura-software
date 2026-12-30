@@ -1,0 +1,10 @@
+nombre: { es: "Buscar riesgos en equipo", en: "Looking for risks as a team" }
+tipo: metodo
+definicion:
+  es: "Cada persona sola pone sus notas, se comparan y se reducen los más altos."
+  en: "Each person alone puts their notes, they are compared and the highest are reduced."
+alias: { es: ["Risk storming"], en: ["Risk storming"] }
+relacionados: [puntuar-un-riesgo, modelo-c4]
+errores:
+  - es: "Empezar hablando todos: los demás copian a quien más manda."
+    en: "Starting with everyone talking: the others copy the most senior person."

@@ -1,0 +1,9 @@
+nombre: { es: "Contenedor en C4", en: "Container in C4" }
+tipo: definicion
+definicion:
+  es: "Algo que se ejecuta o guarda datos por separado: un programa, una base de datos, una cola."
+  en: "Something that runs or stores data separately: a program, a database, a queue."
+relacionados: [modelo-c4]
+errores:
+  - es: "Pensar que tiene que ser un contenedor de Docker."
+    en: "Thinking that it must be a Docker container."

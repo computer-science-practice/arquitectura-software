@@ -1,0 +1,54 @@
+tipo: arquitectura
+piezas:
+  via:
+    tipo: usuario
+    nombre: Viajera|Passenger
+    en:
+    - 0.0
+    - 0.0
+  web:
+    tipo: pantalla
+    nombre: Web|Website
+    en:
+    - 1.4
+    - 0.0
+  pro:
+    nombre: Programa|Program
+    en:
+    - 2.9
+    - 0.0
+    nota: Java|Java
+  bd:
+    tipo: base
+    nombre: Datos|Data
+    en:
+    - 2.9
+    - 1.4
+  cola:
+    tipo: cola
+    nombre: Billetes vendidos|Tickets sold
+    en:
+    - 4.6
+    - 0.0
+  avi:
+    nombre: Avisos|Notices
+    en:
+    - 4.6
+    - 1.4
+    nota: Java|Java
+llamadas:
+- de: via
+  a: web
+  texto: usa|uses
+- de: web
+  a: pro
+  texto: pide|asks
+- de: pro
+  a: bd
+  texto: guarda|stores
+- de: pro
+  a: cola
+  tipo: mensaje
+- de: cola
+  a: avi
+  tipo: mensaje

@@ -1,0 +1,45 @@
+tipo: arquitectura
+piezas:
+  via:
+    tipo: usuario
+    nombre: Viajera|Passenger
+    en:
+    - 0.0
+    - 0.0
+  ofi:
+    tipo: usuario
+    nombre: Oficina|Office
+    en:
+    - 0.0
+    - 1.4
+  ven:
+    nombre: Vencejo|Vencejo
+    en:
+    - 1.8
+    - 0.7
+    nota: vende billetes|sells tickets
+  ban:
+    tipo: externo
+    nombre: Banco|Bank
+    en:
+    - 3.6
+    - 0.0
+  cor:
+    tipo: externo
+    nombre: Correo|Email
+    en:
+    - 3.6
+    - 1.4
+llamadas:
+- de: via
+  a: ven
+  texto: compra|buys
+- de: ofi
+  a: ven
+  texto: gestiona|manages
+- de: ven
+  a: ban
+  texto: cobra|charges
+- de: ven
+  a: cor
+  texto: envía|sends

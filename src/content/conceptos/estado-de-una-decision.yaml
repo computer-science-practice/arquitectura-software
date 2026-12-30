@@ -1,0 +1,9 @@
+nombre: { es: "Estado de una decisión", en: "Status of a decision" }
+tipo: definicion
+definicion:
+  es: "Propuesta, aceptada o sustituida. Las antiguas se conservan."
+  en: "Proposed, accepted or superseded. The old ones are kept."
+relacionados: [registro-de-decision]
+errores:
+  - es: "Borrar o reescribir un registro aceptado."
+    en: "Deleting or rewriting an accepted record."

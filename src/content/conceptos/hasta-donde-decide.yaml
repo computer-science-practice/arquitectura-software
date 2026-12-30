@@ -1,0 +1,6 @@
+nombre: { es: "Qué puede decidir el equipo", en: "What the team can decide" }
+tipo: metodo
+definicion:
+  es: "Se acuerda antes, según el coste, los equipos afectados y la seguridad."
+  en: "It is agreed beforehand, according to cost, teams affected and security."
+relacionados: [estado-de-una-decision, funciones-del-arquitecto]

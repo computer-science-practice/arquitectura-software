@@ -1,0 +1,6 @@
+nombre: { es: "Reglas de un buen dibujo", en: "Rules of a good drawing" }
+tipo: metodo
+definicion:
+  es: "Título, leyenda, flechas con sentido y verbo, y un solo nivel."
+  en: "Title, key, arrows with a direction and a verb, and a single level."
+relacionados: [modelo-c4]

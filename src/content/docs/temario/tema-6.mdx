@@ -1,0 +1,191 @@
+---
+title: 'Tema 6. Decidir, documentar y valorar riesgos'
+description: 'Por qué se atascan las decisiones, el registro de decisiones, cuánto se puede decidir sin preguntar, el modelo C4 para dibujar y cómo encontrar y puntuar los riesgos en equipo.'
+sidebar:
+  label: '6. Decidir, documentar y valorar riesgos'
+  order: 6
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Hace un año Vencejo decidió que los avisos salieran por mensajes y no con una llamada directa. Lo hablaron en el pasillo. Hoy Iván quiere cambiarlo, porque le parece complicado. Nora recuerda que había una razón, pero no cuál. Pasan la tarde discutiendo otra vez lo mismo.
+
+Una decisión no termina cuando se toma. Termina cuando otra persona, dentro de un año, puede entender **qué se decidió y por qué**. En este tema verás cómo decidir, cómo apuntarlo, cómo dibujarlo y cómo buscar lo que puede salir mal.
+
+## Tres maneras de decidir mal
+
+<Explica concepto="decidir-tarde-por-miedo">
+
+**No decidir por miedo**: se aplaza una y otra vez por si la decisión sale mal. Mientras tanto, el equipo está parado o cada uno hace lo que le parece.
+
+</Explica>
+
+En el tema 1 viste que conviene esperar al último momento razonable. Pero *razonable* quiere decir que tiene un final: cuando esperar ya cuesta más que equivocarse. Para perder el miedo ayuda decidir **con el equipo**, que verá pegas a tiempo, y cambiar la decisión si no funciona.
+
+<Explica concepto="discutir-lo-mismo">
+
+**Discutir siempre lo mismo**: se decide sin decir el motivo, o el motivo se olvida, y la discusión vuelve cada pocos meses.
+
+</Explica>
+
+La cura son dos razones, y por escrito: la **técnica** y la **del negocio**. "Usaremos mensajes porque separan mejor" es media razón. Falta: "así la venta no se para si falla el correo, y en Navidad eso son miles de euros".
+
+<Explica concepto="decidir-en-correos">
+
+**Decidir en correos sueltos**: la decisión está en un mensaje que unos no recibieron y otros no encuentran. Nadie sabe cuál es la última.
+
+</Explica>
+
+La cura es tener **un solo sitio** donde están las decisiones. En el correo se manda el enlace, no la decisión.
+
+## El registro de decisiones
+
+<Explica concepto="registro-de-decision">
+
+Un **registro de decisión** (*ADR*, *architecture decision record*) es un texto corto, de una o dos páginas, que explica **una** decisión de arquitectura. Se numeran y se guardan juntos.
+
+</Explica>
+
+<Explica concepto="partes-del-registro">
+
+| Parte | Qué dice |
+|---|---|
+| **Título** | Un número y la decisión en pocas palabras |
+| **Estado** | Propuesta, aceptada o sustituida |
+| **Contexto** | Qué problema hay y qué opciones se miraron |
+| **Decisión** | Qué se hará, en afirmativo, y **por qué** |
+| **Consecuencias** | Lo que se gana y lo que se pierde |
+| **Cómo se vigila** | La función de aptitud o quién lo revisa |
+
+</Explica>
+
+El de Vencejo habría evitado la tarde perdida:
+
+> **7. Los avisos se envían por mensajes**
+>
+> **Estado:** aceptada.
+>
+> **Contexto:** al vender un billete hay que enviar un correo. Se puede llamar a Avisos y esperar, o dejarle un mensaje en una cola. El servicio de correo se cae varias veces al mes.
+>
+> **Decisión:** Billetes dejará un mensaje y seguirá. Así se vende aunque el correo no funcione. En un día de Navidad, una hora sin vender cuesta más que todo lo demás.
+>
+> **Consecuencias:** la venta no depende del correo y contesta antes. A cambio, hay una cola que cuidar y el correo puede llegar unos minutos tarde.
+>
+> **Cómo se vigila:** una prueba falla si `billetes` usa algo de `avisos`.
+
+La parte más leída es la decisión. La más importante es el **porqué**: el *cómo* ya está en el código. Y unas consecuencias sin nada malo son mala señal, porque todo tiene un precio.
+
+<Explica concepto="estado-de-una-decision">
+
+Un registro aceptado **no se borra ni se reescribe**. Si se cambia de idea, se escribe otro nuevo, y el antiguo pasa a **sustituida por** el nuevo, con un enlace en los dos.
+
+</Explica>
+
+Así se conserva la historia. Quien quiera volver a la idea antigua verá por qué se dejó.
+
+### Qué merece un registro
+
+No cada detalle. Merece registro lo que afecta a la **estructura**, a las **características**, a las **dependencias** entre partes, a la **forma de comunicarse** o a las **herramientas** que condicionan todo eso. Elegir el nombre de una variable, no. Elegir la base de datos, sí.
+
+### Quién tiene que aprobarlo
+
+<Explica concepto="hasta-donde-decide">
+
+Antes de empezar conviene acordar **qué puede decidir el equipo sin preguntar**. Tres medidas ayudan: cuánto **cuesta**, a cuántos **equipos** afecta y si toca la **seguridad**.
+
+</Explica>
+
+En Vencejo, lo que cuesta menos de mil euros, afecta a un solo equipo y no toca la seguridad se decide sin permiso. Todo lo demás se marca como "propuesta" y lo mira más gente.
+
+## Dibujar con cuatro niveles
+
+Un dibujo con todo no lo entiende nadie. Es como un mapa del mundo con las calles puestas.
+
+<Explica concepto="modelo-c4">
+
+El **modelo C4** dibuja un sistema en cuatro niveles, cada uno más cerca que el anterior:
+
+1. **Contexto**: el sistema como una sola caja, quién lo usa y con qué otros sistemas habla.
+2. **Contenedores**: lo que se ejecuta por separado: programas, bases de datos, colas.
+3. **Componentes**: las piezas de dentro de **un** contenedor.
+4. **Código**: las clases de un componente. Casi nunca se dibuja: se mira el código.
+
+</Explica>
+
+El primero lo entiende cualquiera, también la dirección:
+
+<Diagrama nombre="tema-6/contexto" />
+
+El segundo abre la caja de Vencejo:
+
+<Diagrama nombre="tema-6/contenedores" />
+
+<Explica concepto="contenedor-de-c4">
+
+En C4, un **contenedor** es algo que se ejecuta o guarda datos **por separado**. No tiene que ver con los contenedores de Docker, que verás en el tema 25, aunque muchas veces coincidan.
+
+</Explica>
+
+El tercero sería el dibujo de los componentes del tema 5: qué hay dentro de "Programa".
+
+<Explica concepto="reglas-de-un-dibujo">
+
+Un buen dibujo de arquitectura tiene:
+
+- un **título** que dice qué se ve y a qué nivel;
+- una **leyenda**, si usa formas, colores o líneas distintas;
+- cada **flecha** con un sentido y un verbo: "cobra", "pide";
+- **un solo nivel**: no mezcla personas, servicios y clases.
+
+</Explica>
+
+Para las clases y los mensajes en el tiempo sigue valiendo [UML](https://computer-science-practice.github.io/diseno-software/temario/tema-2/).
+
+## Lo que puede salir mal
+
+<Explica concepto="puntuar-un-riesgo">
+
+Un **riesgo** es algo malo que quizá pase. Se puntúa con dos preguntas, de 1 (poco) a 3 (mucho), y se multiplica:
+
+$$
+\text{riesgo} = \text{impacto} · \text{probabilidad}
+$$
+
+De 1 a 2 es **bajo**; 3 o 4, **medio**; 6 o 9, **alto**.
+
+</Explica>
+
+| Impacto ↓ · Probabilidad → | 1 | 2 | 3 |
+|---|---|---|---|
+| **1** | 1 bajo | 2 bajo | 3 medio |
+| **2** | 2 bajo | 4 medio | 6 alto |
+| **3** | 3 medio | 6 alto | 9 alto |
+
+Se mira primero el **impacto**, sin pensar en si pasará. Después, la probabilidad. Si se trata de una tecnología que nadie del equipo conoce, se pone la probabilidad más alta: no se sabe lo que no se sabe.
+
+| Riesgo de Vencejo | Impacto | Probabilidad | Total |
+|---|---|---|---|
+| La base de datos se llena de visitas en Navidad | 3 | 3 | 9 alto |
+| El correo se cae una hora | 1 | 3 | 3 medio |
+| El banco no contesta | 3 | 1 | 3 medio |
+
+Las dos últimas empatan y son muy distintas: una molesta a menudo, y la otra casi nunca pasa, pero para la venta. El número **ordena**, no sustituye a leer.
+
+<Explica concepto="buscar-riesgos-en-equipo">
+
+Buscar los riesgos **en equipo** (*risk storming*) tiene tres pasos:
+
+1. **Cada persona sola** mira el dibujo y pone sus notas con número donde ve un riesgo.
+2. **Todas juntas** comparan las notas y se ponen de acuerdo.
+3. Buscan cómo **reducir** los más altos y cuánto costaría.
+
+</Explica>
+
+El primer paso se hace en silencio por un motivo: si habla antes quien más manda, los demás le copian. Lo interesante sale cuando dos personas no coinciden. Si todos ponen un 2 en el banco y Iván pone un 9, quizá sabe algo: el mes pasado estuvo caído dos días.
+
+Reducir cuesta dinero, así que se negocia. Una segunda base de datos que siga a la primera cuesta 6000 euros. Otra opción es guardar un rato los resultados de las búsquedas, y cuesta 500. El riesgo pasa de 9 a 3 con la primera y de 9 a 4 con la segunda. La dirección elige la segunda. Y queda apuntado, claro, en el registro 8.
+
+## Para practicar
+
+En los ejercicios completarás registros de decisión, reconocerás malas costumbres, pondrás cada cosa en su nivel de C4 y puntuarás riesgos. Hay también decisiones para escribir.
