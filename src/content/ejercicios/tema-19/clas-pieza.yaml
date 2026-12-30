@@ -1,0 +1,57 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- foto-del-estado
+- vista-desde-eventos
+- registro-de-cambios
+enunciado:
+  es: ¿Qué es?
+  en: What is it?
+grupos:
+- id: fot
+  nombre:
+    es: Foto
+    en: Snapshot
+- id: vis
+  nombre:
+    es: Vista
+    en: View
+- id: reg
+  nombre:
+    es: Registro de cambios
+    en: Change log
+elementos:
+- texto:
+    es: El estado de la cuenta 7 hasta el evento 900
+    en: Account 7's state up to event 900
+  grupo: fot
+  porque:
+    es: Para reconstruir antes.
+    en: To rebuild sooner.
+- texto:
+    es: Las ventas por ciudad, al día con cada evento
+    en: Sales by city, updated with each event
+  grupo: vis
+  porque:
+    es: Una tabla para leer.
+    en: A table for reading.
+- texto:
+    es: Una tabla con las cuentas en números rojos
+    en: A table of overdrawn accounts
+  grupo: vis
+  porque:
+    es: Contesta una pregunta.
+    en: It answers a question.
+- texto:
+    es: '"Eva cambió el precio de 5 a 6 el lunes", junto al estado de siempre'
+    en: '"Eva changed the price from 5 to 6 on Monday", next to the usual state'
+  grupo: reg
+  porque:
+    es: El estado sigue mandando.
+    en: The state still rules.
+pistas:
+- es: Acelerar, preguntar o apuntar quién.
+  en: Speed up, ask or note who.
+explicacion:
+  es: Las dos primeras salen de los eventos; la última acompaña al estado.
+  en: The first two come from events; the last goes along with the state.

@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- decidir-y-aplicar
+enunciado:
+  es: ¿Va al decidir o al aplicar?
+  en: Does it go in deciding or in applying?
+grupos:
+- id: dec
+  nombre:
+    es: Decidir
+    en: Deciding
+- id: apl
+  nombre:
+    es: Aplicar
+    en: Applying
+elementos:
+- texto:
+    es: Comprobar que la fecha es futura
+    en: Checking the date is in the future
+  grupo: dec
+  porque:
+    es: Una regla.
+    en: A rule.
+- texto:
+    es: '"No quedan plazas"'
+    en: '"No places left"'
+  grupo: dec
+  porque:
+    es: Puede salir que no.
+    en: It may be a no.
+- texto:
+    es: Restar 1 a las plazas
+    en: Subtracting 1 from the places
+  grupo: apl
+  porque:
+    es: Solo calcula.
+    en: It only calculates.
+- texto:
+    es: Crear el evento "plaza ocupada"
+    en: Creating the "place taken" event
+  grupo: dec
+  porque:
+    es: Es el resultado de decidir.
+    en: It is the result of deciding.
+- texto:
+    es: Marcar la sala como cerrada
+    en: Marking the room as closed
+  grupo: apl
+  porque:
+    es: Cambia el estado en memoria.
+    en: It changes the state in memory.
+pistas:
+- es: ¿Puede salir "no"?
+  en: Can the answer be "no"?
+explicacion:
+  es: Si aplicar tuviera reglas, cambiarlas cambiaría el pasado.
+  en: If applying had rules, changing them would change the past.

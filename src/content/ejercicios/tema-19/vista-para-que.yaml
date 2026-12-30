@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- vista-desde-eventos
+enunciado:
+  es: Un almacén guarda los eventos de 50 000 productos. La pantalla "productos con menos de 5 unidades"
+    los reconstruye **todos** cada vez que alguien la abre. ¿Qué falta?
+  en: A warehouse stores the events of 50 000 products. The screen "products with fewer than 5 units"
+    rebuilds **all** of them each time someone opens it. What is missing?
+opciones:
+- texto:
+    es: Más memoria para reconstruir más rápido
+    en: More memory to rebuild faster
+  porque:
+    es: Seguiría haciendo el mismo trabajo.
+    en: It would still do the same work.
+- texto:
+    es: Guardar menos eventos de cada producto
+    en: Storing fewer events for each product
+  porque:
+    es: Se perdería historia.
+    en: History would be lost.
+- texto:
+    es: Una foto de los productos que más se venden
+    en: A snapshot of the best-selling products
+  porque:
+    es: Los demás seguirían igual.
+    en: The rest would be the same.
+- texto:
+    es: Una vista con las unidades de cada producto
+    en: A view with each product's units
+  correcta: true
+  porque:
+    es: Se pone al día con cada evento, y se busca en ella.
+    en: It is updated with each event, and searched.
+pistas:
+- es: Es una pregunta sobre muchos agregados.
+  en: It is a question about many aggregates.
+explicacion:
+  es: Un agregado se reconstruye; una lista se lee de una vista.
+  en: An aggregate is rebuilt; a list is read from a view.

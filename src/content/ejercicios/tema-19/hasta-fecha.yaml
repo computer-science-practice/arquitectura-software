@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- reconstruir
+- guardar-los-eventos
+enunciado:
+  es: Un vecino pregunta cuánto debía la comunidad **el 1 de mayo**. Se guardan los eventos con su fecha.
+    ¿Cómo se sabe?
+  en: A neighbour asks how much the building owed **on 1 May**. Events are stored with their dates. How
+    do you find out?
+opciones:
+- texto:
+    es: Aplicando todos y restando a ojo los de después
+    en: Applying them all and roughly subtracting the later ones
+  porque:
+    es: Basta con no aplicarlos.
+    en: It is enough not to apply them.
+- texto:
+    es: 'No se puede: solo se sabe lo de hoy'
+    en: 'It cannot be done: only today is known'
+  porque:
+    es: Eso pasa guardando solo el estado.
+    en: That happens when only the state is stored.
+- texto:
+    es: Aplicando solo los eventos hasta ese día
+    en: Applying only the events up to that day
+  correcta: true
+  porque:
+    es: Se para la historia ahí.
+    en: The story stops there.
+- texto:
+    es: Con la foto más reciente
+    en: With the most recent snapshot
+  porque:
+    es: Ya lleva dentro lo posterior.
+    en: It already includes what came later.
+pistas:
+- es: La historia se puede parar donde quieras.
+  en: The story can be stopped wherever you like.
+explicacion:
+  es: Es como mirar el saldo antiguo en el extracto del banco.
+  en: It is like looking up an old balance on a bank statement.

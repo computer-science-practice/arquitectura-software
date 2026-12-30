@@ -1,0 +1,25 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- historia-de-un-agregado
+- reconstruir
+enunciado:
+  es: Ordena esta historia de un préstamo de libro.
+  en: Put this history of a book loan in order.
+pasos:
+- es: Libro prestado
+  en: Book lent
+- es: Préstamo alargado una semana
+  en: Loan extended by a week
+- es: Plazo vencido
+  en: Loan overdue
+- es: Libro devuelto
+  en: Book returned
+- es: Multa pagada
+  en: Fine paid
+pistas:
+- es: Sin prestar no se puede alargar.
+  en: You cannot extend without lending.
+explicacion:
+  es: Cada evento solo tiene sentido después de los anteriores.
+  en: Each event only makes sense after the previous ones.

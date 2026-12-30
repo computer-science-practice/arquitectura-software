@@ -1,0 +1,22 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- solo-se-anade
+- reconstruir
+enunciado:
+  es: 'Una cuenta tiene: ingresados 200, comisión 15, ingresados 80. Resulta que la comisión debía ser
+    5. Se corrige con **un solo evento**, "devolución de comisión". ¿De cuántos euros?'
+  en: 'An account has: deposited 200, fee 15, deposited 80. It turns out the fee should have been 5. It
+    is corrected with **a single event**, "fee refund". For how many euros?'
+respuestas:
+  es:
+  - '10'
+  en:
+  - '10'
+pistas:
+- es: Compara el saldo que hay con el que debería haber.
+  en: Compare the balance there is with the one there should be.
+explicacion:
+  es: Hay 265 y debería haber 275. Se devuelven 10, y en la historia quedan el error y su arreglo.
+  en: There is 265 and there should be 275. 10 is refunded, and the history keeps both the mistake and
+    its correction.

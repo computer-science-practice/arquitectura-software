@@ -1,0 +1,20 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- foto-del-estado
+enunciado:
+  es: Se hace una foto cada 100 eventos. Una cuenta va por el 4378. ¿Cuántos eventos se aplican tras cargar
+    la última foto?
+  en: A snapshot is taken every 100 events. An account is at 4378. How many events are applied after loading
+    the latest snapshot?
+respuestas:
+  es:
+  - '78'
+  en:
+  - '78'
+pistas:
+- es: La última foto es la del 4300.
+  en: The latest snapshot is at 4300.
+explicacion:
+  es: 4378 - 4300 = 78.
+  en: 4378 - 4300 = 78.

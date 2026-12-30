@@ -1,0 +1,52 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- guardar-los-eventos
+- historia-de-un-agregado
+enunciado:
+  es: ¿Evento guardado como dato o evento publicado para avisar?
+  en: Event stored as data or event published to tell others?
+grupos:
+- id: dat
+  nombre:
+    es: Guardado como dato
+    en: Stored as data
+- id: avi
+  nombre:
+    es: Publicado para avisar
+    en: Published to tell
+elementos:
+- texto:
+    es: Lo escuchan Mapas y Correo
+    en: Maps and Email listen to it
+  grupo: avi
+  porque:
+    es: Está hecho para otros.
+    en: It is made for others.
+- texto:
+    es: No sale del servicio tal cual
+    en: It does not leave the service as it is
+  grupo: dat
+  porque:
+    es: Es cosa suya.
+    en: It is its own business.
+- texto:
+    es: De él se calcula el saldo
+    en: The balance is worked out from it
+  grupo: dat
+  porque:
+    es: Es la verdad.
+    en: It is the truth.
+- texto:
+    es: Cuando todos lo han tratado, ya no hace falta
+    en: Once everyone has handled it, it is no longer needed
+  grupo: avi
+  porque:
+    es: Ya ha avisado.
+    en: It has done its telling.
+pistas:
+- es: ¿Para uno mismo o para los demás?
+  en: For oneself or for others?
+explicacion:
+  es: Se llaman igual y sirven para cosas distintas.
+  en: They share a name and serve different purposes.

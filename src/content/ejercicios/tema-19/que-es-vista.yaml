@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- vista-desde-eventos
+enunciado:
+  es: ¿Qué es una **vista** hecha con eventos?
+  en: What is a **view** made from events?
+opciones:
+- texto:
+    es: Un evento muy grande
+    en: A very large event
+  porque:
+    es: No es un evento.
+    en: It is not an event.
+- texto:
+    es: La pantalla que ve cada persona
+    en: The screen each person sees
+  porque:
+    es: La pantalla puede leerla, pero no es eso.
+    en: The screen may read it, but it is not that.
+- texto:
+    es: La lista completa de eventos
+    en: The complete list of events
+  porque:
+    es: Eso es el almacén.
+    en: That is the store.
+- texto:
+    es: Una tabla para una pregunta
+    en: A table for one question
+  correcta: true
+  porque:
+    es: Se pone al día con cada evento.
+    en: It is updated with each event.
+pistas:
+- es: '"¿Qué billetes van mañana a Soria?"'
+  en: '"Which tickets go to Soria tomorrow?"'
+explicacion:
+  es: Sin ella habría que reconstruirlo todo para buscar.
+  en: Without it you would have to rebuild everything to search.

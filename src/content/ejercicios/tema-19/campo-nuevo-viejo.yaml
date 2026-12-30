@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- eventos-antiguos
+enunciado:
+  es: Desde hoy, "pedido hecho" lleva también la moneda. Hay dos millones sin ella, todos en euros. ¿Qué
+    se hace?
+  en: From today, "order placed" also carries the currency. There are two million without it, all in euros.
+    What is done?
+opciones:
+- texto:
+    es: Reescribir los dos millones
+    en: Rewrite the two million
+  porque:
+    es: Lo guardado no se toca.
+    en: What is stored is not touched.
+- texto:
+    es: Al leer uno sin moneda, se entiende "euros"
+    en: On reading one without a currency, take "euros"
+  correcta: true
+  porque:
+    es: Un valor por defecto que es verdad.
+    en: A default value that is true.
+- texto:
+    es: Dejar de leer los antiguos
+    en: Stop reading the old ones
+  porque:
+    es: Faltaría su historia.
+    en: Their history would be missing.
+- texto:
+    es: Preguntar la moneda a cada cliente
+    en: Ask each customer the currency
+  porque:
+    es: Ya se sabe.
+    en: It is already known.
+pistas:
+- es: ¿Qué quería decir la falta de moneda?
+  en: What did the lack of a currency mean?
+explicacion:
+  es: Es un cambio compatible, y hay que mantenerlo siempre.
+  en: It is a compatible change, and has to be kept forever.

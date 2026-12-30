@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- cuando-guardar-eventos
+- registro-de-cambios
+enunciado:
+  es: Un seguro sube la cuota "si hubo dos partes en doce meses seguidos". Hoy guarda solo el número total
+    de partes. ¿Qué es lo **mínimo** que lo arregla?
+  en: An insurer raises the fee "if there were two claims within twelve months in a row". Today it stores
+    only the total number of claims. What is the **minimum** that fixes it?
+opciones:
+- texto:
+    es: Pasar todo el sistema a eventos, con vistas y fotos
+    en: Moving the whole system to events, with views and snapshots
+  porque:
+    es: Mucho más de lo que se pide.
+    en: Far more than is asked for.
+- texto:
+    es: Un registro de quién cambió el número total
+    en: A log of who changed the total
+  porque:
+    es: No importa quién, sino cuándo ocurrió.
+    en: What matters is not who, but when it happened.
+- texto:
+    es: Sumar otro contador, uno por año natural
+    en: Adding another counter, one per calendar year
+  porque:
+    es: Doce meses seguidos pueden cruzar el año.
+    en: Twelve months in a row may cross the year.
+- texto:
+    es: Guardar cada parte con su fecha
+    en: Storing each claim with its date
+  correcta: true
+  porque:
+    es: La regla se calcula con ellos.
+    en: The rule is worked out from them.
+pistas:
+- es: ¿Qué dato necesita la regla?
+  en: What data does the rule need?
+explicacion:
+  es: Muchas veces basta con guardar los hechos de una parte pequeña.
+  en: Often it is enough to store the facts of one small part.

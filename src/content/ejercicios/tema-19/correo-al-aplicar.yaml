@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- decidir-y-aplicar
+enunciado:
+  es: Un programa manda un correo **cada vez que aplica** el evento "comprado". ¿Qué pasará?
+  en: A program sends an email **each time it applies** the "bought" event. What will happen?
+opciones:
+- texto:
+    es: Saldrán correos repetidos
+    en: Repeated emails will go out
+  correcta: true
+  porque:
+    es: Aplicar se repite muchas veces.
+    en: Applying is repeated many times.
+- texto:
+    es: 'Nada raro: es una compra'
+    en: 'Nothing odd: it is a purchase'
+  porque:
+    es: La compra fue una; aplicar, muchas.
+    en: The purchase was one; applying, many.
+- texto:
+    es: El evento se borrará
+    en: The event will be deleted
+  porque:
+    es: No se borra nada.
+    en: Nothing is deleted.
+- texto:
+    es: No saldrá ninguno
+    en: None will go out
+  porque:
+    es: Saldrán demasiados.
+    en: Too many will.
+pistas:
+- es: ¿Cuántas veces se lee la historia?
+  en: How many times is the history read?
+explicacion:
+  es: Al aplicar solo se calcula.
+  en: Applying only calculates.

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- rehacer-una-vista
+- decidir-y-aplicar
+enunciado:
+  es: Una vista cuenta impagos y, de paso, **manda una carta** al llegar al tercero. Hay que rehacerla
+    por un error de cálculo. ¿Qué hay que cambiar antes?
+  en: A view counts missed payments and, along the way, **sends a letter** on the third. It has to be
+    rebuilt because of a calculation error. What must change first?
+opciones:
+- texto:
+    es: Rehacerla de noche
+    en: Rebuild it at night
+  porque:
+    es: Saldrían igual.
+    en: They would go out anyway.
+- texto:
+    es: Hacer una foto antes
+    en: Take a snapshot first
+  porque:
+    es: No para las cartas.
+    en: It does not stop the letters.
+- texto:
+    es: Borrar los eventos de impago antiguos
+    en: Delete the old missed payment events
+  porque:
+    es: Son los datos.
+    en: They are the data.
+- texto:
+    es: Sacar de ella el envío de cartas
+    en: Take the sending of letters out of it
+  correcta: true
+  porque:
+    es: Si no, saldrían las de hace años.
+    en: Otherwise letters from years ago would go out.
+pistas:
+- es: ¿Qué ocurre al leer otra vez el tercer impago de 2019?
+  en: What happens on reading the third missed payment of 2019 again?
+explicacion:
+  es: Una vista solo calcula. Quien manda cartas es otra pieza, que reconoce lo ya hecho.
+  en: A view only calculates. Another piece sends letters, and recognises what is done.

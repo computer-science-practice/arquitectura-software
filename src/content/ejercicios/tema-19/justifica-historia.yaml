@@ -1,0 +1,49 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- guardar-los-eventos
+- solo-se-anade
+enunciado:
+  es: Una biblioteca guarda de cada libro solo si está "prestado" o "libre". Alguien asegura que lo devolvió
+    hace un mes. Explica qué cambiaría guardando los eventos.
+  en: A library stores for each book only whether it is "lent" or "free". Someone insists they returned
+    it a month ago. Explain what would change with event sourcing.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 40
+  max: 90
+criterios:
+- es: Dice que el estado actual no cuenta lo que pasó
+  en: It says the current state does not tell what happened
+- es: Explica qué se guardaría
+  en: It explains what would be stored
+- es: Dice cómo se resuelve la duda
+  en: It says how the doubt is resolved
+ejemplo:
+  es: 'Ahora solo se sabe que el libro está "prestado". No se sabe quién lo tenía antes, ni si volvió
+    algún día.
+
+
+    Guardando los eventos, cada libro tendría su historia: "prestado a Ana", "devuelto", "prestado a Luis".
+    El estado se calcula mirando el último.
+
+
+    Para resolver la queja se lee la historia. Si hay un "devuelto" de hace un mes, la persona tiene razón.
+    Y si se apuntó mal, no se borra: se añade otro evento que lo corrige.'
+  en: 'Now all we know is that the book is "lent". We do not know who had it before, or whether it ever
+    came back.
+
+
+    With event sourcing, each book would have its history: "lent to Ana", "returned", "lent to Luis".
+    The state is worked out by looking at the last one.
+
+
+    To settle the complaint we read the history. If there is a "returned" from a month ago, the person
+    is right. And if it was noted wrongly, it is not deleted: another event is added to correct it.'
+pistas:
+- es: ¿Qué se borró al cambiar "libre" por "prestado"?
+  en: What was erased when "free" became "lent"?
+explicacion:
+  es: El estado contesta "cómo está"; la historia, "qué pasó".
+  en: The state answers "how it is"; the history, "what happened".

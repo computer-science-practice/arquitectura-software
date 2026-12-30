@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- cuando-guardar-eventos
+enunciado:
+  es: ¿Compensa guardar los eventos?
+  en: Is event sourcing worth it?
+grupos:
+- id: si
+  nombre:
+    es: Sí
+    en: 'Yes'
+- id: 'no'
+  nombre:
+    es: 'No'
+    en: 'No'
+elementos:
+- texto:
+    es: La lista de países
+    en: The list of countries
+  grupo: 'no'
+  porque:
+    es: Casi no cambia.
+    en: It hardly changes.
+- texto:
+    es: Las cuentas de un banco
+    en: A bank's accounts
+  grupo: si
+  porque:
+    es: Cada movimiento importa.
+    en: Every movement matters.
+- texto:
+    es: Una agenda de contactos
+    en: A contacts list
+  grupo: 'no'
+  porque:
+    es: Leer y cambiar fichas.
+    en: Reading and changing records.
+- texto:
+    es: El color preferido de cada usuario
+    en: Each user's favourite colour
+  grupo: 'no'
+  porque:
+    es: A nadie le importa el anterior.
+    en: Nobody cares about the previous one.
+- texto:
+    es: Un seguro, con reclamaciones y auditorías
+    en: An insurance firm, with complaints and audits
+  grupo: si
+  porque:
+    es: Hay que explicar qué pasó.
+    en: What happened must be explained.
+pistas:
+- es: ¿Vale algo la historia?
+  en: Is the history worth anything?
+explicacion:
+  es: Si nadie va a preguntar "¿qué pasó?", sobra.
+  en: If nobody will ask "what happened?", it is not needed.

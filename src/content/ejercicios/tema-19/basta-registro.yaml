@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- registro-de-cambios
+enunciado:
+  es: Solo se quiere saber **quién cambió** cada precio y cuándo. ¿Qué basta?
+  en: You only want to know **who changed** each price and when. What is enough?
+opciones:
+- texto:
+    es: Guardar todo el sistema como eventos
+    en: Storing the whole system as events
+  porque:
+    es: Mucho para tan poco.
+    en: A lot for so little.
+- texto:
+    es: Una foto cada noche
+    en: A snapshot every night
+  porque:
+    es: No dice quién fue.
+    en: It does not say who it was.
+- texto:
+    es: Preguntar al equipo
+    en: Asking the team
+  porque:
+    es: Nadie se acordará.
+    en: Nobody will remember.
+- texto:
+    es: Un registro de cambios
+    en: A change log
+  correcta: true
+  porque:
+    es: El precio se guarda como siempre.
+    en: The price is stored as usual.
+pistas:
+- es: Lo más barato que contesta la pregunta.
+  en: The cheapest thing that answers the question.
+explicacion:
+  es: Una línea más, en la misma transacción.
+  en: One more line, in the same transaction.

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- vista-desde-eventos
+- coherencia-final
+enunciado:
+  es: Alguien apunta una tarea y, al volver a la lista, no está. A los dos segundos aparece. ¿Qué ha pasado?
+  en: Someone adds a task and, on returning to the list, it is not there. Two seconds later it appears.
+    What happened?
+opciones:
+- texto:
+    es: La historia se borró y se rehízo
+    en: The history was deleted and remade
+  porque:
+    es: La historia no se borra.
+    en: The history is not deleted.
+- texto:
+    es: La vista aún no había leído el evento
+    en: The view had not read the event yet
+  correcta: true
+  porque:
+    es: Va un poco por detrás.
+    en: It lags a little.
+- texto:
+    es: La persona lo soñó
+    en: The person dreamt it
+  porque:
+    es: Pasa de verdad.
+    en: It really happens.
+- texto:
+    es: El evento se perdió, y después se repitió él solo
+    en: The event was lost and then repeated itself
+  porque:
+    es: Se guardó a la primera.
+    en: It was stored first time.
+pistas:
+- es: ¿De dónde lee la lista?
+  en: Where does the list read from?
+explicacion:
+  es: Se puede enseñar la tarea en la pantalla sin esperar a la vista.
+  en: The screen can show the task without waiting for the view.

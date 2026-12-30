@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- reconstruir
+enunciado:
+  es: ¿Qué es **reconstruir** un agregado?
+  en: What does **rebuilding** an aggregate mean?
+opciones:
+- texto:
+    es: Aplicar sus eventos en orden desde cero
+    en: Applying its events in order from zero
+  correcta: true
+  porque:
+    es: Así se llega a cómo está ahora.
+    en: That gets you to how it stands now.
+- texto:
+    es: Volver a programarlo todo desde el principio
+    en: Programming it all again from the start
+  porque:
+    es: El código no cambia.
+    en: The code does not change.
+- texto:
+    es: Recuperarlo de una copia de seguridad
+    en: Restoring it from a backup
+  porque:
+    es: No hace falta ninguna copia.
+    en: No backup is needed.
+- texto:
+    es: Pedir los datos a otro servicio
+    en: Asking another service for the data
+  porque:
+    es: La historia es suya.
+    en: The history is its own.
+pistas:
+- es: Volver a contar la historia.
+  en: Telling the story again.
+explicacion:
+  es: Los mismos eventos dan siempre el mismo resultado.
+  en: The same events always give the same result.

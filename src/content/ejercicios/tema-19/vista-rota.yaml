@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- rehacer-una-vista
+enunciado:
+  es: Una vista tiene un error de cálculo desde hace un mes. ¿Cómo se arregla?
+  en: A view has had a calculation error for a month. How is it fixed?
+opciones:
+- texto:
+    es: Ya no se puede
+    en: It cannot be done
+  porque:
+    es: Los eventos siguen ahí.
+    en: The events are still there.
+- texto:
+    es: Corregir los eventos del mes, uno por uno
+    en: Correct the month's events, one by one
+  porque:
+    es: El error no está en ellos.
+    en: The mistake is not in them.
+- texto:
+    es: Corregir el código, tirarla y rehacerla
+    en: Fix the code, throw it away and rebuild it
+  correcta: true
+  porque:
+    es: Los eventos están bien.
+    en: The events are fine.
+- texto:
+    es: Pedir a la gente que repita sus compras
+    en: Ask people to repeat their purchases
+  porque:
+    es: Ya están apuntadas.
+    en: They are already noted.
+pistas:
+- es: ¿Dónde está la verdad?
+  en: Where is the truth?
+explicacion:
+  es: Una vista es de usar y tirar.
+  en: A view is disposable.

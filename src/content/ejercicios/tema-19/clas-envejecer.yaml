@@ -1,0 +1,51 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- eventos-antiguos
+enunciado:
+  es: ¿Rompe la lectura de los eventos antiguos?
+  en: Does it break reading old events?
+grupos:
+- id: 'no'
+  nombre:
+    es: 'No'
+    en: 'No'
+- id: si
+  nombre:
+    es: Sí
+    en: 'Yes'
+elementos:
+- texto:
+    es: Crear un tipo de evento nuevo
+    en: Creating a new event type
+  grupo: 'no'
+  porque:
+    es: No toca los demás.
+    en: It does not touch the rest.
+- texto:
+    es: Leer `importe` en céntimos, cuando los viejos lo tenían en euros
+    en: Reading `amount` in cents, when old ones had it in euros
+  grupo: si
+  porque:
+    es: Se multiplicaría mal.
+    en: The sums would be wrong.
+- texto:
+    es: Añadir un campo, con un valor por defecto
+    en: Adding a field, with a default
+  grupo: 'no'
+  porque:
+    es: Los viejos lo toman.
+    en: The old ones take it.
+- texto:
+    es: Borrar del código el tipo `EntradaRegalada`, que ya no se usa
+    en: Deleting the `TicketGivenAway` type from the code, as it is no longer used
+  grupo: si
+  porque:
+    es: Aún hay miles guardadas.
+    en: There are still thousands stored.
+pistas:
+- es: ¿Podrías leer hoy uno de hace cinco años?
+  en: Could you read one from five years ago today?
+explicacion:
+  es: Dejar de escribir un tipo no es poder borrarlo.
+  en: Ceasing to write a type does not mean you can delete it.

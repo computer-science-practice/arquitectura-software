@@ -1,0 +1,61 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- guardar-los-eventos
+- registro-de-cambios
+- vista-desde-eventos
+- foto-del-estado
+enunciado:
+  es: ¿Se puede volver a calcular si se pierde?
+  en: Can it be worked out again if lost?
+grupos:
+- id: si
+  nombre:
+    es: Sí
+    en: 'Yes'
+- id: 'no'
+  nombre:
+    es: 'No'
+    en: 'No'
+elementos:
+- texto:
+    es: La vista de "ventas por mes"
+    en: The "sales by month" view
+  grupo: si
+  porque:
+    es: Sale de los eventos.
+    en: It comes from the events.
+- texto:
+    es: El estado, en un sistema con registro de cambios que empezó ayer
+    en: The state, in a system whose change log started yesterday
+  grupo: 'no'
+  porque:
+    es: El registro no tiene lo anterior.
+    en: The log lacks what came before.
+- texto:
+    es: La foto del evento 500
+    en: The snapshot at event 500
+  grupo: si
+  porque:
+    es: También.
+    en: So does that.
+- texto:
+    es: El almacén de eventos
+    en: The event store
+  grupo: 'no'
+  porque:
+    es: 'Es la verdad: necesita copias de seguridad.'
+    en: 'It is the truth: it needs backups.'
+- texto:
+    es: La tabla de datos personales
+    en: The personal data table
+  grupo: 'no'
+  porque:
+    es: Los eventos no los llevan, a propósito.
+    en: The events leave them out, on purpose.
+pistas:
+- es: ¿De dónde saldría?
+  en: Where would it come from?
+explicacion:
+  es: Lo que se puede recalcular se puede tirar.
+  en: What can be recalculated can be thrown away.

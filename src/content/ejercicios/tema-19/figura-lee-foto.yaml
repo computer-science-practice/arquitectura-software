@@ -1,0 +1,44 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- foto-del-estado
+- reconstruir
+enunciado:
+  es: La figura muestra cómo se reconstruye la cuenta 5. ¿Cuántos eventos se leen?
+  en: The figure shows how account 5 is rebuilt. How many events are read?
+figura:
+  diagrama:
+    tipo: secuencia
+    participantes:
+      c: Cuentas|Accounts
+      f: Fotos|Snapshots
+      h: Historia de la 5|History of 5
+    mensajes:
+    - de: c
+      a: f
+      texto: la última|the latest
+    - de: f
+      a: c
+      texto: estado hasta el 800|state up to 800
+      tipo: respuesta
+    - de: c
+      a: h
+      texto: desde el 801|from 801
+    - de: h
+      a: c
+      texto: eventos del 801 al 812|events 801 to 812
+      tipo: respuesta
+    - de: c
+      a: c
+      texto: aplica|apply
+respuestas:
+  es:
+  - '12'
+  en:
+  - '12'
+pistas:
+- es: Cuenta el primero y el último.
+  en: Count the first and the last.
+explicacion:
+  es: Del 801 al 812 hay 12. Sin foto serían 812.
+  en: From 801 to 812 there are 12. Without a snapshot there would be 812.

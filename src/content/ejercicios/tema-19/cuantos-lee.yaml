@@ -1,0 +1,18 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- foto-del-estado
+enunciado:
+  es: Hay 1250 eventos y una foto hecha en el 1200. ¿Cuántos eventos se leen para reconstruir?
+  en: There are 1250 events and a snapshot taken at 1200. How many events are read to rebuild?
+respuestas:
+  es:
+  - '50'
+  en:
+  - '50'
+pistas:
+- es: Solo los que van después de la foto.
+  en: Only those after the snapshot.
+explicacion:
+  es: Del 1201 al 1250.
+  en: From 1201 to 1250.

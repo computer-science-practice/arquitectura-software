@@ -1,0 +1,26 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- datos-personales-en-eventos
+enunciado:
+  es: Una persona pide que se borren sus datos. En los eventos solo hay un identificador. Ordena lo que
+    se hace.
+  en: Someone asks for their data to be erased. The events only hold an identifier. Put in order what
+    is done.
+pasos:
+- es: Comprobar que quien lo pide es esa persona
+  en: Check that the person asking is who they say
+- es: Mirar qué obliga a guardar la ley
+  en: Check what the law requires keeping
+- es: Borrar su fila de la tabla de datos personales
+  en: Delete their row from the personal data table
+- es: Rehacer las vistas donde salía su nombre
+  en: Rebuild the views where their name appeared
+- es: Confirmarle que está hecho
+  en: Confirm to them that it is done
+pistas:
+- es: Los eventos no se tocan.
+  en: The events are not touched.
+explicacion:
+  es: Las vistas también guardaban copias del nombre.
+  en: The views also kept copies of the name.

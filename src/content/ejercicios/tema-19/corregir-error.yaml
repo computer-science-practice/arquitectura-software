@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- solo-se-anade
+enunciado:
+  es: Se apuntó un ingreso de 90 € y eran 9 €. ¿Qué se hace en un almacén de eventos?
+  en: A deposit of €90 was noted and it was €9. What is done in an event store?
+opciones:
+- texto:
+    es: Cambiar el 90 por un 9
+    en: Change the 90 to a 9
+  porque:
+    es: Se perdería la historia.
+    en: The history would be lost.
+- texto:
+    es: Añadir otro evento
+    en: Add another event
+  correcta: true
+  porque:
+    es: 'Uno que lo corrige: lo escrito no se toca.'
+    en: 'One correcting it: what is written is not touched.'
+- texto:
+    es: Empezar otra lista
+    en: Start another list
+  porque:
+    es: No hace falta.
+    en: Not needed.
+- texto:
+    es: Borrar el evento
+    en: Delete the event
+  porque:
+    es: No se borra nada.
+    en: Nothing is deleted.
+pistas:
+- es: Se escribe con bolígrafo.
+  en: You write in pen.
+explicacion:
+  es: Queda el error y queda su arreglo.
+  en: The mistake stays, and so does its correction.

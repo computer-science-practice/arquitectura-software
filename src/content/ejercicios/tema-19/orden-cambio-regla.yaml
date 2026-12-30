@@ -1,0 +1,25 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- eventos-antiguos
+- rehacer-una-vista
+enunciado:
+  es: '"Curso acabado" se va a partir en "acabado" y "aprobado". Hay millones de los antiguos. Ordena
+    el cambio, sin cortes.'
+  en: '"Course finished" is to be split into "finished" and "passed". There are millions of old ones.
+    Put the change in order, without downtime.'
+pasos:
+- es: Enseñar al código a leer los dos formatos
+  en: Teach the code to read both formats
+- es: Empezar a escribir solo los nuevos
+  en: Start writing only the new ones
+- es: Rehacer aparte las vistas que quieran separarlos
+  en: Rebuild separately the views that want to tell them apart
+- es: Pasar las pantallas a las vistas nuevas
+  en: Switch the screens to the new views
+pistas:
+- es: Leer antes que escribir.
+  en: Reading before writing.
+explicacion:
+  es: El código que lee el formato antiguo se queda para siempre.
+  en: The code that reads the old format stays forever.

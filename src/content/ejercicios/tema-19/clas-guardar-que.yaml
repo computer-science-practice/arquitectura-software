@@ -1,0 +1,57 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- cuando-guardar-eventos
+- registro-de-cambios
+enunciado:
+  es: ¿Qué elegirías?
+  en: What would you choose?
+grupos:
+- id: eve
+  nombre:
+    es: Guardar los eventos
+    en: Event sourcing
+- id: reg
+  nombre:
+    es: Registro de cambios
+    en: Change log
+- id: est
+  nombre:
+    es: Solo el estado
+    en: Only the state
+elementos:
+- texto:
+    es: Los colores de la web, que cambia una persona
+    en: The website's colours, changed by one person
+  grupo: est
+  porque:
+    es: Nadie preguntará.
+    en: Nobody will ask.
+- texto:
+    es: Una auditoría pide quién tocó cada tarifa, y las tarifas se usan como una ficha
+    en: An audit wants to know who touched each rate, and rates are used as a record
+  grupo: reg
+  porque:
+    es: Basta con apuntar.
+    en: Noting is enough.
+- texto:
+    es: 'Las reglas dependen de la historia: "tres impagos en un año" y "volver a como estaba el lunes"'
+    en: 'Rules depend on the history: "three missed payments in a year" and "go back to how it was on
+      Monday"'
+  grupo: eve
+  porque:
+    es: Se calcula con ella.
+    en: You calculate with it.
+- texto:
+    es: Un juego por turnos que se puede volver a ver jugada a jugada
+    en: A turn-based game that can be replayed move by move
+  grupo: eve
+  porque:
+    es: Las jugadas son los datos.
+    en: The moves are the data.
+pistas:
+- es: ¿Calcular con la historia, enseñarla u olvidarla?
+  en: Calculate with the history, show it or forget it?
+explicacion:
+  es: Tres precios distintos para tres necesidades.
+  en: Three different prices for three needs.

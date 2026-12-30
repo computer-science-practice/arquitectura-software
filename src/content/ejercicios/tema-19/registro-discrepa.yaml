@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- registro-de-cambios
+- guardar-los-eventos
+enunciado:
+  es: Con un registro de cambios, un programa antiguo cambia el precio **sin apuntarlo**. ¿Puede pasar
+    algo así guardando los eventos?
+  en: With a change log, an old program changes the price **without noting it**. Can something like that
+    happen with event sourcing?
+opciones:
+- texto:
+    es: No, porque nadie se equivoca
+    en: No, because nobody makes mistakes
+  porque:
+    es: Se equivocan igual, pero queda escrito.
+    en: They do, but it is written down.
+- texto:
+    es: Sí, si se borra la foto
+    en: Yes, if the snapshot is deleted
+  porque:
+    es: Se rehace con los eventos.
+    en: It is remade from the events.
+- texto:
+    es: 'No: sin evento, el precio no cambia'
+    en: 'No: without an event, the price does not change'
+  correcta: true
+  porque:
+    es: El precio sale de los eventos.
+    en: The price comes from the events.
+- texto:
+    es: Sí, igual que con el registro
+    en: Yes, just as with the log
+  porque:
+    es: No hay un precio aparte que cambiar.
+    en: There is no separate price to change.
+pistas:
+- es: ¿Qué es la verdad en cada caso?
+  en: What is the truth in each case?
+explicacion:
+  es: 'Es la gran diferencia: en uno la historia acompaña; en otro, manda.'
+  en: 'That is the great difference: in one, history goes along; in the other, it rules.'

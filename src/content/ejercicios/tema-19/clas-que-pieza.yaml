@@ -1,0 +1,57 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- foto-del-estado
+- vista-desde-eventos
+- registro-de-cambios
+enunciado:
+  es: ¿Qué pieza hace falta?
+  en: Which piece is needed?
+grupos:
+- id: fot
+  nombre:
+    es: Foto
+    en: Snapshot
+- id: vis
+  nombre:
+    es: Vista
+    en: View
+- id: reg
+  nombre:
+    es: Registro de cambios
+    en: Change log
+elementos:
+- texto:
+    es: Buscar todas las cuentas sin movimientos en un año
+    en: Finding every account with no movements in a year
+  grupo: vis
+  porque:
+    es: Una pregunta sobre muchas.
+    en: A question about many.
+- texto:
+    es: Reconstruir la cuenta de una empresa tarda 6 segundos
+    en: Rebuilding a company's account takes 6 seconds
+  grupo: fot
+  porque:
+    es: Demasiados eventos en un agregado.
+    en: Too many events in one aggregate.
+- texto:
+    es: Saber quién cambió el cartel de la puerta, y nada más
+    en: Knowing who changed the door sign, and nothing else
+  grupo: reg
+  porque:
+    es: Lo más barato.
+    en: The cheapest.
+- texto:
+    es: Una pantalla con los diez socios más activos
+    en: A screen with the ten most active members
+  grupo: vis
+  porque:
+    es: Se prepara de antemano.
+    en: It is prepared beforehand.
+pistas:
+- es: ¿Un agregado lento, una pregunta sobre muchos o quién fue?
+  en: One slow aggregate, a question about many, or who did it?
+explicacion:
+  es: La foto ayuda a escribir; la vista, a leer.
+  en: The snapshot helps writing; the view helps reading.

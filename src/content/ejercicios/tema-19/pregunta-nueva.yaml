@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- rehacer-una-vista
+enunciado:
+  es: Marketing pregunta hoy cuántas personas **quitaron** algo del carrito el año pasado antes de comprar.
+    ¿Con qué sistema se puede contestar?
+  en: Marketing asks today how many people **removed** something from the basket last year before buying.
+    With which system can that be answered?
+opciones:
+- texto:
+    es: Con el que guardó "producto quitado" como evento
+    en: The one that stored "product removed" as an event
+  correcta: true
+  porque:
+    es: Se hace una vista nueva con lo antiguo.
+    en: A new view is made from the old events.
+- texto:
+    es: Con el que hace fotos de cada carrito al pagar
+    en: The one taking a snapshot of each basket on payment
+  porque:
+    es: Es el carrito final otra vez.
+    en: That is the final basket again.
+- texto:
+    es: Con el que guardó el carrito final de cada compra
+    en: The one that stored each purchase's final basket
+  porque:
+    es: Lo quitado ya no aparece.
+    en: What was removed no longer shows.
+- texto:
+    es: 'Con ninguno: es imposible'
+    en: 'None: it is impossible'
+  porque:
+    es: Los eventos lo cuentan.
+    en: The events tell the story.
+pistas:
+- es: ¿Cuál recuerda lo que ya no está?
+  en: Which remembers what is no longer there?
+explicacion:
+  es: 'Pero solo si se guardó: no se puede preguntar por lo que nadie apuntó.'
+  en: 'But only if it was stored: you cannot ask about what nobody noted.'

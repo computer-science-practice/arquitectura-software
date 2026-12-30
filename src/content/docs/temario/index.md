@@ -34,7 +34,7 @@ Explicación completa de cada tema de la asignatura.
 16. [Llamadas directas: REST, gRPC y qué hacer si algo falla](tema-16/)
 17. [Mensajes y colas](tema-17/)
 18. [Transacciones repartidas: sagas](tema-18/)
-19. Guardar los eventos
+19. [Guardar los eventos](tema-19/)
 20. Consultas entre servicios y CQRS
 21. La puerta de entrada y la seguridad
 

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- historia-de-un-agregado
+- capa-traductora
+- cambio-compatible
+enunciado:
+  es: Un servicio publica **tal cual** sus eventos guardados, y seis equipos los leen. Ahora quiere partir
+    uno en dos. ¿Qué problema se ha buscado?
+  en: A service publishes its stored events **as they are**, and six teams read them. Now it wants to
+    split one in two. What problem has it brought on itself?
+opciones:
+- texto:
+    es: Sus datos internos son ya un contrato
+    en: Its inner data is now a contract
+  correcta: true
+  porque:
+    es: No puede cambiarlos solo.
+    en: It cannot change them alone.
+- texto:
+    es: Que los seis equipos pueden borrarlos
+    en: That the six teams can delete them
+  porque:
+    es: Solo leen una copia.
+    en: They only read a copy.
+- texto:
+    es: Que los eventos se gastan al leerlos
+    en: That events wear out on being read
+  porque:
+    es: No se gastan.
+    en: They do not.
+- texto:
+    es: 'Ninguno: se avisa y ya está'
+    en: 'None: just tell them'
+  porque:
+    es: Seis equipos tendrían que cambiar a la vez.
+    en: Six teams would have to change at once.
+pistas:
+- es: ¿Qué se parece a esto, con tablas?
+  en: What does this resemble, with tables?
+explicacion:
+  es: Es como dejar leer tus tablas. Se publican otros, hechos para los demás.
+  en: It is like letting others read your tables. Publish separate ones, made for others.

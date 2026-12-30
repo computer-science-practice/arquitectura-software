@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- cuando-guardar-eventos
+enunciado:
+  es: ¿Se gana o se paga?
+  en: Is it gained or paid?
+grupos:
+- id: gan
+  nombre:
+    es: Se gana
+    en: Gained
+- id: pag
+  nombre:
+    es: Se paga
+    en: Paid
+elementos:
+- texto:
+    es: El equipo tiene que aprender otra manera de pensar
+    en: The team has to learn another way of thinking
+  grupo: pag
+  porque:
+    es: Cuesta meses.
+    en: It takes months.
+- texto:
+    es: Saber cómo estaba todo el 3 de marzo
+    en: Knowing how everything stood on 3 March
+  grupo: gan
+  porque:
+    es: Se aplican los eventos hasta ese día.
+    en: Events are applied up to that day.
+- texto:
+    es: Leer formatos de hace seis años
+    en: Reading formats from six years ago
+  grupo: pag
+  porque:
+    es: Nunca se van.
+    en: They never go away.
+- texto:
+    es: Contestar una reclamación con datos
+    en: Answering a complaint with facts
+  grupo: gan
+  porque:
+    es: Está todo escrito.
+    en: It is all written.
+- texto:
+    es: Las listas van un poco por detrás
+    en: Lists lag a little behind
+  grupo: pag
+  porque:
+    es: Son vistas.
+    en: They are views.
+pistas:
+- es: ¿Lo pondrías en la columna de "a favor"?
+  en: Would you put it in the "pros" column?
+explicacion:
+  es: Si lo de la izquierda no lo pide nadie, no compensa.
+  en: If nobody asks for the gains, it is not worth it.

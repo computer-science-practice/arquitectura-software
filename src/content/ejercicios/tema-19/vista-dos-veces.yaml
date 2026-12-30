@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- vista-desde-eventos
+- receptor-que-reconoce
+enunciado:
+  es: La vista "ventas por día" suma cada evento. El programa que la calcula se reinició y volvió a leer
+    **los últimos 30**. ¿Cómo se evita que los cuente dos veces?
+  en: The "sales by day" view adds up each event. The program working it out restarted and read **the
+    last 30** again. How do you stop it counting them twice?
+opciones:
+- texto:
+    es: Con una foto del estado de cada venta
+    en: With a snapshot of each sale's state
+  porque:
+    es: No dice hasta dónde llegó la vista.
+    en: It does not say how far the view got.
+- texto:
+    es: Rehaciendo la vista entera cada vez que se reinicia el programa
+    en: Rebuilding the whole view each time the program restarts
+  porque:
+    es: Funciona, pero cuesta muchísimo.
+    en: It works, but at a huge cost.
+- texto:
+    es: Guardando en la vista el número del último evento sumado
+    en: Storing in the view the number of the last event added
+  correcta: true
+  porque:
+    es: Y saltándose los anteriores.
+    en: And skipping the earlier ones.
+- texto:
+    es: Borrando del almacén los eventos que ya se han sumado
+    en: Deleting from the store the events already added
+  porque:
+    es: No se borra nada.
+    en: Nothing is deleted.
+pistas:
+- es: ¿Qué necesita saber al arrancar?
+  en: What does it need to know on starting?
+explicacion:
+  es: El número y la suma, en la misma transacción.
+  en: The number and the sum, in the same transaction.

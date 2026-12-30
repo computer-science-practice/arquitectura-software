@@ -1,0 +1,18 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- reconstruir
+enunciado:
+  es: 'Una hucha tiene esta historia: metidos 50, sacados 20, metidos 5. ¿Cuánto hay?'
+  en: 'A money box has this history: put in 50, taken out 20, put in 5. How much is there?'
+respuestas:
+  es:
+  - '35'
+  en:
+  - '35'
+pistas:
+- es: Aplica los eventos en orden.
+  en: Apply the events in order.
+explicacion:
+  es: 50 - 20 + 5 = 35.
+  en: 50 - 20 + 5 = 35.

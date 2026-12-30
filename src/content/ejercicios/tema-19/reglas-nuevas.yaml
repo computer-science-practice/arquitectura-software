@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- decidir-y-aplicar
+- reconstruir
+enunciado:
+  es: Desde enero no se admiten descuentos mayores de 10 €. Alguien pone esa comprobación **al aplicar**.
+    ¿Qué pasa con los billetes del año pasado con 15 € de descuento?
+  en: Since January, discounts over €10 are not allowed. Somebody puts that check **in applying**. What
+    happens to last year's tickets with a €15 discount?
+opciones:
+- texto:
+    es: Se quedan en 10 €, como dice la norma
+    en: They become €10, as the rule says
+  porque:
+    es: El descuento fue de 15.
+    en: The discount was 15.
+- texto:
+    es: No se pueden reconstruir
+    en: They cannot be rebuilt
+  correcta: true
+  porque:
+    es: Un hecho antiguo se juzga con una regla nueva.
+    en: An old fact is judged by a new rule.
+- texto:
+    es: Se borran sus eventos
+    en: Their events are deleted
+  porque:
+    es: No se borra nada.
+    en: Nothing is deleted.
+- texto:
+    es: 'Nada: las reglas no afectan al aplicar'
+    en: 'Nothing: rules do not affect applying'
+  porque:
+    es: No deberían, pero ahí está.
+    en: They should not, but there it is.
+pistas:
+- es: ¿Se puede rechazar algo que ya pasó?
+  en: Can you reject something that already happened?
+explicacion:
+  es: La regla va al decidir, y solo afecta a los nuevos.
+  en: The rule goes in deciding, and only affects new ones.

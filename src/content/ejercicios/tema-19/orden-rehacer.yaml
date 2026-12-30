@@ -1,0 +1,24 @@
+tipo: ordenar
+dificultad: baja
+conceptos:
+- rehacer-una-vista
+enunciado:
+  es: Ordena cómo se rehace una vista que estaba mal.
+  en: Put in order how a wrong view is rebuilt.
+pasos:
+- es: Se corrige el código que la calcula
+  en: The code that works it out is fixed
+- es: Se crea una tabla vacía
+  en: An empty table is created
+- es: Se leen todos los eventos desde el primero
+  en: All events are read from the first
+- es: Se espera a que alcance a los últimos
+  en: You wait for it to catch up with the latest
+- es: Las pantallas pasan a leer la nueva
+  en: Screens switch to reading the new one
+pistas:
+- es: La antigua sirve hasta el final.
+  en: The old one serves until the end.
+explicacion:
+  es: Nadie se queda sin datos mientras tanto.
+  en: Nobody is left without data meanwhile.

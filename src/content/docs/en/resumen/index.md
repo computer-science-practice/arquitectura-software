@@ -34,7 +34,7 @@ A condensed version of each topic, for revision.
 16. [Direct calls: REST, gRPC and what to do when something fails](tema-16/)
 17. [Messages and queues](tema-17/)
 18. [Distributed transactions: sagas](tema-18/)
-19. Storing the events
+19. [Storing the events](tema-19/)
 20. Queries across services and CQRS
 21. The entry gateway and security
 

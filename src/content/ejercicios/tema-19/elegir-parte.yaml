@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- cuando-guardar-eventos
+enunciado:
+  es: Una casa de subastas tiene Pujas (reclamaciones cada semana), Catálogo (textos y fotos) y Usuarios
+    (fichas). ¿Dónde guardas los eventos?
+  en: An auction house has Bids (complaints every week), Catalogue (texts and photos) and Users (records).
+    Where do you use event sourcing?
+opciones:
+- texto:
+    es: 'En ninguno: mejor un registro de cambios en Usuarios'
+    en: 'In none: better a change log in Users'
+  porque:
+    es: No ayuda con las pujas.
+    en: It does not help with bids.
+- texto:
+    es: En Catálogo, que es lo que más se lee
+    en: In Catalogue, which is read the most
+  porque:
+    es: Leer mucho no pide historia.
+    en: Heavy reading does not call for history.
+- texto:
+    es: En los tres, para que todo sea igual
+    en: In all three, so everything is the same
+  porque:
+    es: Se paga tres veces y se usa una.
+    en: You pay three times and use it once.
+- texto:
+    es: Solo en Pujas
+    en: Only in Bids
+  correcta: true
+  porque:
+    es: Ahí la historia decide quién gana.
+    en: There the history decides who wins.
+pistas:
+- es: ¿Dónde preguntan "qué pasó"?
+  en: Where do people ask "what happened"?
+explicacion:
+  es: Se elige por partes.
+  en: It is chosen part by part.

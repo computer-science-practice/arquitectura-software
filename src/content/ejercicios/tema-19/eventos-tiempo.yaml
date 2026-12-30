@@ -1,0 +1,23 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- reconstruir
+- foto-del-estado
+enunciado:
+  es: Aplicar un evento cuesta 0,02 ms, y cargar una foto, 4 ms. Una cuenta tiene 5000 eventos. Con la
+    última foto en el 4900, ¿cuántos milisegundos se ahorran frente a leerlo todo?
+  en: Applying an event takes 0,02 ms, and loading a snapshot, 4 ms. An account has 5000 events. With
+    the latest snapshot at 4900, how many milliseconds are saved compared with reading it all?
+respuestas:
+  es:
+  - '94'
+  en:
+  - '94'
+pistas:
+- es: Calcula los dos tiempos y resta.
+  en: Work out both times and subtract.
+explicacion:
+  es: 'Todo: 5000 · 0,02 = 100. Con foto: 4 + 100 · 0,02 = 6. Se ahorran 94. Con 150 eventos no se ganaría
+    nada.'
+  en: 'All: 5000 · 0,02 = 100. With snapshot: 4 + 100 · 0,02 = 6. That saves 94. With 150 events nothing
+    would be gained.'

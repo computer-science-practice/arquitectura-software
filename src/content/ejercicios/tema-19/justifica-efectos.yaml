@@ -1,0 +1,62 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- decidir-y-aplicar
+- reconstruir
+enunciado:
+  es: 'Al revisar un programa que guarda los eventos, ves que el método que **aplica** "pedido enviado"
+    hace tres cosas: marca el pedido como enviado, comprueba que estaba pagado y manda un SMS. Di qué
+    dejarías y qué quitarías, dónde lo pondrías y qué pasaría si no se cambia.'
+  en: 'Reviewing a program that uses event sourcing, you see that the method that **applies** "order shipped"
+    does three things: marks the order as shipped, checks it was paid for and sends a text message. Say
+    what you would keep and remove, where you would put it and what would happen if it is not changed.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 70
+  max: 140
+criterios:
+- es: Deja solo el cambio de estado
+  en: It keeps only the change of state
+- es: Pasa la comprobación al decidir
+  en: It moves the check to deciding
+- es: Saca el SMS de la reconstrucción
+  en: It takes the text message out of rebuilding
+- es: Explica una consecuencia de no cambiarlo
+  en: It explains one consequence of not changing it
+ejemplo:
+  es: 'Dejaría solo la primera. Aplicar es calcular cómo queda el pedido, y nada más.
+
+
+    La comprobación de que estaba pagado va antes, al decidir. Ahí se puede contestar que no. Cuando el
+    evento ya está guardado, el envío ha ocurrido. Si comprobamos al aplicar y mañana cambia la regla,
+    habrá pedidos antiguos que no se podrán ni abrir.
+
+
+    El SMS tampoco va aquí. Cada pedido se reconstruye muchas veces: al consultarlo, al cambiarlo y al
+    rehacer una vista. Mandaría un mensaje cada vez. Lo pondría en otra pieza que escuche el evento nuevo
+    y apunte los que ya ha tratado.
+
+
+    Si no se cambia, el día que rehagamos una vista saldrán miles de SMS de pedidos de hace años.'
+  en: 'I would keep only the first. Applying means working out how the order ends up, and nothing else.
+
+
+    The check that it was paid for goes earlier, in deciding. There the answer can be no. Once the event
+    is stored, the shipping has happened. If we check when applying and the rule changes tomorrow, some
+    old orders will not even open.
+
+
+    The text message does not belong here either. Each order is rebuilt many times: when looking at it,
+    when changing it and when rebuilding a view. It would send a message every time. I would put it in
+    another piece that listens for the new event and notes those it has handled.
+
+
+    If it is not changed, the day we rebuild a view, thousands of messages will go out about orders from
+    years ago.'
+pistas:
+- es: ¿Cuántas veces se aplica un evento a lo largo de su vida?
+  en: How many times is an event applied in its lifetime?
+explicacion:
+  es: Decidir una vez; aplicar, todas las que haga falta.
+  en: Decide once; apply as often as needed.

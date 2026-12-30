@@ -1,0 +1,35 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- reconstruir
+- decidir-y-aplicar
+enunciado:
+  es: ¿Qué precio tiene la entrada al final?
+  en: What is the ticket's price at the end?
+figura:
+  java:
+    es: "sealed interface Evento {\n    record Vendida(int precio) implements Evento {}\n    record Rebajada(int\
+      \ euros) implements Evento {}\n}\n\nclass Entrada {\n    static int precio(List<Evento> historia)\
+      \ {\n        int precio = 0;\n        for (var evento : historia) {\n            precio = switch\
+      \ (evento) {\n                case Evento.Vendida v -> v.precio();\n                case Evento.Rebajada\
+      \ r -> precio - r.euros();\n            };\n        }\n        return precio;\n    }\n\n    static\
+      \ int ejemplo() {\n        return precio(List.of(\n            new Evento.Vendida(40),\n       \
+      \     new Evento.Rebajada(5),\n            new Evento.Rebajada(10)));\n    }\n}"
+    en: "sealed interface Event {\n    record Sold(int price) implements Event {}\n    record Reduced(int\
+      \ euros) implements Event {}\n}\n\nclass Admission {\n    static int price(List<Event> history)\
+      \ {\n        int price = 0;\n        for (var event : history) {\n            price = switch (event)\
+      \ {\n                case Event.Sold s -> s.price();\n                case Event.Reduced r -> price\
+      \ - r.euros();\n            };\n        }\n        return price;\n    }\n\n    static int example()\
+      \ {\n        return price(List.of(\n            new Event.Sold(40),\n            new Event.Reduced(5),\n\
+      \            new Event.Reduced(10)));\n    }\n}"
+respuestas:
+  es:
+  - '25'
+  en:
+  - '25'
+pistas:
+- es: 40 y dos rebajas.
+  en: 40 and two reductions.
+explicacion:
+  es: 40 - 5 - 10 = 25.
+  en: 40 - 5 - 10 = 25.

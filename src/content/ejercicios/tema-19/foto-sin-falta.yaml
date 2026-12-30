@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- foto-del-estado
+enunciado:
+  es: Cada pedido tiene entre 4 y 12 eventos, y reconstruirlo tarda 2 ms. Un compañero quiere añadir fotos.
+    ¿Qué le dices?
+  en: Each order has between 4 and 12 events, and rebuilding takes 2 ms. A colleague wants to add snapshots.
+    What do you say?
+opciones:
+- texto:
+    es: Que sí, siempre hay que ponerlas
+    en: Yes, you must always add them
+  porque:
+    es: Solo con historias largas.
+    en: Only with long histories.
+- texto:
+    es: Que aún no hacen falta
+    en: They are not needed yet
+  correcta: true
+  porque:
+    es: Añaden trabajo para ahorrar casi nada.
+    en: They add work to save almost nothing.
+- texto:
+    es: Que mejor una foto por cada evento
+    en: Better one snapshot per event
+  porque:
+    es: Sería guardar el estado cada vez.
+    en: That would be storing the state every time.
+- texto:
+    es: Que sí, y así se borran los eventos
+    en: Yes, and then the events are deleted
+  porque:
+    es: Los eventos no se borran.
+    en: Events are not deleted.
+pistas:
+- es: ¿Qué problema arregla la foto?
+  en: What problem does a snapshot fix?
+explicacion:
+  es: Primero se mide; después se decide.
+  en: Measure first; then decide.

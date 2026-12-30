@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- reconstruir
+- guardar-los-eventos
+enunciado:
+  es: El evento dice "comprada 1 camiseta", y al aplicarlo se mira el precio **en el catálogo de hoy**.
+    ¿Qué está mal?
+  en: The event says "1 shirt bought", and applying it looks up the price **in today's catalogue**. What
+    is wrong?
+opciones:
+- texto:
+    es: 'Nada: así el precio está siempre bien al día'
+    en: 'Nothing: that way the price is always fully up to date'
+  porque:
+    es: Pagó lo que pagó.
+    en: They paid what they paid.
+- texto:
+    es: Que falta una foto de la camiseta
+    en: A picture of the shirt is missing
+  porque:
+    es: No tiene que ver.
+    en: That is unrelated.
+- texto:
+    es: Que mirar el catálogo es lento
+    en: Looking at the catalogue is slow
+  porque:
+    es: Es lo de menos.
+    en: That is the least of it.
+- texto:
+    es: Las compras antiguas cambiarán de total
+    en: Old purchases will change their total
+  correcta: true
+  porque:
+    es: Los mismos eventos deben dar lo mismo.
+    en: The same events must give the same.
+pistas:
+- es: Reconstruye la compra dentro de un año.
+  en: Rebuild the purchase a year from now.
+explicacion:
+  es: El precio de aquel día va dentro del evento.
+  en: That day's price goes inside the event.

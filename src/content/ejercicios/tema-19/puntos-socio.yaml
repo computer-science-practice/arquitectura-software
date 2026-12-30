@@ -1,0 +1,20 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- reconstruir
+enunciado:
+  es: 'Un socio tiene esta historia: `Ganados 120`, `Gastados 50`, `Ganados 30`, `Caducados 40`, `Corregidos
+    +10`. ¿Cuántos puntos tiene?'
+  en: 'A member has this history: `Earned 120`, `Spent 50`, `Earned 30`, `Expired 40`, `Corrected +10`.
+    How many points do they have?'
+respuestas:
+  es:
+  - '70'
+  en:
+  - '70'
+pistas:
+- es: Gastar y caducar restan.
+  en: Spending and expiring subtract.
+explicacion:
+  es: 120 - 50 + 30 - 40 + 10 = 70.
+  en: 120 - 50 + 30 - 40 + 10 = 70.

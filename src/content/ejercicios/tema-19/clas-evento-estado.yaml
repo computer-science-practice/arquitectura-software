@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- guardar-los-eventos
+enunciado:
+  es: ¿Es un evento guardado o un estado calculado?
+  en: Is it a stored event or a worked-out state?
+grupos:
+- id: eve
+  nombre:
+    es: Evento
+    en: Event
+- id: est
+  nombre:
+    es: Estado
+    en: State
+elementos:
+- texto:
+    es: '"Quedan 3 plazas"'
+    en: '"3 places left"'
+  grupo: est
+  porque:
+    es: Cómo está ahora.
+    en: How it stands now.
+- texto:
+    es: '"Libro devuelto el martes"'
+    en: '"Book returned on Tuesday"'
+  grupo: eve
+  porque:
+    es: Un hecho.
+    en: A fact.
+- texto:
+    es: '"Saldo: 85 €"'
+    en: '"Balance: €85"'
+  grupo: est
+  porque:
+    es: Una suma.
+    en: A sum.
+- texto:
+    es: '"Plaza anulada"'
+    en: '"Place cancelled"'
+  grupo: eve
+  porque:
+    es: En pasado.
+    en: In the past tense.
+- texto:
+    es: '"Ingresados 30 €"'
+    en: '"€30 deposited"'
+  grupo: eve
+  porque:
+    es: Algo que pasó.
+    en: Something that happened.
+pistas:
+- es: ¿Ha pasado o está?
+  en: Did it happen, or is it so?
+explicacion:
+  es: De los eventos sale el estado; del estado no salen los eventos.
+  en: The state comes from the events; the events do not come from the state.

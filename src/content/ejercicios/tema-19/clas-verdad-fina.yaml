@@ -1,0 +1,60 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- guardar-los-eventos
+- solo-se-anade
+- rehacer-una-vista
+enunciado:
+  es: ¿Es cierto?
+  en: Is it true?
+grupos:
+- id: cie
+  nombre:
+    es: Cierto
+    en: 'True'
+- id: fal
+  nombre:
+    es: Falso
+    en: 'False'
+elementos:
+- texto:
+    es: Se puede guardar el estado y publicar eventos sin guardarlos como datos
+    en: You can store the state and publish events without storing them as data
+  grupo: cie
+  porque:
+    es: Son dos decisiones distintas.
+    en: They are two different decisions.
+- texto:
+    es: Si hay foto, el evento 1 ya no importa
+    en: If there is a snapshot, event 1 no longer matters
+  grupo: fal
+  porque:
+    es: Hace falta para rehacer vistas y para auditar.
+    en: It is needed to rebuild views and to audit.
+- texto:
+    es: Guardar los eventos obliga a usar una cola de mensajes
+    en: Event sourcing forces you to use a message queue
+  grupo: fal
+  porque:
+    es: Basta una tabla donde solo se añade.
+    en: A table you only add to is enough.
+- texto:
+    es: Con los eventos se puede contestar cualquier pregunta sobre el pasado
+    en: With the events you can answer any question about the past
+  grupo: fal
+  porque:
+    es: Solo sobre lo que se apuntó.
+    en: Only about what was noted.
+- texto:
+    es: Dos vistas distintas pueden salir de los mismos eventos
+    en: Two different views can come from the same events
+  grupo: cie
+  porque:
+    es: Cada una contesta lo suyo.
+    en: Each answers its own question.
+pistas:
+- es: Cuidado con "obliga", "cualquier" y "ya no".
+  en: Watch out for "forces", "any" and "no longer".
+explicacion:
+  es: Guardar eventos y avisar con eventos se pueden usar juntos o por separado.
+  en: Storing events and telling with events can be used together or apart.

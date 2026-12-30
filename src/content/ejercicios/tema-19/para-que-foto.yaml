@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- foto-del-estado
+enunciado:
+  es: ¿Para qué sirve una **foto** del estado?
+  en: What is a **snapshot** for?
+opciones:
+- texto:
+    es: Para enseñarla en la web
+    en: To show it on the website
+  porque:
+    es: No es una imagen.
+    en: It is not a picture.
+- texto:
+    es: Para avisar a otros servicios
+    en: To tell other services
+  porque:
+    es: Nadie más la ve.
+    en: Nobody else sees it.
+- texto:
+    es: Para reconstruir más deprisa
+    en: To rebuild faster
+  correcta: true
+  porque:
+    es: Se parte de ella.
+    en: You start from it.
+- texto:
+    es: Para poder borrar los eventos
+    en: To be able to delete the events
+  porque:
+    es: Siguen siendo la verdad.
+    en: They are still the truth.
+pistas:
+- es: Piensa en 40 000 eventos.
+  en: Think of 40 000 events.
+explicacion:
+  es: Se puede borrar sin perder nada.
+  en: It can be deleted without losing anything.

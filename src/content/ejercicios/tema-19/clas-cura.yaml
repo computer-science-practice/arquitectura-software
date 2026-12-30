@@ -1,0 +1,62 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- foto-del-estado
+- historia-de-un-agregado
+- rehacer-una-vista
+- eventos-antiguos
+enunciado:
+  es: ¿Qué lo arregla?
+  en: What fixes it?
+grupos:
+- id: fot
+  nombre:
+    es: Una foto
+    en: A snapshot
+- id: agr
+  nombre:
+    es: Un agregado más pequeño
+    en: A smaller aggregate
+- id: reh
+  nombre:
+    es: Rehacer la vista
+    en: Rebuilding the view
+- id: tra
+  nombre:
+    es: Traducir al leer
+    en: Translating on reading
+elementos:
+- texto:
+    es: El informe suma mal desde abril; los eventos están bien
+    en: The report has added up wrongly since April; the events are fine
+  grupo: reh
+  porque:
+    es: Se recalcula.
+    en: It is worked out again.
+- texto:
+    es: Una sola cuenta de 80 000 movimientos, usada por una persona
+    en: A single account with 80 000 movements, used by one person
+  grupo: fot
+  porque:
+    es: Larga, pero sin choques.
+    en: Long, but without clashes.
+- texto:
+    es: Los eventos de 2020 llaman `cp` a lo que ahora es `codigoPostal`
+    en: Events from 2020 call `pc` what is now `postcode`
+  grupo: tra
+  porque:
+    es: Al leer, se cambia el nombre.
+    en: On reading, the name is changed.
+- texto:
+    es: Cien personas chocan al apuntar en el mismo agregado
+    en: A hundred people clash when adding to the same aggregate
+  grupo: agr
+  porque:
+    es: Comparten número sin necesidad.
+    en: They share a number needlessly.
+pistas:
+- es: Lento, chocan, mal calculado o antiguo.
+  en: Slow, clashing, miscalculated or old.
+explicacion:
+  es: Cuatro problemas que se confunden con facilidad.
+  en: Four problems that are easily confused.

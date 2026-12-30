@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- datos-personales-en-eventos
+- vista-desde-eventos
+enunciado:
+  es: Se borra la fila de Marta en la tabla de datos personales. Los eventos solo tenían su identificador.
+    Aun así, su teléfono sigue saliendo en una pantalla. ¿Por qué?
+  en: Marta's row is deleted from the personal data table. The events only had her identifier. Even so,
+    her phone still shows on a screen. Why?
+opciones:
+- texto:
+    es: El evento guarda el teléfono en secreto
+    en: The event secretly stores the phone
+  porque:
+    es: Solo tiene el identificador.
+    en: It only has the identifier.
+- texto:
+    es: La foto del estado no caduca
+    en: The snapshot does not expire
+  porque:
+    es: Sale de los eventos, que no lo tienen.
+    en: It comes from the events, which do not have it.
+- texto:
+    es: Borrar una fila tarda días
+    en: Deleting a row takes days
+  porque:
+    es: Es inmediato.
+    en: It is immediate.
+- texto:
+    es: Una vista se había quedado con una copia
+    en: A view had kept a copy
+  correcta: true
+  porque:
+    es: También hay que limpiarla.
+    en: It has to be cleaned too.
+pistas:
+- es: ¿Dónde más se escribió?
+  en: Where else was it written?
+explicacion:
+  es: Lo difícil de borrar no es el dato, sino sus copias.
+  en: What is hard to erase is not the data, but its copies.

@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- guardar-los-eventos
+enunciado:
+  es: Un equipo guarda siempre el mismo evento, `FichaCambiada`, con todos los campos dentro. ¿Qué se
+    pierde?
+  en: A team always stores the same event, `RecordChanged`, with every field inside. What is lost?
+opciones:
+- texto:
+    es: Saber qué pasó en el negocio
+    en: Knowing what happened in the business
+  correcta: true
+  porque:
+    es: ¿Mudanza, error de tecleo, boda? No se sabe.
+    en: Moving house, a typo, a wedding? No way to tell.
+- texto:
+    es: La posibilidad de reconstruir el estado
+    en: The ability to rebuild the state
+  porque:
+    es: 'Se puede: está todo en el último.'
+    en: 'It can be done: it is all in the last one.'
+- texto:
+    es: El orden de los cambios
+    en: The order of the changes
+  porque:
+    es: Siguen numerados.
+    en: They are still numbered.
+- texto:
+    es: 'Nada: es lo más cómodo'
+    en: 'Nothing: it is the most convenient'
+  porque:
+    es: Cómodo, pero casi igual que guardar el estado.
+    en: Convenient, but almost the same as storing the state.
+pistas:
+- es: Lee tres seguidos e intenta contar la historia.
+  en: Read three in a row and try to tell the story.
+explicacion:
+  es: Mejor `DirecciónCambiadaPorMudanza` que `FichaCambiada`.
+  en: Better `AddressChangedOnMoving` than `RecordChanged`.

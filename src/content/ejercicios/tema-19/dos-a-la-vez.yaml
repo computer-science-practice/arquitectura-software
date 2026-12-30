@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- historia-de-un-agregado
+- version-del-agregado
+enunciado:
+  es: La sala 4 tiene 7 eventos. Ana y Luis la reconstruyen a la vez, los dos ven que está libre y los
+    dos quieren añadir "reservada". ¿Qué evita la reserva doble?
+  en: Room 4 has 7 events. Ana and Luis rebuild it at once, both see it is free and both want to add "booked".
+    What prevents the double booking?
+opciones:
+- texto:
+    es: Que la foto se hace antes
+    en: That the snapshot is taken first
+  porque:
+    es: No protege de esto.
+    en: It does not protect against this.
+- texto:
+    es: Que los eventos se guardan en orden alfabético
+    en: That events are stored in alphabetical order
+  porque:
+    es: Van por número.
+    en: They go by number.
+- texto:
+    es: Que solo puede haber un evento número 8
+    en: That there can be only one event number 8
+  correcta: true
+  porque:
+    es: El segundo falla, vuelve a leer y ve que está ocupada.
+    en: The second fails, reads again and sees it is taken.
+- texto:
+    es: 'Nada: habrá dos reservas'
+    en: 'Nothing: there will be two bookings'
+  porque:
+    es: El número lo impide.
+    en: The number prevents it.
+pistas:
+- es: ¿Qué número lleva el siguiente?
+  en: What number does the next one have?
+explicacion:
+  es: Quien pierde decide otra vez con la historia nueva.
+  en: The loser decides again with the new history.

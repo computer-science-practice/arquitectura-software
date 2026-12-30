@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- historia-de-un-agregado
+- foto-del-estado
+enunciado:
+  es: Un equipo hizo **un solo agregado** "Almacén" para 30 000 productos. Va por 9 millones de eventos
+    y chocan dos de cada tres cambios. ¿Qué lo arregla?
+  en: A team made **a single aggregate**, "Warehouse", for 30 000 products. It is at 9 million events
+    and two out of three changes clash. What fixes it?
+opciones:
+- texto:
+    es: Hacer fotos más a menudo
+    en: Taking snapshots more often
+  porque:
+    es: Seguirían chocando por el mismo número.
+    en: They would still clash over the same number.
+- texto:
+    es: Borrar los eventos de hace más de un año
+    en: Deleting events over a year old
+  porque:
+    es: No evita los choques, y pierde la historia.
+    en: It does not avoid clashes, and loses history.
+- texto:
+    es: Un agregado, con su historia, por cada producto
+    en: One aggregate, with its history, per product
+  correcta: true
+  porque:
+    es: Pocos eventos, y casi nadie choca.
+    en: Few events, and hardly anyone clashes.
+- texto:
+    es: Quitar los números de los eventos
+    en: Removing the event numbers
+  porque:
+    es: Se pisarían sin saberlo.
+    en: They would overwrite each other unknowingly.
+pistas:
+- es: ¿Qué regla une a los 30 000 productos?
+  en: Which rule ties the 30 000 products together?
+explicacion:
+  es: La foto cura la lentitud, no los choques.
+  en: Snapshots cure slowness, not clashes.

@@ -1,0 +1,27 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- historia-de-un-agregado
+- decidir-y-aplicar
+enunciado:
+  es: Ana y Luis cogen a la vez la última bici. Ordena lo que pasa.
+  en: Ana and Luis take the last bike at once. Put what happens in order.
+pasos:
+- es: Los dos leen la historia, que llega al evento 11
+  en: Both read the history, which goes up to event 11
+- es: Los dos deciden que la bici está libre
+  en: Both decide the bike is free
+- es: Ana añade el evento 12, "alquilada"
+  en: Ana adds event 12, "rented"
+- es: Luis intenta añadir su 12 y se le rechaza
+  en: Luis tries to add their 12 and is rejected
+- es: Luis vuelve a leer y ve el 12
+  en: Luis reads again and sees 12
+- es: A Luis se le dice que ya no quedan
+  en: Luis is told there are none left
+pistas:
+- es: El número 12 solo cabe una vez.
+  en: Number 12 only fits once.
+explicacion:
+  es: Reintentar sin volver a leer habría alquilado la bici dos veces.
+  en: Retrying without reading again would have rented the bike twice.

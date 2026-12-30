@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- guardar-los-eventos
+enunciado:
+  es: Al **guardar los eventos**, ¿qué hay en la base de datos?
+  en: With **event sourcing**, what is in the database?
+opciones:
+- texto:
+    es: Una copia de seguridad diaria
+    en: A daily backup
+  porque:
+    es: Lo de en medio se perdería.
+    en: What is in between would be lost.
+- texto:
+    es: Solo cómo está todo ahora mismo
+    en: Only how everything stands now
+  porque:
+    es: Eso es lo habitual, y olvida lo anterior.
+    en: That is the usual way, and it forgets what came before.
+- texto:
+    es: Los correos enviados
+    en: The emails sent
+  porque:
+    es: No son eventos del negocio.
+    en: They are not business events.
+- texto:
+    es: La lista de todo lo que ha pasado
+    en: The list of everything that has happened
+  correcta: true
+  porque:
+    es: El estado se calcula.
+    en: The state is worked out.
+pistas:
+- es: Como los movimientos del banco.
+  en: Like bank movements.
+explicacion:
+  es: 'El saldo no se guarda: se suma.'
+  en: 'The balance is not stored: it is added up.'

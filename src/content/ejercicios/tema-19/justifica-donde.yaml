@@ -1,0 +1,82 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- cuando-guardar-eventos
+- registro-de-cambios
+- datos-personales-en-eventos
+enunciado:
+  es: Una mutua médica tiene Citas, Facturas y Pacientes. Las aseguradoras discuten facturas de hace años;
+    de las citas solo se pregunta quién las cambió; los pacientes pueden pedir que se borren sus datos.
+    Un compañero quiere guardar los eventos en todo "para no perder nada". Decide qué harías en cada parte
+    y por qué, qué se paga y cómo cuidarías los datos personales.
+  en: A health insurer has Appointments, Invoices and Patients. Insurers dispute invoices from years ago;
+    about appointments, people only ask who changed them; patients may ask for their data to be erased.
+    A colleague wants event sourcing everywhere "so as not to lose anything". Decide what you would do
+    in each part and why, what is paid and how you would look after personal data.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 120
+  max: 220
+criterios:
+- es: Decide por partes, no para todo
+  en: It decides part by part, not for everything
+- es: Apoya cada decisión en un dato del caso
+  en: It backs each decision with a fact from the case
+- es: Reconoce qué se paga por guardar los eventos
+  en: It admits what event sourcing costs
+- es: Saca los datos personales de los eventos
+  en: It keeps personal data out of the events
+- es: Cuenta con las vistas al borrar datos
+  en: It considers the views when erasing data
+ejemplo:
+  es: 'No lo pondría en todo. Se elige por partes, según lo que valga la historia.
+
+
+    En Facturas, sí. Se discuten años después, y hay que explicar cada cambio: emitida, rebajada, anulada.
+    El importe sale de sumar los eventos, y nadie puede cambiarlo sin que quede escrito.
+
+
+    En Citas, un registro de cambios. Solo se pregunta quién las cambió. Guardo la cita como siempre y,
+    en la misma transacción, una línea con quién y cuándo. Es mucho más barato.
+
+
+    En Pacientes, solo el estado. Es una ficha y, además, hay que poder borrarla.
+
+
+    En Facturas pagamos más código, listas que van un poco por detrás y formatos antiguos que habrá que
+    saber leer siempre. Por eso no lo quiero en las otras dos.
+
+
+    Los eventos de factura llevarían el identificador del paciente, nunca su nombre ni su enfermedad.
+    Los datos están en Pacientes, y ahí se borran. También limpiaría las vistas donde salga el nombre.
+    Antes hablaría con quien lleve los temas legales, porque quizá haya que conservar algunas facturas
+    un tiempo.'
+  en: 'I would not use it everywhere. It is chosen part by part, depending on what the history is worth.
+
+
+    In Invoices, yes. They are disputed years later, and every change must be explained: issued, reduced,
+    cancelled. The amount comes from adding up the events, and nobody can change it without it being written
+    down.
+
+
+    In Appointments, a change log. People only ask who changed them. I store the appointment as usual
+    and, in the same transaction, a line with who and when. It is far cheaper.
+
+
+    In Patients, only the state. It is a record and, besides, it has to be possible to erase it.
+
+
+    In Invoices we pay with more code, lists that lag a little and old formats we will always have to
+    be able to read. That is why I do not want it in the other two.
+
+
+    Invoice events would carry the patient''s identifier, never their name or illness. The data is in
+    Patients, and is erased there. I would also clean the views where the name appears. First I would
+    talk to whoever handles legal matters, because some invoices may have to be kept for a time.'
+pistas:
+- es: ¿Qué se pregunta en cada parte?
+  en: What do people ask about in each part?
+explicacion:
+  es: '"Para no perder nada" no es una razón; "para contestar a esto", sí.'
+  en: '"So as not to lose anything" is not a reason; "to answer this" is.'

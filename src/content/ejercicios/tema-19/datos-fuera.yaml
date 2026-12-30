@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- datos-personales-en-eventos
+enunciado:
+  es: ¿Dónde conviene guardar el nombre y el teléfono, si algún día habrá que borrarlos?
+  en: Where should a name and phone be stored, if some day they will have to be erased?
+opciones:
+- texto:
+    es: En todos los eventos, para tenerlos siempre a mano
+    en: In every event, to have them always to hand
+  porque:
+    es: No se podrían borrar.
+    en: They could not be erased.
+- texto:
+    es: En la foto
+    en: In the snapshot
+  porque:
+    es: Saldría de los eventos.
+    en: It would come from the events.
+- texto:
+    es: En una tabla aparte
+    en: In a separate table
+  correcta: true
+  porque:
+    es: En el evento va solo un identificador, y la tabla sí se puede borrar.
+    en: The event holds only an identifier, and the table can be deleted from.
+- texto:
+    es: En el nombre del evento
+    en: In the event's name
+  porque:
+    es: Peor todavía.
+    en: Even worse.
+pistas:
+- es: En los eventos no se borra.
+  en: In the events nothing is erased.
+explicacion:
+  es: Lo que no está escrito no hay que borrarlo.
+  en: What is not written need not be erased.

@@ -1,0 +1,21 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- reconstruir
+- historia-de-un-agregado
+enunciado:
+  es: 'La historia de un almacén es: 1. entran 60; 2. salen 25; 3. salen 10; 4. entran 40. ¿Cuántas cajas
+    había justo después del evento 3?'
+  en: 'A warehouse history is: 1. 60 come in; 2. 25 go out; 3. 10 go out; 4. 40 come in. How many boxes
+    were there right after event 3?'
+respuestas:
+  es:
+  - '25'
+  en:
+  - '25'
+pistas:
+- es: Para antes del 4.
+  en: Stop before 4.
+explicacion:
+  es: 60 - 25 - 10 = 25. Guardando solo el estado, esa cifra ya no existiría.
+  en: 60 - 25 - 10 = 25. Storing only the state, that figure would no longer exist.

@@ -1,0 +1,60 @@
+tipo: test
+dificultad: baja
+conceptos:
+- reconstruir
+- historia-de-un-agregado
+enunciado:
+  es: Según la figura, ¿qué hace el servicio justo **antes** de añadir el evento 6?
+  en: According to the figure, what does the service do right **before** adding event 6?
+figura:
+  diagrama:
+    tipo: secuencia
+    participantes:
+      p: Préstamos|Loans
+      h: Historia del libro 9|History of book 9
+    mensajes:
+    - de: p
+      a: h
+      texto: lee|read
+    - de: h
+      a: p
+      texto: eventos del 1 al 5|events 1 to 5
+      tipo: respuesta
+    - de: p
+      a: p
+      texto: reconstruye y decide|rebuild and decide
+    - de: p
+      a: h
+      texto: 'añade el 6: prestado|add 6: lent'
+opciones:
+- texto:
+    es: Avisar al lector
+    en: Tell the reader
+  porque:
+    es: No sale en la figura.
+    en: It is not in the figure.
+- texto:
+    es: Calcular cómo está el libro y decidir
+    en: Work out how the book stands and decide
+  correcta: true
+  porque:
+    es: Si ya estaba prestado, diría que no.
+    en: If it were already lent, it would say no.
+- texto:
+    es: Borrar los cinco eventos anteriores
+    en: Delete the five earlier events
+  porque:
+    es: Solo se añade.
+    en: You only add.
+- texto:
+    es: Hacer una foto
+    en: Take a snapshot
+  porque:
+    es: Con cinco eventos no hace falta.
+    en: With five events it is not needed.
+pistas:
+- es: Lee la figura de arriba abajo.
+  en: Read the figure from top to bottom.
+explicacion:
+  es: Leer, reconstruir, decidir y añadir.
+  en: Read, rebuild, decide and add.

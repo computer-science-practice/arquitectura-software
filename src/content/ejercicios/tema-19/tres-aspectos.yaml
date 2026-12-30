@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- registro-de-cambios
+- cuando-guardar-eventos
+enunciado:
+  es: Una web de recetas quiere un botón "ver versiones anteriores", con quién cambió cada una. No hay
+    dinero ni reglas por medio. ¿Qué basta?
+  en: A recipe website wants a "see previous versions" button, with who changed each one. There is no
+    money and there are no rules involved. What is enough?
+opciones:
+- texto:
+    es: Una foto diaria de la base
+    en: A daily snapshot of the database
+  porque:
+    es: Pierde los cambios del mismo día.
+    en: It loses changes within the day.
+- texto:
+    es: Guardar toda la web como eventos y calcular cada receta
+    en: Storing the whole website as events and working out each recipe
+  porque:
+    es: Muy caro para un botón.
+    en: Very expensive for a button.
+- texto:
+    es: Guardar la receta y, al lado, cada versión anterior
+    en: Storing the recipe and, next to it, each earlier version
+  correcta: true
+  porque:
+    es: Es un registro de cambios.
+    en: It is a change log.
+- texto:
+    es: Una vista por cada receta
+    en: A view for each recipe
+  porque:
+    es: ¿Hecha a partir de qué eventos?
+    en: Made from which events?
+pistas:
+- es: ¿La historia sirve para calcular algo?
+  en: Is the history used to work anything out?
+explicacion:
+  es: Si nadie calcula con la historia, basta con apuntarla.
+  en: If nobody calculates with the history, noting it is enough.

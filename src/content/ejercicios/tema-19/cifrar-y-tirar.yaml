@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- datos-personales-en-eventos
+enunciado:
+  es: En un almacén, el correo de cada persona está **dentro** de los eventos, cifrado con una clave distinta
+    para cada una. Alguien pide que se borren sus datos. ¿Qué se hace?
+  en: In a store, each person's email is **inside** the events, encrypted with a different key for each.
+    Someone asks for their data to be erased. What is done?
+opciones:
+- texto:
+    es: Apuntar un evento que diga "correo borrado"
+    en: Note an event saying "email erased"
+  porque:
+    es: El correo seguiría leyéndose.
+    en: The email could still be read.
+- texto:
+    es: Tirar su clave
+    en: Throw away their key
+  correcta: true
+  porque:
+    es: Los eventos siguen ahí, pero nadie puede leer su correo.
+    en: The events are still there, but nobody can read their email.
+- texto:
+    es: Descifrar sus eventos y guardarlos sin cifrar
+    en: Decrypt their events and store them unencrypted
+  porque:
+    es: Es lo contrario.
+    en: That is the opposite.
+- texto:
+    es: Cambiar la clave de todos por una nueva
+    en: Change everyone's key for a new one
+  porque:
+    es: Los demás perderían lo suyo.
+    en: The rest would lose theirs.
+pistas:
+- es: ¿Qué hace falta para leer algo cifrado?
+  en: What is needed to read something encrypted?
+explicacion:
+  es: Y todas las copias de la clave, también las de seguridad.
+  en: And every copy of the key, backups included.

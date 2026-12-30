@@ -1,0 +1,25 @@
+tipo: ordenar
+dificultad: baja
+conceptos:
+- reconstruir
+- decidir-y-aplicar
+enunciado:
+  es: Ordena cómo se anula una cita guardando los eventos.
+  en: Put in order how an appointment is cancelled with event sourcing.
+pasos:
+- es: Llega la petición de anular
+  en: The request to cancel arrives
+- es: Se leen los eventos de la cita
+  en: The appointment's events are read
+- es: Se aplican para saber cómo está
+  en: They are applied to know how it stands
+- es: Se comprueba que se puede anular
+  en: It is checked that it can be cancelled
+- es: Se añade "cita anulada"
+  en: '"Appointment cancelled" is added'
+pistas:
+- es: Para decidir hay que saber.
+  en: To decide, you must know.
+explicacion:
+  es: Leer, aplicar, decidir y añadir.
+  en: Read, apply, decide and add.

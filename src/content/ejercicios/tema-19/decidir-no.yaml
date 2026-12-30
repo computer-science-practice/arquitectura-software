@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- decidir-y-aplicar
+enunciado:
+  es: ¿En qué momento puede salir "no, este billete ya está anulado"?
+  en: At which moment can the answer be "no, this ticket is already cancelled"?
+opciones:
+- texto:
+    es: Al aplicar cada evento guardado
+    en: When applying each stored event
+  porque:
+    es: Eso ya pasó.
+    en: That already happened.
+- texto:
+    es: Al decidir, antes de añadir el evento
+    en: When deciding, before adding the event
+  correcta: true
+  porque:
+    es: Ahí se miran las reglas.
+    en: That is where the rules are checked.
+- texto:
+    es: Al rehacer una vista
+    en: When rebuilding a view
+  porque:
+    es: Solo lee.
+    en: It only reads.
+- texto:
+    es: Al hacer la foto
+    en: When taking the snapshot
+  porque:
+    es: Solo copia el estado.
+    en: It only copies the state.
+pistas:
+- es: Lo que ya ha pasado no se discute.
+  en: What has already happened is not up for discussion.
+explicacion:
+  es: Primero se decide; después queda escrito.
+  en: First you decide; then it is written.

@@ -1,0 +1,51 @@
+tipo: test
+dificultad: alta
+conceptos:
+- decidir-y-aplicar
+- solo-se-anade
+enunciado:
+  es: 'La historia de una cuenta es: ingresados 20, sacados 50 (se permitió por un error). ¿Qué hace `saldo`?'
+  en: 'An account''s history is: deposited 20, withdrawn 50 (allowed by mistake). What does `balance`
+    do?'
+figura:
+  java:
+    es: "class Cuenta {\n    static int saldo(List<Integer> movimientos) {\n        int saldo = 0;\n \
+      \       for (int movimiento : movimientos) {\n            if (saldo + movimiento < 0) {\n      \
+      \          throw new IllegalStateException(\"sin saldo\");\n            }\n            saldo +=\
+      \ movimiento;\n        }\n        return saldo;\n    }\n}"
+    en: "class Account {\n    static int balance(List<Integer> movements) {\n        int balance = 0;\n\
+      \        for (int movement : movements) {\n            if (balance + movement < 0) {\n         \
+      \       throw new IllegalStateException(\"no funds\");\n            }\n            balance += movement;\n\
+      \        }\n        return balance;\n    }\n}"
+opciones:
+- texto:
+    es: Devuelve 20 y se salta el error
+    en: It returns 20 and skips the mistake
+  porque:
+    es: 'No se lo salta: lanza una excepción.'
+    en: 'It does not skip it: it throws an exception.'
+- texto:
+    es: Borra el movimiento de 50
+    en: It deletes the movement of 50
+  porque:
+    es: No escribe nada.
+    en: It writes nothing.
+- texto:
+    es: 'Falla: no se puede ni consultar'
+    en: 'It fails: it cannot even be looked at'
+  correcta: true
+  porque:
+    es: Discute algo que ya pasó.
+    en: It argues with something that already happened.
+- texto:
+    es: Devuelve -30
+    en: It returns -30
+  porque:
+    es: Sería lo correcto, sin el `if`.
+    en: That would be right, without the `if`.
+pistas:
+- es: ¿Va una regla al aplicar?
+  en: Does a rule belong in applying?
+explicacion:
+  es: Se quita el `if` de aquí y se pone al decidir. El error se corrige con otro evento.
+  en: The `if` is removed from here and put in deciding. The mistake is corrected with another event.
