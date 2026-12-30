@@ -1,0 +1,6 @@
+nombre: { es: "Comprobar el reparto", en: "Checking the division" }
+tipo: metodo
+definicion:
+  es: "Una novedad normal toca un contexto, cada uno se explica en una frase y no se preguntan sin parar."
+  en: "A normal new feature touches one context, each is explained in a sentence and they do not ask each other non-stop."
+relacionados: [fronteras-de-servicio, cambiar-juntos]

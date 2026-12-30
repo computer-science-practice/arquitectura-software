@@ -1,0 +1,6 @@
+nombre: { es: "Núcleo compartido", en: "Shared kernel" }
+tipo: definicion
+definicion:
+  es: "Trozo pequeño de modelo que usan dos contextos y que ninguno cambia sin el otro."
+  en: "Small piece of model used by two contexts, which neither changes without the other."
+relacionados: [mapa-de-contextos, reutilizar-ata]

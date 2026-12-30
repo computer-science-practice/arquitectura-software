@@ -1,0 +1,160 @@
+---
+title: 'Topic 14. Dividing by areas of the business'
+description: 'The same word means different things in each part of a company. How to listen to the business to find the boundaries of services, and what to do when two parts have to understand each other.'
+sidebar:
+  label: '14. Dividing by areas of the business'
+  order: 14
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+At Vencejo there is a meeting about "the trip". The person from Timetables says that a trip is a route with its time: the eight o'clock Burgos-León, every day. The one from Tickets says no: a trip is **tomorrow's** at eight, with its 52 seats. And for the one from Notices, a trip is a list of phone numbers.
+
+They have been arguing for half an hour. All three are right.
+
+## Speaking the same language
+
+<Explica concepto="idioma-del-negocio">
+
+The **language of the business** is the words used by the people who work in it. The code uses **the same ones**: if the office says "cancel", the method is not called `setStatus(3)`.
+
+</Explica>
+
+```java
+var ticket = new Ticket("Burgos", "León");
+
+ticket.setStatus(3);           // what is 3?
+
+ticket.cancel("strike");       // even non-programmers understand it
+```
+
+When the code and the office use different words, somebody has to translate in every conversation. And in every translation something is lost.
+
+<Explica concepto="modelo-del-negocio">
+
+A **model** is a simple version of the business, with what is needed for one job and **without the rest**. An underground map does not show the streets, and that is why it works.
+
+</Explica>
+
+## Each word in its place
+
+The temptation is to make **one** `Trip` class that suits everyone. It would have the route, the seats, the phone numbers, the driver and the price. Any change by one would bother the others.
+
+<Explica concepto="contexto-delimitado">
+
+A **bounded context** is a zone where each word has **a single meaning** and there is a single model. On crossing its boundary, the same word may mean something else.
+
+</Explica>
+
+<Diagrama nombre="tema-14/contextos" />
+
+So there are three `Trip` classes, one in each context, and that is right. They share an **identifier**, to know they are talking about the same one.
+
+<Explica concepto="fronteras-de-servicio">
+
+A bounded context is the best candidate **to be a service**. A service may hold one context or, if they are small, more than one. What it must not do is **split a context** in two.
+
+</Explica>
+
+## Finding the contexts
+
+Boundaries are not invented: they are discovered by listening.
+
+<Explica concepto="pistas-de-frontera">
+
+There are **clues** that a boundary is being crossed:
+
+- the **same word** means something else;
+- **other people** take charge;
+- the **rules** or the moment change;
+- a piece of data **is used but no longer changed**.
+
+</Explica>
+
+In topic 5 you saw a meeting where events are written down in order (*event storming*). Here you go one step further:
+
+1. The **events** are stuck on the wall: "trip published", "seat booked", "payment accepted", "notice sent".
+2. In front of each one goes **who** or what causes it.
+3. The **turning-point** events are marked: from there on the people or the conversation change.
+4. Between one of those events and the next there is a **context**.
+
+"Payment accepted" is a turning point. Before it, people talk about cards and rejections; after it, about tickets.
+
+## Not everything matters equally
+
+<Explica concepto="areas-del-negocio">
+
+A company's areas are of three kinds:
+
+- **core**: what makes it better than the rest;
+- **supporting**: needed and its own, but they do not set it apart;
+- **generic**: any company has them.
+
+</Explica>
+
+| Kind | At Vencejo | What is done |
+|---|---|---|
+| Core | Filling buses: prices and seats | The best people and the best code |
+| Supporting | Timetables, Reports | Something simple of its own |
+| Generic | Card payments, sending emails | Buying or hiring it |
+
+Writing its own email system would be throwing money away. And buying the price calculation would be giving away what makes Vencejo special.
+
+## When two contexts talk
+
+<Explica concepto="mapa-de-contextos">
+
+A **context map** is a drawing with the contexts and **who depends on whom**. Whoever decides the contract is **upstream**; whoever adapts is **downstream**.
+
+</Explica>
+
+There are several ways of getting along:
+
+<Explica concepto="acordar-el-contrato">
+
+**Agreeing the contract**: the upstream one listens to the downstream one before changing. It works well between teams in the same house.
+
+</Explica>
+
+<Explica concepto="conformarse">
+
+**Conforming**: the downstream one uses the upstream model just as it comes. It is cheap if that model is good; if not, it dirties yours.
+
+</Explica>
+
+<Explica concepto="capa-traductora">
+
+**Translating**: the downstream one places a **translation layer** (*anticorruption layer*) at its boundary, which turns the foreign into its own words. If the other changes, only the translator is touched.
+
+</Explica>
+
+<Explica concepto="nucleo-compartido">
+
+**Sharing a piece** (*shared kernel*): both use a common model, very small, which neither changes without the other. It ties: it is only worth it between very close teams.
+
+</Explica>
+
+Vencejo sells tickets for Golondrina, another company. Golondrina calls the trip a "service", numbers its seats with letters and sends times as text. They are not going to change for Vencejo.
+
+<Diagrama nombre="tema-14/traducir" />
+
+No class in Tickets knows the word "service" in that sense. It is the [adapter](https://computer-science-practice.github.io/diseno-software/en/temario/tema-9/) pattern at the boundary of a context.
+
+## Checking the division
+
+<Explica concepto="comprobar-el-reparto">
+
+A division is good if it passes three tests: a **normal new feature** touches a single context, each can be **explained in one sentence** without "and also", and no two **ask each other non-stop**.
+
+</Explica>
+
+Boundaries get corrected. It is normal not to get them right first time, and that is why it is best to try them as **modules** before putting a network in between.
+
+## What Vencejo does
+
+The meeting ends well. There are three "trips", and each stays at home. Timetables publishes "trip scheduled" with the identifier, the route and the time. Tickets listens and creates its own, with 52 seats. Nobody had to win the argument.
+
+## Practice
+
+In the exercises you will look for words with two meanings, set boundaries, separate the core from the generic and choose how two contexts understand each other.

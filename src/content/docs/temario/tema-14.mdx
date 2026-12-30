@@ -1,0 +1,160 @@
+---
+title: 'Tema 14. Dividir por áreas del negocio'
+description: 'La misma palabra significa cosas distintas en cada parte de una empresa. Cómo escuchar al negocio para encontrar las fronteras de los servicios y qué hacer cuando dos partes se tienen que entender.'
+sidebar:
+  label: '14. Dividir por áreas del negocio'
+  order: 14
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+En Vencejo hay una reunión sobre "el viaje". La persona de Horarios dice que un viaje es una ruta con su hora: el Burgos-León de las ocho, todos los días. La de Billetes dice que no: un viaje es el de **mañana** a las ocho, con sus 52 asientos. Y para la de Avisos, un viaje es una lista de teléfonos.
+
+Llevan media hora discutiendo. Los tres tienen razón.
+
+## Hablar el mismo idioma
+
+<Explica concepto="idioma-del-negocio">
+
+El **idioma del negocio** son las palabras que usa la gente que trabaja en él. El código usa **las mismas**: si la oficina dice "anular", el método no se llama `setEstado(3)`.
+
+</Explica>
+
+```java
+var billete = new Billete("Burgos", "León");
+
+billete.setEstado(3);          // ¿qué es 3?
+
+billete.anular("huelga");      // lo entiende hasta quien no programa
+```
+
+Cuando el código y la oficina usan palabras distintas, alguien tiene que traducir en cada conversación. Y en cada traducción se pierde algo.
+
+<Explica concepto="modelo-del-negocio">
+
+Un **modelo** es una versión simple del negocio, con lo que hace falta para un trabajo y **sin lo demás**. Un mapa del metro no enseña las calles, y por eso sirve.
+
+</Explica>
+
+## Cada palabra, en su sitio
+
+La tentación es hacer **una** clase `Viaje` que valga para todos. Tendría la ruta, los asientos, los teléfonos, el conductor y el precio. Cualquier cambio de uno molestaría a los demás.
+
+<Explica concepto="contexto-delimitado">
+
+Un **contexto delimitado** es una zona donde cada palabra tiene **un solo significado** y hay un solo modelo. Al cruzar su frontera, la misma palabra puede querer decir otra cosa.
+
+</Explica>
+
+<Diagrama nombre="tema-14/contextos" />
+
+Así que hay tres clases `Viaje`, una en cada contexto, y es lo correcto. Comparten un **identificador**, para saber que hablan del mismo.
+
+<Explica concepto="fronteras-de-servicio">
+
+Un contexto delimitado es el mejor candidato a **ser un servicio**. Un servicio puede tener un contexto o, si son pequeños, más de uno. Lo que no debe hacer es **partir un contexto** en dos.
+
+</Explica>
+
+## Encontrar los contextos
+
+Las fronteras no se inventan: se descubren escuchando.
+
+<Explica concepto="pistas-de-frontera">
+
+Hay **pistas** de que se cruza una frontera:
+
+- la **misma palabra** significa otra cosa;
+- **otra gente** se encarga;
+- cambian las **reglas** o el momento;
+- un dato **se usa, pero ya no se cambia**.
+
+</Explica>
+
+En el tema 5 viste una reunión en la que se apuntan los sucesos en orden (*event storming*). Aquí se da un paso más:
+
+1. Se pegan en la pared los **sucesos**: "viaje publicado", "asiento reservado", "pago aceptado", "aviso enviado".
+2. Delante de cada uno se pone **quién** o qué lo provoca.
+3. Se señalan los que son **de paso**: a partir de ahí cambia la gente o la conversación.
+4. Entre uno y otro de esos sucesos queda un **contexto**.
+
+"Pago aceptado" es de paso. Antes se habla de tarjetas y rechazos; después, de billetes.
+
+## No todo importa igual
+
+<Explica concepto="areas-del-negocio">
+
+Las áreas de una empresa son de tres clases:
+
+- **centrales**: lo que la hace mejor que las demás;
+- **de apoyo**: hacen falta y son propias, pero no la distinguen;
+- **genéricas**: las tiene cualquier empresa.
+
+</Explica>
+
+| Clase | En Vencejo | Qué se hace |
+|---|---|---|
+| Central | Llenar autobuses: precios y asientos | La mejor gente y el mejor código |
+| De apoyo | Horarios, Informes | Algo sencillo y propio |
+| Genérica | Cobrar con tarjeta, enviar correos | Comprarlo o contratarlo |
+
+Escribir un sistema de correo propio sería tirar el dinero. Y comprar el cálculo de precios sería regalar lo que hace especial a Vencejo.
+
+## Cuando dos contextos se hablan
+
+<Explica concepto="mapa-de-contextos">
+
+Un **mapa de contextos** es un dibujo con los contextos y **quién depende de quién**. Quien decide el contrato está **arriba**; quien se adapta, **abajo**.
+
+</Explica>
+
+Hay varias maneras de llevarse:
+
+<Explica concepto="acordar-el-contrato">
+
+**Acordar el contrato**: el de arriba escucha al de abajo antes de cambiar. Va bien entre equipos de la misma casa.
+
+</Explica>
+
+<Explica concepto="conformarse">
+
+**Conformarse**: el de abajo usa el modelo del de arriba tal como viene. Es barato si ese modelo es bueno; si no, ensucia el tuyo.
+
+</Explica>
+
+<Explica concepto="capa-traductora">
+
+**Traducir**: el de abajo pone en su frontera una **capa traductora** (*anticorruption layer*), que pasa lo ajeno a sus propias palabras. Si el otro cambia, solo se toca el traductor.
+
+</Explica>
+
+<Explica concepto="nucleo-compartido">
+
+**Compartir un trozo** (*núcleo compartido*): los dos usan un modelo común, muy pequeño, que ninguno cambia sin el otro. Ata: solo compensa entre equipos muy unidos.
+
+</Explica>
+
+Vencejo vende billetes de Golondrina, otra compañía. Golondrina llama "servicio" al viaje, numera los asientos con letras y manda las horas en texto. No van a cambiar por Vencejo.
+
+<Diagrama nombre="tema-14/traducir" />
+
+Ninguna clase de Billetes conoce la palabra "servicio" con ese sentido. Es el patrón [adaptador](https://computer-science-practice.github.io/diseno-software/temario/tema-9/) en la frontera de un contexto.
+
+## Comprobar el reparto
+
+<Explica concepto="comprobar-el-reparto">
+
+Un reparto es bueno si pasa tres pruebas: una **novedad normal** toca un solo contexto, cada uno se puede **explicar en una frase** sin "y además", y no hay dos que se **pregunten sin parar**.
+
+</Explica>
+
+Las fronteras se corrigen. Lo normal es no acertar a la primera, y por eso conviene probarlas como **módulos** antes de ponerles una red en medio.
+
+## Lo que hace Vencejo
+
+La reunión acaba bien. Hay tres "viajes", y cada uno se queda en su casa. Horarios publica "viaje programado" con el identificador, la ruta y la hora. Billetes lo escucha y crea el suyo, con 52 asientos. Nadie tuvo que ganar la discusión.
+
+## Para practicar
+
+En los ejercicios buscarás palabras con dos significados, pondrás fronteras, separarás lo central de lo genérico y elegirás cómo se entienden dos contextos.

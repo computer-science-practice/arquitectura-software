@@ -1,0 +1,6 @@
+nombre: { es: "Mapa de contextos", en: "Context map" }
+tipo: definicion
+definicion:
+  es: "Dibujo de los contextos y de quién depende de quién: arriba, quien decide el contrato; abajo, quien se adapta."
+  en: "Drawing of the contexts and who depends on whom: upstream decides the contract; downstream adapts."
+relacionados: [acordar-el-contrato, conformarse, capa-traductora, nucleo-compartido]

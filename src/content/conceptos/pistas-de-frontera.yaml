@@ -1,0 +1,6 @@
+nombre: { es: "Pistas de frontera", en: "Boundary clues" }
+tipo: metodo
+definicion:
+  es: "Cambia el significado de una palabra, la gente o las reglas, o un dato pasa a ser solo de lectura."
+  en: "The meaning of a word, the people or the rules change, or data becomes read-only."
+relacionados: [por-sucesos, contexto-delimitado]

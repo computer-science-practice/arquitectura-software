@@ -1,0 +1,9 @@
+nombre: { es: "Contexto delimitado", en: "Bounded context" }
+tipo: definicion
+definicion:
+  es: "Zona donde cada palabra tiene un solo significado y hay un solo modelo."
+  en: "Zone where each word has a single meaning and there is a single model."
+ejemplo:
+  es: "\"Viaje\" es ruta y hora en Horarios, y fecha y asientos en Billetes."
+  en: "\"Trip\" is route and time in Timetables, and date and seats in Tickets."
+relacionados: [modelo-del-negocio, fronteras-de-servicio, division-por-dominio]

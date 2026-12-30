@@ -1,0 +1,9 @@
+nombre: { es: "Modelo del negocio", en: "Model of the business" }
+tipo: definicion
+definicion:
+  es: "Versión simple del negocio, con lo que hace falta para un trabajo y sin lo demás."
+  en: "Simple version of the business, with what one job needs and without the rest."
+relacionados: [idioma-del-negocio, contexto-delimitado]
+errores:
+  - es: "Hacer un solo modelo para toda la empresa."
+    en: "Making a single model for the whole company."

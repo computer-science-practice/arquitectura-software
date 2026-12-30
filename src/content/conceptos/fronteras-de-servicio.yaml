@@ -1,0 +1,6 @@
+nombre: { es: "Fronteras de un servicio", en: "Boundaries of a service" }
+tipo: regla
+definicion:
+  es: "Un contexto es buen candidato a servicio; un servicio no debe partir un contexto."
+  en: "A context is a good candidate for a service; a service must not split a context."
+relacionados: [contexto-delimitado, microservicio, motivos-para-juntar]

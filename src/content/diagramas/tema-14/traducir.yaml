@@ -1,0 +1,32 @@
+tipo: arquitectura
+piezas:
+  bil:
+    nombre: Billetes|Tickets
+    en:
+    - 0.0
+    - 0.0
+  tra:
+    tipo: puerta
+    nombre: Traductor|Translator
+    en:
+    - 1.7
+    - 0.0
+  gol:
+    tipo: externo
+    nombre: Golondrina|Golondrina
+    en:
+    - 3.4
+    - 0.0
+    nota: sus palabras|its words
+areas:
+- nombre: Vencejo
+  piezas:
+  - bil
+  - tra
+llamadas:
+- de: bil
+  a: tra
+  texto: viaje|trip
+- de: tra
+  a: gol
+  texto: servicio|service

@@ -1,0 +1,7 @@
+nombre: { es: "Conformarse", en: "Conforming" }
+tipo: definicion
+definicion:
+  es: "Usar el modelo del otro tal como viene."
+  en: "Using the other's model just as it comes."
+alias: { es: ["Conformista"], en: ["Conformist"] }
+relacionados: [mapa-de-contextos, capa-traductora]

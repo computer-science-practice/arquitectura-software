@@ -1,0 +1,7 @@
+nombre: { es: "Acordar el contrato", en: "Agreeing the contract" }
+tipo: definicion
+definicion:
+  es: "Quien decide el contrato escucha a quien lo usa antes de cambiarlo."
+  en: "Whoever decides the contract listens to its users before changing it."
+alias: { es: ["Cliente y proveedor"], en: ["Customer-supplier"] }
+relacionados: [mapa-de-contextos]

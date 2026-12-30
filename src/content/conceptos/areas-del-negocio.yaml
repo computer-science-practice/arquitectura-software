@@ -1,0 +1,10 @@
+nombre: { es: "Áreas centrales, de apoyo y genéricas", en: "Core, supporting and generic areas" }
+tipo: definicion
+definicion:
+  es: "Lo que distingue a la empresa, lo que necesita y es propio, y lo que tiene cualquiera."
+  en: "What sets the company apart, what it needs of its own, and what anyone has."
+alias: { es: ["Subdominios"], en: ["Subdomains"] }
+relacionados: [motivos-del-negocio]
+errores:
+  - es: "Escribir a mano lo genérico y comprar lo central."
+    en: "Hand-writing the generic and buying the core."

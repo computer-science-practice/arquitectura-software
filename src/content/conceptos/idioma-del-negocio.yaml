@@ -1,0 +1,10 @@
+nombre: { es: "Idioma del negocio", en: "Language of the business" }
+tipo: definicion
+definicion:
+  es: "Las palabras de quienes trabajan en el negocio, usadas también en el código."
+  en: "The words of those who work in the business, used in the code too."
+ejemplo:
+  es: "`billete.anular(\"huelga\")` en vez de `billete.setEstado(3)`."
+  en: "`ticket.cancel(\"strike\")` instead of `ticket.setStatus(3)`."
+alias: { es: ["Lenguaje ubicuo"], en: ["Ubiquitous language"] }
+relacionados: [modelo-del-negocio, contexto-delimitado]

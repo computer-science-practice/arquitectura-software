@@ -1,0 +1,33 @@
+tipo: arquitectura
+piezas:
+  h:
+    tipo: modulo
+    nombre: Viaje|Trip
+    en:
+    - 0.0
+    - 0.0
+    nota: ruta y hora|route and time
+  b:
+    tipo: modulo
+    nombre: Viaje|Trip
+    en:
+    - 2.0
+    - 0.0
+    nota: fecha y asientos|date and seats
+  a:
+    tipo: modulo
+    nombre: Viaje|Trip
+    en:
+    - 4.0
+    - 0.0
+    nota: teléfonos|phone numbers
+areas:
+- nombre: Horarios|Timetables
+  piezas:
+  - h
+- nombre: Billetes|Tickets
+  piezas:
+  - b
+- nombre: Avisos|Notices
+  piezas:
+  - a

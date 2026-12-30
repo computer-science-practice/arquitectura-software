@@ -1,0 +1,7 @@
+nombre: { es: "Capa traductora", en: "Translation layer" }
+tipo: definicion
+definicion:
+  es: "Pieza en la frontera que pasa el modelo ajeno a las palabras propias."
+  en: "Piece at the boundary that turns the foreign model into one's own words."
+alias: { es: ["Capa anticorrupción"], en: ["Anticorruption layer"] }
+relacionados: [conformarse, mapa-de-contextos]
