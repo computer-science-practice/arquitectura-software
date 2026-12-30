@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- modelo-vacio
+enunciado:
+  es: Una clase tiene ocho atributos, ocho `get`, ocho `set` y nada más. Las reglas están en otras clases.
+    ¿Qué es?
+  en: A class has eight attributes, eight `get`, eight `set` and nothing else. The rules are in other
+    classes. What is it?
+opciones:
+- texto:
+    es: Un puerto
+    en: A port
+  porque:
+    es: No es una interfaz.
+    en: It is not an interface.
+- texto:
+    es: Un modelo vacío
+    en: An empty model
+  correcta: true
+  porque:
+    es: Cualquiera puede dejarlo mal.
+    en: Anyone can leave it wrong.
+- texto:
+    es: Un modelo con reglas
+    en: A model with rules
+  porque:
+    es: No tiene ninguna.
+    en: It has none.
+- texto:
+    es: Un adaptador
+    en: An adapter
+  porque:
+    es: No une con nada de fuera.
+    en: It does not join anything outside.
+pistas:
+- es: ¿Quién impide un valor imposible?
+  en: Who prevents an impossible value?
+explicacion:
+  es: 'También se llama anémico: le falta sangre.'
+  en: 'It is also called anaemic: it lacks blood.'

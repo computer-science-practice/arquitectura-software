@@ -1,0 +1,30 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- modelo-con-reglas
+enunciado:
+  es: Un viaje tiene 3 asientos. ¿Cuántos quedan libres al final?
+  en: A trip has 3 seats. How many are free at the end?
+figura:
+  java:
+    es: "class Viaje {\n    private final Set<Integer> ocupados = new HashSet<>();\n\n    boolean reservar(int\
+      \ asiento) {\n        if (asiento < 1) return false;\n        if (asiento > 3) return false;\n \
+      \       return ocupados.add(asiento);\n    }\n\n    int libres() { return 3 - ocupados.size(); }\n\
+      }\n\nclass Prueba {\n    static int resultado() {\n        var v = new Viaje();\n        v.reservar(2);\n\
+      \        v.reservar(2);\n        v.reservar(9);\n        return v.libres();\n    }\n}"
+    en: "class Trip {\n    private final Set<Integer> taken = new HashSet<>();\n\n    boolean book(int\
+      \ seat) {\n        if (seat < 1) return false;\n        if (seat > 3) return false;\n        return\
+      \ taken.add(seat);\n    }\n\n    int free() { return 3 - taken.size(); }\n}\n\nclass Check {\n \
+      \   static int result() {\n        var t = new Trip();\n        t.book(2);\n        t.book(2);\n\
+      \        t.book(9);\n        return t.free();\n    }\n}"
+respuestas:
+  es:
+  - '2'
+  en:
+  - '2'
+pistas:
+- es: ¿Cuántas de las tres reservas valen?
+  en: How many of the three bookings count?
+explicacion:
+  es: 'Solo la primera: el 2 ya está ocupado y el 9 no existe. Quedan 2.'
+  en: 'Only the first: 2 is already taken and 9 does not exist. 2 are left.'

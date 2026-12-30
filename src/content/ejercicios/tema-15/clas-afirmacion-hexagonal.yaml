@@ -1,0 +1,60 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- arquitectura-hexagonal
+- agregado
+- entidad-o-valor
+enunciado:
+  es: ¿Es cierto?
+  en: Is it true?
+grupos:
+- id: cie
+  nombre:
+    es: Cierto
+    en: 'True'
+- id: fal
+  nombre:
+    es: Falso
+    en: 'False'
+elementos:
+- texto:
+    es: Un agregado tiene que tener varias clases
+    en: An aggregate must have several classes
+  grupo: fal
+  porque:
+    es: Puede ser una sola.
+    en: It can be just one.
+- texto:
+    es: Un servicio hexagonal tiene que ser un microservicio
+    en: A hexagonal service must be a microservice
+  grupo: fal
+  porque:
+    es: Un módulo o un monolito también pueden serlo.
+    en: A module or a monolith can be too.
+- texto:
+    es: Un puerto puede tener dos adaptadores a la vez
+    en: A port can have two adapters at once
+  grupo: cie
+  porque:
+    es: Uno en memoria y otro de verdad, por ejemplo.
+    en: One in memory and a real one, for instance.
+- texto:
+    es: Con la hexagonal no hacen falta pruebas de la base de datos
+    en: With hexagonal, no database tests are needed
+  grupo: fal
+  porque:
+    es: El adaptador también hay que probarlo.
+    en: The adapter must be tested too.
+- texto:
+    es: Una dirección puede ser un valor en una tienda y una entidad en Correos
+    en: An address can be a value in a shop and an entity at the post office
+  grupo: cie
+  porque:
+    es: Depende del contexto.
+    en: It depends on the context.
+pistas:
+- es: Busca los "tiene que".
+  en: Look for the "must".
+explicacion:
+  es: Hasta "entidad o valor" depende del negocio.
+  en: Even "entity or value" depends on the business.

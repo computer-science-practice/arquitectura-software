@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- adaptador
+- puerto
+enunciado:
+  es: Una tienda hexagonal pasa de avisar por correo a avisar por mensaje de móvil. ¿Qué se escribe?
+  en: A hexagonal shop goes from giving notice by email to text message. What is written?
+opciones:
+- texto:
+    es: Un adaptador nuevo para el mismo puerto
+    en: A new adapter for the same port
+  correcta: true
+  porque:
+    es: El centro sigue pidiendo "avisar".
+    en: The centre still asks to "notify".
+- texto:
+    es: La regla de cuándo se avisa
+    en: The rule of when to notify
+  porque:
+    es: Es la misma.
+    en: It is the same.
+- texto:
+    es: Todo el servicio otra vez
+    en: The whole service again
+  porque:
+    es: Solo cambia un borde.
+    en: Only one edge changes.
+- texto:
+    es: Un puerto nuevo, llamado `Movil`, y otro centro
+    en: A new port called `Phone`, and another centre
+  porque:
+    es: El centro no cambia.
+    en: The centre does not change.
+pistas:
+- es: ¿Ha cambiado el qué o el cómo?
+  en: Has the what changed, or the how?
+explicacion:
+  es: Si el puerto se llamara `EnviarCorreo`, habría que cambiarlo también.
+  en: If the port were called `SendEmail`, it would have to change too.

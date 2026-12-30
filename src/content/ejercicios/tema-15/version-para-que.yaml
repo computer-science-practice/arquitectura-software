@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- version-del-agregado
+enunciado:
+  es: Dos personas leen el mismo pedido, versión 7, y las dos lo cambian. La primera guarda y pasa a ser
+    la 8. ¿Qué le pasa a la segunda?
+  en: Two people read the same order, version 7, and both change it. The first saves and it becomes 8.
+    What happens to the second?
+opciones:
+- texto:
+    es: Se borra el pedido
+    en: The order is deleted
+  porque:
+    es: Se queda en la 8.
+    en: It stays at 8.
+- texto:
+    es: Recibe un error y vuelve a empezar
+    en: It gets an error and starts again
+  correcta: true
+  porque:
+    es: Leyó la 7, y ya no es la última.
+    en: It read 7, which is no longer the latest.
+- texto:
+    es: Se guardan las dos mezcladas
+    en: Both are saved, mixed
+  porque:
+    es: Nadie sabe mezclarlas.
+    en: Nobody knows how to mix them.
+- texto:
+    es: Guarda encima y borra el cambio de la primera
+    en: It saves over and wipes out the first one's change
+  porque:
+    es: Es lo que evita la versión.
+    en: That is what the version prevents.
+pistas:
+- es: ¿Sigue siendo la 7 la última?
+  en: Is 7 still the latest?
+explicacion:
+  es: Al volver a leer, ve lo que hizo la primera.
+  en: On reading again, it sees what the first did.

@@ -1,0 +1,57 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- adaptador
+- agregado
+- un-agregado-por-transaccion
+enunciado:
+  es: ¿Quién hace cada cosa?
+  en: Who does each thing?
+grupos:
+- id: ada
+  nombre:
+    es: Adaptador
+    en: Adapter
+- id: ser
+  nombre:
+    es: Servicio
+    en: Service
+- id: agr
+  nombre:
+    es: Agregado
+    en: Aggregate
+elementos:
+- texto:
+    es: Escribir una fila en la tabla
+    en: Writing a row in the table
+  grupo: ada
+  porque:
+    es: Habla con la base de datos.
+    en: It talks to the database.
+- texto:
+    es: Convertir una petición web en una llamada
+    en: Turning a web request into a call
+  grupo: ada
+  porque:
+    es: Traduce.
+    en: It translates.
+- texto:
+    es: No aceptar más alumnos que plazas
+    en: Not accepting more students than places
+  grupo: agr
+  porque:
+    es: Cumple la regla.
+    en: It keeps the rule.
+- texto:
+    es: Buscar el curso, pedirle la matrícula y guardarlo
+    en: Finding the course, asking it to enrol and saving it
+  grupo: ser
+  porque:
+    es: Lleva los pasos.
+    en: It runs the steps.
+pistas:
+- es: Traducir, llevar los pasos o cumplir las reglas.
+  en: Translate, run the steps or keep the rules.
+explicacion:
+  es: Cada pieza, un solo trabajo.
+  en: Each piece, a single job.

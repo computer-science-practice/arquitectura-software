@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- version-del-agregado
+- agregado
+enunciado:
+  es: 'Regla: "tiene que haber siempre un médico de guardia". Cada `Medico` es un agregado con su versión.
+    Ana y Luis son los dos últimos de guardia, y los dos la dejan **a la vez**. No hay error de versión
+    y no queda nadie. ¿Por qué?'
+  en: 'Rule: "there must always be a doctor on call". Each `Doctor` is an aggregate with its version.
+    Ana and Luis are the last two on call, and both leave **at the same time**. There is no version error
+    and nobody is left. Why?'
+opciones:
+- texto:
+    es: Cambian agregados distintos, y ninguno ve la regla entera
+    en: They change different aggregates, and neither sees the whole rule
+  correcta: true
+  porque:
+    es: Haría falta un agregado `Guardia`.
+    en: An `OnCall` aggregate would be needed.
+- texto:
+    es: La versión se comprueba al leer, y habría que comprobarla al guardar
+    en: The version is checked on reading, when it should be checked on saving
+  porque:
+    es: Se comprueba al guardar, y cada uno pasa la suya.
+    en: It is checked on saving, and each passes their own.
+- texto:
+    es: El número de versión era demasiado pequeño
+    en: The version number was too small
+  porque:
+    es: El valor da igual.
+    en: The value does not matter.
+- texto:
+    es: Los dos deberían haber leído dos veces, para estar seguros
+    en: Both should have read twice, to be sure
+  porque:
+    es: Seguirían viendo al otro de guardia.
+    en: They would still see the other on call.
+pistas:
+- es: ¿Qué objeto cambia cada uno?
+  en: Which object does each one change?
+explicacion:
+  es: La versión protege un agregado, no lo que pasa entre dos.
+  en: The version protects one aggregate, not what happens between two.

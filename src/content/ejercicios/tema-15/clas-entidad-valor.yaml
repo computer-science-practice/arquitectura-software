@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- entidad-o-valor
+enunciado:
+  es: ¿Entidad o valor?
+  en: Entity or value?
+grupos:
+- id: ent
+  nombre:
+    es: Entidad
+    en: Entity
+- id: val
+  nombre:
+    es: Valor
+    en: Value
+elementos:
+- texto:
+    es: Una dirección escrita en un sobre
+    en: An address written on an envelope
+  grupo: val
+  porque:
+    es: Si cambia, es otra.
+    en: If it changes, it is another.
+- texto:
+    es: Un paciente
+    en: A patient
+  grupo: ent
+  porque:
+    es: Es alguien.
+    en: It is someone.
+- texto:
+    es: Un coche con su matrícula
+    en: A car with its number plate
+  grupo: ent
+  porque:
+    es: Tiene identidad.
+    en: It has identity.
+- texto:
+    es: Un color
+    en: A colour
+  grupo: val
+  porque:
+    es: Es su contenido.
+    en: It is its content.
+- texto:
+    es: Una distancia de 30 km
+    en: A distance of 30 km
+  grupo: val
+  porque:
+    es: Solo importa cuánto es.
+    en: Only how much it is matters.
+pistas:
+- es: Si dos tienen los mismos datos, ¿son el mismo?
+  en: If two have the same data, are they the same?
+explicacion:
+  es: Dos valores iguales son el mismo; dos personas con el mismo nombre, no.
+  en: Two equal values are the same; two people with the same name are not.

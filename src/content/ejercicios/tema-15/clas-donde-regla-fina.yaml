@@ -1,0 +1,64 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- agregado
+- adaptador
+- un-agregado-por-transaccion
+enunciado:
+  es: Un servicio de alquiler de coches. ¿Dónde va cada comprobación?
+  en: A car rental service. Where does each check go?
+grupos:
+- id: ada
+  nombre:
+    es: Adaptador web
+    en: Web adapter
+- id: agr
+  nombre:
+    es: Agregado `Alquiler`
+    en: '`Rental` aggregate'
+- id: ser
+  nombre:
+    es: Servicio `Alquilar`
+    en: '`Rent` service'
+elementos:
+- texto:
+    es: Que no falten campos en el JSON
+    en: That no fields are missing in the JSON
+  grupo: ada
+  porque:
+    es: Es de la web.
+    en: It belongs to the web.
+- texto:
+    es: Que la fecha que llega tenga forma de fecha
+    en: That the incoming date looks like a date
+  grupo: ada
+  porque:
+    es: Es leer bien la petición.
+    en: It is reading the request correctly.
+- texto:
+    es: Que exista el cliente, que está en otro agregado
+    en: That the customer, who is in another aggregate, exists
+  grupo: ser
+  porque:
+    es: Hay que ir a buscarlo.
+    en: It has to be looked up.
+- texto:
+    es: Que la vuelta sea después de la salida
+    en: That the return is after the departure
+  grupo: agr
+  porque:
+    es: Lo ve con sus propios datos.
+    en: It sees it with its own data.
+- texto:
+    es: Que un alquiler terminado no se pueda alargar
+    en: That a finished rental cannot be extended
+  grupo: agr
+  porque:
+    es: Depende de su estado.
+    en: It depends on its state.
+pistas:
+- es: ¿Qué datos hacen falta para comprobarlo?
+  en: Which data is needed to check it?
+explicacion:
+  es: Cada comprobación, donde están sus datos.
+  en: Each check goes where its data is.

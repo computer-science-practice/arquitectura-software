@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- nombrar-por-identificador
+enunciado:
+  es: '`Pedido` guarda dentro el objeto `Cliente` entero, con sus otros 300 pedidos. ¿Qué cambias?'
+  en: '`Order` holds the whole `Customer` object, with its 300 other orders. What do you change?'
+opciones:
+- texto:
+    es: Guardar también los productos enteros
+    en: Keep the whole products too
+  porque:
+    es: Lo hace más grande.
+    en: It makes it bigger.
+- texto:
+    es: Quitar al cliente del pedido
+    en: Remove the customer from the order
+  porque:
+    es: Hay que saber de quién es.
+    en: You must know whose it is.
+- texto:
+    es: Guardar solo el número de cliente
+    en: Keep only the customer number
+  correcta: true
+  porque:
+    es: Son dos agregados.
+    en: They are two aggregates.
+- texto:
+    es: Unir `Pedido` y `Cliente`
+    en: Join `Order` and `Customer`
+  porque:
+    es: Dos pedidos a la vez se estorbarían.
+    en: Two orders at once would get in each other's way.
+pistas:
+- es: ¿Qué hace falta para saber de quién es?
+  en: What is needed to know whose it is?
+explicacion:
+  es: Y si un día se reparten en servicios, no hay nada que cortar.
+  en: And if they are split into services one day, there is nothing to cut.

@@ -30,7 +30,7 @@ A full explanation of each topic in the subject.
 ## Designing microservices
 
 14. [Dividing by areas of the business](tema-14/)
-15. Hexagonal architecture and business logic
+15. [Hexagonal architecture and business logic](tema-15/)
 16. Direct calls: REST, gRPC and what to do when something fails
 17. Messages and queues
 18. Distributed transactions: sagas

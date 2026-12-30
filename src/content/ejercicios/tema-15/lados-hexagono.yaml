@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- arquitectura-hexagonal
+enunciado:
+  es: ¿Qué significan los seis lados del hexágono?
+  en: What do the six sides of the hexagon mean?
+opciones:
+- texto:
+    es: Seis equipos
+    en: Six teams
+  porque:
+    es: No tiene que ver.
+    en: It is unrelated.
+- texto:
+    es: 'Nada: es solo una forma con sitio'
+    en: 'Nothing: it is just a shape with room'
+  correcta: true
+  porque:
+    es: Puede haber dos puertos o quince.
+    en: There may be two ports or fifteen.
+- texto:
+    es: Las seis capas que tiene que haber
+    en: The six layers there must be
+  porque:
+    es: No hay seis capas.
+    en: There are not six layers.
+- texto:
+    es: El máximo de puertos permitidos en cada servicio
+    en: The maximum number of ports allowed in each service
+  porque:
+    es: No hay un máximo.
+    en: There is no maximum.
+pistas:
+- es: ¿Importaría que fuera un círculo?
+  en: Would it matter if it were a circle?
+explicacion:
+  es: 'El otro nombre lo dice mejor: puertos y adaptadores.'
+  en: 'The other name says it better: ports and adapters.'

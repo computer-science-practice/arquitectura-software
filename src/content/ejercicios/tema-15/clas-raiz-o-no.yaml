@@ -1,0 +1,59 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- agregado
+- nombrar-por-identificador
+enunciado:
+  es: 'Agregados de una web de recetas: `Receta` (con pasos e ingredientes) y `Autor`. ¿Está bien?'
+  en: 'Aggregates of a recipe website: `Recipe` (with steps and ingredients) and `Author`. Is it right?'
+grupos:
+- id: bie
+  nombre:
+    es: Bien
+    en: Right
+- id: mal
+  nombre:
+    es: Mal
+    en: Wrong
+elementos:
+- texto:
+    es: '`receta.anadirPaso("Batir")`'
+    en: '`recipe.addStep("Beat")`'
+  grupo: bie
+  porque:
+    es: Se habla con la raíz.
+    en: You talk to the root.
+- texto:
+    es: '`Receta` guarda el número de autor'
+    en: '`Recipe` keeps the author number'
+  grupo: bie
+  porque:
+    es: Nombra por identificador.
+    en: It names by identifier.
+- texto:
+    es: Una transacción que cambia la receta y el autor
+    en: A transaction that changes the recipe and the author
+  grupo: mal
+  porque:
+    es: Son dos agregados.
+    en: They are two aggregates.
+- texto:
+    es: Una consulta que guarda un ingrediente sin cargar la receta
+    en: A query that stores an ingredient without loading the recipe
+  grupo: mal
+  porque:
+    es: Nadie comprueba las reglas.
+    en: Nobody checks the rules.
+- texto:
+    es: '`paso.setTexto("Batir")` desde el servicio'
+    en: '`step.setText("Beat")` from the service'
+  grupo: mal
+  porque:
+    es: Se salta la raíz.
+    en: It bypasses the root.
+pistas:
+- es: ¿Se entera la raíz?
+  en: Does the root find out?
+explicacion:
+  es: La raíz solo protege si todo pasa por ella.
+  en: The root only protects if everything goes through it.

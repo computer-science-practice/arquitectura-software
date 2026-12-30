@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- entrada-y-salida
+enunciado:
+  es: ¿Puerto de entrada o de salida, en un servicio de cine?
+  en: Input or output port, in a cinema service?
+grupos:
+- id: ent
+  nombre:
+    es: Entrada
+    en: Input
+- id: sal
+  nombre:
+    es: Salida
+    en: Output
+elementos:
+- texto:
+    es: Anular una reserva
+    en: Cancel a booking
+  grupo: ent
+  porque:
+    es: Se lo piden.
+    en: It is asked for it.
+- texto:
+    es: Saber qué hora es
+    en: Knowing what time it is
+  grupo: sal
+  porque:
+    es: Se lo da el reloj, que está fuera.
+    en: The clock, which is outside, gives it.
+- texto:
+    es: Reservar butacas
+    en: Book seats
+  grupo: ent
+  porque:
+    es: Es lo que sabe hacer.
+    en: It is what it knows how to do.
+- texto:
+    es: Cobrar con tarjeta
+    en: Charge by card
+  grupo: sal
+  porque:
+    es: Lo pide a otro.
+    en: It asks someone else.
+- texto:
+    es: Guardar sesiones
+    en: Store sessions
+  grupo: sal
+  porque:
+    es: Lo necesita de fuera.
+    en: It needs it from outside.
+pistas:
+- es: ¿Se lo piden, o lo pide?
+  en: Is it asked, or does it ask?
+explicacion:
+  es: 'Hasta la hora puede ser un puerto: así las pruebas ponen la que quieran.'
+  en: 'Even the time can be a port: that way tests set whichever they like.'

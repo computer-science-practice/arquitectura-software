@@ -1,0 +1,52 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- probar-el-centro
+- adaptador
+enunciado:
+  es: ¿Se prueba solo con el centro y adaptadores en memoria, o hace falta la pieza de verdad?
+  en: Can it be tested with just the centre and in-memory adapters, or is the real piece needed?
+grupos:
+- id: cen
+  nombre:
+    es: Solo el centro
+    en: Just the centre
+- id: ver
+  nombre:
+    es: La pieza de verdad
+    en: The real piece
+elementos:
+- texto:
+    es: El JSON que llega se lee bien
+    en: The incoming JSON is read correctly
+  grupo: ver
+  porque:
+    es: Es el adaptador web.
+    en: It is the web adapter.
+- texto:
+    es: Con cinco billetes se aplica el descuento de grupo
+    en: Five tickets get the group discount
+  grupo: cen
+  porque:
+    es: Es una regla.
+    en: It is a rule.
+- texto:
+    es: No se puede anular un viaje que ya ha salido
+    en: A trip that has already left cannot be cancelled
+  grupo: cen
+  porque:
+    es: Es una regla.
+    en: It is a rule.
+- texto:
+    es: La consulta SQL devuelve los viajes de mañana
+    en: The SQL query returns tomorrow's trips
+  grupo: ver
+  porque:
+    es: Es la base de datos.
+    en: It is the database.
+pistas:
+- es: ¿Es una regla o una conexión?
+  en: Is it a rule or a connection?
+explicacion:
+  es: Muchas pruebas rápidas del centro y unas pocas de los bordes.
+  en: Many fast tests of the centre and a few of the edges.

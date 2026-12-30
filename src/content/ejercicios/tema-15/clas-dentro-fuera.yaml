@@ -1,0 +1,59 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- arquitectura-hexagonal
+- adaptador
+enunciado:
+  es: ¿Dentro (centro) o fuera (adaptador)?
+  en: Inside (centre) or outside (adapter)?
+grupos:
+- id: den
+  nombre:
+    es: Dentro
+    en: Inside
+- id: fue
+  nombre:
+    es: Fuera
+    en: Outside
+elementos:
+- texto:
+    es: Leer el JSON que llega de la web
+    en: Reading the JSON that arrives from the web
+  grupo: fue
+  porque:
+    es: Es técnica.
+    en: It is technology.
+- texto:
+    es: La consulta SQL que guarda el pedido
+    en: The SQL query that stores the order
+  grupo: fue
+  porque:
+    es: Es técnica.
+    en: It is technology.
+- texto:
+    es: Enviar un mensaje a la cola
+    en: Sending a message to the queue
+  grupo: fue
+  porque:
+    es: Es técnica.
+    en: It is technology.
+- texto:
+    es: A partir de 50 € no se cobra el envío
+    en: Shipping is free from 50 €
+  grupo: den
+  porque:
+    es: Es una regla.
+    en: It is a rule.
+- texto:
+    es: Un pedido no puede tener cero productos
+    en: An order cannot have zero products
+  grupo: den
+  porque:
+    es: Es una regla.
+    en: It is a rule.
+pistas:
+- es: ¿Lo sabría quien lleva la tienda?
+  en: Would the shop manager know it?
+explicacion:
+  es: Si es del negocio, dentro.
+  en: If it is about the business, inside.

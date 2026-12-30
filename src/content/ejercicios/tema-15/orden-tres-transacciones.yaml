@@ -1,0 +1,27 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- un-agregado-por-transaccion
+- evento-del-negocio
+enunciado:
+  es: Anular un viaje obliga a devolver billetes. `Viaje` y `Billete` son agregados distintos. Ordena
+    lo que pasa.
+  en: Cancelling a trip means refunding tickets. `Trip` and `Ticket` are different aggregates. Put what
+    happens in order.
+pasos:
+- es: El servicio carga el viaje y le pide que se anule
+  en: The service loads the trip and asks it to cancel
+- es: El viaje comprueba que aún no ha salido
+  en: The trip checks that it has not left yet
+- es: Se guarda el viaje en su transacción
+  en: The trip is saved in its transaction
+- es: Se publica "viaje anulado"
+  en: '"Trip cancelled" is published'
+- es: Cada billete se devuelve en su propia transacción
+  en: Each ticket is refunded in its own transaction
+pistas:
+- es: Un agregado por transacción, y un evento entre medias.
+  en: One aggregate per transaction, and an event in between.
+explicacion:
+  es: Si falla un billete, los demás ya están devueltos y solo se repite ese.
+  en: If one ticket fails, the rest are already refunded and only that one is repeated.

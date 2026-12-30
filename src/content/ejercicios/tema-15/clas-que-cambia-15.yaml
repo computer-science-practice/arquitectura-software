@@ -1,0 +1,64 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- arquitectura-hexagonal
+- adaptador
+- puerto
+enunciado:
+  es: Servicio hexagonal bien hecho. ¿Qué hay que tocar?
+  en: A well-made hexagonal service. What must be touched?
+grupos:
+- id: ada
+  nombre:
+    es: Solo un adaptador
+    en: Just an adapter
+- id: cen
+  nombre:
+    es: Solo el centro
+    en: Just the centre
+- id: amb
+  nombre:
+    es: Los dos
+    en: Both
+elementos:
+- texto:
+    es: Pasar de una base de datos a otra
+    en: Moving from one database to another
+  grupo: ada
+  porque:
+    es: El puerto es el mismo.
+    en: The port is the same.
+- texto:
+    es: 'Pedir y guardar un dato nuevo: el número de mochilas'
+    en: 'Asking for and storing a new piece of data: the number of rucksacks'
+  grupo: amb
+  porque:
+    es: Llega de fuera, lo usa el centro y se guarda.
+    en: It arrives from outside, the centre uses it and it is stored.
+- texto:
+    es: El descuento pasa del 10 % al 12 %
+    en: The discount goes from 10% to 12%
+  grupo: cen
+  porque:
+    es: Es una regla.
+    en: It is a rule.
+- texto:
+    es: Contestar también en XML
+    en: Answering in XML too
+  grupo: ada
+  porque:
+    es: Es la forma de hablar con fuera.
+    en: It is the way of talking to the outside.
+- texto:
+    es: Prohibir viajes de menos de 5 km
+    en: Forbidding trips under 5 km
+  grupo: cen
+  porque:
+    es: Es una regla.
+    en: It is a rule.
+pistas:
+- es: ¿Cambia la regla, la conexión o el dato?
+  en: Does the rule, the connection or the data change?
+explicacion:
+  es: 'Los datos nuevos cruzan el borde: no hay arquitectura que lo evite.'
+  en: 'New data crosses the edge: no architecture can avoid it.'

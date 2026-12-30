@@ -52,7 +52,7 @@ Each topic builds on the previous ones, so it is best to follow the order.
 ### Designing microservices
 
 14. [Dividing by areas of the business](temario/tema-14/) · [summary](resumen/tema-14/) · [exercises](ejercicios/tema-14/) · [exam](ejercicios/tema-14/examen/)
-15. Hexagonal architecture and business logic
+15. [Hexagonal architecture and business logic](temario/tema-15/) · [summary](resumen/tema-15/) · [exercises](ejercicios/tema-15/) · [exam](ejercicios/tema-15/examen/)
 16. Direct calls: REST, gRPC and what to do when something fails
 17. Messages and queues
 18. Distributed transactions: sagas

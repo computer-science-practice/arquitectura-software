@@ -1,0 +1,51 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- adaptador
+- arquitectura-hexagonal
+enunciado:
+  es: En una web de campamentos, la regla "no se admiten niños menores de 6 años" está en el código que
+    lee el formulario de la web. Ahora también se apuntan por una aplicación de móvil. Explica qué puede
+    pasar y a dónde moverías la regla.
+  en: On a summer camp website, the rule "no children under 6" is in the code that reads the web form.
+    Now people also sign up through a mobile app. Explain what may happen and where you would move the
+    rule.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 40
+  max: 90
+criterios:
+- es: Dice que por el móvil se puede colar un niño menor de 6
+  en: It says a child under 6 may slip in through the app
+- es: Lleva la regla al centro
+  en: It moves the rule to the centre
+- es: Dice qué queda en el adaptador
+  en: It says what stays in the adapter
+ejemplo:
+  es: 'El formulario de la web comprueba la edad, pero la aplicación no pasa por ahí. Un niño de 4 años
+    se podría apuntar desde el móvil, y nadie se daría cuenta hasta el primer día.
+
+
+    La regla no es de la web: es del campamento. La llevaría al centro, a la clase que hace la inscripción.
+    Así se cumple entre por donde entre.
+
+
+    En los adaptadores se queda solo lo suyo: leer los datos, comprobar que la fecha tiene forma de fecha
+    y llamar al centro.'
+  en: 'The web form checks the age, but the app does not go through it. A 4-year-old could be signed up
+    from a phone, and nobody would notice until the first day.
+
+
+    The rule is not the website''s: it is the camp''s. I would move it to the centre, to the class that
+    does the enrolment. That way it is kept whichever way people come in.
+
+
+    The adapters keep only their own work: reading the data, checking that the date looks like a date
+    and calling the centre.'
+pistas:
+- es: ¿De quién es la regla?
+  en: Whose rule is it?
+explicacion:
+  es: Una regla que se cumple según la puerta no es una regla.
+  en: A rule kept depending on the door is not a rule.

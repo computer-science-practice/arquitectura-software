@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- un-agregado-por-transaccion
+- evento-del-negocio
+enunciado:
+  es: Al llegar a 10 compras, el socio pasa a ser "oro". `Compra` y `Socio` son dos agregados. El negocio
+    admite que tarde unos segundos. ¿Qué diseño encaja?
+  en: On reaching 10 purchases, a member becomes "gold". `Purchase` and `Member` are two aggregates. The
+    business accepts a few seconds' delay. Which design fits?
+opciones:
+- texto:
+    es: Meter las compras dentro de `Socio`
+    en: Putting purchases inside `Member`
+  porque:
+    es: Crecería sin fin.
+    en: It would grow endlessly.
+- texto:
+    es: Cambiar los dos en la misma transacción
+    en: Changing both in the same transaction
+  porque:
+    es: Los ata sin que nadie lo pida.
+    en: It ties them though nobody asks for it.
+- texto:
+    es: Un evento, y `Socio` cambia después
+    en: An event, with `Member` changing afterwards
+  correcta: true
+  porque:
+    es: Una transacción por agregado.
+    en: One transaction per aggregate.
+- texto:
+    es: Que la web calcule si es oro
+    en: Having the website work out whether it is gold
+  porque:
+    es: Es una regla del negocio.
+    en: It is a business rule.
+pistas:
+- es: ¿Tienen que cuadrar en todo momento?
+  en: Must they match at all times?
+explicacion:
+  es: '"Unos segundos" es permiso para usar un evento.'
+  en: '"A few seconds" is permission to use an event.'

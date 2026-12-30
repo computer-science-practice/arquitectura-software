@@ -1,0 +1,28 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- puerto
+- adaptador
+- probar-el-centro
+enunciado:
+  es: Vencejo quiere avisar también por mensaje de móvil. El centro usa `CorreoSmtp` directamente. Ordena
+    los pasos.
+  en: Vencejo also wants to notify by text message. The centre uses `SmtpMail` directly. Put the steps
+    in order.
+pasos:
+- es: Definir el puerto `Avisos` en el centro
+  en: Define the `Notices` port in the centre
+- es: Hacer que `CorreoSmtp` cumpla el puerto
+  en: Make `SmtpMail` implement the port
+- es: Cambiar el centro para que reciba un `Avisos`
+  en: Change the centre to receive a `Notices`
+- es: Escribir el adaptador de mensajes de móvil
+  en: Write the text message adapter
+- es: Conectar los dos al arrancar
+  en: Connect both on start-up
+pistas:
+- es: Primero el enchufe y después el aparato nuevo.
+  en: First the socket, then the new device.
+explicacion:
+  es: A partir de ahí, añadir un tercero no toca el centro.
+  en: From then on, adding a third does not touch the centre.

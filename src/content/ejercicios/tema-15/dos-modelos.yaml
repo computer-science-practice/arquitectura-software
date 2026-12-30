@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- adaptador
+- regla-de-dependencia
+enunciado:
+  es: 'Un compañero protesta: "En el adaptador hay una clase `ViajeFila` casi igual que `Viaje`. Es repetir".
+    ¿Cuándo merece la pena esa repetición?'
+  en: 'A colleague complains: "In the adapter there is a `TripRow` class almost the same as `Trip`. It
+    is repetition". When is that repetition worth it?'
+opciones:
+- texto:
+    es: Cuando la tabla y el negocio pueden cambiar por separado
+    en: When the table and the business may change separately
+  correcta: true
+  porque:
+    es: Cada una cambia por su motivo.
+    en: Each changes for its own reason.
+- texto:
+    es: Siempre, en todos los proyectos, sin excepción alguna
+    en: Always, in every project, without exception
+  porque:
+    es: Si no hay reglas, sobra.
+    en: If there are no rules, it is unnecessary.
+- texto:
+    es: Solo si hay más de diez tablas
+    en: Only if there are more than ten tables
+  porque:
+    es: El número no lo decide.
+    en: The number does not decide.
+- texto:
+    es: 'Nunca: repetir está siempre mal'
+    en: 'Never: repeating is always wrong'
+  porque:
+    es: Se parecen, pero no son lo mismo.
+    en: They look alike, but are not the same.
+pistas:
+- es: ¿Qué pasa si se parte la tabla en dos?
+  en: What happens if the table is split in two?
+explicacion:
+  es: Es la misma idea que la capa traductora.
+  en: It is the same idea as the translation layer.

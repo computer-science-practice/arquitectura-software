@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- entidad-o-valor
+enunciado:
+  es: ¿Cuál de estos es una **entidad**?
+  en: Which of these is an **entity**?
+opciones:
+- texto:
+    es: El 3 de mayo
+    en: 3 May
+  porque:
+    es: Es un valor.
+    en: It is a value.
+- texto:
+    es: 15 €
+    en: 15 €
+  porque:
+    es: 'Es un valor: da igual cuáles.'
+    en: 'It is a value: no matter which.'
+- texto:
+    es: El color rojo
+    en: The colour red
+  porque:
+    es: Es un valor.
+    en: It is a value.
+- texto:
+    es: La socia número 204
+    en: Member number 204
+  correcta: true
+  porque:
+    es: Sigue siendo la misma aunque se mude.
+    en: She is still the same even if she moves house.
+pistas:
+- es: ¿Quién sigue siendo el mismo aunque cambien sus datos?
+  en: Who is still the same even if their data changes?
+explicacion:
+  es: Una entidad se reconoce por su identidad.
+  en: An entity is recognised by its identity.

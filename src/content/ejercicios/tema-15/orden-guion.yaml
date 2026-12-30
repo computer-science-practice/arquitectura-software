@@ -1,0 +1,22 @@
+tipo: ordenar
+dificultad: baja
+conceptos:
+- guion-de-transaccion
+enunciado:
+  es: Ordena un guion de transacción que aplica un cupón.
+  en: Put a transaction script that applies a coupon in order.
+pasos:
+- es: Leer el pedido y el cupón
+  en: Read the order and the coupon
+- es: Comprobar que el cupón no ha caducado
+  en: Check that the coupon has not expired
+- es: Calcular el nuevo total
+  en: Work out the new total
+- es: Guardar el pedido
+  en: Save the order
+pistas:
+- es: Leer, comprobar, calcular y guardar.
+  en: Read, check, calculate and save.
+explicacion:
+  es: Para una sola regla, es perfecto.
+  en: For a single rule, it is perfect.

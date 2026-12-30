@@ -1,0 +1,59 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- un-agregado-por-transaccion
+- compromiso
+enunciado:
+  es: ¿Mismo agregado, o dos con un evento?
+  en: Same aggregate, or two with an event?
+grupos:
+- id: mis
+  nombre:
+    es: Mismo agregado
+    en: Same aggregate
+- id: eve
+  nombre:
+    es: Dos y un evento
+    en: Two and an event
+elementos:
+- texto:
+    es: '"El contador de visitas puede ir algo atrasado"'
+    en: '"The visit counter may lag a little"'
+  grupo: eve
+  porque:
+    es: Se admite el retraso.
+    en: The delay is accepted.
+- texto:
+    es: '"Una partida nunca tiene dos turnos a la vez"'
+    en: '"A game never has two turns at once"'
+  grupo: mis
+  porque:
+    es: No puede fallar ni un momento.
+    en: It cannot fail even for a moment.
+- texto:
+    es: '"Al vender un libro, el autor gana puntos, hoy o mañana"'
+    en: '"When a book is sold, the author earns points, today or tomorrow"'
+  grupo: eve
+  porque:
+    es: Se admite el retraso.
+    en: The delay is accepted.
+- texto:
+    es: '"La suma de las partes de una factura es el total, siempre"'
+    en: '"The parts of an invoice add up to the total, always"'
+  grupo: mis
+  porque:
+    es: Tiene que cuadrar en todo momento.
+    en: It must match at all times.
+- texto:
+    es: '"Si se borra un socio, sus comentarios desaparecen en unas horas"'
+    en: '"If a member is deleted, their comments disappear within hours"'
+  grupo: eve
+  porque:
+    es: Se admite el retraso.
+    en: The delay is accepted.
+pistas:
+- es: Busca "siempre", "nunca" o un permiso para tardar.
+  en: Look for "always", "never" or permission to be late.
+explicacion:
+  es: La frase del negocio decide el diseño.
+  en: The business sentence decides the design.

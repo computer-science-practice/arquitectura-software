@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- adaptador
+enunciado:
+  es: ¿Qué hace un **adaptador**?
+  en: What does an **adapter** do?
+opciones:
+- texto:
+    es: Une un puerto con algo de fuera
+    en: It joins a port to something outside
+  correcta: true
+  porque:
+    es: La web, una base de datos, una cola…
+    en: The web, a database, a queue…
+- texto:
+    es: Une dos puertos del centro entre sí
+    en: It joins two ports of the centre together
+  porque:
+    es: Une dentro con fuera.
+    en: It joins inside with outside.
+- texto:
+    es: Guarda copias de seguridad
+    en: It keeps backups
+  porque:
+    es: No es su trabajo.
+    en: That is not its job.
+- texto:
+    es: Decide las reglas del negocio
+    en: It decides the business rules
+  porque:
+    es: Eso va en el centro.
+    en: That goes in the centre.
+pistas:
+- es: Como el de un enchufe.
+  en: Like a plug adapter.
+explicacion:
+  es: Traduce y llama; nada más.
+  en: It translates and calls; nothing more.

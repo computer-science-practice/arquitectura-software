@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- guion-de-transaccion
+enunciado:
+  es: ¿Qué es un **guion de transacción**?
+  en: What is a **transaction script**?
+opciones:
+- texto:
+    es: Un método que hace todos los pasos de una operación
+    en: A method that does all the steps of an operation
+  correcta: true
+  porque:
+    es: Uno detrás de otro.
+    en: One after another.
+- texto:
+    es: Un documento para la oficina
+    en: A document for the office
+  porque:
+    es: Es código.
+    en: It is code.
+- texto:
+    es: Un archivo con las copias de seguridad de la noche
+    en: A file with the night's backups
+  porque:
+    es: No tiene que ver.
+    en: It is unrelated.
+- texto:
+    es: Un objeto que cumple sus propias reglas
+    en: An object that keeps its own rules
+  porque:
+    es: Eso es un modelo con reglas.
+    en: That is a model with rules.
+pistas:
+- es: Como una receta.
+  en: Like a recipe.
+explicacion:
+  es: Va bien si hay pocas reglas.
+  en: It works well if there are few rules.

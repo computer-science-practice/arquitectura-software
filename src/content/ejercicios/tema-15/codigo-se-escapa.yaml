@@ -1,0 +1,48 @@
+tipo: test
+dificultad: alta
+conceptos:
+- agregado
+- modelo-con-reglas
+enunciado:
+  es: La regla es "como mucho 2 personas". ¿Por qué se puede romper?
+  en: The rule is "at most 2 people". Why can it be broken?
+figura:
+  java:
+    es: "class Clase {\n    private final List<String> personas = new ArrayList<>();\n\n    void apuntar(String\
+      \ nombre) {\n        if (personas.size() == 2) throw new IllegalStateException(\"Llena\");\n   \
+      \     personas.add(nombre);\n    }\n\n    List<String> personas() { return personas; }\n}"
+    en: "class GymClass {\n    private final List<String> people = new ArrayList<>();\n\n    void join(String\
+      \ name) {\n        if (people.size() == 2) throw new IllegalStateException(\"Full\");\n        people.add(name);\n\
+      \    }\n\n    List<String> people() { return people; }\n}"
+opciones:
+- texto:
+    es: Porque entrega su lista, y cualquiera puede añadir
+    en: Because it hands over its list, and anyone can add
+  correcta: true
+  porque:
+    es: Se salta `apuntar`.
+    en: It bypasses `join`.
+- texto:
+    es: Porque la lista es `private`
+    en: Because the list is `private`
+  porque:
+    es: Eso ayuda, pero no basta.
+    en: That helps, but is not enough.
+- texto:
+    es: Porque compara con `==` en vez de con `equals`
+    en: Because it compares with `==` instead of `equals`
+  porque:
+    es: Con números enteros está bien.
+    en: With integers it is fine.
+- texto:
+    es: Porque lanza la excepción antes de añadir
+    en: Because it throws the exception before adding
+  porque:
+    es: Es el orden correcto.
+    en: That is the right order.
+pistas:
+- es: ¿Qué puede hacer quien llama al último método?
+  en: What can whoever calls the last method do?
+explicacion:
+  es: 'Devuelve una copia: `List.copyOf(…)`. La raíz no presta lo de dentro.'
+  en: 'Return a copy: `List.copyOf(…)`. The root does not lend its insides.'

@@ -1,0 +1,20 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- probar-el-centro
+enunciado:
+  es: Hay 600 pruebas de reglas. Con la base de datos de verdad tarda cada una 0,5 segundos; con un adaptador
+    en memoria, casi nada. ¿Cuántos **minutos** se ahorran cada vez que se pasan, una detrás de otra?
+  en: There are 600 tests of rules. With the real database each takes 0,5 seconds; with an in-memory adapter,
+    almost nothing. How many **minutes** are saved each time they are run, one after another?
+respuestas:
+  es:
+  - '5'
+  en:
+  - '5'
+pistas:
+- es: Primero en segundos.
+  en: First in seconds.
+explicacion:
+  es: 600 · 0,5 = 300 segundos, que son 5 minutos.
+  en: 600 · 0,5 = 300 seconds, which is 5 minutes.

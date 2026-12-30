@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- puerto
+enunciado:
+  es: ¿Qué es un **puerto**?
+  en: What is a **port**?
+opciones:
+- texto:
+    es: Un número, como el 8080
+    en: A number, such as 8080
+  porque:
+    es: Eso es un puerto de red.
+    en: That is a network port.
+- texto:
+    es: Una interfaz que pone el centro
+    en: An interface set by the centre
+  correcta: true
+  porque:
+    es: Dice qué se necesita.
+    en: It says what is needed.
+- texto:
+    es: Una tabla de la base de datos
+    en: A database table
+  porque:
+    es: Está fuera.
+    en: It is outside.
+- texto:
+    es: La clase que hace las consultas SQL
+    en: The class that makes the SQL queries
+  porque:
+    es: Eso es un adaptador.
+    en: That is an adapter.
+pistas:
+- es: Dice qué, no cómo.
+  en: It says what, not how.
+explicacion:
+  es: 'Con palabras del negocio: `guardar(viaje)`, no `ejecutarSql(…)`.'
+  en: 'In the words of the business: `save(trip)`, not `runSql(…)`.'

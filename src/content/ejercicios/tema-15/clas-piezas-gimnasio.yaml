@@ -1,0 +1,65 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- arquitectura-hexagonal
+- puerto
+- adaptador
+- agregado
+enunciado:
+  es: Un servicio hexagonal de un gimnasio. ¿Qué es cada pieza?
+  en: A gym's hexagonal service. What is each piece?
+grupos:
+- id: pue
+  nombre:
+    es: Puerto
+    en: Port
+- id: ada
+  nombre:
+    es: Adaptador
+    en: Adapter
+- id: cen
+  nombre:
+    es: Parte del centro
+    en: Part of the centre
+elementos:
+- texto:
+    es: '`ClasesEnPostgres`, que cumple `Clases`'
+    en: '`PostgresClasses`, which implements `Classes`'
+  grupo: ada
+  porque:
+    es: Une con la base de datos.
+    en: It joins the database.
+- texto:
+    es: '`ReservarPlaza`, que lleva los pasos'
+    en: '`BookPlace`, which runs the steps'
+  grupo: cen
+  porque:
+    es: Es el servicio.
+    en: It is the service.
+- texto:
+    es: '`Clase`, que no admite más de 20 personas'
+    en: '`GymClass`, which allows no more than 20 people'
+  grupo: cen
+  porque:
+    es: Tiene la regla.
+    en: It holds the rule.
+- texto:
+    es: '`interface Clases { Clase buscar(int id); }`'
+    en: '`interface Classes { GymClass find(int id); }`'
+  grupo: pue
+  porque:
+    es: Interfaz del negocio.
+    en: Business interface.
+- texto:
+    es: '`ReservasWeb`, que recibe las peticiones'
+    en: '`BookingsWeb`, which receives the requests'
+  grupo: ada
+  porque:
+    es: Une con la web.
+    en: It joins the web.
+pistas:
+- es: Interfaz, técnica o negocio.
+  en: Interface, technology or business.
+explicacion:
+  es: Los nombres del centro no dicen Postgres ni Web.
+  en: The names in the centre say neither Postgres nor Web.

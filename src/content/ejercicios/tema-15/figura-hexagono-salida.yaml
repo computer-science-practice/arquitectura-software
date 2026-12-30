@@ -1,0 +1,51 @@
+tipo: test
+dificultad: baja
+conceptos:
+- entrada-y-salida
+enunciado:
+  es: ¿Cuáles son los puertos de **salida** de este servicio?
+  en: Which are the **output** ports of this service?
+figura:
+  diagrama:
+    tipo: hexagono
+    centro: Pedidos|Orders
+    entrada:
+    - puerto: Hacer pedido|Place order
+      adaptador: Web|Website
+    salida:
+    - puerto: Guardar pedidos|Store orders
+      adaptador: Base de datos|Database
+    - puerto: Enviar aviso|Send notice
+      adaptador: Correo|Email
+opciones:
+- texto:
+    es: 'Los tres: Hacer pedido, Guardar pedidos y Enviar aviso'
+    en: 'All three: Place order, Store orders and Send notice'
+  porque:
+    es: Uno es de entrada.
+    en: One is input.
+- texto:
+    es: Web y Base de datos
+    en: Website and Database
+  porque:
+    es: Son lo que se conecta, no puertos.
+    en: They are what connects, not ports.
+- texto:
+    es: Guardar pedidos y Enviar aviso
+    en: Store orders and Send notice
+  correcta: true
+  porque:
+    es: Es lo que el centro necesita.
+    en: It is what the centre needs.
+- texto:
+    es: Hacer pedido
+    en: Place order
+  porque:
+    es: 'Es de entrada: lo llama la web.'
+    en: 'It is input: the website calls it.'
+pistas:
+- es: ¿A cuáles llama el centro?
+  en: Which does the centre call?
+explicacion:
+  es: 'Entrada: lo que sabe hacer. Salida: lo que necesita.'
+  en: 'Input: what it knows how to do. Output: what it needs.'

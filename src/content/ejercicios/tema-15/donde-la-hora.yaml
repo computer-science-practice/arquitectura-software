@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- puerto
+- probar-el-centro
+enunciado:
+  es: Un billete se puede anular hasta una hora antes. El centro llama a `LocalDateTime.now()`. Las pruebas
+    fallan según a qué hora se pasan. ¿Qué cambio respeta mejor la hexagonal?
+  en: A ticket can be cancelled up to an hour before. The centre calls `LocalDateTime.now()`. The tests
+    fail depending on the time they are run. Which change best respects hexagonal?
+opciones:
+- texto:
+    es: Quitar la regla de la hora
+    en: Removing the one-hour rule
+  porque:
+    es: Es del negocio.
+    en: It belongs to the business.
+- texto:
+    es: Comprobar la hora en el adaptador web
+    en: Checking the time in the web adapter
+  porque:
+    es: La regla se iría del centro.
+    en: The rule would leave the centre.
+- texto:
+    es: Pasar las pruebas siempre por la mañana
+    en: Always running the tests in the morning
+  porque:
+    es: No arregla la causa.
+    en: It does not fix the cause.
+- texto:
+    es: Un puerto `Reloj`
+    en: A `Clock` port
+  correcta: true
+  porque:
+    es: La hora viene de fuera, como la base de datos.
+    en: The time comes from outside, like the database.
+pistas:
+- es: ¿De dónde sale la hora?
+  en: Where does the time come from?
+explicacion:
+  es: La regla sigue dentro; solo cambia quién dice la hora.
+  en: The rule stays inside; only who tells the time changes.

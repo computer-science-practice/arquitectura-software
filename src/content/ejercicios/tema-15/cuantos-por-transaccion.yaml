@@ -1,0 +1,18 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- un-agregado-por-transaccion
+enunciado:
+  es: ¿Cuántos agregados debería cambiar una transacción?
+  en: How many aggregates should a transaction change?
+respuestas:
+  es:
+  - '1'
+  en:
+  - '1'
+pistas:
+- es: Los demás se enteran por un evento.
+  en: The others find out through an event.
+explicacion:
+  es: Uno. Si dos cosas tienen que cuadrar siempre, van en el mismo agregado.
+  en: One. If two things must always match, they go in the same aggregate.

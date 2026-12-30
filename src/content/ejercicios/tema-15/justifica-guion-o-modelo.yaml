@@ -1,0 +1,60 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- guion-de-transaccion
+- modelo-con-reglas
+- hexagonal-no
+enunciado:
+  es: 'Una biblioteca tiene dos partes. **Sugerencias**: la gente escribe un texto, se guarda y alguien
+    lo lee. **Préstamos**: límites según la edad, multas, renovaciones, reservas y libros que no salen.
+    Decide cómo organizarías cada una por dentro, con un guion de transacción o con un modelo con reglas,
+    y pon un ejemplo de regla.'
+  en: 'A library has two parts. **Suggestions**: people write a text, it is stored and someone reads it.
+    **Loans**: limits by age, fines, renewals, reservations and books that cannot leave. Decide how you
+    would organise each inside, with a transaction script or a model with rules, and give an example of
+    a rule.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 70
+  max: 140
+criterios:
+- es: Elige guion para Sugerencias y dice por qué
+  en: It chooses a script for Suggestions and says why
+- es: Elige modelo con reglas para Préstamos y dice por qué
+  en: It chooses a model with rules for Loans and says why
+- es: Pone una regla y el objeto que la cumple
+  en: It gives a rule and the object that keeps it
+- es: Explica qué pasaría si se hiciera al revés
+  en: It explains what would happen the other way round
+ejemplo:
+  es: 'En Sugerencias usaría un guion: leer el texto, mirar que no esté vacío y guardarlo. No hay más
+    reglas, así que son diez líneas fáciles de entender.
+
+
+    En Préstamos haría un modelo con reglas. Hay muchas y se cruzan: una renovación depende de si alguien
+    ha reservado el libro, y un préstamo, de la edad y de las multas. Por ejemplo, `Socio` sabría si puede
+    llevarse otro libro. Así la regla está en un solo sitio, y la usan el mostrador y la web.
+
+
+    Al revés saldría mal. Si Préstamos fuera un guion, la misma comprobación aparecería en prestar, renovar
+    y reservar, y un día alguien la cambiaría solo en dos. Y Sugerencias, con agregados y puertos, tendría
+    más papeleo que trabajo.'
+  en: 'In Suggestions I would use a script: read the text, check it is not empty and store it. There are
+    no more rules, so it is ten lines that are easy to understand.
+
+
+    In Loans I would make a model with rules. There are many and they overlap: a renewal depends on whether
+    someone has reserved the book, and a loan, on age and fines. For example, `Member` would know whether
+    it can take another book. That way the rule is in a single place, used by the counter and the website.
+
+
+    The other way round would go wrong. If Loans were a script, the same check would appear in lending,
+    renewing and reserving, and one day somebody would change it in only two. And Suggestions, with aggregates
+    and ports, would have more paperwork than work.'
+pistas:
+- es: Cuenta las reglas de cada parte.
+  en: Count the rules in each part.
+explicacion:
+  es: Dos partes del mismo sistema pueden organizarse de forma distinta.
+  en: Two parts of the same system can be organised differently.

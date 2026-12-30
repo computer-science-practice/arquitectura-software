@@ -34,3 +34,4 @@ Al final de cada tema hay unos pocos para justificar una decisión por escrito, 
 ## Diseñar microservicios
 
 14. [Dividir por áreas del negocio](tema-14/) · [examen](tema-14/examen/)
+15. [Arquitectura hexagonal y lógica de negocio](tema-15/) · [examen](tema-15/examen/)

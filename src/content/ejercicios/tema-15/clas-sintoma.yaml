@@ -1,0 +1,64 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- modelo-vacio
+- regla-de-dependencia
+- agregado
+enunciado:
+  es: ¿Qué le pasa a cada código?
+  en: What is wrong with each piece of code?
+grupos:
+- id: vac
+  nombre:
+    es: Modelo vacío
+    en: Empty model
+- id: dep
+  nombre:
+    es: Dependencia al revés
+    en: Reversed dependency
+- id: gra
+  nombre:
+    es: Agregado demasiado grande
+    en: Aggregate too large
+elementos:
+- texto:
+    es: Al reservar una mesa se carga el restaurante con todas sus reservas del año
+    en: Booking a table loads the restaurant with all its bookings of the year
+  grupo: gra
+  porque:
+    es: Carga más de lo que cuida.
+    en: It loads more than it looks after.
+- texto:
+    es: La clase `Factura` importa el código de la impresora
+    en: The `Invoice` class imports the printer's code
+  grupo: dep
+  porque:
+    es: El centro conoce lo de fuera.
+    en: The centre knows the outside.
+- texto:
+    es: '`Cuenta` tiene `setSaldo`, y cada servicio comprueba si hay dinero'
+    en: '`Account` has `setBalance`, and each service checks whether there is money'
+  grupo: vac
+  porque:
+    es: Las reglas están fuera.
+    en: The rules are outside.
+- texto:
+    es: Dos personas que cambian cosas distintas se dan error de versión sin parar
+    en: Two people changing different things keep getting version errors
+  grupo: gra
+  porque:
+    es: Comparten agregado sin necesidad.
+    en: They share an aggregate needlessly.
+- texto:
+    es: Para probar un descuento hay que arrancar la base de datos
+    en: To test a discount you must start the database
+  grupo: dep
+  porque:
+    es: El centro conoce lo de fuera.
+    en: The centre knows the outside.
+pistas:
+- es: Sin reglas, al revés o enorme.
+  en: Without rules, reversed or huge.
+explicacion:
+  es: Cada síntoma tiene un arreglo distinto.
+  en: Each symptom has a different fix.

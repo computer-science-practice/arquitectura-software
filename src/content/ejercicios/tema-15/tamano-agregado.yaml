@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- agregado
+- version-del-agregado
+enunciado:
+  es: Un concierto tiene 20 000 asientos y un solo agregado `Concierto`. Al salir a la venta, casi todas
+    las compras dan error de versión. ¿Por qué, y qué lo arregla?
+  en: A concert has 20,000 seats and a single `Concert` aggregate. When it goes on sale, almost every
+    purchase gets a version error. Why, and what fixes it?
+opciones:
+- texto:
+    es: Todos cambian lo mismo; un agregado por zona o por asiento
+    en: Everyone changes the same thing; one aggregate per section or seat
+  correcta: true
+  porque:
+    es: La regla "no vender dos veces" es de cada asiento.
+    en: The "do not sell twice" rule belongs to each seat.
+- texto:
+    es: Faltan reintentos; hay que intentarlo sin fin
+    en: Retries are missing; keep trying forever
+  porque:
+    es: Chocarían otra vez.
+    en: They would collide again.
+- texto:
+    es: La base de datos es lenta; hay que poner una bastante más rápida
+    en: The database is slow; a considerably faster one is needed
+  porque:
+    es: Seguirían chocando.
+    en: They would still collide.
+- texto:
+    es: La versión sobra; hay que quitarla
+    en: The version is unnecessary; remove it
+  porque:
+    es: Se vendería dos veces.
+    en: Seats would be sold twice.
+pistas:
+- es: ¿Hasta dónde llega la regla que hay que cumplir?
+  en: How far does the rule to keep reach?
+explicacion:
+  es: Con 52 asientos de un autobús, el problema casi no se nota.
+  en: With a bus's 52 seats, the problem is hardly noticed.

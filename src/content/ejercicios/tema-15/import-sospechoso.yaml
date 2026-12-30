@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- regla-de-dependencia
+enunciado:
+  es: ¿Cuál de estos `import`, dentro del centro, rompe la regla?
+  en: Which of these `import` lines, inside the centre, breaks the rule?
+opciones:
+- texto:
+    es: '`import java.time.LocalDate;`'
+    en: '`import java.time.LocalDate;`'
+  porque:
+    es: Una fecha es un valor.
+    en: A date is a value.
+- texto:
+    es: '`import java.math.BigDecimal;`'
+    en: '`import java.math.BigDecimal;`'
+  porque:
+    es: Sirve para el dinero.
+    en: It is used for money.
+- texto:
+    es: '`import java.sql.Connection;`'
+    en: '`import java.sql.Connection;`'
+  correcta: true
+  porque:
+    es: El centro conocería la base de datos.
+    en: The centre would know the database.
+- texto:
+    es: '`import java.util.List;`'
+    en: '`import java.util.List;`'
+  porque:
+    es: Es una lista normal.
+    en: It is an ordinary list.
+pistas:
+- es: ¿Cuál habla de algo de fuera?
+  en: Which one speaks of something outside?
+explicacion:
+  es: Una prueba automática puede buscar esos `import`.
+  en: An automatic test can look for those imports.

@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- puerto
+- idioma-del-negocio
+enunciado:
+  es: ¿Cuál es el mejor puerto de salida para un servicio de préstamos de libros?
+  en: Which is the best output port for a book loans service?
+opciones:
+- texto:
+    es: '`interface TablaLibro { ResultSet select(String sql); }`'
+    en: '`interface BookTable { ResultSet select(String sql); }`'
+  porque:
+    es: Habla de SQL.
+    en: It speaks of SQL.
+- texto:
+    es: '`interface Rest { String get(String url); }`'
+    en: '`interface Rest { String get(String url); }`'
+  porque:
+    es: Habla de la web.
+    en: It speaks of the web.
+- texto:
+    es: '`class LibrosPostgres { Libro buscar(int numero) {…} }`'
+    en: '`class PostgresBooks { Book find(int number) {…} }`'
+  porque:
+    es: Es un adaptador.
+    en: It is an adapter.
+- texto:
+    es: '`interface Libros { Libro buscar(int numero); }`'
+    en: '`interface Books { Book find(int number); }`'
+  correcta: true
+  porque:
+    es: Palabras del negocio.
+    en: Words of the business.
+pistas:
+- es: Interfaz y palabras del negocio.
+  en: An interface, and words of the business.
+explicacion:
+  es: El puerto se escribe pensando en quien lo usa.
+  en: A port is written thinking of whoever uses it.

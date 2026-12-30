@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- modelo-vacio
+- modelo-con-reglas
+enunciado:
+  es: 'Un proyecto presume de hexagonal: puertos, adaptadores y ningún `import` malo. Pero `Prestamo`
+    solo tiene `get` y `set`, y `PrestarLibro` tiene 400 líneas de reglas. ¿Qué le falta?'
+  en: 'A project boasts of being hexagonal: ports, adapters and no bad `import`. But `Loan` has only `get`
+    and `set`, and `LendBook` has 400 lines of rules. What is missing?'
+opciones:
+- texto:
+    es: Llevar las reglas al adaptador que recibe las peticiones
+    en: Moving the rules to the adapter that receives requests
+  porque:
+    es: Las sacaría del centro.
+    en: It would take them out of the centre.
+- texto:
+    es: 'Nada: hexagonal quiere decir justo eso'
+    en: 'Nothing: that is just what hexagonal means'
+  porque:
+    es: Separa dentro de fuera; no ordena lo de dentro.
+    en: It separates inside from outside; it does not organise the inside.
+- texto:
+    es: Más puertos, uno para cada regla
+    en: More ports, one per rule
+  porque:
+    es: Las reglas no van en los puertos.
+    en: Rules do not go in ports.
+- texto:
+    es: Llevar las reglas a donde están los datos
+    en: Moving the rules to where the data is
+  correcta: true
+  porque:
+    es: El borde está bien; el interior, vacío.
+    en: The edge is fine; the inside, empty.
+pistas:
+- es: 'Son dos preguntas distintas: el borde y el interior.'
+  en: 'They are two different questions: the edge and the inside.'
+explicacion:
+  es: Hexagonal dice dónde está el negocio. El modelo, cómo se organiza.
+  en: Hexagonal says where the business is. The model, how it is organised.

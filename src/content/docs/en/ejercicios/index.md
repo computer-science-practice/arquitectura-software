@@ -34,3 +34,4 @@ At the end of each topic there are a few to justify a decision in writing, which
 ## Designing microservices
 
 14. [Dividing by areas of the business](tema-14/) · [exam](tema-14/examen/)
+15. [Hexagonal architecture and business logic](tema-15/) · [exam](tema-15/examen/)

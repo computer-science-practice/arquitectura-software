@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- guion-de-transaccion
+- modelo-con-reglas
+- compromiso
+enunciado:
+  es: Un servicio de avisos empezó con un guion de 15 líneas. Hoy hay siete tipos de aviso, horarios de
+    silencio, límites por persona y excepciones, y el guion tiene 300. ¿Qué haces?
+  en: A notices service started with a 15-line script. Today there are seven kinds of notice, quiet hours,
+    limits per person and exceptions, and the script has 300. What do you do?
+opciones:
+- texto:
+    es: Reprochar a quien empezó con un guion
+    en: Blame whoever started with a script
+  porque:
+    es: Con 15 líneas era lo correcto.
+    en: With 15 lines it was right.
+- texto:
+    es: 'Dejarlo: se eligió guion y hay que ser coherente'
+    en: 'Leave it: a script was chosen and we must be consistent'
+  porque:
+    es: Lo que cambia es el problema.
+    en: It is the problem that has changed.
+- texto:
+    es: Partir el guion en 20 guiones que se llaman entre sí
+    en: Split the script into 20 scripts calling each other
+  porque:
+    es: Las reglas seguirían sueltas.
+    en: The rules would still be loose.
+- texto:
+    es: Pasar las reglas a un modelo, de una en una
+    en: Move the rules to a model, one at a time
+  correcta: true
+  porque:
+    es: El guion era bueno entonces; ahora hay reglas.
+    en: The script was good then; now there are rules.
+pistas:
+- es: ¿Ha cambiado la cantidad de reglas?
+  en: Has the number of rules changed?
+explicacion:
+  es: Una decisión puede ser buena y dejar de serlo.
+  en: A decision can be good and stop being so.

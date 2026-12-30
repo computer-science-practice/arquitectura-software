@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- modelo-con-reglas
+- modelo-vacio
+enunciado:
+  es: '"No se presta a quien tiene multas" está escrito en cinco servicios. En uno falta, y se cuela.
+    ¿Dónde debería estar?'
+  en: '"No loans to those with fines" is written in five services. In one it is missing, and people slip
+    through. Where should it be?'
+opciones:
+- texto:
+    es: En los cinco, pero con un comentario
+    en: In all five, but with a comment
+  porque:
+    es: Sigue repetida.
+    en: It is still repeated.
+- texto:
+    es: En la pantalla de préstamos
+    en: In the loans screen
+  porque:
+    es: No es una regla de pantalla.
+    en: It is not a screen rule.
+- texto:
+    es: En `Socio`, que sabe si tiene multas
+    en: In `Member`, which knows whether it has fines
+  correcta: true
+  porque:
+    es: Una vez, junto a los datos.
+    en: Once, next to the data.
+- texto:
+    es: En una clase `Utilidades` a la que hay que acordarse de llamar
+    en: In a `Utilities` class people must remember to call
+  porque:
+    es: Se puede olvidar igual.
+    en: It can be forgotten just the same.
+pistas:
+- es: ¿Quién tiene el dato?
+  en: Who has the data?
+explicacion:
+  es: La regla vive con los datos que necesita.
+  en: The rule lives with the data it needs.

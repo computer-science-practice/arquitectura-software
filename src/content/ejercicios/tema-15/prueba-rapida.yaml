@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- probar-el-centro
+enunciado:
+  es: ¿Cómo se prueba una regla del centro sin base de datos?
+  en: How do you test a rule of the centre without a database?
+opciones:
+- texto:
+    es: Con un adaptador de mentira, que guarda en memoria
+    en: With a fake adapter that stores in memory
+  correcta: true
+  porque:
+    es: El centro no nota la diferencia.
+    en: The centre does not notice the difference.
+- texto:
+    es: Leyendo el código con cuidado, dos personas a la vez
+    en: By two people reading the code carefully
+  porque:
+    es: No es una prueba.
+    en: That is not a test.
+- texto:
+    es: Copiando la regla en la prueba
+    en: By copying the rule into the test
+  porque:
+    es: Se probaría la copia.
+    en: You would test the copy.
+- texto:
+    es: 'No se puede: hay que arrancar todo el sistema'
+    en: 'It cannot be done: the whole system must be started'
+  porque:
+    es: Para eso están los puertos.
+    en: That is what ports are for.
+pistas:
+- es: El centro solo conoce la interfaz.
+  en: The centre only knows the interface.
+explicacion:
+  es: Y tarda milisegundos.
+  en: And it takes milliseconds.

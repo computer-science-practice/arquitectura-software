@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- arquitectura-hexagonal
+enunciado:
+  es: En la arquitectura hexagonal, ¿qué hay en el centro?
+  en: In hexagonal architecture, what is in the centre?
+opciones:
+- texto:
+    es: La página web
+    en: The website
+  porque:
+    es: También está fuera.
+    en: It is outside too.
+- texto:
+    es: Las reglas del negocio
+    en: The business rules
+  correcta: true
+  porque:
+    es: Todo lo demás se conecta por los bordes.
+    en: Everything else connects at the edges.
+- texto:
+    es: La base de datos, porque todo depende de ella
+    en: The database, because everything depends on it
+  porque:
+    es: Está fuera, como un adaptador.
+    en: It is outside, behind an adapter.
+- texto:
+    es: El servidor de correo
+    en: The mail server
+  porque:
+    es: También está fuera.
+    en: It is outside too.
+pistas:
+- es: Es lo que queda si cambias la web y la base de datos.
+  en: It is what remains if you change the website and the database.
+explicacion:
+  es: Lo que menos depende de la técnica.
+  en: What depends least on technology.

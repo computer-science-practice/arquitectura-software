@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- agregado
+enunciado:
+  es: ¿Con quién se habla desde fuera de un **agregado**?
+  en: Whom do you talk to from outside an **aggregate**?
+opciones:
+- texto:
+    es: Con el más pequeño
+    en: The smallest
+  porque:
+    es: No va por tamaños.
+    en: Size does not decide.
+- texto:
+    es: Con la base de datos
+    en: The database
+  porque:
+    es: No es parte del agregado.
+    en: It is not part of the aggregate.
+- texto:
+    es: Con la raíz
+    en: The root
+  correcta: true
+  porque:
+    es: Ella cuida de los demás.
+    en: It looks after the others.
+- texto:
+    es: Con cualquiera de sus objetos, según haga falta
+    en: Any of its objects, as needed
+  porque:
+    es: Se saltarían las reglas.
+    en: The rules would be bypassed.
+pistas:
+- es: Hay uno al mando.
+  en: One is in charge.
+explicacion:
+  es: Así las reglas del grupo se cumplen siempre.
+  en: That way the group's rules are always kept.

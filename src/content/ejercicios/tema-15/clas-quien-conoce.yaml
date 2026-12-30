@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- regla-de-dependencia
+enunciado:
+  es: ¿Está permitida esta dependencia?
+  en: Is this dependency allowed?
+grupos:
+- id: si
+  nombre:
+    es: Permitida
+    en: Allowed
+- id: 'no'
+  nombre:
+    es: Prohibida
+    en: Forbidden
+elementos:
+- texto:
+    es: '`Matricular` usa `AlumnosPostgres`'
+    en: '`Enrol` uses `PostgresStudents`'
+  grupo: 'no'
+  porque:
+    es: Apunta hacia fuera.
+    en: It points outwards.
+- texto:
+    es: '`AlumnosPostgres` usa la clase `Alumno`'
+    en: '`PostgresStudents` uses the `Student` class'
+  grupo: si
+  porque:
+    es: El adaptador conoce el centro.
+    en: The adapter knows the centre.
+- texto:
+    es: '`Alumno` sabe convertirse en JSON'
+    en: '`Student` knows how to turn into JSON'
+  grupo: 'no'
+  porque:
+    es: Es cosa de la web.
+    en: That is the web's business.
+- texto:
+    es: El adaptador web usa el servicio `Matricular`
+    en: The web adapter uses the `Enrol` service
+  grupo: si
+  porque:
+    es: Apunta hacia dentro.
+    en: It points inwards.
+- texto:
+    es: '`Matricular` usa la interfaz `Alumnos`'
+    en: '`Enrol` uses the `Students` interface'
+  grupo: si
+  porque:
+    es: Es un puerto del propio centro.
+    en: It is a port of the centre itself.
+pistas:
+- es: ¿La flecha va hacia dentro?
+  en: Does the arrow point inwards?
+explicacion:
+  es: Usar un puerto propio no es salir del centro.
+  en: Using your own port is not leaving the centre.

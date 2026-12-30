@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- adaptador
+- arquitectura-hexagonal
+enunciado:
+  es: El adaptador web comprueba que no se compren más de 6 entradas. Ahora también se vende por teléfono,
+    con otro adaptador, y alguien compra 20. ¿Qué arreglo es el bueno?
+  en: The web adapter checks that no more than 6 tickets are bought. Now they are also sold by phone,
+    with another adapter, and someone buys 20. What is the right fix?
+opciones:
+- texto:
+    es: Llevar la regla al centro
+    en: Moving the rule to the centre
+  correcta: true
+  porque:
+    es: Valdrá para cualquier entrada.
+    en: It will hold for any input.
+- texto:
+    es: Copiar la regla en el adaptador del teléfono
+    en: Copying the rule into the phone adapter
+  porque:
+    es: El tercero volverá a olvidarla.
+    en: The third one will forget it again.
+- texto:
+    es: Que el teléfono llame a la web
+    en: Having the phone call the website
+  porque:
+    es: Ata dos adaptadores.
+    en: It ties two adapters.
+- texto:
+    es: Ponerla en la base de datos solo para el teléfono
+    en: Putting it in the database just for the phone
+  porque:
+    es: Seguiría repartida.
+    en: It would still be scattered.
+pistas:
+- es: ¿La regla es de la web o del cine?
+  en: Is the rule the website's or the cinema's?
+explicacion:
+  es: Si una regla depende de por dónde se entra, está mal puesta.
+  en: If a rule depends on where you come in, it is badly placed.

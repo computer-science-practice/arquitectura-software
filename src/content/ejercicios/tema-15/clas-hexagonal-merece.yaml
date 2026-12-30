@@ -1,0 +1,59 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- hexagonal-no
+- areas-del-negocio
+enunciado:
+  es: ¿Merece la pena la hexagonal con un modelo con reglas?
+  en: Is hexagonal with a model with rules worth it?
+grupos:
+- id: si
+  nombre:
+    es: Sí
+    en: 'Yes'
+- id: 'no'
+  nombre:
+    es: 'No'
+    en: 'No'
+elementos:
+- texto:
+    es: Una pantalla para editar los textos de ayuda
+    en: A screen for editing the help texts
+  grupo: 'no'
+  porque:
+    es: Guardar y leer.
+    en: Saving and reading.
+- texto:
+    es: El cálculo de primas de una aseguradora, que es su área central
+    en: An insurer's premium calculation, its core area
+  grupo: si
+  porque:
+    es: Muchas reglas y lo más importante.
+    en: Many rules, and the most important thing.
+- texto:
+    es: Las reglas de turnos de un hospital, que cambian con cada convenio
+    en: A hospital's shift rules, which change with each agreement
+  grupo: si
+  porque:
+    es: Muchas reglas que cambian.
+    en: Many changing rules.
+- texto:
+    es: Un prototipo para enseñar mañana
+    en: A prototype to show tomorrow
+  grupo: 'no'
+  porque:
+    es: Se va a tirar.
+    en: It will be thrown away.
+- texto:
+    es: Un programa que copia un archivo cada noche
+    en: A program that copies a file every night
+  grupo: 'no'
+  porque:
+    es: No hay reglas.
+    en: There are no rules.
+pistas:
+- es: ¿Hay reglas que proteger durante años?
+  en: Are there rules to protect for years?
+explicacion:
+  es: Se gasta más donde está el negocio.
+  en: You spend more where the business is.

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- evento-del-negocio
+enunciado:
+  es: ¿Cuándo publica el servicio el evento "curso completo"?
+  en: When does the service publish the "course full" event?
+opciones:
+- texto:
+    es: Antes de guardarlo, para ir más deprisa
+    en: Before saving it, to go faster
+  porque:
+    es: Si falla al guardar, sería mentira.
+    en: If saving fails, it would be a lie.
+- texto:
+    es: Después de guardar el curso
+    en: After saving the course
+  correcta: true
+  porque:
+    es: Primero tiene que ser verdad.
+    en: First it must be true.
+- texto:
+    es: Al arrancar el programa
+    en: When the program starts
+  porque:
+    es: Aún no ha pasado nada.
+    en: Nothing has happened yet.
+- texto:
+    es: Cuando alguien lo pide
+    en: When someone asks
+  porque:
+    es: Un evento no espera a que pregunten.
+    en: An event does not wait to be asked.
+pistas:
+- es: Un evento cuenta algo que ya ha pasado.
+  en: An event tells something that has already happened.
+explicacion:
+  es: El agregado lo produce; el servicio lo guarda y luego lo publica.
+  en: The aggregate produces it; the service saves and then publishes.

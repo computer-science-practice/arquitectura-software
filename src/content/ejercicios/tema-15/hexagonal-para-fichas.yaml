@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- hexagonal-no
+enunciado:
+  es: Una web interna guarda y enseña los teléfonos de la oficina. ¿Qué organización le va?
+  en: An internal website stores and shows the office phone numbers. Which organisation suits it?
+opciones:
+- texto:
+    es: Un agregado con toda la oficina
+    en: An aggregate with the whole office
+  porque:
+    es: No hay reglas de grupo.
+    en: There are no group rules.
+- texto:
+    es: Un guion por operación
+    en: One script per operation
+  correcta: true
+  porque:
+    es: No hay reglas que proteger.
+    en: There are no rules to protect.
+- texto:
+    es: Un servicio por cada persona
+    en: One service per person
+  porque:
+    es: No tiene sentido.
+    en: It makes no sense.
+- texto:
+    es: Hexagonal con doce puertos
+    en: Hexagonal with twelve ports
+  porque:
+    es: Sería papeleo.
+    en: It would be paperwork.
+pistas:
+- es: ¿Qué regla hay que proteger?
+  en: Which rule needs protecting?
+explicacion:
+  es: Lo sencillo también es buen diseño.
+  en: Simple is good design too.

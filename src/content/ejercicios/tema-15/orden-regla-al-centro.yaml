@@ -1,0 +1,28 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- regla-de-dependencia
+- sustituir-poco-a-poco
+- probar-el-centro
+enunciado:
+  es: Una regla importante está dentro de una consulta SQL. Ordena cómo llevarla al centro sin romper
+    nada.
+  en: An important rule is inside an SQL query. Put in order how to take it to the centre without breaking
+    anything.
+pasos:
+- es: Escribir pruebas de lo que hace hoy la consulta
+  en: Write tests of what the query does today
+- es: Escribir la regla en la clase del negocio
+  en: Write the rule in the business class
+- es: Usar la regla nueva y dejar que la consulta solo lea
+  en: Use the new rule and let the query only read
+- es: Pasar las pruebas del primer paso
+  en: Run the tests from the first step
+- es: Escribir pruebas rápidas de la regla, en memoria
+  en: Write fast tests of the rule, in memory
+pistas:
+- es: Antes de mover algo, asegura qué hace.
+  en: Before moving something, make sure what it does.
+explicacion:
+  es: Primero se protege el comportamiento y después se cambia el sitio.
+  en: First you protect the behaviour, then you change the place.

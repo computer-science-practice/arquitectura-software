@@ -1,0 +1,48 @@
+tipo: test
+dificultad: media
+conceptos:
+- regla-de-dependencia
+- puerto
+enunciado:
+  es: ¿Qué problema tiene esta clase del centro?
+  en: What is the problem with this class of the centre?
+figura:
+  java:
+    es: "class AltaDeSocio {\n    private final CorreoSmtp correo = new CorreoSmtp();\n\n    void alta(String\
+      \ email) {\n        if (!email.contains(\"@\")) throw new IllegalArgumentException(email);\n   \
+      \     correo.enviar(email, \"Bienvenida\");\n    }\n}"
+    en: "class SignUp {\n    private final SmtpMail mail = new SmtpMail();\n\n    void signUp(String email)\
+      \ {\n        if (!email.contains(\"@\")) throw new IllegalArgumentException(email);\n        mail.send(email,\
+      \ \"Welcome\");\n    }\n}"
+opciones:
+- texto:
+    es: Le falta una base de datos
+    en: It lacks a database
+  porque:
+    es: No la necesita aquí.
+    en: It does not need one here.
+- texto:
+    es: Conoce y crea un adaptador
+    en: It knows and creates an adapter
+  correcta: true
+  porque:
+    es: Debería recibir una interfaz suya.
+    en: It should receive an interface of its own.
+- texto:
+    es: Comprueba el correo, y eso es de la web
+    en: It checks the email, and that is the web's job
+  porque:
+    es: Es una regla del alta.
+    en: It is a sign-up rule.
+- texto:
+    es: Lanza una excepción
+    en: It throws an exception
+  porque:
+    es: Es normal para un dato malo.
+    en: That is normal for bad data.
+pistas:
+- es: Mira qué hay a la derecha del `new`.
+  en: Look at what is to the right of `new`.
+explicacion:
+  es: Con un puerto `Avisos` en el constructor, se podría probar sin correo.
+  en: With a `Notices` port in the constructor, it could be tested without email.

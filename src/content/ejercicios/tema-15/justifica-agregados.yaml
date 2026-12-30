@@ -1,0 +1,81 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- agregado
+- un-agregado-por-transaccion
+- version-del-agregado
+- evento-del-negocio
+enunciado:
+  es: 'Un club de tenis alquila 8 pistas por horas. Reglas: (1) una pista no se alquila dos veces a la
+    misma hora; (2) cada socio tiene como mucho 3 reservas pendientes; (3) al anular, se avisa al primero
+    de la lista de espera, "en unos minutos". Hoy hay un agregado `Club` con todo, y los domingos la gente
+    recibe errores al reservar pistas **distintas**. Propón agregados, di quién cumple cada regla, qué
+    va con un evento y qué dificultad te queda.'
+  en: 'A tennis club rents 8 courts by the hour. Rules: (1) a court is not rented twice for the same hour;
+    (2) each member has at most 3 pending bookings; (3) on cancelling, the first on the waiting list is
+    told, "within a few minutes". Today there is a `Club` aggregate with everything, and on Sundays people
+    get errors when booking **different** courts. Propose aggregates, say who keeps each rule, what goes
+    with an event and which difficulty remains.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 130
+  max: 230
+criterios:
+- es: Explica los errores de hoy por el agregado demasiado grande
+  en: It explains today's errors by the oversized aggregate
+- es: Propone un agregado que cumpla la regla 1
+  en: It proposes an aggregate that keeps rule 1
+- es: Dice quién cumple la regla 2
+  en: It says who keeps rule 2
+- es: Usa un evento para la lista de espera y lo apoya en "unos minutos"
+  en: It uses an event for the waiting list and supports it with "a few minutes"
+- es: Reconoce que las reglas 1 y 2 están en agregados distintos y propone algo
+  en: It admits that rules 1 and 2 are in different aggregates and proposes something
+ejemplo:
+  es: 'Hoy todas las reservas cambian el mismo agregado, `Club`. Si dos personas reservan a la vez pistas
+    distintas, la segunda lee una versión que ya es vieja y recibe un error. No chocan por la pista, sino
+    por el tamaño.
+
+
+    Haría un agregado `DiaDePista`: una pista en un día, con sus horas. Cumple la regla 1, porque ve todas
+    las horas que puede chocar. El número de versión evita que dos personas se lleven la misma hora.
+
+
+    La regla 2 la cumpliría `ReservasDeSocio`, con las reservas pendientes de una persona.
+
+
+    Al anular, `DiaDePista` produce "hora liberada". Otra parte lo escucha y avisa a la lista de espera.
+    El negocio admite unos minutos, así que no hace falta que sea en la misma transacción.
+
+
+    La dificultad es que reservar toca dos agregados. Primero guardaría la reserva en `ReservasDeSocio`,
+    que dice si llega al límite, y después pediría la hora a `DiaDePista`. Si la hora está ocupada, un
+    evento quita la reserva del socio. Durante unos segundos podría contar una de más. Prefiero eso a
+    que una pista tenga dos dueños: la regla 1 no puede fallar nunca, y la 2 se puede corregir enseguida.'
+  en: 'Today every booking changes the same aggregate, `Club`. If two people book different courts at
+    once, the second reads a version that is already old and gets an error. They do not collide over the
+    court, but over the size.
+
+
+    I would make a `CourtDay` aggregate: one court on one day, with its hours. It keeps rule 1, because
+    it sees every hour that may clash. The version number stops two people from taking the same hour.
+
+
+    Rule 2 would be kept by `MemberBookings`, with one person''s pending bookings.
+
+
+    On cancelling, `CourtDay` produces "hour released". Another part listens and tells the waiting list.
+    The business accepts a few minutes, so it need not be in the same transaction.
+
+
+    The difficulty is that booking touches two aggregates. First I would store the booking in `MemberBookings`,
+    which says whether the limit is reached, and then ask `CourtDay` for the hour. If the hour is taken,
+    an event removes the member''s booking. For a few seconds it might count one too many. I prefer that
+    to a court having two owners: rule 1 can never fail, and rule 2 can be corrected right away.'
+pistas:
+- es: 'Para cada regla: ¿qué datos hay que ver a la vez?'
+  en: 'For each rule: which data must be seen at once?'
+explicacion:
+  es: Coordinar dos agregados con pasos y vuelta atrás es lo que hacen las sagas, del tema 18.
+  en: Coordinating two aggregates with steps and undoing is what sagas do, in topic 18.

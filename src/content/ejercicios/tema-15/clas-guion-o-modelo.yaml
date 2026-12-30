@@ -1,0 +1,52 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- guion-de-transaccion
+- modelo-con-reglas
+enunciado:
+  es: ¿Guion de transacción o modelo con reglas?
+  en: Transaction script or model with rules?
+grupos:
+- id: gui
+  nombre:
+    es: Guion
+    en: Script
+- id: mod
+  nombre:
+    es: Modelo con reglas
+    en: Model with rules
+elementos:
+- texto:
+    es: Apuntar el correo de quien quiere recibir noticias
+    en: Noting the email of someone who wants news
+  grupo: gui
+  porque:
+    es: Casi no hay reglas.
+    en: There are hardly any rules.
+- texto:
+    es: Una partida de ajedrez
+    en: A chess game
+  grupo: mod
+  porque:
+    es: Muchas reglas sobre los mismos datos.
+    en: Many rules on the same data.
+- texto:
+    es: Enseñar los horarios de una tienda
+    en: Showing a shop's opening hours
+  grupo: gui
+  porque:
+    es: Solo se lee.
+    en: It is only read.
+- texto:
+    es: Calcular hipotecas con treinta condiciones que se cruzan
+    en: Working out mortgages with thirty overlapping conditions
+  grupo: mod
+  porque:
+    es: Muchas reglas.
+    en: Many rules.
+pistas:
+- es: ¿Cuántas reglas hay?
+  en: How many rules are there?
+explicacion:
+  es: No hay que usar lo mismo en todo el sistema.
+  en: You do not have to use the same throughout the system.

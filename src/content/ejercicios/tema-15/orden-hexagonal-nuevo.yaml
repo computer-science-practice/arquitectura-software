@@ -1,0 +1,25 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- arquitectura-hexagonal
+- probar-el-centro
+enunciado:
+  es: Ordena cómo hacer un servicio empezando por el centro.
+  en: Put in order how to build a service starting from the centre.
+pasos:
+- es: Escribir las reglas en las clases del negocio
+  en: Write the rules in the business classes
+- es: Escribir el servicio y los puertos que necesita
+  en: Write the service and the ports it needs
+- es: Probarlo con adaptadores en memoria
+  en: Test it with in-memory adapters
+- es: Escribir el adaptador de la base de datos
+  en: Write the database adapter
+- es: Escribir el adaptador web
+  en: Write the web adapter
+pistas:
+- es: Lo de fuera puede esperar.
+  en: The outside can wait.
+explicacion:
+  es: Las reglas funcionan antes de haber elegido la base de datos.
+  en: The rules work before the database has been chosen.

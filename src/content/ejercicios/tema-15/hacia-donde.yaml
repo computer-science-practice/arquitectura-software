@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- regla-de-dependencia
+enunciado:
+  es: ¿Hacia dónde apuntan las dependencias?
+  en: Which way do dependencies point?
+opciones:
+- texto:
+    es: Hacia fuera
+    en: Outwards
+  porque:
+    es: Es al revés.
+    en: It is the other way round.
+- texto:
+    es: En los dos sentidos
+    en: Both ways
+  porque:
+    es: Sería un círculo.
+    en: That would be a circle.
+- texto:
+    es: Hacia la base de datos
+    en: Towards the database
+  porque:
+    es: Eso pasa en muchas capas clásicas.
+    en: That happens in many classic layers.
+- texto:
+    es: Hacia el centro
+    en: Towards the centre
+  correcta: true
+  porque:
+    es: El centro no conoce los adaptadores.
+    en: The centre does not know the adapters.
+pistas:
+- es: ¿Quién puede cambiar sin que el otro se entere?
+  en: Who can change without the other noticing?
+explicacion:
+  es: El adaptador importa el centro, y nunca al revés.
+  en: The adapter imports the centre, never the reverse.

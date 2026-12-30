@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- puerto
+- regla-de-dependencia
+enunciado:
+  es: El centro define `interface Pedidos { List<Pedido> buscar(String condicionSql); }`. No importa nada
+    de la base de datos. ¿Cumple el espíritu de la hexagonal?
+  en: The centre defines `interface Orders { List<Order> find(String sqlCondition); }`. It imports nothing
+    from the database. Does it follow the spirit of hexagonal?
+opciones:
+- texto:
+    es: No, porque debería devolver un `ResultSet`
+    en: No, because it should return a `ResultSet`
+  porque:
+    es: Eso lo empeoraría.
+    en: That would make it worse.
+- texto:
+    es: Sí, porque es una interfaz
+    en: Yes, because it is an interface
+  porque:
+    es: Una interfaz también puede hablar de SQL.
+    en: An interface can speak of SQL too.
+- texto:
+    es: 'No: quien lo llama tiene que saber SQL'
+    en: 'No: whoever calls it must know SQL'
+  correcta: true
+  porque:
+    es: Lo de fuera ha entrado por el texto.
+    en: The outside has come in through the text.
+- texto:
+    es: 'Sí: no hay ningún `import` prohibido, que es lo que cuenta'
+    en: 'Yes: there is no forbidden `import`, which is what counts'
+  porque:
+    es: La regla no es solo de `import`.
+    en: The rule is not only about imports.
+pistas:
+- es: Imagina que mañana los pedidos están en otro servicio.
+  en: Imagine that tomorrow orders are in another service.
+explicacion:
+  es: 'Mejor `pendientesDe(cliente)`: lo que el negocio pregunta.'
+  en: 'Better `pendingFor(customer)`: what the business asks.'

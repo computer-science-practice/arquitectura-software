@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- agregado
+- un-agregado-por-transaccion
+- compromiso
+enunciado:
+  es: 'En esa sala, cada asiento es ya su propio agregado. Aparece una regla nueva: "nadie puede comprar
+    más de 4 asientos **del mismo concierto**". ¿Quién la cumple?'
+  en: 'In a hall, each seat is its own aggregate. A new rule appears: "nobody can buy more than 4 seats
+    **for the same concert**". Who keeps it?'
+opciones:
+- texto:
+    es: Un agregado con las compras de esa persona
+    en: An aggregate with that person's purchases
+  correcta: true
+  porque:
+    es: Es el grupo más pequeño que ve la regla.
+    en: It is the smallest group that sees the rule.
+- texto:
+    es: 'Nadie: es imposible con agregados pequeños'
+    en: 'Nobody: it is impossible with small aggregates'
+  porque:
+    es: Hay uno que la ve.
+    en: There is one that sees it.
+- texto:
+    es: Cada asiento, preguntando a los otros 19 999
+    en: Each seat, asking the other 19,999
+  porque:
+    es: Un asiento no ve los demás.
+    en: A seat does not see the others.
+- texto:
+    es: El concierto entero, como antes
+    en: The whole concert, as before
+  porque:
+    es: Volverían los choques.
+    en: The collisions would return.
+pistas:
+- es: ¿Qué datos hacen falta para comprobarla?
+  en: Which data is needed to check it?
+explicacion:
+  es: Cada regla dice qué tiene que ir junto.
+  en: Each rule tells you what must go together.

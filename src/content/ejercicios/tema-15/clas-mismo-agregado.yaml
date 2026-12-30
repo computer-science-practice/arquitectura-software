@@ -1,0 +1,52 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- agregado
+- un-agregado-por-transaccion
+enunciado:
+  es: Agregado `Carrito`. ¿Tiene que ir dentro?
+  en: '`Cart` aggregate. Does it have to go inside?'
+grupos:
+- id: den
+  nombre:
+    es: Dentro
+    en: Inside
+- id: fue
+  nombre:
+    es: Fuera
+    en: Outside
+elementos:
+- texto:
+    es: El historial de compras del cliente
+    en: The customer's purchase history
+  grupo: fue
+  porque:
+    es: No cambia con el carrito.
+    en: It does not change with the cart.
+- texto:
+    es: 'El cupón aplicado: solo puede haber uno'
+    en: 'The applied coupon: there can be only one'
+  grupo: den
+  porque:
+    es: Es una regla del carrito.
+    en: It is a rule of the cart.
+- texto:
+    es: La ficha completa del producto
+    en: The product's full record
+  grupo: fue
+  porque:
+    es: Vive por su cuenta.
+    en: It lives on its own.
+- texto:
+    es: 'Las cantidades: no se admiten más de 10 de cada cosa'
+    en: 'The quantities: no more than 10 of each thing'
+  grupo: den
+  porque:
+    es: Es una regla del carrito.
+    en: It is a rule of the cart.
+pistas:
+- es: ¿Hace falta para cumplir una regla del carrito?
+  en: Is it needed to keep a rule of the cart?
+explicacion:
+  es: Lo más pequeño que pueda cumplir sus reglas.
+  en: The smallest that can keep its rules.

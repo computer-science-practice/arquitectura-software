@@ -1,0 +1,24 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- version-del-agregado
+enunciado:
+  es: Ana y Luis compran a la vez el asiento 14, el último. Ordena lo que pasa con número de versión.
+  en: Ana and Luis buy seat 14, the last one, at once. Put in order what happens with a version number.
+pasos:
+- es: Los dos leen el viaje, versión 5
+  en: Both read the trip, version 5
+- es: Ana guarda su compra y el viaje pasa a la versión 6
+  en: Ana saves her purchase and the trip becomes version 6
+- es: Luis intenta guardar con la versión 5 y recibe un error
+  en: Luis tries to save with version 5 and gets an error
+- es: El programa vuelve a leer el viaje para Luis
+  en: The program reads the trip again for Luis
+- es: Luis ve que el asiento está ocupado
+  en: Luis sees that the seat is taken
+pistas:
+- es: El segundo se da cuenta al guardar.
+  en: The second one notices on saving.
+explicacion:
+  es: Nadie esperó a nadie, y aun así no se vendió dos veces.
+  en: Nobody waited for anybody, and still it was not sold twice.

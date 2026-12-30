@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- agregado
+- un-agregado-por-transaccion
+enunciado:
+  es: En un pedido, el total **siempre** tiene que ser la suma de sus líneas. ¿Dónde van las líneas?
+  en: In an order, the total must **always** be the sum of its lines. Where do the lines go?
+opciones:
+- texto:
+    es: Cada una en su agregado
+    en: Each in its own aggregate
+  porque:
+    es: Habría ratos en que no cuadran.
+    en: At times they would not match.
+- texto:
+    es: Dentro del agregado `Pedido`
+    en: Inside the `Order` aggregate
+  correcta: true
+  porque:
+    es: Tienen que cuadrar en todo momento.
+    en: They must match at all times.
+- texto:
+    es: En el agregado del cliente
+    en: In the customer's aggregate
+  porque:
+    es: El cliente no cambia con cada línea.
+    en: The customer does not change with each line.
+- texto:
+    es: Fuera de todo agregado
+    en: Outside any aggregate
+  porque:
+    es: Nadie cuidaría de la suma.
+    en: Nobody would look after the sum.
+pistas:
+- es: '"Siempre" es la palabra clave.'
+  en: '"Always" is the key word.'
+explicacion:
+  es: Las líneas se añaden con `pedido.anadir(…)`.
+  en: Lines are added with `order.add(…)`.

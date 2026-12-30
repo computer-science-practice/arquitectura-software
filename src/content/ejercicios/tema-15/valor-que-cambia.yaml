@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- entidad-o-valor
+enunciado:
+  es: Un `record Precio(int euros)` pasa de 20 a 15. ¿Qué se hace?
+  en: A `record Price(int euros)` goes from 20 to 15. What do you do?
+opciones:
+- texto:
+    es: Guardar los dos en el mismo
+    en: Keep both in the same one
+  porque:
+    es: Sería otra cosa.
+    en: That would be something else.
+- texto:
+    es: Cambiar el 20 por un 15 dentro del mismo objeto
+    en: Change the 20 to 15 inside the same object
+  porque:
+    es: El `record` no deja, y otros podrían estar usándolo.
+    en: The `record` does not allow it, and others may be using it.
+- texto:
+    es: Darle un número de identidad
+    en: Give it an identity number
+  porque:
+    es: Un precio no la necesita.
+    en: A price does not need one.
+- texto:
+    es: Crear un `Precio` nuevo con 15
+    en: Create a new `Price` with 15
+  correcta: true
+  porque:
+    es: Un valor no cambia.
+    en: A value does not change.
+pistas:
+- es: Los `record` no tienen `set`.
+  en: A `record` has no `set`.
+explicacion:
+  es: 'Como el número 20: no se convierte en 15.'
+  en: 'Like the number 20: it does not turn into 15.'
