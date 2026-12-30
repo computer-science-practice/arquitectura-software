@@ -1,0 +1,30 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- operacion-repetible
+enunciado:
+  es: '`Caja` guarda los números que ya ha visto. ¿Cuánto vale `total` al final?'
+  en: '`Till` stores the numbers it has seen. What is `total` at the end?'
+figura:
+  java:
+    es: "class Caja {\n    Set<String> vistos = new HashSet<>();\n    int total = 0;\n\n    void cobrar(String\
+      \ numero, int importe) {\n        if (vistos.add(numero)) total += importe;\n    }\n\n    static\
+      \ int prueba() {\n        Caja c = new Caja();\n        c.cobrar(\"A1\", 20);\n        c.cobrar(\"\
+      A1\", 20);\n        c.cobrar(\"A2\", 5);\n        c.cobrar(\"A1\", 20);\n        return c.total;\n\
+      \    }\n}"
+    en: "class Till {\n    Set<String> seen = new HashSet<>();\n    int total = 0;\n\n    void charge(String\
+      \ number, int amount) {\n        if (seen.add(number)) total += amount;\n    }\n\n    static int\
+      \ test() {\n        Till t = new Till();\n        t.charge(\"A1\", 20);\n        t.charge(\"A1\"\
+      , 20);\n        t.charge(\"A2\", 5);\n        t.charge(\"A1\", 20);\n        return t.total;\n \
+      \   }\n}"
+respuestas:
+  es:
+  - '25'
+  en:
+  - '25'
+pistas:
+- es: '`add` devuelve `false` si ya estaba.'
+  en: '`add` returns `false` if it was already there.'
+explicacion:
+  es: A1 se cobra una vez (20) y A2 una vez (5).
+  en: A1 is charged once (20) and A2 once (5).

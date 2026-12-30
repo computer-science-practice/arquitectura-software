@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- operacion-repetible
+enunciado:
+  es: ¿Qué operación es **repetible** (idempotente)?
+  en: Which operation is **repeatable** (idempotent)?
+opciones:
+- texto:
+    es: Enviar un paquete a casa
+    en: Sending a parcel home
+  porque:
+    es: Llegarían tres.
+    en: Three would arrive.
+- texto:
+    es: Poner el teléfono a 600 000 000
+    en: Setting the phone number to 600 000 000
+  correcta: true
+  porque:
+    es: Hacerlo tres veces deja lo mismo.
+    en: Doing it three times leaves the same.
+- texto:
+    es: Sumar un punto a la tarjeta de socia
+    en: Adding a point to the card
+  porque:
+    es: Tres veces son tres puntos.
+    en: Three times is three points.
+- texto:
+    es: Cobrar una cuota
+    en: Charging a fee
+  porque:
+    es: Se cobraría tres veces.
+    en: It would be charged three times.
+pistas:
+- es: 'Hazlo dos veces: ¿cambia algo?'
+  en: 'Do it twice: does anything change?'
+explicacion:
+  es: Las repetibles se pueden reintentar sin miedo.
+  en: Repeatable ones can be retried without fear.

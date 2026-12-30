@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- operacion-repetible
+enunciado:
+  es: ¿Evita el doble cobro cada manera de poner el número?
+  en: Does each way of setting the number prevent the double charge?
+grupos:
+- id: si
+  nombre:
+    es: Lo evita
+    en: Prevents it
+- id: 'no'
+  nombre:
+    es: No lo evita
+    en: Does not prevent it
+elementos:
+- texto:
+    es: Un número al azar en cada intento
+    en: A random number on each try
+  grupo: 'no'
+  porque:
+    es: Parecen dos cobros.
+    en: They look like two charges.
+- texto:
+    es: Un número al azar creado al abrir la página de pago y guardado
+    en: A random number created on opening the payment page and stored
+  grupo: si
+  porque:
+    es: Es el mismo en todos los intentos.
+    en: It is the same on every try.
+- texto:
+    es: El número de cliente
+    en: The customer number
+  grupo: 'no'
+  porque:
+    es: Tampoco dejaría cobrar la compra de mañana.
+    en: It would also block tomorrow's purchase.
+- texto:
+    es: El número del pedido, que no cambia al reintentar
+    en: The order number, which does not change on retrying
+  grupo: si
+  porque:
+    es: El segundo se reconoce.
+    en: The second is recognised.
+- texto:
+    es: La hora exacta en que sale cada petición
+    en: The exact time each request goes out
+  grupo: 'no'
+  porque:
+    es: Cada intento tiene otra.
+    en: Each try has a different one.
+pistas:
+- es: ¿Es igual en los reintentos y distinto en otra compra?
+  en: Is it the same on retries and different for another purchase?
+explicacion:
+  es: Tiene que cumplir las dos cosas.
+  en: It must meet both.

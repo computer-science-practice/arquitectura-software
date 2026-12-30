@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- llamada-que-espera
+enunciado:
+  es: Al comprar una entrada de teatro, ¿qué llamada tiene que **esperar** la respuesta antes de confirmar?
+  en: When buying a theatre ticket, which call must **wait** for the answer before confirming?
+opciones:
+- texto:
+    es: La que comprueba si la butaca está libre
+    en: The one checking whether the seat is free
+  correcta: true
+  porque:
+    es: Sin eso no se puede confirmar.
+    en: Without that you cannot confirm.
+- texto:
+    es: La que suma puntos en la tarjeta de socia
+    en: The one adding points to the member's card
+  porque:
+    es: Puede hacerse después.
+    en: It can be done later.
+- texto:
+    es: La que avisa al departamento de estadística
+    en: The one telling the statistics department
+  porque:
+    es: Puede hacerse después.
+    en: It can be done later.
+- texto:
+    es: La que envía el correo con la entrada
+    en: The one sending the ticket by email
+  porque:
+    es: Puede salir después.
+    en: It can go out later.
+pistas:
+- es: ¿Qué necesitas saber para decir "comprada"?
+  en: What do you need to know to say "bought"?
+explicacion:
+  es: Se espera solo lo que hace falta para seguir.
+  en: You wait only for what you need to go on.

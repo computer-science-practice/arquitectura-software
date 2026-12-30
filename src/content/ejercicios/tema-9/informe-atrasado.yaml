@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- coherencia-final
+- compromiso
+enunciado:
+  es: El informe de ventas se calcula en otro servicio y va dos minutos por detrás. La dirección pide
+    que sea exacto al segundo, lo que obligaría a que cada venta esperase al informe. ¿Qué contestas?
+  en: The sales report is worked out in another service and is two minutes behind. Management asks for
+    it to be exact to the second, which would make each sale wait for the report. What do you answer?
+opciones:
+- texto:
+    es: Que lo mejor es quitar el informe del sistema
+    en: That it is best to remove the report from the system
+  porque:
+    es: Es útil con dos minutos de retraso.
+    en: It is useful two minutes late.
+- texto:
+    es: Que se hará, porque la coherencia es lo primero
+    en: That it will be done, because consistency comes first
+  porque:
+    es: Depende del dato.
+    en: It depends on the data.
+- texto:
+    es: Que se frenaría la venta para ganar dos minutos
+    en: That it would slow sales to gain two minutes
+  correcta: true
+  porque:
+    es: Se pone el precio sobre la mesa.
+    en: The price is put on the table.
+- texto:
+    es: Que es imposible en cualquier sistema distribuido
+    en: That it is impossible in any distributed system
+  porque:
+    es: Es posible, pero caro.
+    en: It is possible, but expensive.
+pistas:
+- es: ¿Qué se pierde y quién lo nota?
+  en: What is lost and who notices?
+explicacion:
+  es: La pregunta útil es "¿qué decidirías distinto con esos dos minutos?".
+  en: The useful question is "what would you decide differently with those two minutes?".

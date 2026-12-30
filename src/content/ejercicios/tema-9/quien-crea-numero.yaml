@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- operacion-repetible
+enunciado:
+  es: ¿Quién tiene que crear el número de operación para que evite cobros dobles?
+  en: Who must create the operation number for it to prevent double charges?
+opciones:
+- texto:
+    es: Quien pide el cobro, antes del primer intento
+    en: Whoever requests the charge, before the first try
+  correcta: true
+  porque:
+    es: Así los dos intentos llevan el mismo.
+    en: That way both tries carry the same one.
+- texto:
+    es: La red, al entregar cada uno de los mensajes
+    en: The network, on delivering each message
+  porque:
+    es: La red no sabe cuáles son iguales.
+    en: The network does not know which are the same.
+- texto:
+    es: Quien cobra, cuando le llega cada petición
+    en: Whoever charges, as each request arrives
+  porque:
+    es: Cada intento tendría otro.
+    en: Each try would have a different one.
+- texto:
+    es: Quien pide el cobro, uno nuevo en cada intento
+    en: Whoever requests it, a new one on each try
+  porque:
+    es: No se reconocerían.
+    en: They would not be recognised.
+pistas:
+- es: ¿Quién sabe que es la misma compra?
+  en: Who knows that it is the same purchase?
+explicacion:
+  es: El número identifica la compra, no la petición.
+  en: The number identifies the purchase, not the request.

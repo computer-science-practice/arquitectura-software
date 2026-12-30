@@ -1,0 +1,66 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- precio-de-distribuir
+- sistema-distribuido
+enunciado:
+  es: Al pasar de un programa a varios, ¿se gana o se pierde?
+  en: When going from one program to several, is it gained or lost?
+grupos:
+- id: gan
+  nombre:
+    es: Se gana
+    en: Gained
+- id: pie
+  nombre:
+    es: Se pierde
+    en: Lost
+elementos:
+- texto:
+    es: Que el resto siga si una parte se cae
+    en: The rest carrying on if one part goes down
+  grupo: gan
+  porque:
+    es: Si está preparado.
+    en: If it is prepared.
+- texto:
+    es: Tener una sola cosa que vigilar
+    en: Having a single thing to look after
+  grupo: pie
+  porque:
+    es: Ahora hay varias.
+    en: Now there are several.
+- texto:
+    es: Una transacción para todos los datos
+    en: One transaction for all data
+  grupo: pie
+  porque:
+    es: Ya no están en la misma base.
+    en: It is no longer in one database.
+- texto:
+    es: Publicar una parte sola
+    en: Releasing one part alone
+  grupo: gan
+  porque:
+    es: Son programas distintos.
+    en: They are different programs.
+- texto:
+    es: Ampliar solo la parte que hace falta
+    en: Enlarging only the part that needs it
+  grupo: gan
+  porque:
+    es: Cada una va por su cuenta.
+    en: Each goes its own way.
+- texto:
+    es: Llamadas que nunca fallan
+    en: Calls that never fail
+  grupo: pie
+  porque:
+    es: Ahora hay red.
+    en: Now there is a network.
+pistas:
+- es: ¿Lo tenía el monolito?
+  en: Did the monolith have it?
+explicacion:
+  es: 'Todo tiene un precio: hay que saber si compensa.'
+  en: 'Everything has a price: you must know whether it is worth it.'

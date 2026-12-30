@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tiempo-limite
+enunciado:
+  es: ¿Qué es un tiempo límite?
+  en: What is a timeout?
+opciones:
+- texto:
+    es: La hora a la que se publica una versión
+    en: The time at which a version is released
+  porque:
+    es: No tiene que ver.
+    en: It is unrelated.
+- texto:
+    es: Lo mínimo que tiene que tardar una llamada
+    en: The least a call must take
+  porque:
+    es: Es un máximo.
+    en: It is a maximum.
+- texto:
+    es: Lo máximo que se espera una respuesta
+    en: The longest an answer is waited for
+  correcta: true
+  porque:
+    es: Pasado ese tiempo, se deja de esperar.
+    en: After that time, you stop waiting.
+- texto:
+    es: Lo que tarda en apagarse un servicio
+    en: How long a service takes to switch off
+  porque:
+    es: No tiene que ver.
+    en: It is unrelated.
+pistas:
+- es: ¿Hasta cuándo esperas?
+  en: How long do you wait?
+explicacion:
+  es: Sin él, se puede esperar para siempre.
+  en: Without it, you may wait forever.

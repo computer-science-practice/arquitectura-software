@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- fallo-parcial
+- tiempo-limite
+enunciado:
+  es: Una web de alquiler de pisos pide el mapa a otro servicio, con un tiempo límite de 800 ms. Hoy el
+    mapa está caído. ¿Qué diseño molesta menos a quien busca piso?
+  en: A flat rental website asks another service for the map, with an 800 ms timeout. Today the map is
+    down. Which design bothers flat hunters least?
+opciones:
+- texto:
+    es: Enseñar los pisos ya y un hueco donde iría el mapa
+    en: Show the flats at once and a gap where the map would go
+  correcta: true
+  porque:
+    es: Lo principal no espera a lo accesorio.
+    en: The main thing does not wait for the extra.
+- texto:
+    es: Quitar el tiempo límite hasta que el mapa vuelva
+    en: Remove the timeout until the map is back
+  porque:
+    es: Se quedarían esperando.
+    en: They would be left waiting.
+- texto:
+    es: Esperar 800 ms y enseñar una página de error
+    en: Wait 800 ms and show an error page
+  porque:
+    es: Los pisos sí se podían ver.
+    en: The flats could be shown.
+- texto:
+    es: Reintentar el mapa hasta que conteste y seguir
+    en: Retry the map until it answers and then go on
+  porque:
+    es: Puede tardar horas.
+    en: It may take hours.
+pistas:
+- es: ¿Qué ha venido a ver esa persona?
+  en: What has that person come to see?
+explicacion:
+  es: El fallo parcial se nota solo en una esquina.
+  en: The partial failure shows only in a corner.

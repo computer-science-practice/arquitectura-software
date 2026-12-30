@@ -1,0 +1,35 @@
+tipo: test
+dificultad: baja
+conceptos:
+- cambiar-lo-que-se-envia
+enunciado:
+  es: Un servicio quiere enviar también la edad. Otros tres servicios aún no la conocen. ¿Qué cambio no
+    rompe nada?
+  en: A service wants to send the age too. Three other services do not know about it yet. Which change
+    breaks nothing?
+opciones:
+- texto:
+    es: Cambiar `nombre` por `nombreYEdad`
+    en: Changing `name` to `nameAndAge`
+  porque:
+    es: Los otros buscan `nombre`.
+    en: The others look for `name`.
+- texto:
+    es: Quitar `ciudad` para hacer sitio
+    en: Removing `city` to make room
+  porque:
+    es: Alguien la usa.
+    en: Someone uses it.
+- texto:
+    es: Añadir el campo `edad` y dejar los demás
+    en: Adding the `age` field and leaving the others
+  correcta: true
+  porque:
+    es: Quien no lo conoce, no lo mira.
+    en: Those who do not know it ignore it.
+pistas:
+- es: ¿Qué buscan los que no se han actualizado?
+  en: What do those not updated look for?
+explicacion:
+  es: Se añade; no se quita ni se cambia de nombre de golpe.
+  en: You add; you do not remove or rename all at once.

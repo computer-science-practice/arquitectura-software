@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- precio-de-distribuir
+enunciado:
+  es: Un equipo separa Impresión de facturas en un servicio. Tres meses después no se ha ampliado ni publicado
+    aparte ni una vez, y ha fallado dos por la red. ¿Qué es lo razonable?
+  en: A team separates Invoice printing into a service. Three months later it has not been enlarged or
+    released separately even once, and has failed twice because of the network. What is reasonable?
+opciones:
+- texto:
+    es: Volver a meterlo en el programa
+    en: Put it back into the program
+  correcta: true
+  porque:
+    es: No ha usado ninguna ventaja.
+    en: It has used none of the advantages.
+- texto:
+    es: 'Dejarlo: deshacer un servicio es un fracaso'
+    en: 'Leave it: undoing a service is a failure'
+  porque:
+    es: Es corregir con datos.
+    en: It is correcting with facts.
+- texto:
+    es: Partirlo en dos servicios más pequeños
+    en: Split it into two smaller services
+  porque:
+    es: Más red para nada.
+    en: More network for nothing.
+- texto:
+    es: Separar también el resto, para igualar
+    en: Separate the rest too, to match
+  porque:
+    es: Más precio sin motivo.
+    en: More price without a reason.
+pistas:
+- es: ¿Qué ha dado a cambio de lo que cuesta?
+  en: What has it given in return for its cost?
+explicacion:
+  es: Una decisión de arquitectura se puede revisar.
+  en: An architecture decision can be reviewed.

@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- operacion-repetible
+enunciado:
+  es: ¿Se puede repetir sin que cambie el resultado?
+  en: Can it be repeated without changing the result?
+grupos:
+- id: si
+  nombre:
+    es: Sí
+    en: 'Yes'
+- id: 'no'
+  nombre:
+    es: 'No'
+    en: 'No'
+elementos:
+- texto:
+    es: Marcar un pedido como enviado
+    en: Marking an order as sent
+  grupo: si
+  porque:
+    es: Ya lo estaba.
+    en: It already was.
+- texto:
+    es: Borrar la foto número 12
+    en: Deleting photo number 12
+  grupo: si
+  porque:
+    es: Sigue borrada.
+    en: It is still deleted.
+- texto:
+    es: Consultar un saldo
+    en: Looking up a balance
+  grupo: si
+  porque:
+    es: Mirar no cambia nada.
+    en: Looking changes nothing.
+- texto:
+    es: Sacar 50 € del cajero
+    en: Withdrawing 50 € from the cash machine
+  grupo: 'no'
+  porque:
+    es: Dos veces son 100 €.
+    en: Twice is 100 €.
+- texto:
+    es: Añadir una línea al final de un archivo
+    en: Adding a line at the end of a file
+  grupo: 'no'
+  porque:
+    es: Habría dos.
+    en: There would be two.
+pistas:
+- es: Imagina que se hace dos veces seguidas.
+  en: Imagine it is done twice in a row.
+explicacion:
+  es: Poner y borrar suelen ser repetibles; sumar y añadir, no.
+  en: Setting and deleting are usually repeatable; adding is not.

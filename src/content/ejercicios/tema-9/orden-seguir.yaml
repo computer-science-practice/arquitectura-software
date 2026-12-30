@@ -1,0 +1,22 @@
+tipo: ordenar
+dificultad: baja
+conceptos:
+- seguir-una-peticion
+enunciado:
+  es: Una compra tarda demasiado y quieres saber dónde. Ordena.
+  en: A purchase takes too long and you want to know where. Put it in order.
+pasos:
+- es: La compra entra y se le pone un número
+  en: The purchase comes in and gets a number
+- es: Cada servicio apunta el número y la hora
+  en: Each service notes the number and the time
+- es: Buscas ese número en todos los registros
+  en: You look that number up in every log
+- es: Ves qué servicio tardó más
+  en: You see which service took longest
+pistas:
+- es: El número tiene que estar desde el principio.
+  en: The number must be there from the start.
+explicacion:
+  es: Si no se puso al entrar, ya no se puede añadir.
+  en: If it was not set on entry, it can no longer be added.

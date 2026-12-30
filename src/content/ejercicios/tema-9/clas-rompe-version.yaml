@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- cambiar-lo-que-se-envia
+enunciado:
+  es: Otros servicios, sin actualizar, leen tus mensajes. ¿Los rompe este cambio?
+  en: Other services, not updated, read your messages. Does this change break them?
+grupos:
+- id: 'no'
+  nombre:
+    es: No los rompe
+    en: Does not break them
+- id: si
+  nombre:
+    es: Los rompe
+    en: Breaks them
+elementos:
+- texto:
+    es: Poner los campos en otro orden, si se leen por su nombre
+    en: Putting the fields in another order, if they are read by name
+  grupo: 'no'
+  porque:
+    es: El orden no importa.
+    en: The order does not matter.
+- texto:
+    es: Enviar el precio en céntimos y no en euros, en el mismo campo
+    en: Sending the price in cents instead of euros, in the same field
+  grupo: si
+  porque:
+    es: Cobrarían cien veces más.
+    en: They would charge a hundred times more.
+- texto:
+    es: Añadir un campo nuevo
+    en: Adding a new field
+  grupo: 'no'
+  porque:
+    es: No lo miran.
+    en: They ignore it.
+- texto:
+    es: Cambiar la fecha de "2027-03-01" a "1 de marzo"
+    en: Changing the date from "2027-03-01" to "1 March"
+  grupo: si
+  porque:
+    es: No sabrían leerla.
+    en: They could not read it.
+- texto:
+    es: Quitar un campo que leen
+    en: Removing a field they read
+  grupo: si
+  porque:
+    es: Lo buscan y no está.
+    en: They look for it and it is gone.
+pistas:
+- es: Ponte en el lugar de quien no ha cambiado nada.
+  en: Put yourself in the place of someone who has changed nothing.
+explicacion:
+  es: 'El cambio de céntimos es el peor: no da error.'
+  en: 'The cents change is the worst: it gives no error.'

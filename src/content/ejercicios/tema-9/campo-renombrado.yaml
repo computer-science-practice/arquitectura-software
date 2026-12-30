@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- cambiar-lo-que-se-envia
+enunciado:
+  es: Hay que cambiar el nombre de un campo que leen cuatro servicios de otros equipos. ¿Cuál es el camino
+    sin cortes?
+  en: A field read by four services from other teams must be renamed. What is the way without outages?
+opciones:
+- texto:
+    es: Enviar los dos nombres hasta que nadie use el viejo
+    en: Send both names until nobody uses the old one
+  correcta: true
+  porque:
+    es: Cada equipo cambia cuando puede.
+    en: Each team changes when it can.
+- texto:
+    es: Avisar por correo y cambiarlo el lunes a las nueve
+    en: Announce by email and change it on Monday at nine
+  porque:
+    es: Los cuatro tendrían que publicar a esa hora.
+    en: All four would have to release at that time.
+- texto:
+    es: Apagar los cuatro servicios mientras se cambia
+    en: Switch off all four services during the change
+  porque:
+    es: Es un corte.
+    en: That is an outage.
+- texto:
+    es: Cambiarlo y que los demás lo arreglen cuando falle
+    en: Change it and let the others fix it when it fails
+  porque:
+    es: Se cae lo suyo.
+    en: Their part goes down.
+pistas:
+- es: ¿Se pueden publicar los cinco en el mismo instante?
+  en: Can all five be released at the same instant?
+explicacion:
+  es: Se paga con enviar un dato repetido durante unas semanas.
+  en: The price is sending repeated data for a few weeks.

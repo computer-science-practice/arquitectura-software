@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- seguir-una-peticion
+enunciado:
+  es: 'Cinco servicios se llaman en fila: A, B, C, D y E. Todos apuntan el identificador, pero C crea
+    uno nuevo en vez de pasar el que recibe. ¿Qué se puede seguir?'
+  en: 'Five services call each other in a row: A, B, C, D and E. All note the identifier, but C creates
+    a new one instead of passing on the one it receives. What can be followed?'
+opciones:
+- texto:
+    es: Nada, ni siquiera entre A y B
+    en: Nothing, not even between A and B
+  porque:
+    es: Esos dos comparten número.
+    en: Those two share a number.
+- texto:
+    es: 'Dos trozos sueltos: hasta B y desde C'
+    en: 'Two loose pieces: up to B and from C'
+  correcta: true
+  porque:
+    es: Nada une los dos números.
+    en: Nothing links the two numbers.
+- texto:
+    es: Todo menos lo de C, que es el que falla
+    en: Everything except C, which is the one failing
+  porque:
+    es: D y E llevan el número de C.
+    en: D and E carry C's number.
+- texto:
+    es: Todo, porque los cinco lo apuntan
+    en: Everything, because all five note it
+  porque:
+    es: No apuntan el mismo.
+    en: They do not note the same one.
+pistas:
+- es: ¿Qué número recibe D?
+  en: Which number does D get?
+explicacion:
+  es: Basta uno que no lo pase para romper el rastro.
+  en: One not passing it on is enough to break the trail.

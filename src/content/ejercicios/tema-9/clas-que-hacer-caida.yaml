@@ -1,0 +1,63 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- fallo-parcial
+- llamada-que-espera
+enunciado:
+  es: Al comprar, un servicio no contesta. ¿Qué hace la tienda en cada caso?
+  en: While buying, a service does not answer. What does the shop do in each case?
+grupos:
+- id: seg
+  nombre:
+    es: Seguir sin él
+    en: Carry on without it
+- id: lue
+  nombre:
+    es: Dejarlo para después
+    en: Leave it for later
+- id: par
+  nombre:
+    es: No vender
+    en: Not sell
+elementos:
+- texto:
+    es: El que recomienda productos parecidos
+    en: The one recommending similar products
+  grupo: seg
+  porque:
+    es: La compra no lo necesita.
+    en: The purchase does not need it.
+- texto:
+    es: El que manda la factura por correo
+    en: The one emailing the invoice
+  grupo: lue
+  porque:
+    es: Hay que hacerlo, pero no ya.
+    en: It must be done, but not now.
+- texto:
+    es: El que enseña las fotos en grande
+    en: The one showing large photos
+  grupo: seg
+  porque:
+    es: Se puede comprar sin ellas.
+    en: You can buy without them.
+- texto:
+    es: El que dice si queda alguno
+    en: The one that says whether any is left
+  grupo: par
+  porque:
+    es: Se vendería lo que no hay.
+    en: You would sell what you do not have.
+- texto:
+    es: El que cobra, en una tienda que solo entrega lo pagado
+    en: The one that charges, in a shop that only delivers what is paid
+  grupo: par
+  porque:
+    es: Sin cobro no hay venta.
+    en: No charge, no sale.
+pistas:
+- es: ¿Hace falta ahora, hace falta algún día o no hace falta?
+  en: Is it needed now, needed some day or not needed?
+explicacion:
+  es: Esto lo decide el negocio, y antes de que pase.
+  en: This is decided by the business, and before it happens.

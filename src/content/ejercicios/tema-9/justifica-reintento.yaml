@@ -1,0 +1,42 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- operacion-repetible
+- no-saber-que-paso
+enunciado:
+  es: 'Una tienda no recibe respuesta al pedir un cobro. Una compañera propone: "Lo pedimos otra vez y
+    listo". Explica qué puede pasar y qué añadirías.'
+  en: 'A shop gets no answer when requesting a charge. A colleague proposes: "Let''s just ask again".
+    Explain what may happen and what you would add.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 40
+  max: 90
+criterios:
+- es: Dice que quizá el primer cobro sí se hizo
+  en: It says the first charge may have been made
+- es: Propone un número de operación
+  en: It proposes an operation number
+- es: Explica qué hace quien cobra al ver un número repetido
+  en: It explains what the charger does on seeing a repeated number
+ejemplo:
+  es: 'Que no llegue la respuesta no quiere decir que no se haya cobrado. Quizá se cobró y lo que se perdió
+    fue la respuesta. Si lo pedimos otra vez, la clienta pagaría dos veces.
+
+
+    Yo pondría un número a cada compra antes de pedir el cobro. Al repetir, enviaríamos el mismo número.
+    Quien cobra mira si ya lo tiene apuntado: si es así, no cobra y contesta lo mismo que la primera vez.'
+  en: 'Getting no answer does not mean it was not charged. Perhaps it was, and what was lost was the answer.
+    If we ask again, the customer would pay twice.
+
+
+    I would give each purchase a number before requesting the charge. When repeating, we would send the
+    same number. The charger checks whether it is already noted: if so, it does not charge and gives the
+    same answer as the first time.'
+pistas:
+- es: ¿Qué mensaje se pudo perder?
+  en: Which message may have been lost?
+explicacion:
+  es: Con el número, repetir deja de dar miedo.
+  en: With the number, repeating is no longer frightening.

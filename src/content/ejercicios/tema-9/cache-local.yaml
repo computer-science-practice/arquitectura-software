@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- latencia-de-la-red
+- coherencia-final
+enunciado:
+  es: Para no llamar a Tarifas 5000 veces por segundo, Billetes guarda una copia de los precios y la renueva
+    cada diez minutos. ¿Qué se paga?
+  en: To avoid calling Fares 5000 times a second, Tickets keeps a copy of prices and refreshes it every
+    ten minutes. What is the price?
+opciones:
+- texto:
+    es: Que se puede vender con un precio de hace un rato
+    en: It may sell at a price from a while ago
+  correcta: true
+  porque:
+    es: Coherencia final de diez minutos.
+    en: Ten-minute eventual consistency.
+- texto:
+    es: Que Billetes se para del todo cada vez que cae Tarifas
+    en: Tickets stops whenever Fares goes down
+  porque:
+    es: 'Al revés: tiene su copia.'
+    en: 'The other way round: it has its copy.'
+- texto:
+    es: 'Nada: es siempre mejor tener una copia'
+    en: 'Nothing: having a copy is always better'
+  porque:
+    es: Tiene un precio.
+    en: It has a price.
+- texto:
+    es: Que cada venta tarda diez minutos en hacerse
+    en: Each sale takes ten minutes to be made
+  porque:
+    es: La copia es instantánea.
+    en: The copy is instant.
+pistas:
+- es: ¿Qué pasa si el precio cambia ahora mismo?
+  en: What happens if the price changes right now?
+explicacion:
+  es: Compensa si el negocio acepta esos diez minutos. Hay que preguntarlo.
+  en: It is worth it if the business accepts those ten minutes. You have to ask.

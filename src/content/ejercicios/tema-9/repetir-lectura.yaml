@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- operacion-repetible
+- no-saber-que-paso
+enunciado:
+  es: Ante un tiempo agotado, un equipo reintenta **todo** automáticamente. ¿Qué parte de su sistema puede
+    hacerlo sin cambiar nada?
+  en: On a timeout, a team automatically retries **everything**. Which part of its system can do so without
+    any change?
+opciones:
+- texto:
+    es: Las consultas y las que ponen un valor fijo
+    en: Queries and those that set a fixed value
+  correcta: true
+  porque:
+    es: Ya son repetibles.
+    en: They are already repeatable.
+- texto:
+    es: Las que crean pedidos, si se hacen de noche
+    en: Those that create orders, if done at night
+  porque:
+    es: La hora no evita duplicados.
+    en: The time does not prevent duplicates.
+- texto:
+    es: Las que cobran, si el importe es pequeño
+    en: Those that charge, if the amount is small
+  porque:
+    es: Dos cobros pequeños también molestan.
+    en: Two small charges are a nuisance too.
+- texto:
+    es: Todas, siempre que se reintente una sola vez
+    en: All, as long as it retries only once
+  porque:
+    es: Con un reintento ya hay dos.
+    en: With one retry there are already two.
+pistas:
+- es: ¿Cuáles dejan lo mismo si se hacen dos veces?
+  en: Which leave the same if done twice?
+explicacion:
+  es: Las demás necesitan un número de operación.
+  en: The others need an operation number.

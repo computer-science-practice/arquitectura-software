@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- coherencia-final
+enunciado:
+  es: Cambias tu foto y durante unos segundos algunos amigos ven la antigua. Luego todos ven la nueva.
+    ¿Cómo se llama?
+  en: You change your photo and for a few seconds some friends see the old one. Then everyone sees the
+    new one. What is it called?
+opciones:
+- texto:
+    es: Coherencia final
+    en: Eventual consistency
+  correcta: true
+  porque:
+    es: Acaban coincidiendo.
+    en: They end up matching.
+- texto:
+    es: Tiempo límite
+    en: Timeout
+  porque:
+    es: Nadie ha dejado de esperar.
+    en: Nobody has stopped waiting.
+- texto:
+    es: Fallo parcial
+    en: Partial failure
+  porque:
+    es: No ha fallado nada.
+    en: Nothing has failed.
+- texto:
+    es: Operación repetible
+    en: Repeatable operation
+  porque:
+    es: Habla de hacer algo varias veces.
+    en: That is about doing something several times.
+pistas:
+- es: Al principio no coinciden; al final, sí.
+  en: At first they do not match; in the end they do.
+explicacion:
+  es: Para una foto no importa. Para un saldo, quizá sí.
+  en: For a photo it does not matter. For a balance, it may.

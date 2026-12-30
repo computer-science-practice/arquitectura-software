@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- no-saber-que-paso
+enunciado:
+  es: Pides un cobro por la red y no llega ninguna respuesta. ¿Qué sabes?
+  en: You request a charge over the network and no answer arrives. What do you know?
+opciones:
+- texto:
+    es: Que se ha cobrado
+    en: That it was charged
+  porque:
+    es: Quizá la petición no llegó.
+    en: Perhaps the request never arrived.
+- texto:
+    es: Que el servicio de cobro está apagado
+    en: That the service is off
+  porque:
+    es: Quizá solo va lento.
+    en: Perhaps it is only slow.
+- texto:
+    es: 'Nada: quizá se cobró y quizá no'
+    en: 'Nothing: it may have been charged or not'
+  correcta: true
+  porque:
+    es: Se pudo perder la petición o la respuesta.
+    en: The request or the answer may have been lost.
+- texto:
+    es: Que no se ha cobrado
+    en: That it was not charged
+  porque:
+    es: Quizá se perdió solo la respuesta.
+    en: Perhaps only the answer was lost.
+pistas:
+- es: ¿Qué mensaje se ha perdido?
+  en: Which message was lost?
+explicacion:
+  es: Es el caso más difícil de los sistemas distribuidos.
+  en: It is the hardest case in distributed systems.

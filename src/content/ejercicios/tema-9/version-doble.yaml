@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- cambiar-lo-que-se-envia
+- facilidad-de-publicar
+enunciado:
+  es: Se publica una versión nueva de Precios en sus tres copias, una a una. Tarda diez minutos. ¿Qué
+    tiene que soportar mientras tanto quien llama a Precios?
+  en: A new version of Prices is released on its three copies, one by one. It takes ten minutes. What
+    must whoever calls Prices cope with meanwhile?
+opciones:
+- texto:
+    es: Respuestas de la versión vieja y de la nueva
+    en: Answers from the old version and the new one
+  correcta: true
+  porque:
+    es: Depende de qué copia conteste.
+    en: It depends on which copy answers.
+- texto:
+    es: 'Nada: las tres copias cambian a la vez'
+    en: 'Nothing: all three copies change at once'
+  porque:
+    es: Van una a una.
+    en: They go one by one.
+- texto:
+    es: Tres respuestas distintas por cada petición
+    en: Three different answers per request
+  porque:
+    es: Contesta una sola copia.
+    en: Only one copy answers.
+- texto:
+    es: Diez minutos sin ninguna respuesta de Precios
+    en: Ten minutes without any answer from Prices
+  porque:
+    es: Siempre quedan copias en marcha.
+    en: There are always copies running.
+pistas:
+- es: ¿Qué copias hay en el minuto cinco?
+  en: Which copies are there at minute five?
+explicacion:
+  es: Por eso un cambio tiene que entenderse con el código de antes.
+  en: That is why a change must get along with the earlier code.

@@ -1,0 +1,57 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- datos-de-mas
+- llamadas-pequenas
+enunciado:
+  es: Avisos necesita correo e idioma de 100 personas. ¿Qué tal es cada forma de pedirlos por la red?
+  en: Notices needs the email and language of 100 people. How good is each way of asking for them over
+    the network?
+grupos:
+- id: bie
+  nombre:
+    es: Bien
+    en: Good
+- id: peq
+  nombre:
+    es: Muchas llamadas
+    en: Many calls
+- id: mas
+  nombre:
+    es: Datos de más
+    en: Extra data
+elementos:
+- texto:
+    es: 100 llamadas, una por persona
+    en: 100 calls, one per person
+  grupo: peq
+  porque:
+    es: Se suman las esperas.
+    en: The waits add up.
+- texto:
+    es: Una llamada que devuelve 100 correos con su idioma
+    en: One call returning 100 emails with their language
+  grupo: bie
+  porque:
+    es: Lo justo, de una vez.
+    en: Just enough, all at once.
+- texto:
+    es: 200 llamadas, una por cada dato
+    en: 200 calls, one per piece of data
+  grupo: peq
+  porque:
+    es: Se suman las esperas.
+    en: The waits add up.
+- texto:
+    es: Una llamada que devuelve las 100 fichas completas, con foto
+    en: One call returning all 100 full records, with photo
+  grupo: mas
+  porque:
+    es: No usa casi nada.
+    en: It uses hardly any of it.
+pistas:
+- es: ¿Cuántos viajes? ¿Cuánto sobra en cada uno?
+  en: How many trips? How much is left over in each?
+explicacion:
+  es: Ni un viaje por dato, ni un camión para una carta.
+  en: Neither one trip per item, nor a lorry for one letter.

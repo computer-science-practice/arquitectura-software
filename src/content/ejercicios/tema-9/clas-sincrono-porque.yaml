@@ -1,0 +1,59 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- llamada-que-espera
+- quantum-de-arquitectura
+enunciado:
+  es: Una farmacia por internet. ¿Llamar y esperar, o dejar un mensaje?
+  en: An online pharmacy. Call and wait, or leave a message?
+grupos:
+- id: esp
+  nombre:
+    es: Esperar
+    en: Wait
+- id: men
+  nombre:
+    es: Mensaje
+    en: Message
+elementos:
+- texto:
+    es: Contar cuántas cajas se venden al mes
+    en: Counting how many boxes are sold per month
+  grupo: men
+  porque:
+    es: Nadie espera ese dato.
+    en: Nobody is waiting for that data.
+- texto:
+    es: Comprobar que la receta es válida antes de vender
+    en: Checking the prescription is valid before selling
+  grupo: esp
+  porque:
+    es: Decide si se vende.
+    en: It decides whether to sell.
+- texto:
+    es: Avisar al médico de que ya se ha recogido
+    en: Telling the doctor it has been collected
+  grupo: men
+  porque:
+    es: Puede enterarse más tarde.
+    en: They can find out later.
+- texto:
+    es: Mirar si el medicamento choca con otro que toma la paciente
+    en: Checking whether the medicine clashes with another the patient takes
+  grupo: esp
+  porque:
+    es: No se puede entregar sin saberlo.
+    en: It cannot be handed over without knowing.
+- texto:
+    es: Pedir al almacén que reponga lo vendido
+    en: Asking the warehouse to restock what was sold
+  grupo: men
+  porque:
+    es: No afecta a esta venta.
+    en: It does not affect this sale.
+pistas:
+- es: ¿Se puede entregar sin esa respuesta?
+  en: Can it be handed over without that answer?
+explicacion:
+  es: 'Cada espera une dos servicios: conviene que tenga un motivo.'
+  en: 'Each wait ties two services: it is best if it has a reason.'

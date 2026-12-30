@@ -1,0 +1,58 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- llamada-que-espera
+- coherencia-final
+- fallo-parcial
+enunciado:
+  es: 'En una academia, al matricularse hay que: comprobar que queda plaza, cobrar, enviar los apuntes
+    por correo y avisar al profesor. Cada cosa está en un servicio. Decide cuáles esperas y cuáles dejas
+    como mensaje, y explica qué pasa si cada una está caída.'
+  en: 'At a school, enrolling requires: checking there is a place, charging, emailing the notes and telling
+    the teacher. Each is in its own service. Decide which you wait for and which you leave as a message,
+    and explain what happens if each is down.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 80
+  max: 150
+criterios:
+- es: Espera la plaza y el cobro, y dice por qué
+  en: It waits for the place and the charge, and says why
+- es: Deja como mensaje los apuntes y el aviso
+  en: It leaves the notes and the notice as messages
+- es: Explica qué pasa si falla cada grupo
+  en: It explains what happens if each group fails
+- es: Reconoce que algo llegará con retraso
+  en: It admits that something will arrive late
+ejemplo:
+  es: 'Esperaría la respuesta de dos: la plaza y el cobro. Sin saber si queda plaza no se puede decir
+    "matriculado", y sin cobro la academia no quiere reservarla. Si alguno de los dos está caído, le diría
+    a la persona que lo intente en unos minutos, sin dejar nada a medias. Si el cobro falla después de
+    guardar la plaza, habría que soltarla.
+
+
+    Los apuntes y el aviso al profesor los dejaría como mensajes. No hacen falta para terminar la matrícula.
+    Si el correo está caído, el mensaje espera en la cola y los apuntes llegan más tarde.
+
+
+    El precio es que el alumno puede estar matriculado y no tener los apuntes durante un rato. Se lo diría
+    en la pantalla: "los recibirás en unos minutos".'
+  en: 'I would wait for the answer of two: the place and the charge. Without knowing whether there is
+    a place you cannot say "enrolled", and without the charge the school does not want to book it. If
+    either is down, I would tell the person to try again in a few minutes, leaving nothing half done.
+    If the charge fails after the place is saved, it would have to be released.
+
+
+    I would leave the notes and the teacher''s notice as messages. They are not needed to finish the enrolment.
+    If email is down, the message waits in the queue and the notes arrive later.
+
+
+    The price is that the student may be enrolled and not have the notes for a while. I would say so on
+    the screen: "you will receive them in a few minutes".'
+pistas:
+- es: ¿Qué necesitas saber para decir "estás dentro"?
+  en: What do you need to know to say "you're in"?
+explicacion:
+  es: Cada espera que se quita es una cosa menos que puede parar la matrícula.
+  en: Each wait removed is one thing fewer that can stop the enrolment.

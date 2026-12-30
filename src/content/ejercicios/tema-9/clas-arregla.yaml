@@ -1,0 +1,62 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- tiempo-limite
+- operacion-repetible
+- llamadas-pequenas
+- seguir-una-peticion
+enunciado:
+  es: ¿Qué defensa arregla cada problema?
+  en: Which defence fixes each problem?
+grupos:
+- id: tie
+  nombre:
+    es: Tiempo límite
+    en: Timeout
+- id: rep
+  nombre:
+    es: Número de operación
+    en: Operation number
+- id: jun
+  nombre:
+    es: Pedir todo de una vez
+    en: Ask for everything at once
+- id: ide
+  nombre:
+    es: Identificador de la petición
+    en: Request identifier
+elementos:
+- texto:
+    es: Un servicio lento deja a los demás esperando sin fin
+    en: A slow service leaves the others waiting endlessly
+  grupo: tie
+  porque:
+    es: Se deja de esperar.
+    en: You stop waiting.
+- texto:
+    es: Enseñar un horario hace 60 llamadas
+    en: Showing a timetable makes 60 calls
+  grupo: jun
+  porque:
+    es: Se suman.
+    en: They add up.
+- texto:
+    es: Nadie sabe en cuál de los nueve servicios se perdió un pedido
+    en: Nobody knows in which of nine services an order was lost
+  grupo: ide
+  porque:
+    es: Se busca por su número.
+    en: It is looked up by its number.
+- texto:
+    es: Al repetir la petición se crean dos envíos
+    en: Repeating the request creates two deliveries
+  grupo: rep
+  porque:
+    es: El segundo se reconocería.
+    en: The second would be recognised.
+pistas:
+- es: ¿Se repite, se espera, se suma o se pierde la pista?
+  en: Is it repeated, waited for, added up or is the trail lost?
+explicacion:
+  es: Las cuatro se preparan antes de tener el problema.
+  en: All four are prepared before the problem arises.

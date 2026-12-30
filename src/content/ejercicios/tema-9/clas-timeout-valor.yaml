@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tiempo-limite
+- percentil
+enunciado:
+  es: Un servicio contesta con p50 de 40 ms, p99 de 300 ms y, si está mal, nunca. ¿Qué tiempo límite es
+    más razonable para quien lo llama?
+  en: A service answers with p50 of 40 ms, p99 of 300 ms and, when it is unwell, never. Which timeout
+    is most reasonable for its caller?
+opciones:
+- texto:
+    es: 500 ms, algo por encima del p99
+    en: 500 ms, a bit above the p99
+  correcta: true
+  porque:
+    es: Deja pasar casi todo lo normal y corta lo perdido.
+    en: It lets almost everything normal through and cuts off what is lost.
+- texto:
+    es: Ninguno, porque el servicio va bien
+    en: None, because the service works well
+  porque:
+    es: Algún día irá mal.
+    en: Some day it will not.
+- texto:
+    es: 60 s, para no cortar nunca a nadie
+    en: 60 s, so as never to cut anyone off
+  porque:
+    es: Se acumularían las esperas.
+    en: The waits would pile up.
+- texto:
+    es: 40 ms, que es lo que tarda la mitad
+    en: 40 ms, which is what half take
+  porque:
+    es: Cortaría una de cada dos.
+    en: It would cut off one in two.
+pistas:
+- es: ¿Cuántas respuestas buenas se cortarían?
+  en: How many good answers would be cut off?
+explicacion:
+  es: Se elige con percentiles, no con la media.
+  en: It is chosen with percentiles, not with the average.

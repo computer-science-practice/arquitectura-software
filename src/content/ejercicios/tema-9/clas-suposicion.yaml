@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- suposiciones-falsas
+enunciado:
+  es: ¿Cierto o es una suposición falsa?
+  en: Is it true or a false assumption?
+grupos:
+- id: cie
+  nombre:
+    es: Cierto
+    en: 'True'
+- id: fal
+  nombre:
+    es: Suposición falsa
+    en: False assumption
+elementos:
+- texto:
+    es: '"Cabe todo lo que queramos enviar"'
+    en: '"Anything we want to send fits"'
+  grupo: fal
+  porque:
+    es: La red también se llena.
+    en: The network fills up too.
+- texto:
+    es: '"Una llamada no tarda nada"'
+    en: '"A call takes no time"'
+  grupo: fal
+  porque:
+    es: Tarda milisegundos.
+    en: It takes milliseconds.
+- texto:
+    es: '"Una respuesta puede perderse"'
+    en: '"An answer may be lost"'
+  grupo: cie
+  porque:
+    es: Y no te enteras.
+    en: And you do not find out.
+- texto:
+    es: '"La red siempre funciona"'
+    en: '"The network always works"'
+  grupo: fal
+  porque:
+    es: Se corta.
+    en: It breaks.
+- texto:
+    es: '"Otra gente puede leer lo que va por la red"'
+    en: '"Other people can read what goes over the network"'
+  grupo: cie
+  porque:
+    es: Por eso se cifra.
+    en: That is why it is encrypted.
+pistas:
+- es: ¿Te fiarías de eso un mal día?
+  en: Would you rely on it on a bad day?
+explicacion:
+  es: Se siguen creyendo, sobre todo al empezar.
+  en: People still believe them, especially at the start.

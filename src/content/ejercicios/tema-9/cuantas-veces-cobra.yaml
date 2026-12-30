@@ -1,0 +1,45 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- no-saber-que-paso
+- operacion-repetible
+enunciado:
+  es: ¿Cuántas veces se cobra a la clienta? El cobro no lleva número de operación.
+  en: How many times is the customer charged? The charge has no operation number.
+figura:
+  diagrama:
+    tipo: secuencia
+    participantes:
+      t: Tienda|Shop
+      c: Caja|Till
+    mensajes:
+    - de: t
+      a: c
+      texto: cobrar|charge
+      pierde: true
+    - de: t
+      a: c
+      texto: cobrar|charge
+    - de: c
+      a: t
+      texto: hecho|done
+      tipo: respuesta
+      pierde: true
+    - de: t
+      a: c
+      texto: cobrar|charge
+    - de: c
+      a: t
+      texto: hecho|done
+      tipo: respuesta
+respuestas:
+  es:
+  - '2'
+  en:
+  - '2'
+pistas:
+- es: Cuenta las peticiones que llegan a la caja, no las respuestas.
+  en: Count the requests that reach the till, not the answers.
+explicacion:
+  es: 'La primera se pierde antes de llegar. Llegan la segunda y la tercera: dos cobros.'
+  en: 'The first is lost before arriving. The second and third arrive: two charges.'

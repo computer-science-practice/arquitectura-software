@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- operacion-repetible
+- no-saber-que-paso
+enunciado:
+  es: '"Restar 1 a las unidades de la talla 38" se envía sin número y a veces se repite. ¿Qué cambio lo
+    hace repetible?'
+  en: '"Subtract 1 from the units of size 38" is sent without a number and sometimes repeated. Which change
+    makes it repeatable?'
+opciones:
+- texto:
+    es: '"Restar 1 a la talla 38, por favor, solo una vez"'
+    en: '"Subtract 1 from size 38, please, only once"'
+  porque:
+    es: No permite reconocer la repetida.
+    en: It does not let you recognise the repeat.
+- texto:
+    es: '"Restar 1 a la talla 38", con la hora de cada intento'
+    en: '"Subtract 1 from size 38", with the time of each try'
+  porque:
+    es: La repetición lleva otra hora.
+    en: The repeat has a different time.
+- texto:
+    es: '"El pedido 512 se lleva una unidad de la talla 38"'
+    en: '"Order 512 takes one unit of size 38"'
+  correcta: true
+  porque:
+    es: Si ya consta el 512, no se resta.
+    en: If 512 is already recorded, nothing is subtracted.
+- texto:
+    es: '"Restar 0,5 a la talla 38", y enviarlo siempre dos veces'
+    en: '"Subtract 0,5 from size 38", always sent twice'
+  porque:
+    es: Si se pierde o se repite uno, falla.
+    en: If one is lost or repeated, it fails.
+pistas:
+- es: ¿Qué tienen en común el primer intento y la repetición?
+  en: What do the first try and the repeat have in common?
+explicacion:
+  es: Hay que nombrar el hecho, no solo la cuenta.
+  en: You must name the fact, not just the sum.

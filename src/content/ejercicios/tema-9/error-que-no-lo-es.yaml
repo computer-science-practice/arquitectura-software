@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tiempo-limite
+- no-saber-que-paso
+enunciado:
+  es: 'Reservas espera 1 s a Hoteles y, si no contesta, dice al viajero "no se ha podido reservar". Algunos
+    viajeros reciben una hora después un correo: "Su habitación está reservada". ¿Qué falla?'
+  en: 'Bookings waits 1 s for Hotels and, if there is no answer, tells the traveller "it could not be
+    booked". Some travellers get an email an hour later: "Your room is booked". What is wrong?'
+opciones:
+- texto:
+    es: El tiempo límite no debería existir nunca
+    en: The timeout should never exist
+  porque:
+    es: Hace falta; falla qué se hace después.
+    en: It is needed; what is wrong is what comes next.
+- texto:
+    es: El correo debería salir una hora antes
+    en: The email should go out an hour earlier
+  porque:
+    es: El problema es lo que se dijo primero.
+    en: The problem is what was said first.
+- texto:
+    es: Hoteles reserva sin que nadie se lo pida
+    en: Hotels books without anyone asking
+  porque:
+    es: Se lo pidieron.
+    en: It was asked.
+- texto:
+    es: Trata "no lo sé" como si fuera "no"
+    en: It treats "I don't know" as if it were "no"
+  correcta: true
+  porque:
+    es: Hoteles seguía trabajando.
+    en: Hotels was still working.
+pistas:
+- es: ¿Qué sabía Reservas al pasar un segundo?
+  en: What did Bookings know after one second?
+explicacion:
+  es: Mejor "lo estamos comprobando", y preguntar luego con el número de operación.
+  en: Better "we are checking", and asking later with the operation number.

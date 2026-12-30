@@ -1,0 +1,24 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- cambiar-lo-que-se-envia
+enunciado:
+  es: Hay que pasar `telefono` a `telefonos` (una lista) sin cortar a los tres servicios que lo leen.
+    Ordena.
+  en: '`phone` must become `phones` (a list) without cutting off the three services that read it. Put
+    it in order.'
+pasos:
+- es: Enviar `telefono` y `telefonos` a la vez
+  en: Send `phone` and `phones` at once
+- es: Cambiar los tres servicios para que lean la lista
+  en: Change the three services to read the list
+- es: Comprobar en los registros que nadie lee ya el antiguo
+  en: Check in the logs that nobody reads the old one
+- es: Dejar de enviar `telefono`
+  en: Stop sending `phone`
+pistas:
+- es: Primero se añade; quitar es lo último.
+  en: First you add; removing comes last.
+explicacion:
+  es: Cada servicio se publica el día que quiere.
+  en: Each service is released on the day it wants.

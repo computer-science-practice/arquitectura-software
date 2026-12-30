@@ -1,0 +1,33 @@
+tipo: test
+dificultad: baja
+conceptos:
+- llamada-que-espera
+enunciado:
+  es: ¿Cuál es una comunicación **asíncrona**?
+  en: Which one is **asynchronous** communication?
+opciones:
+- texto:
+    es: Preguntar un precio y esperar a que llegue
+    en: Asking for a price and waiting for it
+  porque:
+    es: Se espera la respuesta.
+    en: The answer is waited for.
+- texto:
+    es: Dejar un mensaje y seguir trabajando
+    en: Leaving a message and carrying on working
+  correcta: true
+  porque:
+    es: No se espera.
+    en: There is no waiting.
+- texto:
+    es: Llamar a un método de la misma clase
+    en: Calling a method in the same class
+  porque:
+    es: Se espera a que termine.
+    en: You wait for it to finish.
+pistas:
+- es: ¿Quién se queda parado?
+  en: Who is left standing still?
+explicacion:
+  es: Como enviar una carta en vez de llamar por teléfono.
+  en: Like sending a letter instead of phoning.

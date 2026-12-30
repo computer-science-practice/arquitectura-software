@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- suposiciones-falsas
+- llamadas-pequenas
+enunciado:
+  es: 'Una biblioteca hace que una llamada por la red parezca un método normal: `clienta.nombre()`. ¿Qué
+    peligro tiene?'
+  en: 'A library makes a network call look like a normal method: `customer.name()`. What is the danger?'
+opciones:
+- texto:
+    es: Que alguien la ponga en un bucle sin saberlo
+    en: Someone putting it in a loop without knowing
+  correcta: true
+  porque:
+    es: Mil vueltas son mil viajes.
+    en: A thousand turns are a thousand trips.
+- texto:
+    es: Que el nombre no se pueda guardar nunca
+    en: The name never being storable
+  porque:
+    es: Se puede.
+    en: It can.
+- texto:
+    es: Que Java no permite ese tipo de métodos
+    en: Java not allowing that kind of method
+  porque:
+    es: Lo permite.
+    en: It does.
+- texto:
+    es: 'Ninguno: así el código es más corto'
+    en: 'None: the code is shorter that way'
+  porque:
+    es: Más corto y más engañoso.
+    en: Shorter and more misleading.
+pistas:
+- es: ¿Se nota en el código que hay red?
+  en: Does the code show that there is a network?
+explicacion:
+  es: 'Conviene que se vea: por eso muchos equipos lo ponen en el nombre.'
+  en: 'It is best if it shows: that is why many teams put it in the name.'

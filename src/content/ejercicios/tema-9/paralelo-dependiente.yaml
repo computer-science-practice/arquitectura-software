@@ -1,0 +1,22 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- latencia-de-la-red
+enunciado:
+  es: 'Una pantalla hace estas llamadas: Clienta (50 ms); después, a la vez, Pedidos (80 ms) y Puntos
+    (30 ms), que necesitan el número de clienta; y al final, Envíos (40 ms), que necesita los pedidos.
+    ¿Cuántos milisegundos tarda como mínimo?'
+  en: 'A screen makes these calls: Customer (50 ms); then, at the same time, Orders (80 ms) and Points
+    (30 ms), which need the customer number; and finally Deliveries (40 ms), which needs the orders. What
+    is the least number of milliseconds it takes?'
+respuestas:
+  es:
+  - '170'
+  en:
+  - '170'
+pistas:
+- es: ¿Cuál es el camino más largo de llamadas que se esperan?
+  en: What is the longest path of calls that wait for each other?
+explicacion:
+  es: 'Clienta, Pedidos y Envíos: 50 + 80 + 40 = 170. Puntos cabe dentro.'
+  en: 'Customer, Orders and Deliveries: 50 + 80 + 40 = 170. Points fits inside.'

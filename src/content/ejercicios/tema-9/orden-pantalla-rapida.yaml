@@ -1,0 +1,25 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- latencia-de-la-red
+- llamadas-pequenas
+enunciado:
+  es: Una pantalla necesita 10 datos de otro servicio, y cada llamada tarda 30 ms. Ordena de **más lenta**
+    a más rápida.
+  en: A screen needs 10 pieces of data from another service, and each call takes 30 ms. Put in order from
+    **slowest** to fastest.
+pasos:
+- es: Diez llamadas, una tras otra
+  en: Ten calls, one after another
+- es: Cinco llamadas de dos datos, una tras otra
+  en: Five calls of two items, one after another
+- es: Una llamada para saber cuáles y otra que trae los diez
+  en: One call to know which ones and another bringing all ten
+- es: Una sola llamada que trae los diez
+  en: A single call that brings all ten
+pistas:
+- es: Cuenta los viajes.
+  en: Count the trips.
+explicacion:
+  es: 300, 150, 60 y 30 ms.
+  en: 300, 150, 60 and 30 ms.

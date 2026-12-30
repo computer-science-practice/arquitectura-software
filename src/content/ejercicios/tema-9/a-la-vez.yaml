@@ -1,0 +1,20 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- latencia-de-la-red
+enunciado:
+  es: Tres llamadas que no dependen unas de otras tardan 40, 90 y 60 ms. Se hacen **a la vez**. ¿Cuántos
+    milisegundos se espera?
+  en: Three calls that do not depend on each other take 40, 90 and 60 ms. They are made **at the same
+    time**. How many milliseconds is the wait?
+respuestas:
+  es:
+  - '90'
+  en:
+  - '90'
+pistas:
+- es: Hay que esperar a la más lenta.
+  en: You have to wait for the slowest.
+explicacion:
+  es: 'A la vez no se suman: manda la mayor.'
+  en: 'At the same time they do not add up: the longest rules.'

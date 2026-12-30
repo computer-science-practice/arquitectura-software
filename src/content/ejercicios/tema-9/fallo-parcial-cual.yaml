@@ -1,0 +1,35 @@
+tipo: test
+dificultad: baja
+conceptos:
+- fallo-parcial
+enunciado:
+  es: Una web de noticias enseña las noticias, pero el hueco del tiempo sale vacío porque su servicio
+    está caído. ¿Qué es?
+  en: A news website shows the news, but the weather slot is empty because its service is down. What is
+    it?
+opciones:
+- texto:
+    es: Un problema de seguridad
+    en: A security problem
+  porque:
+    es: Nadie ha entrado.
+    en: Nobody has broken in.
+- texto:
+    es: Un fallo completo de todo el sistema
+    en: A failure of the whole system
+  porque:
+    es: Las noticias se ven.
+    en: The news can be seen.
+- texto:
+    es: Un fallo parcial bien resuelto
+    en: A partial failure handled well
+  correcta: true
+  porque:
+    es: Una parte falla y el resto sigue.
+    en: One part fails and the rest carries on.
+pistas:
+- es: ¿Funciona algo?
+  en: Does anything work?
+explicacion:
+  es: Alguien decidió antes qué hacer si el tiempo no contestaba.
+  en: Someone decided beforehand what to do if the weather did not answer.

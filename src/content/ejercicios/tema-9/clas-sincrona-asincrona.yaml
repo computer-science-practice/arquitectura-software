@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- llamada-que-espera
+enunciado:
+  es: ¿Síncrona o asíncrona?
+  en: Synchronous or asynchronous?
+grupos:
+- id: sin
+  nombre:
+    es: Síncrona
+    en: Synchronous
+- id: asi
+  nombre:
+    es: Asíncrona
+    en: Asynchronous
+elementos:
+- texto:
+    es: Preguntar en ventanilla y esperar
+    en: Asking at a counter and waiting
+  grupo: sin
+  porque:
+    es: Te quedas esperando.
+    en: You stand waiting.
+- texto:
+    es: Mandar una carta
+    en: Sending a letter
+  grupo: asi
+  porque:
+    es: Sigues con lo tuyo.
+    en: You get on with your things.
+- texto:
+    es: Dejar una nota en la nevera
+    en: Leaving a note on the fridge
+  grupo: asi
+  porque:
+    es: Ya la leerán.
+    en: They will read it later.
+- texto:
+    es: Poner un pedido en una cola
+    en: Putting an order in a queue
+  grupo: asi
+  porque:
+    es: Se recoge cuando se puede.
+    en: It is picked up when possible.
+- texto:
+    es: Una llamada por la red que espera el precio
+    en: A network call that waits for the price
+  grupo: sin
+  porque:
+    es: Sin precio no sigue.
+    en: Without the price it does not go on.
+pistas:
+- es: ¿Te quedas esperando?
+  en: Are you left waiting?
+explicacion:
+  es: La espera es lo que distingue una de otra.
+  en: Waiting is what tells them apart.

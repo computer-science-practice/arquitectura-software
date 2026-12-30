@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- tiempo-limite
+- fallo-parcial
+enunciado:
+  es: Pedidos llama a Mapas sin tiempo límite. Mapas deja de contestar. Al rato, Pedidos tampoco atiende
+    a nadie, ni a quien no usa mapas. ¿Por qué?
+  en: Orders calls Maps without a timeout. Maps stops answering. Soon Orders does not serve anyone either,
+    not even those not using maps. Why?
+opciones:
+- texto:
+    es: Mapas le envía demasiadas respuestas
+    en: Maps sends it too many answers
+  porque:
+    es: No envía ninguna.
+    en: It sends none.
+- texto:
+    es: Pedidos y Mapas comparten base de datos
+    en: Orders and Maps share a database
+  porque:
+    es: El enunciado no lo dice, y no hace falta.
+    en: The text does not say so, and it is not needed.
+- texto:
+    es: Sus hilos están todos esperando a Mapas
+    en: All its threads are waiting for Maps
+  correcta: true
+  porque:
+    es: Nadie queda libre para lo demás.
+    en: Nobody is left free for the rest.
+- texto:
+    es: La red borra las peticiones de Pedidos
+    en: The network deletes Orders' requests
+  porque:
+    es: Llegan, pero nadie las coge.
+    en: They arrive, but nobody picks them up.
+pistas:
+- es: ¿Qué hace quien espera para siempre?
+  en: What does someone waiting forever do?
+explicacion:
+  es: Un fallo ajeno se ha contagiado. Con un tiempo límite, se quedaría en Mapas.
+  en: Someone else's failure has spread. With a timeout, it would have stayed in Maps.

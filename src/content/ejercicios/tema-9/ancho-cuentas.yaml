@@ -1,0 +1,20 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- datos-de-mas
+enunciado:
+  es: Cada petición envía 20 kB y el que la recibe usa 1 kB. Hay 500 peticiones por segundo. ¿Cuántos
+    kB por segundo se envían para nada?
+  en: Each request sends 20 kB and the receiver uses 1 kB. There are 500 requests per second. How many
+    kB per second are sent for nothing?
+respuestas:
+  es:
+  - '9500'
+  en:
+  - '9500'
+pistas:
+- es: ¿Cuánto sobra en cada una?
+  en: How much is left over in each?
+explicacion:
+  es: 'Sobran 19 kB en cada una: 19 · 500 = 9500 kB, casi 10 MB cada segundo.'
+  en: '19 kB is left over in each: 19 · 500 = 9500 kB, almost 10 MB every second.'

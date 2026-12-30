@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- seguir-una-peticion
+enunciado:
+  es: ¿Cómo se sigue una compra que pasa por seis servicios?
+  en: How do you follow a purchase that goes through six services?
+opciones:
+- texto:
+    es: Con el nombre de quien compra
+    en: With the name of the buyer
+  porque:
+    es: Puede tener varias compras a la vez.
+    en: They may have several purchases at once.
+- texto:
+    es: No se puede, porque son programas distintos
+    en: It cannot be done, as they are different programs
+  porque:
+    es: Se puede si se prepara.
+    en: It can if it is prepared.
+- texto:
+    es: Con un identificador que todos apuntan y pasan
+    en: With an identifier that everyone notes and passes on
+  correcta: true
+  porque:
+    es: Se busca ese número en los seis registros.
+    en: That number is looked up in all six logs.
+- texto:
+    es: Con la hora a la que la atendió el primer servicio
+    en: With the time of the first service
+  porque:
+    es: A esa hora hay muchas más.
+    en: There are many more at that time.
+pistas:
+- es: Como el número de seguimiento de un paquete.
+  en: Like a parcel's tracking number.
+explicacion:
+  es: Se pone al entrar la petición.
+  en: It is set when the request comes in.

@@ -1,0 +1,26 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- seguir-una-peticion
+- llamadas-pequenas
+enunciado:
+  es: Una compra tarda 4 s desde que se repartió en servicios. Ordena cómo lo investigas y lo arreglas.
+  en: A purchase takes 4 s since it was split into services. Put in order how you investigate and fix
+    it.
+pasos:
+- es: Seguir una compra lenta por su identificador
+  en: Follow a slow purchase by its identifier
+- es: Ver que el 90 % se va en 180 llamadas a Precios
+  en: See that 90% goes in 180 calls to Prices
+- es: Añadir a Precios una petición que acepte la lista entera
+  en: Add to Prices a request that takes the whole list
+- es: Cambiar la compra para que use una sola llamada
+  en: Change the purchase to use a single call
+- es: Medir otra vez
+  en: Measure again
+pistas:
+- es: Primero se mide y después se toca.
+  en: First measure and then touch.
+explicacion:
+  es: Sin seguir la petición, se habría culpado a la máquina.
+  en: Without following the request, the machine would have been blamed.

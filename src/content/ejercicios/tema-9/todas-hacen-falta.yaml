@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- disponibilidad-de-varias-piezas
+- llamada-que-espera
+enunciado:
+  es: Comprar llama y espera a cuatro servicios, cada uno al 99,5 %. ¿Cuál es la mejor manera de subir
+    la disponibilidad de la compra sin gastar en máquinas?
+  en: Buying calls and waits for four services, each at 99,5%. What is the best way to raise the availability
+    of buying without spending on machines?
+opciones:
+- texto:
+    es: Llamar a los cuatro a la vez en lugar de uno tras otro
+    en: Call all four at the same time instead of one after another
+  porque:
+    es: Va más rápido, pero siguen haciendo falta.
+    en: It is faster, but they are still all needed.
+- texto:
+    es: Pedir a los cuatro que envíen menos datos cada vez
+    en: Ask all four to send less data each time
+  porque:
+    es: Ayuda a la red, no a esto.
+    en: It helps the network, not this.
+- texto:
+    es: Llamar a los cuatro dos veces y quedarse con la última
+    en: Call all four twice and keep the last answer
+  porque:
+    es: Más llamadas y cobros dobles.
+    en: More calls and double charges.
+- texto:
+    es: Dejar un mensaje a los dos que no hacen falta para seguir
+    en: Leave a message for the two not needed to go on
+  correcta: true
+  porque:
+    es: Pasa de cuatro en cadena a dos.
+    en: It goes from four in a chain to two.
+pistas:
+- es: ¿Cuántos tienen que funcionar en ese momento?
+  en: How many have to be working at that moment?
+explicacion:
+  es: Con dos, 0,995² ≈ 99 %; con cuatro, 98 %.
+  en: With two, 0,995² ≈ 99%; with four, 98%.

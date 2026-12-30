@@ -21,7 +21,7 @@ Versión condensada de cada tema, pensada para repasar.
 
 7. [Monolitos: en capas y modular](tema-7/)
 8. [Tuberías y micronúcleo](tema-8/)
-9. Sistemas distribuidos: qué se complica
+9. [Sistemas distribuidos: qué se complica](tema-9/)
 10. Basados en servicios, SOA y basada en espacio
 11. Arquitectura dirigida por eventos
 12. Microservicios

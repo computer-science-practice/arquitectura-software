@@ -1,0 +1,59 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- coherencia-final
+- sistema-distribuido
+enunciado:
+  es: Se reparte una tienda en servicios. ¿Los dos datos tienen que ir en el mismo servicio?
+  en: A shop is being split into services. Must the two pieces of data go in the same service?
+grupos:
+- id: mis
+  nombre:
+    es: En el mismo
+    en: In the same one
+- id: pue
+  nombre:
+    es: Pueden ir separados
+    en: They can be apart
+elementos:
+- texto:
+    es: Ventas y gráfico de ventas del año
+    en: Sales and the year's sales chart
+  grupo: pue
+  porque:
+    es: El gráfico puede ir por detrás.
+    en: The chart can be behind.
+- texto:
+    es: El catálogo y lo que cada cliente ha mirado
+    en: The catalogue and what each customer has viewed
+  grupo: pue
+  porque:
+    es: Nada tiene que cuadrar.
+    en: Nothing has to add up.
+- texto:
+    es: Unidades que quedan y unidades reservadas
+    en: Units left and units reserved
+  grupo: mis
+  porque:
+    es: Si no cuadran, se vende lo que no hay.
+    en: If they do not add up, you sell what you do not have.
+- texto:
+    es: Lo que sale de una cuenta y lo que entra en otra del mismo banco
+    en: What leaves one account and what enters another at the same bank
+  grupo: mis
+  porque:
+    es: No se puede perder por el camino.
+    en: It must not be lost on the way.
+- texto:
+    es: Pedidos y opiniones de los clientes
+    en: Orders and customer reviews
+  grupo: pue
+  porque:
+    es: Una opinión puede salir más tarde.
+    en: A review can appear later.
+pistas:
+- es: ¿Qué pasa si durante un minuto no coinciden?
+  en: What happens if they do not match for a minute?
+explicacion:
+  es: Los cortes no se hacen donde algo tiene que cuadrar siempre.
+  en: Cuts are not made where something must always add up.

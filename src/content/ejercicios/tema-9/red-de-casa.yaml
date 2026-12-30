@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- suposiciones-falsas
+- compromiso
+enunciado:
+  es: '"Nuestros servidores están en la misma sala y la red no ha fallado en dos años: no programamos
+    los fallos." ¿Qué contestas?'
+  en: '"Our servers are in the same room and the network has not failed in two years: we do not program
+    for failures." What do you answer?'
+opciones:
+- texto:
+    es: Que en dos años ya no fallará, porque está probada
+    en: That it will not fail now, as it has been tested
+  porque:
+    es: El pasado no lo garantiza.
+    en: The past does not guarantee it.
+- texto:
+    es: Que compren otra red igual y se olviden del asunto
+    en: That they should buy another network and forget about it
+  porque:
+    es: No evita que un servicio se pare.
+    en: It does not stop a service from halting.
+- texto:
+    es: Que tienen razón, y lo malo es si las salas son distintas
+    en: That they are right, and it is only bad with different rooms
+  porque:
+    es: El otro programa puede no contestar igual.
+    en: The other program may still not answer.
+- texto:
+    es: También se cuelga, se publica o va lento el otro servicio
+    en: The other service also hangs, is released or runs slowly
+  correcta: true
+  porque:
+    es: Sin red rota también hay silencio.
+    en: There is silence even without a broken network.
+pistas:
+- es: ¿La red es lo único que puede hacer que no contesten?
+  en: Is the network the only thing that can stop them answering?
+explicacion:
+  es: Cada publicación del otro servicio es un corte de unos segundos.
+  en: Every release of the other service is an outage of a few seconds.

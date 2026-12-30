@@ -1,0 +1,24 @@
+tipo: ordenar
+dificultad: baja
+conceptos:
+- no-saber-que-paso
+enunciado:
+  es: Ordena cómo se cobra dos veces por error.
+  en: Put in order how someone is charged twice by mistake.
+pasos:
+- es: La tienda pide el cobro
+  en: The shop requests the charge
+- es: El banco cobra
+  en: The bank charges
+- es: La respuesta del banco se pierde
+  en: The bank's answer is lost
+- es: La tienda se cansa de esperar y lo pide otra vez
+  en: The shop gets tired of waiting and asks again
+- es: El banco cobra de nuevo
+  en: The bank charges again
+pistas:
+- es: La primera vez todo iba bien hasta la respuesta.
+  en: The first time all was well until the answer.
+explicacion:
+  es: Un número de operación lo habría evitado.
+  en: An operation number would have prevented it.

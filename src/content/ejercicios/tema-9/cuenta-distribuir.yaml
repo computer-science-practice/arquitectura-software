@@ -1,0 +1,37 @@
+tipo: test
+dificultad: alta
+conceptos:
+- precio-de-distribuir
+- compromiso
+- caracteristicas-por-quantum
+enunciado:
+  es: Tres propuestas para separar una parte de un monolito que va bien. ¿Cuál tiene un motivo que paga
+    el precio?
+  en: Three proposals to separate one part from a monolith that works well. Which has a reason that pays
+    the price?
+opciones:
+- texto:
+    es: El módulo de facturas tiene ya más de 80 clases
+    en: The invoices module already has more than 80 classes
+  porque:
+    es: El tamaño no pide red.
+    en: Size does not ask for a network.
+- texto:
+    es: Las videollamadas necesitan máquinas que el resto no
+    en: Video calls need machines the rest does not
+  correcta: true
+  porque:
+    es: Es una característica distinta.
+    en: It is a different characteristic.
+- texto:
+    es: El equipo quiere aprender a usar una cola nueva
+    en: The team wants to learn to use a new queue
+  porque:
+    es: No es un motivo del negocio.
+    en: That is not a business reason.
+pistas:
+- es: ¿Cuál pide algo que un solo programa no puede dar?
+  en: Which asks for something a single program cannot give?
+explicacion:
+  es: Las otras dos se resuelven sin repartir nada.
+  en: The other two are solved without spreading anything out.

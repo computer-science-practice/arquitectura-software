@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- coherencia-final
+enunciado:
+  es: ¿Puede ir unos minutos por detrás o tiene que cuadrar siempre?
+  en: Can it be a few minutes behind or must it always add up?
+grupos:
+- id: min
+  nombre:
+    es: Puede ir por detrás
+    en: Can be behind
+- id: sie
+  nombre:
+    es: Siempre
+    en: Always
+elementos:
+- texto:
+    es: El dinero que queda al sacar del cajero
+    en: The money left when withdrawing
+  grupo: sie
+  porque:
+    es: No se puede sacar dos veces.
+    en: It cannot be withdrawn twice.
+- texto:
+    es: El número de visitas de una página
+    en: A page's number of visits
+  grupo: min
+  porque:
+    es: No molesta a nadie.
+    en: It bothers nobody.
+- texto:
+    es: El resumen del mes
+    en: The month's summary
+  grupo: min
+  porque:
+    es: Se mira de vez en cuando.
+    en: It is looked at now and then.
+- texto:
+    es: Que dos personas no compren la misma butaca
+    en: Two people not buying the same seat
+  grupo: sie
+  porque:
+    es: No se puede arreglar después.
+    en: It cannot be fixed later.
+- texto:
+    es: La lista de los más vendidos
+    en: The best-sellers list
+  grupo: min
+  porque:
+    es: Cambia poco.
+    en: It changes little.
+pistas:
+- es: ¿Qué pasa si alguien ve el dato viejo?
+  en: What happens if someone sees the old data?
+explicacion:
+  es: Lo que tiene que cuadrar siempre va en el mismo servicio.
+  en: What must always add up goes in the same service.

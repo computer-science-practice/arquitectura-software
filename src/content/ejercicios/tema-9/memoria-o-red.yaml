@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- latencia-de-la-red
+enunciado:
+  es: ¿Cuánto más tarda una llamada por la red que una en memoria?
+  en: How much longer does a call over the network take than one in memory?
+opciones:
+- texto:
+    es: El doble, más o menos
+    en: About twice as long
+  porque:
+    es: Es muchísimo más.
+    en: It is far more.
+- texto:
+    es: Miles de veces más
+    en: Thousands of times longer
+  correcta: true
+  porque:
+    es: De nanosegundos a milisegundos.
+    en: From nanoseconds to milliseconds.
+- texto:
+    es: Menos, porque son dos máquinas
+    en: Less, because there are two machines
+  porque:
+    es: El viaje es lo que tarda.
+    en: The journey is what takes time.
+- texto:
+    es: Lo mismo, si la red es buena
+    en: The same, if the network is good
+  porque:
+    es: Ni la mejor red se acerca.
+    en: Not even the best network comes close.
+pistas:
+- es: Nanosegundos y milisegundos.
+  en: Nanoseconds and milliseconds.
+explicacion:
+  es: Con una llamada no se nota; con cien, sí.
+  en: You do not notice one call; you do notice a hundred.

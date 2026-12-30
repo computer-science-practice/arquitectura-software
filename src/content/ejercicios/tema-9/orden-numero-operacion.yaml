@@ -1,0 +1,24 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- operacion-repetible
+enunciado:
+  es: Ordena un cobro con número de operación en el que se pierde la primera respuesta.
+  en: Put in order a charge with an operation number whose first answer is lost.
+pasos:
+- es: La tienda crea el número 8841
+  en: The shop creates number 8841
+- es: La tienda envía "cobra 8841"
+  en: The shop sends "charge 8841"
+- es: El banco cobra y apunta el 8841
+  en: The bank charges and notes 8841
+- es: La respuesta se pierde y la tienda repite "cobra 8841"
+  en: The answer is lost and the shop repeats "charge 8841"
+- es: El banco ve que ya está y contesta lo mismo sin cobrar
+  en: The bank sees it is done and gives the same answer without charging
+pistas:
+- es: El número se crea antes de enviar, y no cambia al repetir.
+  en: The number is created before sending, and does not change on repeating.
+explicacion:
+  es: Si la tienda creara un número nuevo en cada intento, no serviría.
+  en: If the shop created a new number on each try, it would not work.

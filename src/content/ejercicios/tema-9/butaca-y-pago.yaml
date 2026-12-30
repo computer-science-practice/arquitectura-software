@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- coherencia-final
+enunciado:
+  es: Butacas y Pagos tienen cada uno su base de datos. Se reserva la butaca y el pago falla. ¿Qué pasa
+    si nadie ha pensado en ello?
+  en: Seats and Payments each have their own database. The seat is booked and the payment fails. What
+    happens if nobody has thought about it?
+opciones:
+- texto:
+    es: La butaca queda ocupada y sin pagar
+    en: The seat stays taken and unpaid
+  correcta: true
+  porque:
+    es: No hay una transacción que la suelte.
+    en: There is no transaction to release it.
+- texto:
+    es: El pago se repite hasta que funcione
+    en: The payment is repeated until it works
+  porque:
+    es: Nadie lo ha programado.
+    en: Nobody has programmed it.
+- texto:
+    es: La base de datos deshace las dos cosas
+    en: The database undoes both things
+  porque:
+    es: Son dos bases de datos.
+    en: There are two databases.
+- texto:
+    es: La butaca se borra sola al rato
+    en: The seat is deleted by itself after a while
+  porque:
+    es: Nadie lo ha programado.
+    en: Nobody has programmed it.
+pistas:
+- es: ¿Quién desharía lo primero?
+  en: Who would undo the first part?
+explicacion:
+  es: 'Hay que programar cómo deshacerlo: es una saga.'
+  en: 'Undoing it must be programmed: that is a saga.'

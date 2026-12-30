@@ -1,0 +1,59 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- suposiciones-falsas
+enunciado:
+  es: ¿Qué suposición falsa se creyó?
+  en: Which false assumption was believed?
+grupos:
+- id: fal
+  nombre:
+    es: Que la red no falla
+    en: That the network does not fail
+- id: tar
+  nombre:
+    es: Que no tarda
+    en: That it takes no time
+- id: cab
+  nombre:
+    es: Que cabe todo
+    en: That everything fits
+- id: seg
+  nombre:
+    es: Que es segura
+    en: That it is secure
+elementos:
+- texto:
+    es: Dentro del programa iba bien; ahora, con 300 llamadas, tarda seis segundos
+    en: Inside the program it was fine; now, with 300 calls, it takes six seconds
+  grupo: tar
+  porque:
+    es: Se suman.
+    en: They add up.
+- texto:
+    es: No hay código para cuando el otro no contesta
+    en: There is no code for when the other does not answer
+  grupo: fal
+  porque:
+    es: Pasará.
+    en: It will happen.
+- texto:
+    es: Cada aviso lleva dentro el vídeo entero
+    en: Each notice carries the whole video
+  grupo: cab
+  porque:
+    es: La red se llena.
+    en: The network fills up.
+- texto:
+    es: Las contraseñas van sin cifrar de un servicio a otro
+    en: Passwords go unencrypted from one service to another
+  grupo: seg
+  porque:
+    es: Se pueden leer.
+    en: They can be read.
+pistas:
+- es: ¿Qué se dio por hecho?
+  en: What was taken for granted?
+explicacion:
+  es: Cada una se nota el día menos pensado.
+  en: Each one shows on the least expected day.

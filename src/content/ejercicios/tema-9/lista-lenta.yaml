@@ -1,0 +1,21 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- llamadas-pequenas
+- latencia-de-la-red
+enunciado:
+  es: Una lista enseña 50 productos. Pide la lista (20 ms) y después, uno a uno, el precio de cada producto
+    (20 ms cada uno). ¿Cuántos milisegundos tarda?
+  en: A list shows 50 products. It asks for the list (20 ms) and then, one by one, for each product's
+    price (20 ms each). How many milliseconds does it take?
+respuestas:
+  es:
+  - '1020'
+  en:
+  - '1020'
+pistas:
+- es: Una llamada más otras cincuenta.
+  en: One call plus another fifty.
+explicacion:
+  es: 20 + 50 · 20 = 1020 ms. Pidiendo los 50 precios de una vez, serían 40.
+  en: 20 + 50 · 20 = 1020 ms. Asking for all 50 prices at once, it would be 40.

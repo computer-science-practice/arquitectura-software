@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- quantum-de-arquitectura
+- sistema-distribuido
+enunciado:
+  es: Para no perder las transacciones, un equipo deja que sus cinco servicios escriban en la misma base
+    de datos. ¿Qué ha conseguido?
+  en: So as not to lose transactions, a team lets its five services write to the same database. What has
+    it achieved?
+opciones:
+- texto:
+    es: Pagar la red y seguir siendo un solo *quantum*
+    en: Paying for the network and still being one quantum
+  correcta: true
+  porque:
+    es: Lo malo de los dos mundos.
+    en: The worst of both worlds.
+- texto:
+    es: Cinco *quanta* con los datos bien cuadrados
+    en: Five quanta with data that adds up
+  porque:
+    es: No se pueden separar.
+    en: They cannot be separated.
+- texto:
+    es: Un sistema distribuido sin ninguna pega
+    en: A distributed system without any drawback
+  porque:
+    es: Las llamadas siguen fallando.
+    en: Calls still fail.
+- texto:
+    es: Un monolito modular, que es lo que quería
+    en: A modular monolith, which is what it wanted
+  porque:
+    es: Son cinco programas.
+    en: They are five programs.
+pistas:
+- es: ¿Se puede publicar uno solo si cambia una tabla?
+  en: Can just one be released if a table changes?
+explicacion:
+  es: Si los datos no se pueden partir, quizá el programa tampoco debía partirse.
+  en: If the data cannot be split, perhaps the program should not have been either.

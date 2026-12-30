@@ -1,0 +1,80 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- precio-de-distribuir
+- sistema-distribuido
+- caracteristicas-por-quantum
+enunciado:
+  es: 'Una empresa de alquiler de bicicletas tiene un monolito modular que va bien, con cinco programadores.
+    Las bicicletas empezarán a enviar su posición cada segundo: serán 4000 mensajes por segundo, día y
+    noche. El jefe quiere aprovechar para "pasarlo todo a servicios". ¿Qué le recomiendas? Di qué separas,
+    cómo se comunica y qué problemas nuevos habrá que resolver.'
+  en: 'A bike rental company has a modular monolith that works well, with five programmers. The bikes
+    will start sending their position every second: 4000 messages a second, day and night. The boss wants
+    to take the chance to "move everything to services". What do you recommend? Say what you separate,
+    how it communicates and which new problems will have to be solved.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 120
+  max: 220
+criterios:
+- es: Separa solo la parte de las posiciones y lo justifica
+  en: It separates only the positions part and justifies it
+- es: Deja el resto en el monolito, con una razón
+  en: It leaves the rest in the monolith, with a reason
+- es: Dice cómo se comunican y por qué
+  en: It says how they communicate and why
+- es: Nombra al menos dos problemas nuevos de la red
+  en: It names at least two new network problems
+- es: Propone cómo defenderse de ellos
+  en: It proposes how to defend against them
+ejemplo:
+  es: 'Separaría una sola parte: la que recibe las posiciones. Es la única que necesita algo distinto.
+    Tiene que aguantar 4000 mensajes por segundo sin descanso, mientras que alquilar o cobrar tienen mucha
+    menos carga. Si fueran juntos, las posiciones podrían ahogar los alquileres.
+
+
+    El resto lo dejaría como está. Va bien, son cinco personas, y repartir los demás módulos traería fallos
+    de red sin ganar nada.
+
+
+    Posiciones tendría su propia base de datos. El monolito no necesita cada punto: solo dónde está ahora
+    cada bicicleta y si se ha salido de la zona. Eso se lo mandaría con mensajes. Si Posiciones se para,
+    se puede seguir alquilando.
+
+
+    Aparecen problemas nuevos. El mapa irá unos segundos por detrás, y hay que preguntar si molesta. Un
+    mensaje puede llegar repetido, así que "la bicicleta 12 está aquí a las 10:03" tiene que poder recibirse
+    dos veces sin daño. Y para saber dónde se pierde algo, cada mensaje llevará un identificador.
+
+
+    También habrá dos programas que publicar y vigilar. Lo revisaría en seis meses, antes de separar nada
+    más.'
+  en: 'I would separate just one part: the one receiving positions. It is the only one that needs something
+    different. It has to cope with 4000 messages a second without a break, whereas renting or charging
+    have a much smaller load. If they were together, positions could choke the rentals.
+
+
+    I would leave the rest as it is. It works well, there are five people, and spreading out the other
+    modules would bring network failures with nothing gained.
+
+
+    Positions would have its own database. The monolith does not need every point: only where each bike
+    is now and whether it has left the area. That would be sent to it as messages. If Positions stops,
+    renting can carry on.
+
+
+    New problems appear. The map will be a few seconds behind, and we must ask whether that is a nuisance.
+    A message may arrive twice, so "bike 12 is here at 10:03" must be receivable twice without harm. And
+    to know where something gets lost, each message will carry an identifier.
+
+
+    There will also be two programs to release and look after. I would review it in six months, before
+    separating anything else.'
+pistas:
+- es: ¿Cuántas partes tienen una necesidad nueva?
+  en: How many parts have a new need?
+explicacion:
+  es: 'Repartir no es todo o nada: se separa lo que lo pide.'
+  en: 'Spreading out is not all or nothing: you separate what asks for it.'

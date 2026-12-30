@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- coherencia-final
+- sistema-distribuido
+enunciado:
+  es: Un monolito guardaba el pedido y restaba existencias en una transacción. Se parte en dos servicios,
+    cada uno con su base de datos. El código llama a uno y luego al otro. ¿Qué error nuevo puede aparecer?
+  en: A monolith stored the order and subtracted stock in one transaction. It is split into two services,
+    each with its database. The code calls one and then the other. Which new error can appear?
+opciones:
+- texto:
+    es: Ninguno, si las dos llamadas van seguidas
+    en: None, if the two calls go one after the other
+  porque:
+    es: Entre una y otra puede fallar.
+    en: It can fail between one and the other.
+- texto:
+    es: Un pedido guardado sin restar existencias
+    en: An order stored without stock being subtracted
+  correcta: true
+  porque:
+    es: Si el segundo falla, el primero ya está.
+    en: If the second fails, the first is already done.
+- texto:
+    es: Existencias que cambian sin ningún pedido
+    en: Stock that changes without any order
+  porque:
+    es: Se llama antes a Pedidos.
+    en: Orders is called first.
+- texto:
+    es: Dos pedidos distintos con el mismo número
+    en: Two different orders with the same number
+  porque:
+    es: Lo pone un solo servicio.
+    en: A single service sets it.
+pistas:
+- es: Imagina que se corta la red entre las dos llamadas.
+  en: Imagine the network breaks between the two calls.
+explicacion:
+  es: O van juntos en un servicio, o se programa cómo arreglarlo.
+  en: Either they go together in one service, or fixing it is programmed.

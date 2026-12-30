@@ -1,0 +1,62 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- no-saber-que-paso
+enunciado:
+  es: Una petición de "crear pedido". ¿Se ha creado el pedido?
+  en: A "create order" request. Has the order been created?
+grupos:
+- id: si
+  nombre:
+    es: Seguro que sí
+    en: Certainly yes
+- id: 'no'
+  nombre:
+    es: Seguro que no
+    en: Certainly not
+- id: dud
+  nombre:
+    es: No se sabe
+    en: Unknown
+elementos:
+- texto:
+    es: Contesta "falta la dirección"
+    en: It answers "address missing"
+  grupo: 'no'
+  porque:
+    es: Lo ha rechazado.
+    en: It has rejected it.
+- texto:
+    es: Se acaba el tiempo límite
+    en: The timeout runs out
+  grupo: dud
+  porque:
+    es: Quizá sigue en marcha.
+    en: It may still be going.
+- texto:
+    es: Contesta "creado, número 71"
+    en: It answers "created, number 71"
+  grupo: si
+  porque:
+    es: Lo ha dicho.
+    en: It has said so.
+- texto:
+    es: La conexión se corta después de enviar la petición
+    en: The connection breaks after sending the request
+  grupo: dud
+  porque:
+    es: Quizá llegó.
+    en: Perhaps it arrived.
+- texto:
+    es: No se ha podido abrir la conexión para enviarla
+    en: The connection to send it could not be opened
+  grupo: 'no'
+  porque:
+    es: No ha salido nada.
+    en: Nothing went out.
+pistas:
+- es: ¿Pudo llegar? ¿Ha contestado?
+  en: Could it have arrived? Has it answered?
+explicacion:
+  es: Solo se repite sin miedo lo que es repetible.
+  en: You only repeat without fear what is repeatable.

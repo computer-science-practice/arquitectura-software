@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- sistema-distribuido
+enunciado:
+  es: ¿Cuándo es distribuido un sistema?
+  en: When is a system distributed?
+opciones:
+- texto:
+    es: Cuando lo programan varios equipos a la vez
+    en: When several teams program it at once
+  porque:
+    es: También pueden hacer un monolito.
+    en: They can make a monolith too.
+- texto:
+    es: Cuando sus partes son programas que hablan por la red
+    en: When its parts are programs that talk over the network
+  correcta: true
+  porque:
+    es: Casi siempre en máquinas distintas.
+    en: Almost always on different machines.
+- texto:
+    es: Cuando el código está dividido en muchísimos paquetes
+    en: When the code is divided into many packages
+  porque:
+    es: Puede ser un solo programa.
+    en: It can be a single program.
+- texto:
+    es: Cuando lo usan personas de países distintos
+    en: When people from different countries use it
+  porque:
+    es: Pueden usar un monolito.
+    en: They can use a monolith.
+pistas:
+- es: ¿Qué hay entre las partes?
+  en: What is there between the parts?
+explicacion:
+  es: Con red por medio cambian muchas cosas.
+  en: With a network in between, many things change.

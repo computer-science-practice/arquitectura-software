@@ -1,0 +1,27 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- coherencia-final
+- no-saber-que-paso
+enunciado:
+  es: Un viaje combina vuelo y hotel, de dos empresas. El vuelo se reserva bien y el hotel dice que no.
+    Ordena lo que hace un sistema bien pensado.
+  en: A trip combines flight and hotel, from two companies. The flight is booked and the hotel says no.
+    Put in order what a well-designed system does.
+pasos:
+- es: Reserva el vuelo y guarda su número
+  en: It books the flight and stores its number
+- es: Pide el hotel
+  en: It requests the hotel
+- es: Recibe un "no hay sitio"
+  en: It gets a "no room"
+- es: Anula el vuelo con el número guardado
+  en: It cancels the flight with the stored number
+- es: Dice al cliente que el viaje no se ha podido hacer
+  en: It tells the customer that the trip could not be made
+pistas:
+- es: Lo hecho a medias se deshace antes de contestar.
+  en: What was half done is undone before answering.
+explicacion:
+  es: Sin una transacción común, deshacer es trabajo tuyo.
+  en: Without a shared transaction, undoing is your job.

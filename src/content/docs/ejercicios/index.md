@@ -25,3 +25,4 @@ Al final de cada tema hay unos pocos para justificar una decisión por escrito, 
 
 7. [Monolitos: en capas y modular](tema-7/) · [examen](tema-7/examen/)
 8. [Tuberías y micronúcleo](tema-8/) · [examen](tema-8/examen/)
+9. [Sistemas distribuidos: qué se complica](tema-9/) · [examen](tema-9/examen/)

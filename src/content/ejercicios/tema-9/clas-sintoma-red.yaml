@@ -1,0 +1,62 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- latencia-de-la-red
+- tiempo-limite
+- operacion-repetible
+- coherencia-final
+enunciado:
+  es: ¿Qué hay detrás de cada queja?
+  en: What is behind each complaint?
+grupos:
+- id: sum
+  nombre:
+    es: Esperas que se suman
+    en: Waits adding up
+- id: inf
+  nombre:
+    es: Espera sin límite
+    en: Endless wait
+- id: rep
+  nombre:
+    es: Una petición repetida
+    en: A repeated request
+- id: atr
+  nombre:
+    es: Datos con retraso
+    en: Data running behind
+elementos:
+- texto:
+    es: '"Me han llegado dos camisetas y pedí una"'
+    en: '"I got two T-shirts and ordered one"'
+  grupo: rep
+  porque:
+    es: Se reintentó sin número.
+    en: It was retried without a number.
+- texto:
+    es: '"Cuantos más artículos hay en la lista, más tarda"'
+    en: '"The more items in the list, the longer it takes"'
+  grupo: sum
+  porque:
+    es: Una llamada por artículo.
+    en: One call per item.
+- texto:
+    es: '"He pagado y sale que debo dinero, pero al rato se arregla"'
+    en: '"I have paid and it says I owe money, but after a while it is fixed"'
+  grupo: atr
+  porque:
+    es: Coherencia final.
+    en: Eventual consistency.
+- texto:
+    es: '"La página se queda girando y no termina nunca"'
+    en: '"The page keeps spinning and never ends"'
+  grupo: inf
+  porque:
+    es: Falta un tiempo límite.
+    en: A timeout is missing.
+pistas:
+- es: ¿Se repite, se arregla solo, crece o no acaba?
+  en: Is it repeated, does it fix itself, does it grow or never end?
+explicacion:
+  es: La forma de la queja ya da una pista.
+  en: The shape of the complaint already gives a clue.

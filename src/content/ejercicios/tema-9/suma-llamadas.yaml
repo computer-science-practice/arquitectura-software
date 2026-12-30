@@ -1,0 +1,20 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- latencia-de-la-red
+enunciado:
+  es: Una pantalla hace 5 llamadas, una tras otra, de 30 ms cada una. ¿Cuántos milisegundos espera en
+    total?
+  en: A screen makes 5 calls, one after another, of 30 ms each. How many milliseconds does it wait in
+    total?
+respuestas:
+  es:
+  - '150'
+  en:
+  - '150'
+pistas:
+- es: 'Van una detrás de otra: se suman.'
+  en: 'They go one after another: they add up.'
+explicacion:
+  es: 5 · 30 = 150 ms.
+  en: 5 · 30 = 150 ms.
