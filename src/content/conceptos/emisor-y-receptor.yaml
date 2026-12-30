@@ -1,0 +1,7 @@
+nombre: { es: "Emisor y receptor", en: "Sender and receiver" }
+tipo: definicion
+definicion:
+  es: "El emisor publica sin saber quién escucha; el receptor se apunta a lo que le interesa."
+  en: "The sender publishes without knowing who is listening; the receiver signs up for what interests it."
+alias: { es: ["Productor y consumidor"], en: ["Producer and consumer"] }
+relacionados: [evento, llamada-que-espera]

@@ -1,0 +1,6 @@
+nombre: { es: "Evento que falla", en: "Failing event" }
+tipo: definicion
+definicion:
+  es: "El emisor no se entera de que un receptor ha fallado: hay que reintentar y apartar lo que falla siempre."
+  en: "The sender does not find out that a receiver has failed: you must retry and put aside what always fails."
+relacionados: [emisor-y-receptor, fallo-parcial]

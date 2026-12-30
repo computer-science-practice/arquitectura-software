@@ -1,0 +1,22 @@
+tipo: secuencia
+participantes:
+  d: Director|Director
+  p: Pagos|Payments
+  a: Avisos|Notices
+mensajes:
+- de: d
+  a: p
+  texto: devuelve el dinero|refund the money
+  tipo: asincrono
+- de: p
+  a: d
+  texto: devuelto|refunded
+  tipo: asincrono
+- de: d
+  a: a
+  texto: avisa a los viajeros|tell the passengers
+  tipo: asincrono
+- de: a
+  a: d
+  texto: avisados|told
+  tipo: asincrono

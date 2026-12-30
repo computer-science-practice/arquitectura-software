@@ -1,0 +1,7 @@
+nombre: { es: "Sin director (coreografía)", en: "Without a director (choreography)" }
+tipo: definicion
+definicion:
+  es: "Cada parte reacciona a un evento y publica otro; nadie conoce el recorrido completo."
+  en: "Each part reacts to an event and publishes another; nobody knows the whole route."
+alias: { es: ["Coreografía"], en: ["Choreography"] }
+relacionados: [con-director, no-se-ve-el-recorrido]

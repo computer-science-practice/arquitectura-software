@@ -1,0 +1,6 @@
+nombre: { es: "Eventos donde hacen falta", en: "Events where they are needed" }
+tipo: regla
+definicion:
+  es: "Eventos si un hecho interesa a varios; llamadas si hace falta la respuesta para seguir."
+  en: "Events if a fact interests several; calls if the answer is needed to go on."
+relacionados: [dirigida-por-eventos, llamada-que-espera]

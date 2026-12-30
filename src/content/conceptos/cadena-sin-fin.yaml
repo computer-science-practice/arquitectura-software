@@ -1,0 +1,6 @@
+nombre: { es: "Cadena sin fin", en: "Endless chain" }
+tipo: definicion
+definicion:
+  es: "Un evento provoca otro que acaba provocando el primero. Se corta publicando solo cambios de verdad."
+  en: "An event causes another that ends up causing the first. It is cut by publishing only real changes."
+relacionados: [sin-director, no-se-ve-el-recorrido]

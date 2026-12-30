@@ -1,0 +1,9 @@
+nombre: { es: "Evento u orden", en: "Event or command" }
+tipo: definicion
+definicion:
+  es: "La orden pide algo a uno concreto y se puede rechazar; el evento cuenta un hecho y no pide nada."
+  en: "A command asks somebody specific for something and can be rejected; an event tells a fact and asks for nothing."
+relacionados: [evento, con-director]
+errores:
+  - es: "Llamar \"HayQueEnviarCorreo\" a un evento: es una orden disfrazada."
+    en: "Calling an event \"EmailMustBeSent\": it is a command in disguise."

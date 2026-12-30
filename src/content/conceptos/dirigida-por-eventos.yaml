@@ -1,0 +1,6 @@
+nombre: { es: "Arquitectura dirigida por eventos", en: "Event-driven architecture" }
+tipo: definicion
+definicion:
+  es: "Las partes se comunican publicando eventos y reaccionando a los de las demás."
+  en: "The parts communicate by publishing events and reacting to those of the others."
+relacionados: [evento, eventos-donde-hacen-falta, estilo-de-arquitectura]

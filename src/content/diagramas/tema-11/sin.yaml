@@ -1,0 +1,18 @@
+tipo: secuencia
+participantes:
+  v: Viajes|Trips
+  p: Pagos|Payments
+  a: Avisos|Notices
+mensajes:
+- de: v
+  a: p
+  texto: viaje cancelado|trip cancelled
+  tipo: asincrono
+- de: p
+  a: a
+  texto: dinero devuelto|money refunded
+  tipo: asincrono
+- de: a
+  a: v
+  texto: viajeros avisados|passengers told
+  tipo: asincrono

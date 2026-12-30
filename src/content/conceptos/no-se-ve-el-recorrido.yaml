@@ -1,0 +1,6 @@
+nombre: { es: "No se ve el recorrido", en: "The route cannot be seen" }
+tipo: definicion
+definicion:
+  es: "Ningún código dice todo lo que pasa después de un evento."
+  en: "No code says everything that happens after an event."
+relacionados: [sin-director, seguir-una-peticion]

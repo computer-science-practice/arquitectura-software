@@ -1,0 +1,6 @@
+nombre: { es: "Evento con datos", en: "Event with data" }
+tipo: definicion
+definicion:
+  es: "Lleva todo lo que los receptores necesitan, así que no preguntan."
+  en: "It carries everything receivers need, so they do not ask."
+relacionados: [evento-con-identificador, datos-de-mas]

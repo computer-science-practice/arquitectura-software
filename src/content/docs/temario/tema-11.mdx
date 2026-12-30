@@ -1,0 +1,163 @@
+---
+title: 'Tema 11. Arquitectura dirigida por eventos'
+description: 'En vez de pedir cosas, cada parte cuenta lo que ha pasado y las demás reaccionan. Qué es un evento, quién lleva el orden, qué datos se envían y cuándo encaja este estilo.'
+sidebar:
+  label: '11. Arquitectura dirigida por eventos'
+  order: 11
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+En Vencejo, al cancelar un viaje por nieve, hay que avisar a los viajeros, devolver el dinero, soltar el autobús y apuntarlo en los informes. Hoy, el código que cancela llama a los cuatro, uno por uno. Y el mes que viene hay que avisar también a los taxis de la estación.
+
+Cada novedad obliga a tocar el mismo código. ¿Y si cancelar solo consistiera en decir "se ha cancelado el viaje 312", y que cada cual haga lo suyo?
+
+## Contar en vez de pedir
+
+<Explica concepto="evento">
+
+Un **evento** es el anuncio de **algo que ya ha pasado** y le puede importar a otros: "viaje cancelado", "billete vendido". Se nombra en pasado y no se puede rechazar.
+
+</Explica>
+
+<Explica concepto="dirigida-por-eventos">
+
+En la arquitectura **dirigida por eventos**, las partes se comunican sobre todo **publicando eventos** y **reaccionando** a los de las demás.
+
+</Explica>
+
+<Diagrama nombre="tema-11/evento" />
+
+<Explica concepto="emisor-y-receptor">
+
+El **emisor** publica el evento y sigue con lo suyo. No sabe **quién lo escucha** ni qué hará. Cada **receptor** se apunta a los eventos que le interesan.
+
+</Explica>
+
+Para avisar a los taxis se añade un receptor. El código de Viajes no se toca. Es la idea del patrón [observador](https://computer-science-practice.github.io/diseno-software/temario/tema-12/), llevada de los objetos a los programas.
+
+### Evento u orden
+
+<Explica concepto="evento-u-orden">
+
+Una **orden** pide algo a alguien concreto: "devuelve 18 €". Puede salir mal, y quien la envía cuenta con que se haga. Un **evento** cuenta un hecho y no pide nada: "se ha cancelado el viaje".
+
+</Explica>
+
+| | Orden | Evento |
+|---|---|---|
+| Nombre | "Devuelve el dinero" | "Viaje cancelado" |
+| Destino | Uno, conocido | Los que quieran, o ninguno |
+| ¿Se puede rechazar? | Sí | No: ya ha pasado |
+| Quién sabe qué toca hacer | Quien la envía | Quien la recibe |
+
+Un truco delata los eventos falsos: "HayQueEnviarCorreo" está escrito como un hecho, pero es una orden disfrazada.
+
+## Quién lleva el orden
+
+Un cambio de verdad necesita varios pasos. Hay dos maneras de encadenarlos.
+
+<Explica concepto="sin-director">
+
+**Sin director** (*coreografía*): cada parte escucha, hace lo suyo y publica **otro evento**. El siguiente reacciona a ese. Nadie conoce el recorrido completo.
+
+</Explica>
+
+<Diagrama nombre="tema-11/sin" />
+
+<Explica concepto="con-director">
+
+**Con director** (*orquestación*): una pieza conoce los pasos, manda una **orden** a cada parte, espera su respuesta y decide el siguiente.
+
+</Explica>
+
+<Diagrama nombre="tema-11/con" />
+
+| | Sin director | Con director |
+|---|---|---|
+| Añadir quien escuche | Muy fácil | Hay que cambiar el director |
+| Saber por dónde va | Difícil | Se le pregunta al director |
+| Si falla un paso | Nadie está al cargo | El director decide |
+| Depender de una pieza | No | Sí |
+
+Para reaccionar por libre a un hecho, sin director. Para un proceso **con pasos, errores y vuelta atrás**, con director. Un sistema puede usar los dos: el director para la compra, y los eventos sueltos para los informes.
+
+El director no es el bus de SOA. Lleva **un proceso concreto**, no las reglas de toda la empresa.
+
+## Qué se envía
+
+<Explica concepto="evento-con-datos">
+
+Un **evento con datos** lleva todo lo que hace falta: viaje, ciudad, hora y viajeros. El receptor no pregunta nada más, aunque el emisor esté caído.
+
+</Explica>
+
+<Explica concepto="evento-con-identificador">
+
+Un **evento con identificador** lleva solo lo mínimo: "viaje 312 cancelado". Quien necesite más, llama y pregunta.
+
+</Explica>
+
+| | Con datos | Con identificador |
+|---|---|---|
+| Llamadas de vuelta | Ninguna | Una por receptor |
+| Tamaño | Mayor | Mínimo |
+| Datos | Los de aquel momento | Los de ahora |
+| Cambiar el contenido | Afecta a más receptores | Casi nunca hace falta |
+
+Con identificador hay una trampa. Si mil receptores preguntan a la vez, el emisor se ahoga con su propio evento. Lo normal es un término medio: **los datos que casi todos necesitan**, y nada más.
+
+Y cuidado con los datos personales. Un evento lo puede leer quien se apunte, y a veces se guarda años.
+
+## Lo que cuesta
+
+El aviso se ha enviado, pero nadie dice "hecho". Eso trae tres problemas.
+
+<Explica concepto="no-se-ve-el-recorrido">
+
+**No se ve el recorrido**: ningún archivo de código dice qué pasa al cancelar un viaje. Se averigua mirando quién escucha cada evento, y lo que ocurrió de verdad, con el identificador que acompaña a la petición.
+
+</Explica>
+
+<Explica concepto="evento-que-falla">
+
+**Un receptor puede fallar** y el emisor no se entera. Hay que decidir quién reintenta, y dónde se apartan los eventos que fallan siempre, para que alguien los mire.
+
+</Explica>
+
+El tercero ya lo conoces: la **coherencia final**. Durante un rato, el viaje está cancelado y el dinero no ha vuelto.
+
+<Explica concepto="cadena-sin-fin">
+
+Hay una **cadena sin fin** cuando un evento provoca otro que acaba provocando el primero. Se evita publicando solo si algo ha cambiado **de verdad**.
+
+</Explica>
+
+## Cuándo encaja
+
+| | Dirigida por eventos |
+|---|---|
+| Rendimiento y elasticidad | Muy buenos: nadie espera y se pueden sumar receptores |
+| Tolerancia a fallos | Muy buena: si uno cae, sus eventos aguardan |
+| Añadir cosas nuevas | Muy fácil |
+| Sencillez | Mala: cuesta ver qué pasa |
+| Probar | Difícil: hay muchos recorridos |
+
+Encaja cuando un hecho interesa **a varios** y ninguno tiene que contestar en el momento. No encaja si hace falta la respuesta para seguir, como al reservar un asiento, ni si el sistema es de leer y guardar fichas.
+
+<Explica concepto="eventos-donde-hacen-falta">
+
+No es todo o nada. Se usan eventos **donde un hecho interesa a varios** y llamadas donde hace falta una respuesta.
+
+</Explica>
+
+## Lo que hace Vencejo
+
+Nora no cambia el estilo del sistema. Sigue basado en servicios, y añade eventos **entre** ellos. "Viaje cancelado" y "billete vendido" se publican. Reservar y cobrar siguen dentro de Venta, en una transacción.
+
+Un mes después, el equipo de los taxis se apunta a "viaje cancelado". Nadie de Vencejo ha tenido que tocar Viajes.
+
+## Para practicar
+
+En los ejercicios distinguirás eventos y órdenes, elegirás si hace falta un director, decidirás qué datos van en cada evento y buscarás los errores que nadie ve.

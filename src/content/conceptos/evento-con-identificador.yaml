@@ -1,0 +1,6 @@
+nombre: { es: "Evento con identificador", en: "Event with an identifier" }
+tipo: definicion
+definicion:
+  es: "Lleva lo mínimo; quien necesite más, pregunta al emisor."
+  en: "It carries the minimum; whoever needs more asks the sender."
+relacionados: [evento-con-datos]

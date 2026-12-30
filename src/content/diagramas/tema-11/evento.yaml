@@ -1,0 +1,41 @@
+tipo: arquitectura
+piezas:
+  via:
+    nombre: Viajes|Trips
+    en:
+    - 0.0
+    - 1.0
+  ev:
+    tipo: cola
+    nombre: Viaje cancelado|Trip cancelled
+    en:
+    - 1.7
+    - 1.0
+  avi:
+    nombre: Avisos|Notices
+    en:
+    - 3.4
+    - 0.0
+  pag:
+    nombre: Pagos|Payments
+    en:
+    - 3.4
+    - 1.0
+  inf:
+    nombre: Informes|Reports
+    en:
+    - 3.4
+    - 2.0
+llamadas:
+- de: via
+  a: ev
+  tipo: mensaje
+- de: ev
+  a: avi
+  tipo: mensaje
+- de: ev
+  a: pag
+  tipo: mensaje
+- de: ev
+  a: inf
+  tipo: mensaje

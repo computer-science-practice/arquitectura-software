@@ -1,0 +1,9 @@
+nombre: { es: "Evento", en: "Event" }
+tipo: definicion
+definicion:
+  es: "Anuncio de algo que ya ha pasado y puede importar a otros. Se nombra en pasado."
+  en: "Announcement of something that has already happened and may matter to others. It is named in the past."
+ejemplo:
+  es: "\"Billete vendido\", \"viaje cancelado\"."
+  en: "\"Ticket sold\", \"trip cancelled\"."
+relacionados: [evento-u-orden, emisor-y-receptor]

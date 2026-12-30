@@ -1,0 +1,163 @@
+---
+title: 'Topic 11. Event-driven architecture'
+description: 'Instead of asking for things, each part tells what has happened and the others react. What an event is, who keeps the order, which data is sent and when this style fits.'
+sidebar:
+  label: '11. Event-driven architecture'
+  order: 11
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+At Vencejo, when a trip is cancelled because of snow, passengers must be told, the money refunded, the bus released and the reports updated. Today, the code that cancels calls all four, one by one. And next month the station taxis must be told too.
+
+Every novelty forces a change in the same code. What if cancelling just meant saying "trip 312 has been cancelled", and each one did its own part?
+
+## Telling instead of asking
+
+<Explica concepto="evento">
+
+An **event** is the announcement of **something that has already happened** and may matter to others: "trip cancelled", "ticket sold". It is named in the past and cannot be rejected.
+
+</Explica>
+
+<Explica concepto="dirigida-por-eventos">
+
+In **event-driven** architecture, the parts communicate mainly by **publishing events** and **reacting** to those of the others.
+
+</Explica>
+
+<Diagrama nombre="tema-11/evento" />
+
+<Explica concepto="emisor-y-receptor">
+
+The **sender** publishes the event and carries on with its own work. It does not know **who is listening** or what they will do. Each **receiver** signs up for the events that interest it.
+
+</Explica>
+
+To tell the taxis, a receiver is added. The Trips code is not touched. It is the idea of the [observer](https://computer-science-practice.github.io/diseno-software/en/temario/tema-12/) pattern, taken from objects to programs.
+
+### Event or command
+
+<Explica concepto="evento-u-orden">
+
+A **command** asks somebody specific for something: "refund 18 €". It may go wrong, and whoever sends it counts on it being done. An **event** tells a fact and asks for nothing: "the trip has been cancelled".
+
+</Explica>
+
+| | Command | Event |
+|---|---|---|
+| Name | "Refund the money" | "Trip cancelled" |
+| Destination | One, known | Whoever wants it, or nobody |
+| Can it be rejected? | Yes | No: it has already happened |
+| Who knows what must be done | Whoever sends it | Whoever receives it |
+
+One trick gives away false events: "EmailMustBeSent" is written like a fact, but it is a command in disguise.
+
+## Who keeps the order
+
+A real change needs several steps. There are two ways of chaining them.
+
+<Explica concepto="sin-director">
+
+**Without a director** (*choreography*): each part listens, does its work and publishes **another event**. The next one reacts to that. Nobody knows the whole route.
+
+</Explica>
+
+<Diagrama nombre="tema-11/sin" />
+
+<Explica concepto="con-director">
+
+**With a director** (*orchestration*): one piece knows the steps, sends a **command** to each part, waits for its answer and decides the next one.
+
+</Explica>
+
+<Diagrama nombre="tema-11/con" />
+
+| | Without a director | With a director |
+|---|---|---|
+| Adding a listener | Very easy | The director must be changed |
+| Knowing how far it has got | Hard | You ask the director |
+| If a step fails | Nobody is in charge | The director decides |
+| Depending on one piece | No | Yes |
+
+To react freely to a fact, without a director. For a process **with steps, errors and undoing**, with a director. A system may use both: the director for the purchase, and loose events for the reports.
+
+The director is not SOA's bus. It runs **one specific process**, not the rules of the whole company.
+
+## What is sent
+
+<Explica concepto="evento-con-datos">
+
+An **event with data** carries everything needed: trip, city, time and passengers. The receiver asks for nothing more, even if the sender is down.
+
+</Explica>
+
+<Explica concepto="evento-con-identificador">
+
+An **event with an identifier** carries only the minimum: "trip 312 cancelled". Whoever needs more calls and asks.
+
+</Explica>
+
+| | With data | With an identifier |
+|---|---|---|
+| Calls back | None | One per receiver |
+| Size | Larger | Minimal |
+| Data | From that moment | From now |
+| Changing the content | Affects more receivers | Hardly ever needed |
+
+The identifier has a trap. If a thousand receivers ask at once, the sender chokes on its own event. The usual thing is a middle ground: **the data almost everyone needs**, and nothing else.
+
+And beware of personal data. An event can be read by whoever signs up, and it is sometimes kept for years.
+
+## What it costs
+
+The notice has been sent, but nobody says "done". That brings three problems.
+
+<Explica concepto="no-se-ve-el-recorrido">
+
+**The route cannot be seen**: no code file says what happens when a trip is cancelled. You find out by looking at who listens to each event, and what really happened, with the identifier that goes along with the request.
+
+</Explica>
+
+<Explica concepto="evento-que-falla">
+
+**A receiver may fail** and the sender does not find out. You have to decide who retries, and where events that always fail are put aside, for someone to look at.
+
+</Explica>
+
+You already know the third: **eventual consistency**. For a while, the trip is cancelled and the money has not come back.
+
+<Explica concepto="cadena-sin-fin">
+
+There is an **endless chain** when an event causes another that ends up causing the first. It is avoided by publishing only if something has **really** changed.
+
+</Explica>
+
+## When it fits
+
+| | Event-driven |
+|---|---|
+| Performance and elasticity | Very good: nobody waits and receivers can be added |
+| Fault tolerance | Very good: if one goes down, its events wait |
+| Adding new things | Very easy |
+| Simplicity | Bad: it is hard to see what happens |
+| Testing | Hard: there are many routes |
+
+It fits when a fact interests **several** and none of them has to answer right away. It does not fit if the answer is needed to go on, as when booking a seat, or if the system is about reading and saving records.
+
+<Explica concepto="eventos-donde-hacen-falta">
+
+It is not all or nothing. Events are used **where a fact interests several** and calls where an answer is needed.
+
+</Explica>
+
+## What Vencejo does
+
+Nora does not change the style of the system. It is still service-based, and she adds events **between** the services. "Trip cancelled" and "ticket sold" are published. Booking and charging stay inside Sales, in one transaction.
+
+A month later, the taxi team signs up for "trip cancelled". Nobody at Vencejo has had to touch Trips.
+
+## Practice
+
+In the exercises you will tell events from commands, choose whether a director is needed, decide which data goes in each event and look for the errors nobody sees.

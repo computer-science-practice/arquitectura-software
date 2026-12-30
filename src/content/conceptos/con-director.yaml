@@ -1,0 +1,7 @@
+nombre: { es: "Con director (orquestación)", en: "With a director (orchestration)" }
+tipo: definicion
+definicion:
+  es: "Una pieza conoce los pasos, manda órdenes, espera respuestas y decide qué hacer si algo falla."
+  en: "One piece knows the steps, sends commands, waits for answers and decides what to do if something fails."
+alias: { es: ["Orquestación"], en: ["Orchestration"] }
+relacionados: [sin-director, evento-u-orden, bus-de-servicios]
