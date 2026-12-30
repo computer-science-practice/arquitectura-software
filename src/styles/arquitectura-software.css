@@ -1,0 +1,14 @@
+/* Estilos propios de Arquitectura de Software. */
+
+/* Paleta: el ciruela de su logo (tono 326). Más claro en modo oscuro y más oscuro en modo claro, para que el texto de acento tenga contraste. Los grises son los de Starlight. */
+:root {
+	--sl-color-accent-low: hsl(326, 28%, 16%);
+	--sl-color-accent: hsl(326, 45%, 70%);
+	--sl-color-accent-high: hsl(326, 58%, 89%);
+}
+
+:root[data-theme='light'] {
+	--sl-color-accent-low: hsl(326, 45%, 93%);
+	--sl-color-accent: hsl(326, 42%, 36%);
+	--sl-color-accent-high: hsl(326, 45%, 20%);
+}
