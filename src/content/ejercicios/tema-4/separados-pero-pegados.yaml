@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- quantum-de-arquitectura
+- caracteristicas-por-quantum
+enunciado:
+  es: Un equipo parte su programa en ocho servicios para ampliar solo el de búsquedas. Los ocho siguen
+    leyendo y escribiendo en la misma base de datos. ¿Qué ha conseguido?
+  en: A team splits its program into eight services to enlarge only the search one. All eight still read
+    and write in the same database. What has it achieved?
+opciones:
+- texto:
+    es: Pagar ocho servicios y seguir con un solo *quantum*
+    en: Paying for eight services and still having one quantum
+  correcta: true
+  porque:
+    es: La base de datos común los frena y los une.
+    en: The shared database holds them back and ties them.
+- texto:
+    es: 'Dos *quanta*: la base de datos y los servicios'
+    en: 'Two quanta: the database and the services'
+  porque:
+    es: Una base de datos sola no hace nada útil.
+    en: A database alone does nothing useful.
+- texto:
+    es: Un sistema elástico, porque hay más servicios
+    en: An elastic system, because there are more services
+  porque:
+    es: La base de datos recibe todo el golpe.
+    en: The database takes the whole wave.
+- texto:
+    es: Ocho *quanta*, cada uno con sus características
+    en: Eight quanta, each with its own characteristics
+  porque:
+    es: Ninguno tiene todo lo que necesita.
+    en: None has everything it needs.
+pistas:
+- es: ¿Qué pieza sigue siendo de todos?
+  en: Which piece still belongs to everyone?
+explicacion:
+  es: Partir el código sin partir los datos deja las pegas de las dos opciones.
+  en: Splitting the code without splitting the data leaves the drawbacks of both options.

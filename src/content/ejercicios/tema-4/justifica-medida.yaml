@@ -1,0 +1,42 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- medida-objetiva
+enunciado:
+  es: '"La aplicación del gimnasio tiene que ir bien por la tarde." Conviértelo en una medida objetiva
+    y explica por qué así se evitan discusiones. Inventa los números que necesites.'
+  en: '"The gym app has to work well in the afternoon." Turn it into an objective measure and explain
+    why this avoids arguments. Make up the numbers you need.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 40
+  max: 90
+criterios:
+- es: Dice qué se mide
+  en: It says what is measured
+- es: Dice en qué situación
+  en: It says in which situation
+- es: Da un límite con número
+  en: It gives a limit with a number
+- es: Explica qué se evita
+  en: It explains what is avoided
+ejemplo:
+  es: 'Mediría cuánto tarda en abrirse el horario de clases. Entre las seis y las ocho de la tarde, con
+    doscientas personas conectadas, el 95 % de las veces tiene que tardar menos de dos segundos.
+
+
+    "Ir bien" quiere decir una cosa para cada persona. Con esta medida, dos personas que miren los mismos
+    datos dirán lo mismo: se cumple o no se cumple.'
+  en: 'I would measure how long the class timetable takes to open. Between six and eight in the evening,
+    with two hundred people connected, it has to take under two seconds 95% of the time.
+
+
+    "Work well" means something different to each person. With this measure, two people looking at the
+    same data will say the same: it is met or it is not.'
+pistas:
+- es: Qué, en qué situación, cuánto.
+  en: What, in which situation, how much.
+explicacion:
+  es: Un percentil es mejor que una media, porque no esconde a los que esperan más.
+  en: A percentile is better than an average, because it does not hide those who wait longest.

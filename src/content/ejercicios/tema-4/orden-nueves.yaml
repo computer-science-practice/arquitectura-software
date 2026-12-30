@@ -1,0 +1,24 @@
+tipo: ordenar
+dificultad: baja
+conceptos:
+- medir-la-disponibilidad
+enunciado:
+  es: Ordena, del que **más** tiempo puede estar parado al que menos.
+  en: Put in order, from the one that can be stopped the **longest** to the least.
+pasos:
+- es: 97 %
+  en: 97%
+- es: 99 %
+  en: 99%
+- es: 99,9 %
+  en: 99,9%
+- es: 99,99 %
+  en: 99,99%
+- es: 99,999 %
+  en: 99,999%
+pistas:
+- es: Cuantos más nueves…
+  en: The more nines…
+explicacion:
+  es: De once días a cinco minutos al año.
+  en: From eleven days to five minutes a year.

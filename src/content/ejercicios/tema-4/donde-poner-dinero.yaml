@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- disponibilidad-de-varias-piezas
+- compromiso
+enunciado:
+  es: Una compra necesita la web (99,99 %), pagos (99,9 %) y el almacén (95 %). Hay dinero para tener
+    una segunda copia de **una** pieza. ¿Cuál?
+  en: A purchase needs the website (99,99%), payments (99,9%) and the warehouse (95%). There is money
+    for a second copy of **one** piece. Which?
+opciones:
+- texto:
+    es: De la web, porque es lo que ven los clientes
+    en: The website, because it is what customers see
+  porque:
+    es: 'Ya casi no falla: se ganaría una centésima.'
+    en: 'It hardly fails already: you would gain a hundredth.'
+- texto:
+    es: De pagos, porque el dinero es lo más importante
+    en: Payments, because money matters most
+  porque:
+    es: Se ganaría una décima.
+    en: You would gain a tenth.
+- texto:
+    es: Del almacén, que pasa a 99,75 %
+    en: The warehouse, which goes to 99,75%
+  correcta: true
+  porque:
+    es: Es la que más tira hacia abajo.
+    en: It is the one dragging everything down.
+- texto:
+    es: Da igual, porque las tres se multiplican
+    en: It does not matter, because all three are multiplied
+  porque:
+    es: Se multiplican, y por eso importa cuál es peor.
+    en: They are, and that is why it matters which is worst.
+pistas:
+- es: ¿Cuál causa casi todas las paradas?
+  en: Which one causes almost every stoppage?
+explicacion:
+  es: El conjunto pasa de cerca del 94,9 % a cerca del 99,6 %.
+  en: The whole goes from about 94,9% to about 99,6%.

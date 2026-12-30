@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- percentil
+- disponibilidad-de-varias-piezas
+enunciado:
+  es: Para enseñar una página hay que preguntar a cien servicios a la vez y esperar a todos. Cada uno
+    contesta en menos de 10 ms el 99 % de las veces, y si no, en 1 s. ¿Qué verá la mayoría?
+  en: To show a page, a hundred services must be asked at once and all of them awaited. Each answers in
+    under 10 ms 99% of the time, and otherwise in 1 s. What will most people see?
+opciones:
+- texto:
+    es: 'Páginas de 1 s: casi siempre hay algún lento'
+    en: 'Pages of 1 s: there is almost always a slow one'
+  correcta: true
+  porque:
+    es: Que los cien vayan rápido pasa 0,99 elevado a 100, un 37 %.
+    en: All hundred being fast happens 0,99 to the power of 100, about 37%.
+- texto:
+    es: 'Páginas de 20 ms: la media de los tiempos'
+    en: 'Pages of 20 ms: the average of the times'
+  porque:
+    es: La página espera al más lento.
+    en: The page waits for the slowest.
+- texto:
+    es: 'Páginas de 10 ms: es lo que tarda el 99 %'
+    en: 'Pages of 10 ms: that is what 99% take'
+  porque:
+    es: El 99 % de cada servicio, no de la página.
+    en: 99% of each service, not of the page.
+- texto:
+    es: 'Páginas de 100 s: se suman los cien tiempos'
+    en: 'Pages of 100 s: the hundred times are added'
+  porque:
+    es: Se pregunta a todos a la vez.
+    en: They are all asked at once.
+pistas:
+- es: La página tarda lo que tarde el más lento.
+  en: The page takes as long as the slowest.
+explicacion:
+  es: Lo raro en una pieza se vuelve corriente cuando hacen falta muchas.
+  en: What is rare in one piece becomes common when many are needed.

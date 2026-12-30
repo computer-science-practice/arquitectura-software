@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- funcion-de-aptitud
+- cuando-se-comprueba
+enunciado:
+  es: Un sistema comprueba en cada cambio que los módulos respetan las reglas, y cada noche ensaya con
+    5000 usuarios inventados. Un viernes, la empresa de pagos empieza a tardar 40 s y nadie se entera
+    hasta el lunes. ¿Qué comprobación faltaba?
+  en: A system checks with every change that modules follow the rules, and every night it rehearses with
+    5000 made-up users. One Friday, the payment company starts taking 40 s and nobody finds out until
+    Monday. Which check was missing?
+opciones:
+- texto:
+    es: Mirar la complejidad del código de los pagos
+    en: Looking at the complexity of the payment code
+  porque:
+    es: El código no ha cambiado.
+    en: The code has not changed.
+- texto:
+    es: Medir los pagos reales en marcha y avisar
+    en: Measuring real payments while running and warning
+  correcta: true
+  porque:
+    es: El fallo no vino de un cambio propio.
+    en: The fault did not come from a change of their own.
+- texto:
+    es: Impedir que otros módulos usen el de pagos
+    en: Stopping other modules from using the payment one
+  porque:
+    es: La estructura no tiene la culpa.
+    en: The structure is not to blame.
+- texto:
+    es: Ensayar cada noche con el doble de usuarios
+    en: Rehearsing every night with twice the users
+  porque:
+    es: Los ensayos no usan pagos de verdad.
+    en: Rehearsals do not use real payments.
+pistas:
+- es: '¿Quién cambió: el código propio o algo de fuera?'
+  en: 'What changed: their own code or something outside?'
+explicacion:
+  es: Lo de fuera cambia sin avisar, y solo se ve vigilando siempre.
+  en: Outside things change without warning, and you only see it by always watching.

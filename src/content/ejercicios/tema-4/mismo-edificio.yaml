@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- disponibilidad-de-varias-piezas
+enunciado:
+  es: Dos copias al 99 % están en la misma sala, con el mismo enchufe. La cuenta da un 99,99 %. ¿Es de
+    fiar?
+  en: Two copies at 99% are in the same room, on the same socket. The sum gives 99,99%. Can it be trusted?
+opciones:
+- texto:
+    es: 'Sí: hay dos copias, y basta con una'
+    en: 'Yes: there are two copies, and one is enough'
+  porque:
+    es: Si fallan juntas, es como tener una.
+    en: If they fail together, it is like having one.
+- texto:
+    es: 'No: con dos copias se multiplica 0,99 · 0,99'
+    en: 'No: with two copies you multiply 0,99 · 0,99'
+  porque:
+    es: Eso es cuando hacen falta las dos.
+    en: That is when both are needed.
+- texto:
+    es: Sí, siempre que las dos sean máquinas nuevas
+    en: Yes, as long as both machines are new
+  porque:
+    es: La edad no cambia lo del enchufe.
+    en: Age does not change the socket problem.
+- texto:
+    es: 'No: un apagón tira las dos a la vez'
+    en: 'No: a power cut brings down both at once'
+  correcta: true
+  porque:
+    es: La cuenta pide fallos independientes.
+    en: The sum requires independent failures.
+pistas:
+- es: ¿Qué podría fallar en las dos a la vez?
+  en: What could fail in both at once?
+explicacion:
+  es: Se separan en edificios y en líneas eléctricas distintas.
+  en: They are placed in different buildings and on different power lines.

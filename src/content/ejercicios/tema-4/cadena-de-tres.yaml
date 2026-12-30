@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- disponibilidad-de-varias-piezas
+enunciado:
+  es: Una compra pasa por tres servicios, los tres necesarios y cada uno al 90 %. Los fallos son independientes.
+    ¿Cuál es la disponibilidad del conjunto?
+  en: A purchase goes through three services, all needed and each at 90%. Failures are independent. What
+    is the availability of the whole?
+opciones:
+- texto:
+    es: 72,9 %
+    en: 72,9%
+  correcta: true
+  porque:
+    es: 0,9 · 0,9 · 0,9 = 0,729.
+    en: 0,9 · 0,9 · 0,9 = 0,729.
+- texto:
+    es: 65 %
+    en: 65%
+  porque:
+    es: Las disponibilidades se multiplican; esta cuenta no sale de ahí.
+    en: Availabilities are multiplied; this figure does not come from that.
+- texto:
+    es: 90 %
+    en: 90%
+  porque:
+    es: Es la de una pieza sola; juntas salen peor.
+    en: It is that of a single piece; together they do worse.
+- texto:
+    es: 99 %
+    en: 99%
+  porque:
+    es: Es la cuenta de cuando basta con una copia.
+    en: That is the sum for when one copy is enough.
+pistas:
+- es: 'Hacen falta todas: ¿se multiplica lo que funciona o lo que falla?'
+  en: 'All are needed: do you multiply what works or what fails?'
+explicacion:
+  es: El conjunto sale peor que su peor pieza.
+  en: The whole comes out worse than its worst piece.

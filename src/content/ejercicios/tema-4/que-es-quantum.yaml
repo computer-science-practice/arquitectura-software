@@ -1,0 +1,33 @@
+tipo: test
+dificultad: baja
+conceptos:
+- quantum-de-arquitectura
+enunciado:
+  es: Dos servicios comparten la misma base de datos. ¿Cuántos *quanta* forman?
+  en: Two services share the same database. How many quanta do they form?
+opciones:
+- texto:
+    es: Tres, contando la base de datos
+    en: Three, counting the database
+  porque:
+    es: Una base de datos sola no hace nada útil.
+    en: A database alone does nothing useful.
+- texto:
+    es: Uno
+    en: One
+  correcta: true
+  porque:
+    es: No se puede tocar la base de datos sin afectar a los dos.
+    en: The database cannot be touched without affecting both.
+- texto:
+    es: Dos, uno por servicio
+    en: Two, one per service
+  porque:
+    es: Cada uno tendría que tener todo lo que necesita.
+    en: Each one would need to have everything it needs.
+pistas:
+- es: ¿Puede funcionar cada uno con lo suyo?
+  en: Can each one work with its own things?
+explicacion:
+  es: Compartir la base de datos los une.
+  en: Sharing the database ties them together.

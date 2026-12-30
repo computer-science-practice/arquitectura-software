@@ -1,0 +1,62 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- medida-objetiva
+enunciado:
+  es: A cada medida le puede faltar algo. ¿Qué?
+  en: Each measure may be missing something. What?
+grupos:
+- id: sit
+  nombre:
+    es: Falta la situación
+    en: The situation is missing
+- id: lim
+  nombre:
+    es: Falta el límite
+    en: The limit is missing
+- id: nad
+  nombre:
+    es: No falta nada
+    en: Nothing is missing
+elementos:
+- texto:
+    es: '"Tras un corte de luz, vuelve en menos de 10 minutos"'
+    en: '"After a power cut, it is back in under 10 minutes"'
+  grupo: nad
+  porque:
+    es: Está completa.
+    en: It is complete.
+- texto:
+    es: '"La página abre en menos de 1 s"'
+    en: '"The page opens in under 1 s"'
+  grupo: sit
+  porque:
+    es: ¿Con cuánta gente?
+    en: With how many people?
+- texto:
+    es: '"Con 2000 personas a la vez, medimos cuánto tarda"'
+    en: '"With 2000 people at once, we measure how long it takes"'
+  grupo: lim
+  porque:
+    es: ¿Cuánto es aceptable?
+    en: How much is acceptable?
+- texto:
+    es: '"Con 2000 personas, el p95 es menor de 1 s"'
+    en: '"With 2000 people, the p95 is under 1 s"'
+  grupo: nad
+  porque:
+    es: Qué, cuándo y cuánto.
+    en: What, when and how much.
+- texto:
+    es: '"Contamos los errores de cada mes"'
+    en: '"We count each month''s errors"'
+  grupo: lim
+  porque:
+    es: ¿Cuántos son demasiados?
+    en: How many are too many?
+pistas:
+- es: Qué, en qué situación, cuánto.
+  en: What, in which situation, how much.
+explicacion:
+  es: Sin situación o sin límite se vuelve a discutir.
+  en: Without a situation or a limit the argument starts again.

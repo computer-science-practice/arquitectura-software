@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- funcion-de-aptitud
+- el-porque
+enunciado:
+  es: Una prueba impide que Socios use Correo. Falla en un cambio urgente y nadie sabe por qué existe.
+    ¿Qué es lo **primero**?
+  en: A test stops Members from using Email. It fails in an urgent change and nobody knows why it exists.
+    What comes **first**?
+opciones:
+- texto:
+    es: Averiguar el porqué antes de tocar la regla
+    en: Finding out why before touching the rule
+  correcta: true
+  porque:
+    es: Puede seguir valiendo o haber caducado.
+    en: It may still hold or have expired.
+- texto:
+    es: Dejarla y renunciar al cambio para siempre
+    en: Keeping it and giving up the change for good
+  porque:
+    es: Una regla se puede revisar.
+    en: A rule can be reviewed.
+- texto:
+    es: Cambiar el nombre del paquete para que no salte
+    en: Renaming the package so that it does not trigger
+  porque:
+    es: Es saltársela a escondidas.
+    en: That is dodging it on the sly.
+- texto:
+    es: Borrar la prueba, porque el cambio es urgente
+    en: Deleting the test, because the change is urgent
+  porque:
+    es: Quizá protege algo importante.
+    en: It may protect something important.
+pistas:
+- es: ¿Se puede saber si vale sin su razón?
+  en: Can you tell whether it holds without its reason?
+explicacion:
+  es: Por eso cada comprobación debería decir para qué está.
+  en: That is why each check should say what it is for.

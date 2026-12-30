@@ -1,0 +1,62 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- cuando-se-comprueba
+enunciado:
+  es: ¿Cuándo se comprueba cada cosa?
+  en: When is each thing checked?
+grupos:
+- id: cam
+  nombre:
+    es: Al cambiar el código
+    en: When the code changes
+- id: vez
+  nombre:
+    es: De vez en cuando
+    en: From time to time
+- id: sie
+  nombre:
+    es: Siempre, en marcha
+    en: Always, while running
+elementos:
+- texto:
+    es: Un ensayo con diez mil usuarios inventados cada noche
+    en: A rehearsal with ten thousand made-up users every night
+  grupo: vez
+  porque:
+    es: 'Es largo: no se hace en cada cambio.'
+    en: 'It takes long: it is not done with every change.'
+- texto:
+    es: Cuántas respuestas acaban en error
+    en: How many answers end in an error
+  grupo: sie
+  porque:
+    es: Hay que mirarlo con usuarios reales.
+    en: It must be watched with real users.
+- texto:
+    es: Que ningún método sea demasiado complejo
+    en: No method being too complex
+  grupo: cam
+  porque:
+    es: Lo cuenta un programa al leer el código.
+    en: A program counts it by reading the code.
+- texto:
+    es: Que ningún módulo use lo que no debe
+    en: No module using what it should not
+  grupo: cam
+  porque:
+    es: Se ve en el código.
+    en: It is seen in the code.
+- texto:
+    es: Si la web contesta ahora mismo
+    en: Whether the website is answering right now
+  grupo: sie
+  porque:
+    es: Se pregunta cada minuto.
+    en: It is asked every minute.
+pistas:
+- es: ¿Basta el código, hace falta un ensayo o hacen falta usuarios?
+  en: Is the code enough, or do you need a rehearsal or real users?
+explicacion:
+  es: Cuanto antes se descubre un fallo, menos cuesta.
+  en: The sooner a failure is found, the less it costs.

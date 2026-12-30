@@ -1,0 +1,70 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- medir-la-disponibilidad
+- disponibilidad-de-varias-piezas
+- compromiso
+enunciado:
+  es: 'Una web de venta de entradas depende de tres piezas obligatorias: web (99,9 %), pagos (99,9 %)
+    y asientos (98 %). La dirección ha prometido por contrato un 99,9 % de disponibilidad y pregunta por
+    qué no se cumple. Explícalo con números y propón por dónde empezar.'
+  en: 'A ticket website depends on three required pieces: website (99,9%), payments (99,9%) and seats
+    (98%). Management has promised 99,9% availability by contract and asks why it is not met. Explain
+    it with numbers and propose where to start.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 100
+  max: 190
+criterios:
+- es: Explica que en cadena se multiplican y da un resultado cercano al 97,8 %
+  en: It explains that in a chain they are multiplied and gives a result close to 97,8%
+- es: Señala los asientos como la pieza que más pesa
+  en: It points to seats as the piece that weighs most
+- es: 'Propone una mejora concreta: una copia, volver antes o dejar de esperar'
+  en: 'It proposes a concrete improvement: a copy, coming back sooner or no longer waiting'
+- es: Avisa de que, aun así, tres piezas al 99,9 % no llegan al 99,9 %
+  en: It warns that, even so, three pieces at 99,9% do not reach 99,9%
+- es: Se entiende sin saber de informática
+  en: It can be understood without knowing about computing
+ejemplo:
+  es: 'Para vender una entrada tienen que funcionar las tres piezas a la vez. Si falla una, no se vende.
+    Por eso la cuenta se hace multiplicando: 0,999 por 0,999 por 0,98 da más o menos 0,978. Es un 97,8
+    %, unos ocho días parados al año, cuando hemos prometido menos de nueve horas.
+
+
+    Casi todo el problema está en los asientos: ellos solos se paran siete días al año. Empezaría por
+    ahí, con una segunda copia en otro edificio. Si una falla, sigue la otra, y pasarían del 98 % a cerca
+    del 99,96 %.
+
+
+    Con eso el conjunto sube a un 99,76 %. Está mucho mejor, pero todavía no llega. Tres piezas obligatorias
+    al 99,9 % nunca suman un 99,9 %. Habrá que poner también copias de las otras dos, o firmar otra cifra
+    en el próximo contrato.
+
+
+    Las copias cuestan dinero y trabajo. Antes de seguir, compararía ese gasto con lo que nos cuesta cada
+    hora parada.'
+  en: 'To sell a ticket, all three pieces have to work at once. If one fails, nothing is sold. That is
+    why you multiply: 0,999 times 0,999 times 0,98 is roughly 0,978. That is 97,8%, about eight days stopped
+    a year, when we promised less than nine hours.
+
+
+    Almost all the problem is in the seats: on their own they stop seven days a year. I would start there,
+    with a second copy in another building. If one fails, the other carries on, and they would go from
+    98% to about 99,96%.
+
+
+    With that, the whole rises to 99,76%. It is much better, but still not enough. Three required pieces
+    at 99,9% never add up to 99,9%. We will have to add copies of the other two as well, or sign another
+    figure in the next contract.
+
+
+    Copies cost money and work. Before going on, I would compare that expense with what each stopped hour
+    costs us.'
+pistas:
+- es: Multiplica las tres. ¿Cuál tira más hacia abajo?
+  en: Multiply the three. Which one drags it down most?
+explicacion:
+  es: 0,999 · 0,999 · 0,98 = 0,978; con dos copias de asientos, 0,999 · 0,999 · 0,9996 = 0,9976.
+  en: 0,999 · 0,999 · 0,98 = 0,978; with two copies of seats, 0,999 · 0,999 · 0,9996 = 0,9976.

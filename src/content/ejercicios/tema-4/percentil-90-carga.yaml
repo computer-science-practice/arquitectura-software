@@ -1,0 +1,20 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- percentil
+enunciado:
+  es: 'Se miden diez cargas de una página, en segundos, ya ordenadas: 4 · 5 · 5 · 6 · 6 · 7 · 7 · 8 ·
+    9 · 12. ¿Cuál es el percentil 90?'
+  en: 'Ten page loads are measured, in seconds, already sorted: 4 · 5 · 5 · 6 · 6 · 7 · 7 · 8 · 9 · 12.
+    What is the 90th percentile?'
+respuestas:
+  es:
+  - '9'
+  en:
+  - '9'
+pistas:
+- es: Nueve de cada diez tardan eso o menos.
+  en: Nine out of ten take that or less.
+explicacion:
+  es: 'Con diez datos ordenados, es el noveno: 9. La media es 6,9.'
+  en: 'With ten sorted values, it is the ninth: 9. The average is 6,9.'

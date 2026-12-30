@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- quantum-de-arquitectura
+enunciado:
+  es: Una empresa de reparto revisa parejas de servicios. ¿Son el mismo *quantum*?
+  en: A delivery company reviews pairs of services. Are they the same quantum?
+grupos:
+- id: mis
+  nombre:
+    es: El mismo
+    en: The same
+- id: dis
+  nombre:
+    es: Distintos
+    en: Different
+elementos:
+- texto:
+    es: Dos servicios con código aparte y tablas distintas de la misma base de datos
+    en: Two services with separate code and different tables of the same database
+  grupo: mis
+  porque:
+    es: Si la base se para, se paran los dos.
+    en: If the database stops, both stop.
+- texto:
+    es: Uno pregunta el precio al otro en cada venta
+    en: One asks the other for the price in every sale
+  grupo: mis
+  porque:
+    es: Sin respuesta no vende.
+    en: Without an answer it does not sell.
+- texto:
+    es: Uno envía un mensaje y sigue; el otro lo lee cuando puede
+    en: One sends a message and carries on; the other reads it when it can
+  grupo: dis
+  porque:
+    es: Cada uno a su ritmo.
+    en: Each at its own pace.
+- texto:
+    es: Uno copia de noche un archivo que ha dejado el otro
+    en: One copies at night a file the other has left
+  grupo: dis
+  porque:
+    es: No se esperan.
+    en: They do not wait for each other.
+- texto:
+    es: Dos servicios que solo se pueden publicar el mismo día
+    en: Two services that can only be released on the same day
+  grupo: mis
+  porque:
+    es: No se publican por separado.
+    en: They are not released separately.
+pistas:
+- es: Publicar, datos y esperas.
+  en: Releasing, data and waiting.
+explicacion:
+  es: Basta con que falle una de las tres condiciones.
+  en: It is enough for one of the three conditions to fail.

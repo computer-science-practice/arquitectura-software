@@ -1,0 +1,51 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- disponibilidad-de-varias-piezas
+enunciado:
+  es: ¿Hacen falta todas las piezas o basta con una?
+  en: Are all the pieces needed or is one enough?
+grupos:
+- id: tod
+  nombre:
+    es: Hacen falta todas
+    en: All are needed
+- id: una
+  nombre:
+    es: Basta con una
+    en: One is enough
+elementos:
+- texto:
+    es: Dos servidores iguales con la misma web
+    en: Two identical servers with the same website
+  grupo: una
+  porque:
+    es: El otro sigue.
+    en: The other carries on.
+- texto:
+    es: Un servicio y la única base de datos que usa
+    en: A service and the only database it uses
+  grupo: tod
+  porque:
+    es: Sin datos no trabaja.
+    en: Without data it cannot work.
+- texto:
+    es: Tres copias de los mismos datos
+    en: Three copies of the same data
+  grupo: una
+  porque:
+    es: Se lee de la que quede.
+    en: You read from whichever remains.
+- texto:
+    es: Buscador, carrito y pago, para comprar
+    en: Search, basket and payment, in order to buy
+  grupo: tod
+  porque:
+    es: Sin uno no se compra.
+    en: Without one you cannot buy.
+pistas:
+- es: Quita una pieza y mira si sigue.
+  en: Remove one piece and see whether it carries on.
+explicacion:
+  es: 'Todas: se multiplica lo que funciona. Una: se multiplica lo que falla.'
+  en: 'All: multiply what works. One: multiply what fails.'

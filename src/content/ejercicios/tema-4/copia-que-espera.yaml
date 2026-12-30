@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- disponibilidad-de-varias-piezas
+- quantum-de-arquitectura
+enunciado:
+  es: Un equipo pone dos copias de Reservas, cada una al 99 %, en ciudades distintas. Las dos preguntan
+    siempre a un único servicio de Tarifas, al 97 %. La dirección espera un 99,99 %. ¿Qué obtendrá?
+  en: A team sets up two copies of Bookings, each at 99%, in different cities. Both always ask a single
+    Fares service, at 97%. Management expects 99,99%. What will it get?
+opciones:
+- texto:
+    es: Cerca del 98 %, la media de las dos piezas
+    en: About 98%, the average of the two pieces
+  porque:
+    es: 'No se promedian: se multiplican.'
+    en: 'They are not averaged: they are multiplied.'
+- texto:
+    es: El 99,99 %, porque hay dos copias de Reservas
+    en: 99,99%, because there are two copies of Bookings
+  porque:
+    es: Tarifas sigue siendo una sola.
+    en: Fares is still a single one.
+- texto:
+    es: Cerca del 95 %, con las tres piezas en cadena
+    en: About 95%, with all three pieces in a chain
+  porque:
+    es: Basta con una copia de Reservas.
+    en: One copy of Bookings is enough.
+- texto:
+    es: Algo menos del 97 %, por culpa de Tarifas
+    en: Slightly under 97%, because of Fares
+  correcta: true
+  porque:
+    es: 0,9999 · 0,97 = 0,9699.
+    en: 0,9999 · 0,97 = 0,9699.
+pistas:
+- es: ¿Qué pasa si se para Tarifas?
+  en: What happens if Fares stops?
+explicacion:
+  es: Copiar lo que ya funciona no arregla lo que todos esperan.
+  en: Copying what already works does not fix what everyone waits for.

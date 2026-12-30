@@ -1,0 +1,24 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- complejidad-ciclomatica
+enunciado:
+  es: ¿Cuál es la complejidad ciclomática de este método?
+  en: What is the cyclomatic complexity of this method?
+figura:
+  java:
+    es: "class Notas {\n    String texto(int nota) {\n        if (nota >= 9) return \"sobresaliente\"\
+      ;\n        if (nota >= 5) return \"aprobado\";\n        return \"suspenso\";\n    }\n}"
+    en: "class Marks {\n    String text(int mark) {\n        if (mark >= 9) return \"excellent\";\n  \
+      \      if (mark >= 5) return \"pass\";\n        return \"fail\";\n    }\n}"
+respuestas:
+  es:
+  - '3'
+  en:
+  - '3'
+pistas:
+- es: Cuenta los `if` y suma 1.
+  en: Count the `if`s and add 1.
+explicacion:
+  es: Dos decisiones más 1. Y son tres los resultados posibles.
+  en: Two decisions plus 1. And there are three possible results.

@@ -1,0 +1,25 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- quantum-de-arquitectura
+- caracteristicas-por-quantum
+enunciado:
+  es: De un solo programa a dos *quanta*. Ordena los pasos para separar Informes de Ventas.
+  en: From a single program to two quanta. Put in order the steps to separate Reports from Sales.
+pasos:
+- es: Comprobar que necesitan características distintas
+  en: Check that they need different characteristics
+- es: Hacer que Informes deje de leer las tablas de Ventas
+  en: Make Reports stop reading Sales' tables
+- es: Darle su propia base de datos, alimentada con mensajes
+  en: Give it its own database, fed with messages
+- es: Publicar Informes por separado
+  en: Release Reports on its own
+- es: Apagar Informes una hora y ver que Ventas no lo nota
+  en: Switch Reports off for an hour and see that Sales does not notice
+pistas:
+- es: Primero el motivo; después, los datos; al final, la prueba.
+  en: First the reason; then the data; finally, the test.
+explicacion:
+  es: Hasta que cada uno no tiene sus datos, siguen siendo uno.
+  en: Until each has its own data, they are still one.

@@ -35,7 +35,7 @@ Each topic builds on the previous ones, so it is best to follow the order.
 1. [What architecture is and what an architect decides](temario/tema-1/) · [summary](resumen/tema-1/) · [exercises](ejercicios/tema-1/) · [exam](ejercicios/tema-1/examen/)
 2. [Modules, coupling and cohesion](temario/tema-2/) · [summary](resumen/tema-2/) · [exercises](ejercicios/tema-2/) · [exam](ejercicios/tema-2/examen/)
 3. [Which characteristics a system needs](temario/tema-3/) · [summary](resumen/tema-3/) · [exercises](ejercicios/tema-3/) · [exam](ejercicios/tema-3/examen/)
-4. Measuring and guarding the characteristics
+4. [Measuring and guarding the characteristics](temario/tema-4/) · [summary](resumen/tema-4/) · [exercises](ejercicios/tema-4/) · [exam](ejercicios/tema-4/examen/)
 5. Dividing a system into components
 6. Deciding, documenting and assessing risks
 

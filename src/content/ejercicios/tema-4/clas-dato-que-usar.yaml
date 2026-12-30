@@ -1,0 +1,64 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- percentil
+- medir-la-disponibilidad
+- complejidad-ciclomatica
+enunciado:
+  es: ¿Qué medida contesta a cada pregunta?
+  en: Which measure answers each question?
+grupos:
+- id: pct
+  nombre:
+    es: Percentil 99
+    en: 99th percentile
+- id: dis
+  nombre:
+    es: Disponibilidad
+    en: Availability
+- id: com
+  nombre:
+    es: Complejidad ciclomática
+    en: Cyclomatic complexity
+elementos:
+- texto:
+    es: ¿Cuánto esperan los que más esperan?
+    en: How long do those who wait longest wait?
+  grupo: pct
+  porque:
+    es: Mira a los peores casos.
+    en: It looks at the worst cases.
+- texto:
+    es: ¿Qué método tiene más caminos que probar?
+    en: Which method has the most paths to test?
+  grupo: com
+  porque:
+    es: Cuenta decisiones.
+    en: It counts decisions.
+- texto:
+    es: ¿Sigue siendo rápida la búsqueda para casi todos?
+    en: Is search still fast for almost everyone?
+  grupo: pct
+  porque:
+    es: '"Casi todos" es un percentil.'
+    en: '"Almost everyone" is a percentile.'
+- texto:
+    es: ¿Cuántas horas al mes no se ha podido comprar?
+    en: For how many hours a month was it impossible to buy?
+  grupo: dis
+  porque:
+    es: Tiempo parado.
+    en: Stopped time.
+- texto:
+    es: ¿Se está enredando el código del precio?
+    en: Is the price code getting tangled?
+  grupo: com
+  porque:
+    es: Si el número crece, hay más condiciones.
+    en: If the number grows, there are more conditions.
+pistas:
+- es: Esperas, paradas o condiciones.
+  en: Waits, stoppages or conditions.
+explicacion:
+  es: Primero la pregunta y luego la medida, no al revés.
+  en: First the question and then the measure, not the other way round.

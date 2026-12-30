@@ -1,0 +1,59 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- cuando-se-comprueba
+- percentil
+- complejidad-ciclomatica
+enunciado:
+  es: 'Salta un aviso. ¿Hay que actuar ya, apuntarlo o no hacer nada? El límite acordado es: p95 menor
+    de 2 s y ningún método nuevo con complejidad mayor de 10.'
+  en: 'A warning goes off. Should you act now, make a note or do nothing? The agreed limit is: p95 under
+    2 s and no new method with complexity above 10.'
+grupos:
+- id: ya
+  nombre:
+    es: Actuar ya
+    en: Act now
+- id: apu
+  nombre:
+    es: Apuntarlo
+    en: Make a note
+- id: nad
+  nombre:
+    es: No hacer nada
+    en: Do nothing
+elementos:
+- texto:
+    es: El p95 lleva una hora en 9 s
+    en: The p95 has been at 9 s for an hour
+  grupo: ya
+  porque:
+    es: Los usuarios lo sufren ahora.
+    en: Users are suffering it now.
+- texto:
+    es: Un método antiguo que nadie toca tiene complejidad 12
+    en: An old method nobody touches has complexity 12
+  grupo: apu
+  porque:
+    es: El límite es para los nuevos; se mirará al tocarlo.
+    en: The limit is for new ones; it will be looked at when touched.
+- texto:
+    es: Una sola visita ha tardado 3 s esta mañana
+    en: A single visit took 3 s this morning
+  grupo: nad
+  porque:
+    es: El p95 no se mueve por una.
+    en: One does not move the p95.
+- texto:
+    es: El p95 ha subido de 0,5 a 1,6 s en dos meses
+    en: The p95 has gone up from 0,5 to 1,6 s in two months
+  grupo: apu
+  porque:
+    es: Cumple, pero va hacia el límite.
+    en: It complies, but is heading for the limit.
+pistas:
+- es: ¿Se incumple ahora, va camino de incumplirse o es un caso suelto?
+  en: Is it broken now, on its way to being broken or an isolated case?
+explicacion:
+  es: 'La tendencia también informa: avisa antes de llegar al límite.'
+  en: 'Trends inform too: they warn before the limit is reached.'

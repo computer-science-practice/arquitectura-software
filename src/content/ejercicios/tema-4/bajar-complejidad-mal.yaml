@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- complejidad-ciclomatica
+- compromiso
+enunciado:
+  es: Un método de complejidad 14 decide el precio con casos sencillos en un `switch`. Otro de complejidad
+    9 mezcla cuatro bucles y condiciones encajadas unas en otras. Solo hay tiempo para mejorar uno, y
+    los dos cambian a menudo. ¿Cuál?
+  en: A method of complexity 14 decides the price with simple cases in a `switch`. Another of complexity
+    9 mixes four loops and nested conditions. There is only time to improve one, and both change often.
+    Which?
+opciones:
+- texto:
+    es: 'Ninguno: basta con subir el límite a 15'
+    en: 'Neither: raising the limit to 15 is enough'
+  porque:
+    es: El enredo del otro seguiría ahí.
+    en: The other one's tangle would still be there.
+- texto:
+    es: 'El de 9: es más difícil de entender'
+    en: 'The one with 9: it is harder to understand'
+  correcta: true
+  porque:
+    es: El número no ve lo enredado que está.
+    en: The number does not see how tangled it is.
+- texto:
+    es: El de 14, porque tiene más líneas de código
+    en: The one with 14, because it has more lines of code
+  porque:
+    es: La longitud no es enredo.
+    en: Length is not tangle.
+- texto:
+    es: 'El de 14: pasa del límite habitual'
+    en: 'The one with 14: it exceeds the usual limit'
+  porque:
+    es: El límite avisa; al mirarlo, está claro.
+    en: The limit warns; on inspection it is clear.
+pistas:
+- es: Imagina que tienes que añadir un caso a cada uno.
+  en: Imagine you have to add a case to each.
+explicacion:
+  es: Las medidas señalan dónde mirar; luego hay que mirar.
+  en: Measures point to where to look; then you have to look.

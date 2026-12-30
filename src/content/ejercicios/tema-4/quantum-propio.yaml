@@ -1,0 +1,35 @@
+tipo: test
+dificultad: baja
+conceptos:
+- caracteristicas-por-quantum
+enunciado:
+  es: La venta necesita aguantar golpes de usuarios y los informes no. Si se separan en dos *quanta*,
+    ¿qué se gana?
+  en: Sales must cope with sudden waves of users and reports do not. If they are separated into two quanta,
+    what is gained?
+opciones:
+- texto:
+    es: Que haya menos piezas que mantener
+    en: Having fewer pieces to maintain
+  porque:
+    es: Habrá más.
+    en: There will be more.
+- texto:
+    es: Que las dos partes sean igual de elásticas
+    en: Both parts being equally elastic
+  porque:
+    es: Eso ya pasaba cuando iban juntas.
+    en: That already happened when they were together.
+- texto:
+    es: Se puede ampliar la venta sin tocar los informes
+    en: Sales can be enlarged without touching reports
+  correcta: true
+  porque:
+    es: Cada uno, con sus características.
+    en: Each with its own characteristics.
+pistas:
+- es: ¿Qué obligaba a hacer ir todo junto?
+  en: What did keeping everything together force you to do?
+explicacion:
+  es: Se paga con más piezas, y compensa si las necesidades son distintas.
+  en: You pay with more pieces, and it is worth it if the needs differ.

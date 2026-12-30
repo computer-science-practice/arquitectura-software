@@ -1,0 +1,66 @@
+tipo: test
+dificultad: alta
+conceptos:
+- disponibilidad-de-varias-piezas
+enunciado:
+  es: La web tiene dos copias (cada una al 90 %, basta con una) y necesita una sola base de datos al 99
+    %. Los fallos son independientes. ¿Cuál es la disponibilidad del conjunto?
+  en: The website has two copies (each at 90%, one is enough) and needs a single database at 99%. Failures
+    are independent. What is the availability of the whole?
+figura:
+  diagrama:
+    tipo: arquitectura
+    piezas:
+      w1:
+        nombre: Web, copia 1|Website, copy 1
+        en:
+        - 0.0
+        - 0.0
+      w2:
+        nombre: Web, copia 2|Website, copy 2
+        en:
+        - 0.0
+        - 1.1
+      bd:
+        tipo: base
+        nombre: Datos|Data
+        en:
+        - 1.7
+        - 0.55
+    llamadas:
+    - de: w1
+      a: bd
+    - de: w2
+      a: bd
+opciones:
+- texto:
+    es: 99,99 %
+    en: 99,99%
+  porque:
+    es: La base de datos no tiene copia.
+    en: The database has no copy.
+- texto:
+    es: 98,01 %
+    en: 98,01%
+  correcta: true
+  porque:
+    es: 'Web: 1 − 0,1 · 0,1 = 0,99. Con la base: 0,99 · 0,99.'
+    en: 'Website: 1 − 0,1 · 0,1 = 0,99. With the database: 0,99 · 0,99.'
+- texto:
+    es: 89,1 %
+    en: 89,1%
+  porque:
+    es: 'Es con una sola copia de la web: 0,9 · 0,99.'
+    en: 'That is with a single copy of the website: 0,9 · 0,99.'
+- texto:
+    es: 80,19 %
+    en: 80,19%
+  porque:
+    es: 'Has puesto las tres en cadena: 0,9 · 0,9 · 0,99.'
+    en: 'You put all three in a chain: 0,9 · 0,9 · 0,99.'
+pistas:
+- es: Resuelve primero las dos copias y trátalas como una pieza.
+  en: Solve the two copies first and treat them as one piece.
+explicacion:
+  es: Aunque la web fuera perfecta, no se pasaría del 99 % de la base de datos.
+  en: Even if the website were perfect, it could not exceed the database's 99%.

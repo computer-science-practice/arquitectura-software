@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- medir-la-disponibilidad
+enunciado:
+  es: En 100 horas, un servicio ha estado 98 en marcha y 2 parado. ¿Cuál ha sido su disponibilidad?
+  en: In 100 hours, a service has been running for 98 and stopped for 2. What was its availability?
+opciones:
+- texto:
+    es: 96 %
+    en: 96%
+  porque:
+    es: Has restado dos veces las 2 horas.
+    en: You subtracted the 2 hours twice.
+- texto:
+    es: 49 %
+    en: 49%
+  porque:
+    es: Has dividido 98 entre 2.
+    en: You divided 98 by 2.
+- texto:
+    es: 2 %
+    en: 2%
+  porque:
+    es: Eso es lo que ha estado parado.
+    en: That is how long it was stopped.
+- texto:
+    es: 98 %
+    en: 98%
+  correcta: true
+  porque:
+    es: 'En marcha entre total: 98 / 100.'
+    en: 'Running over total: 98 / 100.'
+pistas:
+- es: Tiempo en marcha entre tiempo total.
+  en: Running time over total time.
+explicacion:
+  es: No importa si se paró una vez o veinte.
+  en: It does not matter whether it stopped once or twenty times.

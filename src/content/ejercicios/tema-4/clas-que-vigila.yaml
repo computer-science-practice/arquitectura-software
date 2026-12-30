@@ -1,0 +1,73 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- funcion-de-aptitud
+enunciado:
+  es: ¿Qué característica vigila cada comprobación?
+  en: Which characteristic does each check guard?
+grupos:
+- id: ren
+  nombre:
+    es: Rendimiento
+    en: Performance
+- id: cam
+  nombre:
+    es: Facilidad de cambio
+    en: Ease of change
+- id: seg
+  nombre:
+    es: Seguridad
+    en: Security
+- id: tol
+  nombre:
+    es: Tolerancia a fallos
+    en: Fault tolerance
+elementos:
+- texto:
+    es: Falla si al apagar una copia se pierden ventas
+    en: It fails if sales are lost when a copy is switched off
+  grupo: tol
+  porque:
+    es: Mira si sigue con una parte menos.
+    en: It sees whether it carries on with one part fewer.
+- texto:
+    es: Falla si dos módulos se usan en círculo
+    en: It fails if two modules use each other in a cycle
+  grupo: cam
+  porque:
+    es: Los círculos impiden cambiar uno solo.
+    en: Cycles stop you from changing just one.
+- texto:
+    es: Falla si el p95 de la búsqueda pasa de 1 s
+    en: It fails if the search's p95 goes over 1 s
+  grupo: ren
+  porque:
+    es: Mide tiempos.
+    en: It measures times.
+- texto:
+    es: Falla si un método pasa de 10 de complejidad
+    en: It fails if a method exceeds 10 in complexity
+  grupo: cam
+  porque:
+    es: Los métodos enredados cuestan de tocar.
+    en: Tangled methods are hard to touch.
+- texto:
+    es: Falla si aparece una contraseña escrita en el código
+    en: It fails if a password is found written in the code
+  grupo: seg
+  porque:
+    es: Protege el acceso.
+    en: It protects access.
+- texto:
+    es: Falla si una biblioteca tiene un agujero conocido
+    en: It fails if a library has a known hole
+  grupo: seg
+  porque:
+    es: Evita una puerta abierta.
+    en: It avoids an open door.
+pistas:
+- es: ¿Qué se estropearía si nadie lo mirase?
+  en: What would go wrong if nobody watched it?
+explicacion:
+  es: Casi todas las características admiten una comprobación.
+  en: Almost every characteristic allows a check.

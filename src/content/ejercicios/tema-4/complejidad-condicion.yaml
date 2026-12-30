@@ -1,0 +1,26 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- complejidad-ciclomatica
+enunciado:
+  es: ¿Cuál es la complejidad ciclomática?
+  en: What is the cyclomatic complexity?
+figura:
+  java:
+    es: "class Acceso {\n    boolean puede(int edad, boolean socio, List<String> vetados, String nombre)\
+      \ {\n        for (String v : vetados) {\n            if (v.equals(nombre)) return false;\n     \
+      \   }\n        return edad >= 18 && socio;\n    }\n}"
+    en: "class Access {\n    boolean allowed(int age, boolean member, List<String> banned, String name)\
+      \ {\n        for (String b : banned) {\n            if (b.equals(name)) return false;\n        }\n\
+      \        return age >= 18 && member;\n    }\n}"
+respuestas:
+  es:
+  - '4'
+  en:
+  - '4'
+pistas:
+- es: El `&&` también cuenta.
+  en: The `&&` counts too.
+explicacion:
+  es: 'Un `for`, un `if` y un `&&`: 1 + 3 = 4.'
+  en: 'One `for`, one `if` and one `&&`: 1 + 3 = 4.'

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- disponibilidad-de-varias-piezas
+enunciado:
+  es: Una web (99 %) necesita su base de datos (98 %) para funcionar. Los fallos son independientes. ¿Cuál
+    es la disponibilidad del conjunto?
+  en: A website (99%) needs its database (98%) to work. Failures are independent. What is the availability
+    of the whole?
+opciones:
+- texto:
+    es: 97,02 %
+    en: 97,02%
+  correcta: true
+  porque:
+    es: 0,99 · 0,98 = 0,9702.
+    en: 0,99 · 0,98 = 0,9702.
+- texto:
+    es: 99,98 %
+    en: 99,98%
+  porque:
+    es: Es la cuenta de cuando basta con una copia.
+    en: That is the sum for when one copy is enough.
+- texto:
+    es: 98 %
+    en: 98%
+  porque:
+    es: Es la de una pieza sola; juntas salen peor.
+    en: It is that of a single piece; together they do worse.
+- texto:
+    es: 98,5 %
+    en: 98,5%
+  porque:
+    es: Las disponibilidades se multiplican; esta cuenta no sale de ahí.
+    en: Availabilities are multiplied; this figure does not come from that.
+pistas:
+- es: 'Hacen falta todas: ¿se multiplica lo que funciona o lo que falla?'
+  en: 'All are needed: do you multiply what works or what fails?'
+explicacion:
+  es: El conjunto sale peor que su peor pieza.
+  en: The whole comes out worse than its worst piece.

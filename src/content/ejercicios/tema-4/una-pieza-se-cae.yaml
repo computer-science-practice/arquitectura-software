@@ -1,0 +1,33 @@
+tipo: test
+dificultad: baja
+conceptos:
+- disponibilidad-de-varias-piezas
+enunciado:
+  es: Para comprar hacen falta tres servicios, los tres. ¿Cómo es la disponibilidad de la compra?
+  en: Buying requires three services, all three. What is the availability of buying like?
+opciones:
+- texto:
+    es: Peor que la del peor de los tres
+    en: Worse than that of the worst of the three
+  correcta: true
+  porque:
+    es: Falla si falla cualquiera.
+    en: It fails if any one fails.
+- texto:
+    es: La media de las tres disponibilidades
+    en: The average of the three availabilities
+  porque:
+    es: Se multiplican, no se promedian.
+    en: They are multiplied, not averaged.
+- texto:
+    es: Igual que la del mejor de los tres
+    en: The same as that of the best of the three
+  porque:
+    es: El mejor no tapa a los otros.
+    en: The best one does not cover for the others.
+pistas:
+- es: ¿Qué pasa si falla uno cualquiera?
+  en: What happens if any one of them fails?
+explicacion:
+  es: Cada pieza obligatoria añade otra ocasión de fallar.
+  en: Each required piece adds another chance of failing.

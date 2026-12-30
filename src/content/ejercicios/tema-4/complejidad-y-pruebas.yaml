@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- complejidad-ciclomatica
+- facilidad-de-probar
+enunciado:
+  es: Un método sin bucles tiene complejidad 6. Un equipo tiene una sola prueba, que pasa. ¿Qué se puede
+    afirmar?
+  en: A method without loops has complexity 6. A team has a single test, which passes. What can be said?
+opciones:
+- texto:
+    es: Hay que borrar cinco condiciones
+    en: Five conditions must be deleted
+  porque:
+    es: Quizá todas hagan falta.
+    en: Perhaps all are needed.
+- texto:
+    es: Quedan caminos que nadie ha probado
+    en: There are paths nobody has tested
+  correcta: true
+  porque:
+    es: Una prueba recorre un solo camino.
+    en: One test follows a single path.
+- texto:
+    es: Está probado, porque la prueba pasa
+    en: It is tested, because the test passes
+  porque:
+    es: Solo está probado un camino.
+    en: Only one path is tested.
+- texto:
+    es: Tiene seis errores escondidos
+    en: It has six hidden errors
+  porque:
+    es: La complejidad no cuenta errores.
+    en: Complexity does not count errors.
+pistas:
+- es: ¿Cuántos caminos recorre una prueba sin bucles?
+  en: How many paths does one test follow without loops?
+explicacion:
+  es: Hacen falta unas seis pruebas para recorrer todos los caminos independientes.
+  en: About six tests are needed to follow all the independent paths.

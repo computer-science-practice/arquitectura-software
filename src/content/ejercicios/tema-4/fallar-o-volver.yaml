@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- medir-la-disponibilidad
+enunciado:
+  es: Un sistema falla de media cada 99 horas y tarda 1 hora en volver. ¿Qué cambio lo lleva a un 99,9
+    %?
+  en: A system fails every 99 hours on average and takes 1 hour to come back. Which change takes it to
+    about 99,9%?
+opciones:
+- texto:
+    es: Volver en 6 minutos
+    en: Coming back in 6 minutes
+  correcta: true
+  porque:
+    es: 99 / 99,1 = 0,999.
+    en: 99 / 99,1 = 0,999.
+- texto:
+    es: Volver en 30 minutos
+    en: Coming back in 30 minutes
+  porque:
+    es: 99 / 99,5 = 0,995.
+    en: 99 / 99,5 = 0,995.
+- texto:
+    es: Fallar cada 300 horas
+    en: Failing every 300 hours
+  porque:
+    es: 300 / 301 = 0,9967.
+    en: 300 / 301 = 0,9967.
+- texto:
+    es: Fallar cada 198 horas
+    en: Failing every 198 hours
+  porque:
+    es: 198 / 199 = 0,995.
+    en: 198 / 199 = 0,995.
+pistas:
+- es: En marcha entre total. 6 minutos son 0,1 horas.
+  en: Running over total. 6 minutes is 0,1 hours.
+explicacion:
+  es: Diez veces más rápido en volver es un nueve más, sin fallar menos.
+  en: Coming back ten times faster is one more nine, without failing less.

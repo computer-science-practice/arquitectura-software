@@ -1,0 +1,56 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- caracteristicas-por-quantum
+- quantum-de-arquitectura
+enunciado:
+  es: Una plataforma de clases tiene un solo programa. Las clases en directo llenan el sistema de siete
+    a nueve de la tarde y no pueden cortarse. La facturación se usa una vez al mes y tarda horas. Cuando
+    la facturación coincide con una clase, la clase se corta. ¿Lo separarías en dos *quanta*? Explica
+    cómo se comunicarían.
+  en: A class platform has a single program. Live classes fill the system from seven to nine in the evening
+    and cannot be interrupted. Billing is used once a month and takes hours. When billing coincides with
+    a class, the class is interrupted. Would you separate it into two quanta? Explain how they would communicate.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 80
+  max: 150
+criterios:
+- es: Decide y lo apoya en que necesitan características distintas
+  en: It decides and bases it on their needing different characteristics
+- es: Da a cada parte sus propios datos
+  en: It gives each part its own data
+- es: Usa mensajes o un archivo, y no llamadas que esperan
+  en: It uses messages or a file, not calls that wait
+- es: Dice qué se pierde al separar
+  en: It says what is lost by separating
+ejemplo:
+  es: 'Sí. Las clases necesitan no cortarse y aguantar mucha gente dos horas al día. La facturación no
+    tiene prisa: puede tardar una noche. Mientras vayan juntas, la que no tiene prisa molesta a la otra.
+
+
+    Haría dos quanta. La facturación tendría su propia base de datos. Cada vez que alguien asiste a una
+    clase, la parte de clases dejaría un mensaje, y la de facturación lo recogería cuando pudiera. Si
+    facturación se para, las clases siguen y los mensajes esperan.
+
+
+    Se pierde sencillez: hay dos cosas que publicar y una cola que vigilar. Además, un cambio en una clase
+    tardará un poco en verse en la factura, y eso aquí no molesta a nadie.'
+  en: 'Yes. Classes must not be interrupted and must cope with many people two hours a day. Billing is
+    in no hurry: it can take a night. As long as they are together, the one in no hurry bothers the other.
+
+
+    I would make two quanta. Billing would have its own database. Each time someone attends a class, the
+    classes part would leave a message, and billing would pick it up when it could. If billing stops,
+    classes carry on and the messages wait.
+
+
+    Simplicity is lost: there are two things to release and a queue to look after. Also, a change in a
+    class will take a while to show in the bill, and that bothers nobody here.'
+pistas:
+- es: ¿Qué necesita cada parte que la otra no necesita?
+  en: What does each part need that the other does not?
+explicacion:
+  es: Si se llamaran esperando respuesta, seguirían siendo un solo quantum.
+  en: If they called each other and waited, they would still be a single quantum.

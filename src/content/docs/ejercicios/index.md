@@ -17,3 +17,4 @@ Al final de cada tema hay unos pocos para justificar una decisión por escrito, 
 1. [Qué es la arquitectura y qué decide un arquitecto](tema-1/) · [examen](tema-1/examen/)
 2. [Módulos, acoplamiento y cohesión](tema-2/) · [examen](tema-2/examen/)
 3. [Qué características necesita un sistema](tema-3/) · [examen](tema-3/examen/)
+4. [Medir y vigilar las características](tema-4/) · [examen](tema-4/examen/)

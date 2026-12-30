@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- medir-la-disponibilidad
+- medida-objetiva
+enunciado:
+  es: 'Contrato: "99,9 % al mes". Un mes tiene unas 720 horas. Un arreglo exige parar 30 minutos, y este
+    mes ya se han perdido 20. ¿Se puede parar?'
+  en: 'Contract: "99,9% per month". A month has about 720 hours. A fix requires stopping for 30 minutes,
+    and 20 have already been lost this month. Can it stop?'
+opciones:
+- texto:
+    es: 'No: solo quedan unos 23 minutos'
+    en: 'No: only about 23 minutes are left'
+  correcta: true
+  porque:
+    es: El 0,1 % de 720 h son 43 minutos.
+    en: 0,1% of 720 h is 43 minutes.
+- texto:
+    es: 'No: con 99,9 % no se puede parar nunca'
+    en: 'No: with 99,9% you can never stop'
+  porque:
+    es: Permite 43 minutos al mes.
+    en: It allows 43 minutes a month.
+- texto:
+    es: 'Sí: quedan más de ocho horas'
+    en: 'Yes: more than eight hours are left'
+  porque:
+    es: Eso es el límite de todo un año.
+    en: That is the limit for a whole year.
+- texto:
+    es: 'Sí: 50 minutos es menos que el 0,1 %'
+    en: 'Yes: 50 minutes is less than 0,1%'
+  porque:
+    es: El 0,1 % son 43 minutos.
+    en: 0,1% is 43 minutes.
+pistas:
+- es: Calcula cuánto se puede parar en un mes y resta.
+  en: Calculate how long it can stop in a month and subtract.
+explicacion:
+  es: 720 · 0,001 = 0,72 h, unos 43 minutos. Habrá que esperar al mes siguiente o arreglarlo sin parar.
+  en: 720 · 0,001 = 0,72 h, about 43 minutes. It must wait until next month or be fixed without stopping.

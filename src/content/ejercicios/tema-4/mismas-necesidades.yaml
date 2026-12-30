@@ -1,0 +1,35 @@
+tipo: test
+dificultad: media
+conceptos:
+- caracteristicas-por-quantum
+enunciado:
+  es: Una intranet tiene noticias, directorio y reservas de salas. Las usan las mismas cien personas,
+    a las mismas horas, y ninguna es crítica. ¿Uno o varios *quanta*?
+  en: An intranet has news, a directory and room bookings. The same hundred people use them, at the same
+    times, and none is critical. One quantum or several?
+opciones:
+- texto:
+    es: 'Uno: todas necesitan lo mismo'
+    en: 'One: they all need the same'
+  correcta: true
+  porque:
+    es: Separarlas sería pagar por nada.
+    en: Separating them would be paying for nothing.
+- texto:
+    es: 'Dos: las reservas cambian datos y el resto no'
+    en: 'Two: bookings change data and the rest do not'
+  porque:
+    es: No es una característica distinta.
+    en: That is not a different characteristic.
+- texto:
+    es: 'Tres: cada función merece su servicio propio'
+    en: 'Three: each function deserves its own service'
+  porque:
+    es: Que hagan cosas distintas no basta.
+    en: Doing different things is not enough.
+pistas:
+- es: ¿Qué característica distinta necesita alguna?
+  en: Which different characteristic does any of them need?
+explicacion:
+  es: Se separa por necesidades distintas, no por funciones distintas.
+  en: You separate for different needs, not for different functions.

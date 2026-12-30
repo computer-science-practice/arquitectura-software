@@ -1,0 +1,78 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- quantum-de-arquitectura
+enunciado:
+  es: ¿Cuántos *quanta* hay? Reservas espera la respuesta de Precios.
+  en: How many quanta are there? Bookings waits for Prices' answer.
+figura:
+  diagrama:
+    tipo: arquitectura
+    piezas:
+      res:
+        nombre: Reservas|Bookings
+        en:
+        - 0.0
+        - 0.0
+      br:
+        tipo: base
+        nombre: Reservas|Bookings
+        en:
+        - 0.0
+        - 1.2
+      pre:
+        nombre: Precios|Prices
+        en:
+        - 1.5
+        - 0.0
+      bp:
+        tipo: base
+        nombre: Precios|Prices
+        en:
+        - 1.5
+        - 1.2
+      cola:
+        tipo: cola
+        nombre: Reserva hecha|Booking made
+        en:
+        - 0.0
+        - -1.2
+      enc:
+        nombre: Encuestas|Surveys
+        en:
+        - 1.5
+        - -1.2
+      be:
+        tipo: base
+        nombre: Encuestas|Surveys
+        en:
+        - 3.0
+        - -1.2
+    llamadas:
+    - de: res
+      a: br
+    - de: res
+      a: pre
+      texto: espera|waits
+    - de: pre
+      a: bp
+    - de: res
+      a: cola
+      tipo: mensaje
+    - de: cola
+      a: enc
+      tipo: mensaje
+    - de: enc
+      a: be
+respuestas:
+  es:
+  - '2'
+  en:
+  - '2'
+pistas:
+- es: Junta las que se esperan o comparten datos.
+  en: Group the ones that wait for each other or share data.
+explicacion:
+  es: 'Reservas y Precios se esperan: un *quantum*. Encuestas recibe mensajes y tiene su base de datos:
+    otro.'
+  en: 'Bookings and Prices wait: one quantum. Surveys receives messages and has its own database: another.'

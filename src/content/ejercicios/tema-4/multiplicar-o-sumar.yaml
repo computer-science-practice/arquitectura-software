@@ -1,0 +1,33 @@
+tipo: test
+dificultad: baja
+conceptos:
+- disponibilidad-de-varias-piezas
+enunciado:
+  es: Hay dos copias de un servicio, en ciudades distintas, y basta con una. ¿Cuándo falla el conjunto?
+  en: There are two copies of a service, in different cities, and one is enough. When does the whole fail?
+opciones:
+- texto:
+    es: Cuando fallan las dos a la vez
+    en: When both fail at the same time
+  correcta: true
+  porque:
+    es: Si queda una, el servicio sigue.
+    en: If one is left, the service carries on.
+- texto:
+    es: Nunca, porque hay dos
+    en: Never, because there are two
+  porque:
+    es: Es raro, pero puede pasar.
+    en: It is rare, but it can happen.
+- texto:
+    es: Cuando falla cualquiera de las dos
+    en: When either of the two fails
+  porque:
+    es: Sería así si hicieran falta ambas.
+    en: That would be so if both were needed.
+pistas:
+- es: Basta con una.
+  en: One is enough.
+explicacion:
+  es: Por eso las copias mejoran la disponibilidad.
+  en: That is why copies improve availability.

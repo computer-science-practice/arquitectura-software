@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- medida-objetiva
+enunciado:
+  es: ¿Cuál es una **medida objetiva**?
+  en: Which one is an **objective measure**?
+opciones:
+- texto:
+    es: Abre en menos de 2 s con 500 personas
+    en: It opens in under 2 s with 500 people
+  correcta: true
+  porque:
+    es: Dice qué, en qué situación y cuánto.
+    en: It says what, in which situation and how much.
+- texto:
+    es: Abre igual de bien que la de la competencia
+    en: It opens as well as our competitors'
+  porque:
+    es: Falta decir cuánto.
+    en: It does not say how much.
+- texto:
+    es: Abre en un tiempo razonable para el usuario
+    en: It opens in a time that is reasonable for the user
+  porque:
+    es: Cada uno entiende otra cosa.
+    en: Everyone understands something different.
+- texto:
+    es: Abre deprisa hasta en los peores días
+    en: It opens quickly even on the worst days
+  porque:
+    es: '"Deprisa" no es lo mismo para todos.'
+    en: '"Quickly" is not the same for everyone.'
+pistas:
+- es: ¿Saldría igual si lo miran dos personas?
+  en: Would two people get the same result?
+explicacion:
+  es: Con número, situación y límite no hay discusión.
+  en: With a number, a situation and a limit there is no argument.

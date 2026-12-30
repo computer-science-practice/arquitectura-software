@@ -13,7 +13,7 @@ A full explanation of each topic in the subject.
 1. [What architecture is and what an architect decides](tema-1/)
 2. [Modules, coupling and cohesion](tema-2/)
 3. [Which characteristics a system needs](tema-3/)
-4. Measuring and guarding the characteristics
+4. [Measuring and guarding the characteristics](tema-4/)
 5. Dividing a system into components
 6. Deciding, documenting and assessing risks
 

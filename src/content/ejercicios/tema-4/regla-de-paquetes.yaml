@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- funcion-de-aptitud
+- cuando-se-comprueba
+enunciado:
+  es: '"La pantalla no puede usar la base de datos directamente." ¿Cómo se vigila mejor?'
+  en: '"The screen may not use the database directly." What is the best way to guard it?'
+opciones:
+- texto:
+    es: Con una prueba que falle al publicar si se incumple
+    en: With a test that fails before releasing if it is broken
+  correcta: true
+  porque:
+    es: Se comprueba en cada cambio, sin que nadie se acuerde.
+    en: It is checked with every change, without anyone remembering.
+- texto:
+    es: Con una medición de los tiempos de respuesta en marcha
+    en: With a measurement of response times while running
+  porque:
+    es: Los tiempos no dicen quién usa a quién.
+    en: Times do not say who uses whom.
+- texto:
+    es: Con un repaso a mano del código una vez al año
+    en: With a manual review of the code once a year
+  porque:
+    es: Llega un año tarde.
+    en: It comes a year late.
+- texto:
+    es: Con un aviso en el documento de bienvenida del equipo
+    en: With a note in the team's welcome document
+  porque:
+    es: Se lee una vez y se olvida.
+    en: It is read once and forgotten.
+pistas:
+- es: ¿Se ve en el código? ¿Cuándo conviene enterarse?
+  en: Can it be seen in the code? When do you want to know?
+explicacion:
+  es: Las reglas de estructura se pueden probar como cualquier otra cosa.
+  en: Structure rules can be tested like anything else.

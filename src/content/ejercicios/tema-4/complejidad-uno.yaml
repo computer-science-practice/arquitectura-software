@@ -1,0 +1,18 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- complejidad-ciclomatica
+enunciado:
+  es: Un método no tiene ningún `if`, bucle ni condición. ¿Cuál es su complejidad ciclomática?
+  en: A method has no `if`, loop or condition. What is its cyclomatic complexity?
+respuestas:
+  es:
+  - '1'
+  en:
+  - '1'
+pistas:
+- es: 1 más el número de decisiones.
+  en: 1 plus the number of decisions.
+explicacion:
+  es: Solo hay un camino.
+  en: There is only one path.

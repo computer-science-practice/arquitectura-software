@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- funcion-de-aptitud
+enunciado:
+  es: ¿Qué es una función de aptitud?
+  en: What is a fitness function?
+opciones:
+- texto:
+    es: Una comprobación automática de una característica
+    en: An automatic check of a characteristic
+  correcta: true
+  porque:
+    es: Avisa el día que deja de cumplirse.
+    en: It warns you the day it stops being met.
+- texto:
+    es: Una herramienta que se compra ya hecha
+    en: A tool that you buy ready-made
+  porque:
+    es: Puede ser una prueba, una medición, un ensayo…
+    en: It can be a test, a measurement, a rehearsal…
+- texto:
+    es: Un botón que ve el usuario para dar su opinión
+    en: A button for users to give their opinion
+  porque:
+    es: No es una función para el usuario.
+    en: It is not a function for the user.
+- texto:
+    es: Una reunión mensual para repasar el código
+    en: A monthly meeting to go over the code
+  porque:
+    es: No es automática.
+    en: It is not automatic.
+pistas:
+- es: Vigila sin que nadie se acuerde.
+  en: It keeps watch without anyone having to remember.
+explicacion:
+  es: Es una idea, no un producto.
+  en: It is an idea, not a product.

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- caracteristicas-por-quantum
+- quantum-de-arquitectura
+- elasticidad-del-sistema
+enunciado:
+  es: La venta crece en segundos hasta veinte copias. Antes de contestar, llama y espera a un servicio
+    de descuentos que solo tiene una copia. ¿Qué pasa en el pico?
+  en: Sales grows in seconds to twenty copies. Before answering, it calls and waits for a discounts service
+    that has a single copy. What happens at the peak?
+opciones:
+- texto:
+    es: La venta va tan lenta como los descuentos
+    en: Sales is as slow as discounts
+  correcta: true
+  porque:
+    es: Mientras se esperan, son un solo *quantum*.
+    en: While they wait, they are a single quantum.
+- texto:
+    es: Los descuentos crecen solos con la venta
+    en: Discounts grow by themselves with sales
+  porque:
+    es: Nadie los ha hecho elásticos.
+    en: Nobody made them elastic.
+- texto:
+    es: 'Nada: la venta tiene copias de sobra'
+    en: 'Nothing: sales has plenty of copies'
+  porque:
+    es: Las veinte hacen cola en el mismo sitio.
+    en: All twenty queue at the same place.
+- texto:
+    es: La venta pierde sus copias, una a una
+    en: Sales loses its copies, one by one
+  porque:
+    es: Siguen ahí, esperando.
+    en: They are still there, waiting.
+pistas:
+- es: ¿A quién esperan las veinte copias?
+  en: Whom do the twenty copies wait for?
+explicacion:
+  es: O los descuentos también crecen, o la venta deja de esperarlos.
+  en: Either discounts grows too, or sales stops waiting for it.

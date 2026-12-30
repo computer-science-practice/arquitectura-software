@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- percentil
+enunciado:
+  es: '"El p95 es 800 ms." ¿Qué quiere decir?'
+  en: '"The p95 is 800 ms." What does it mean?'
+opciones:
+- texto:
+    es: 95 respuestas de cada 100 tardan más de 800 ms
+    en: 95 answers out of every 100 take more than 800 ms
+  porque:
+    es: Es al revés.
+    en: It is the other way round.
+- texto:
+    es: Ninguna respuesta tarda nunca más de 800 ms
+    en: No answer ever takes more than 800 ms
+  porque:
+    es: Cinco de cada cien pueden tardar más.
+    en: Five in every hundred may take longer.
+- texto:
+    es: La media de todas las respuestas es de 800 ms
+    en: The average of all answers is 800 ms
+  porque:
+    es: Un percentil no es una media.
+    en: A percentile is not an average.
+- texto:
+    es: 95 de cada 100 respuestas tardan 800 ms o menos
+    en: 95 out of every 100 answers take 800 ms or less
+  correcta: true
+  porque:
+    es: Es el valor que no se supera el 95 % de las veces.
+    en: It is the value not exceeded 95% of the time.
+pistas:
+- es: Se ordenan los tiempos y se mira hasta dónde llega el 95 %.
+  en: Sort the times and see how far 95% reaches.
+explicacion:
+  es: Quedan cinco de cada cien por encima.
+  en: Five in every hundred are above it.

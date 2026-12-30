@@ -1,0 +1,20 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- percentil
+enunciado:
+  es: 'Se miden diez esperas en una cola, en minutos, ya ordenadas: 1 · 1 · 2 · 2 · 2 · 3 · 3 · 4 · 5
+    · 30. ¿Cuál es el percentil 90?'
+  en: 'Ten waits in a queue are measured, in minutes, already sorted: 1 · 1 · 2 · 2 · 2 · 3 · 3 · 4 ·
+    5 · 30. What is the 90th percentile?'
+respuestas:
+  es:
+  - '5'
+  en:
+  - '5'
+pistas:
+- es: Nueve de cada diez tardan eso o menos.
+  en: Nine out of ten take that or less.
+explicacion:
+  es: 'Con diez datos ordenados, es el noveno: 5. La media es 5,3.'
+  en: 'With ten sorted values, it is the ninth: 5. The average is 5,3.'

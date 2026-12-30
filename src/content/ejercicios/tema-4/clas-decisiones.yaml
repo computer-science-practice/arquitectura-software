@@ -1,0 +1,65 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- complejidad-ciclomatica
+enunciado:
+  es: ¿Qué suma en la complejidad ciclomática?
+  en: What adds to cyclomatic complexity?
+grupos:
+- id: si
+  nombre:
+    es: Suma 1
+    en: Adds 1
+- id: 'no'
+  nombre:
+    es: No suma
+    en: Adds nothing
+elementos:
+- texto:
+    es: Un `while`
+    en: A `while`
+  grupo: si
+  porque:
+    es: Repetir o seguir.
+    en: Repeat or carry on.
+- texto:
+    es: Llamar a otro método
+    en: Calling another method
+  grupo: 'no'
+  porque:
+    es: El camino es el mismo.
+    en: The path is the same.
+- texto:
+    es: Un comentario
+    en: A comment
+  grupo: 'no'
+  porque:
+    es: No se ejecuta.
+    en: It does not run.
+- texto:
+    es: Un `&&` dentro de una condición
+    en: A `&&` inside a condition
+  grupo: si
+  porque:
+    es: Es otra decisión.
+    en: It is another decision.
+- texto:
+    es: Un `if`
+    en: An `if`
+  grupo: si
+  porque:
+    es: Abre otro camino.
+    en: It opens another path.
+- texto:
+    es: Una asignación, `x = 3`
+    en: An assignment, `x = 3`
+  grupo: 'no'
+  porque:
+    es: No hay que elegir nada.
+    en: Nothing to choose.
+pistas:
+- es: ¿Hay dos caminos posibles?
+  en: Are there two possible paths?
+explicacion:
+  es: Solo cuentan las decisiones.
+  en: Only decisions count.

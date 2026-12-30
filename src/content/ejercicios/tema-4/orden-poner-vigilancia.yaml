@@ -1,0 +1,25 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- funcion-de-aptitud
+- medida-objetiva
+enunciado:
+  es: Ordena cómo se pasa de una queja a una vigilancia automática.
+  en: Put in order how to go from a complaint to automatic guarding.
+pasos:
+- es: '"Los lunes la web va lenta"'
+  en: '"The website is slow on Mondays"'
+- es: 'Medir: el p95 de los lunes es 6 s'
+  en: 'Measure: Monday''s p95 is 6 s'
+- es: 'Acordar el límite: 2 s con 800 personas'
+  en: 'Agree on the limit: 2 s with 800 people'
+- es: Arreglar la web hasta cumplirlo
+  en: Fix the website until it is met
+- es: Repetir la prueba cada noche y avisar si falla
+  en: Repeat the test every night and warn if it fails
+pistas:
+- es: Primero se mide; el límite se acuerda antes de arreglar.
+  en: First measure; the limit is agreed before fixing.
+explicacion:
+  es: Sin el último paso, dentro de un año volverá la queja.
+  en: Without the last step, the complaint will be back in a year.

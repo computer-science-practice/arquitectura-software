@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- medir-la-disponibilidad
+- medida-objetiva
+enunciado:
+  es: Dos sistemas han tenido el mismo 99,9 % este año. El primero se paró una vez, nueve horas seguidas.
+    El segundo, un minuto y medio cada día, más o menos a las cuatro de la mañana. ¿Qué se puede decir
+    para una tienda que vende de día?
+  en: Two systems have had the same 99,9% this year. The first stopped once, for nine hours in a row.
+    The second, about a minute and a half every day, at around four in the morning. What can be said for
+    a shop that sells in the daytime?
+opciones:
+- texto:
+    es: Le dan igual, porque la cifra es la misma
+    en: Both are the same to it, because the figure is the same
+  porque:
+    es: Nueve horas pueden ser un día entero de ventas.
+    en: Nine hours can be a whole day of sales.
+- texto:
+    es: 'El primero le hace menos daño: solo falló una vez'
+    en: 'The first does it less harm: it only failed once'
+  porque:
+    es: Una vez, pero todo un día.
+    en: Once, but for a whole day.
+- texto:
+    es: El segundo le hace menos daño, con la misma cifra
+    en: The second does it less harm, with the same figure
+  correcta: true
+  porque:
+    es: La cifra no dice cuándo ni cómo de largo.
+    en: The figure does not say when or how long.
+- texto:
+    es: 'La cifra está mal: no pueden dar lo mismo'
+    en: 'The figure is wrong: they cannot give the same'
+  porque:
+    es: Suman casi el mismo tiempo.
+    en: They add up to almost the same time.
+pistas:
+- es: ¿A qué hora se vende?
+  en: At what time are sales made?
+explicacion:
+  es: 'Una buena medida diría también en qué horas importa: "de ocho a doce de la noche, un 99,9 %".'
+  en: 'A good measure would also say which hours matter: "from eight in the morning to midnight, 99,9%".'

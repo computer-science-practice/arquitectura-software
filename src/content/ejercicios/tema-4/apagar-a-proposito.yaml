@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- funcion-de-aptitud
+enunciado:
+  es: Un equipo apaga una máquina al azar cada martes a las once de la mañana, con el sistema en uso.
+    ¿Para qué?
+  en: A team switches off a random machine every Tuesday at eleven in the morning, with the system in
+    use. What for?
+opciones:
+- texto:
+    es: Para medir la complejidad del código que ejecuta
+    en: To measure the complexity of the code it runs
+  porque:
+    es: Eso se ve leyendo el código.
+    en: That is seen by reading the code.
+- texto:
+    es: Para comprobar que tolera fallos, con gente que lo atienda
+    en: To check that it tolerates faults, with people at hand
+  correcta: true
+  porque:
+    es: Mejor descubrirlo un martes que un domingo de madrugada.
+    en: Better to find out on a Tuesday than on a Sunday at dawn.
+- texto:
+    es: Para que los usuarios aprendan a esperar un poco
+    en: So that users learn to wait a little
+  porque:
+    es: Si todo va bien, no notan nada.
+    en: If all goes well, they notice nothing.
+- texto:
+    es: Para ahorrar electricidad durante una hora punta
+    en: To save electricity during a peak hour
+  porque:
+    es: El objetivo es ensayar.
+    en: The aim is to rehearse.
+pistas:
+- es: ¿Qué característica se pone a prueba?
+  en: Which characteristic is being tested?
+explicacion:
+  es: 'También es una función de aptitud: comprueba y es objetiva.'
+  en: 'It is a fitness function too: it checks and it is objective.'

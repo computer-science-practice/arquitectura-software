@@ -1,0 +1,24 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- disponibilidad-de-varias-piezas
+enunciado:
+  es: Cada pieza está al 99 % y los fallos son independientes. Ordena de **menos** a más disponible.
+  en: Each piece is at 99% and failures are independent. Put in order from **least** to most available.
+pasos:
+- es: Cinco piezas en cadena
+  en: Five pieces in a chain
+- es: Dos piezas en cadena
+  en: Two pieces in a chain
+- es: Una pieza sola
+  en: A single piece
+- es: Dos copias, basta con una
+  en: Two copies, one is enough
+- es: Tres copias, basta con una
+  en: Three copies, one is enough
+pistas:
+- es: La cadena empeora; las copias mejoran.
+  en: The chain makes it worse; copies make it better.
+explicacion:
+  es: 95,1 %, 98 %, 99 %, 99,99 % y 99,9999 %.
+  en: 95,1%, 98%, 99%, 99,99% and 99,9999%.

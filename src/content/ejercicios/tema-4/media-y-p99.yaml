@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- percentil
+- medida-objetiva
+enunciado:
+  es: Una web tiene una media de 0,3 s y un p99 de 12 s, con un millón de visitas al día. ¿Qué conclusión
+    es buena?
+  en: A website has an average of 0,3 s and a p99 of 12 s, with a million visits a day. Which conclusion
+    is right?
+opciones:
+- texto:
+    es: Unas diez mil visitas al día tardan 12 s o más
+    en: About ten thousand visits a day take 12 s or more
+  correcta: true
+  porque:
+    es: Es el 1 % de un millón.
+    en: It is 1% of a million.
+- texto:
+    es: Casi todas las visitas tardan unos 12 segundos
+    en: Almost all visits take about 12 seconds
+  porque:
+    es: El 99 % tarda menos.
+    en: 99% take less.
+- texto:
+    es: 'Va bien: la media está por debajo de medio segundo'
+    en: 'It is fine: the average is under half a second'
+  porque:
+    es: La media esconde a los lentos.
+    en: The average hides the slow ones.
+- texto:
+    es: 'Hay un error: el p99 no puede superar a la media'
+    en: 'There is an error: the p99 cannot exceed the average'
+  porque:
+    es: Lo normal es que la supere.
+    en: It normally does.
+pistas:
+- es: ¿Cuántas quedan por encima del p99?
+  en: How many are above the p99?
+explicacion:
+  es: Uno de cada cien parece poco hasta que se multiplica.
+  en: One in a hundred seems little until you multiply.

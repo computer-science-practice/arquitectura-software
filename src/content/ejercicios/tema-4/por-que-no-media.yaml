@@ -1,0 +1,33 @@
+tipo: test
+dificultad: baja
+conceptos:
+- percentil
+enunciado:
+  es: ¿Por qué no basta con la media de los tiempos de respuesta?
+  en: Why is the average response time not enough?
+opciones:
+- texto:
+    es: Porque siempre sale más alta que el p95
+    en: Because it is always higher than the p95
+  porque:
+    es: Suele ser más baja.
+    en: It is usually lower.
+- texto:
+    es: Porque no se puede calcular con muchos datos
+    en: Because it cannot be calculated with a lot of data
+  porque:
+    es: Se calcula sin problema.
+    en: It is calculated without trouble.
+- texto:
+    es: Porque esconde a quienes esperan mucho
+    en: Because it hides those who wait a long time
+  correcta: true
+  porque:
+    es: Unos pocos muy lentos se diluyen.
+    en: A few very slow ones get diluted.
+pistas:
+- es: Nueve esperan 0,1 s y uno, 10 s.
+  en: Nine wait 0,1 s and one waits 10 s.
+explicacion:
+  es: Los percentiles altos sí los enseñan.
+  en: High percentiles do show them.

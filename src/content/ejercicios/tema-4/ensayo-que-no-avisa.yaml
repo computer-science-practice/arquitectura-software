@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- funcion-de-aptitud
+- percentil
+enunciado:
+  es: Cada noche se simulan 1000 personas y se comprueba que la **media** sea menor de 1 s. Siempre pasa.
+    Aun así, los clientes se quejan de esperas de 20 s a mediodía, cuando entran 5000. ¿Qué cambias?
+  en: Every night 1000 people are simulated and the **average** is checked to be under 1 s. It always
+    passes. Even so, customers complain of 20 s waits at midday, when 5000 come in. What do you change?
+opciones:
+- texto:
+    es: Bajar el límite de la media a 0,9 s
+    en: Lower the limit of the average to 0,9 s
+  porque:
+    es: La media seguiría escondiendo las esperas.
+    en: The average would still hide the waits.
+- texto:
+    es: Simular 5000 y mirar un percentil alto
+    en: Simulate 5000 and look at a high percentile
+  correcta: true
+  porque:
+    es: Fallan la situación y la medida.
+    en: Both the situation and the measure are wrong.
+- texto:
+    es: Quitar la prueba, porque no detecta nada
+    en: Remove the test, because it detects nothing
+  porque:
+    es: Hay que arreglarla, no quitarla.
+    en: It must be fixed, not removed.
+- texto:
+    es: Hacer la misma prueba dos veces por noche
+    en: Run the same test twice a night
+  porque:
+    es: Repetiría el mismo error.
+    en: It would repeat the same mistake.
+pistas:
+- es: ¿Se parece el ensayo a lo que pasa a mediodía?
+  en: Does the rehearsal look like what happens at midday?
+explicacion:
+  es: Una prueba que pasa siempre puede estar midiendo otra cosa.
+  en: A test that always passes may be measuring something else.

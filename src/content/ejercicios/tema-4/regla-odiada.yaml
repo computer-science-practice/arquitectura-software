@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- funcion-de-aptitud
+enunciado:
+  es: Una comprobación impide publicar si un método tiene complejidad mayor que 3. El equipo parte los
+    métodos en trozos sin sentido para pasarla. ¿Qué conviene hacer?
+  en: A check blocks releases if a method has complexity above 3. The team chops methods into meaningless
+    pieces to pass it. What should be done?
+opciones:
+- texto:
+    es: Bajar el límite a 2, para que aprendan
+    en: Lower the limit to 2, so that they learn
+  porque:
+    es: Empeoraría las trampas.
+    en: It would make the tricks worse.
+- texto:
+    es: Quitar todas las comprobaciones automáticas
+    en: Remove every automatic check
+  porque:
+    es: El fallo es el límite, no la idea.
+    en: The mistake is the limit, not the idea.
+- texto:
+    es: Sancionar a quien parta un método en trozos
+    en: Penalise anyone who chops up a method
+  porque:
+    es: Se castiga el síntoma.
+    en: That punishes the symptom.
+- texto:
+    es: Subir el límite y explicar para qué está
+    en: Raise the limit and explain what it is for
+  correcta: true
+  porque:
+    es: Con 3 casi nada pasa; la regla debe ayudar.
+    en: With 3 almost nothing passes; the rule should help.
+pistas:
+- es: ¿El número sirve a la característica o al revés?
+  en: Does the number serve the characteristic or the other way round?
+explicacion:
+  es: Una medida que se persigue por sí misma deja de medir.
+  en: A measure chased for its own sake stops measuring.

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- medir-la-disponibilidad
+enunciado:
+  es: Un sistema está disponible el 99,9 % del tiempo. ¿Cuánto puede estar parado al año, más o menos?
+  en: A system is available 99,9% of the time. Roughly how long can it be stopped per year?
+opciones:
+- texto:
+    es: Unos tres días y medio
+    en: About three and a half days
+  porque:
+    es: Eso es el 99 %.
+    en: That is 99%.
+- texto:
+    es: Unos cinco minutos
+    en: About five minutes
+  porque:
+    es: Eso es el 99,999 %.
+    en: That is 99,999%.
+- texto:
+    es: Unas nueve horas
+    en: About nine hours
+  correcta: true
+  porque:
+    es: El 0,1 % de 8760 horas son 8,76.
+    en: 0,1% of 8760 hours is 8,76.
+- texto:
+    es: Unos cincuenta minutos
+    en: About fifty minutes
+  porque:
+    es: Eso es el 99,99 %.
+    en: That is 99,99%.
+pistas:
+- es: Un año tiene 8760 horas.
+  en: A year has 8760 hours.
+explicacion:
+  es: Cada nueve de más divide el tiempo parado entre diez.
+  en: Each extra nine divides the stopped time by ten.

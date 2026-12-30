@@ -1,0 +1,28 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- funcion-de-aptitud
+- tolerancia-a-fallos
+enunciado:
+  es: Un equipo quiere apagar servidores a propósito para probar la tolerancia. Ordena cómo hacerlo sin
+    sustos.
+  en: A team wants to switch off servers on purpose to test tolerance. Put in order how to do it safely.
+pasos:
+- es: 'Decir qué debería pasar: la venta sigue y el p95 no pasa de 2 s'
+  en: 'Say what should happen: sales carry on and the p95 stays under 2 s'
+- es: Probarlo en un sistema de ensayo, sin clientes
+  en: Try it in a rehearsal system, without customers
+- es: Apagar una sola copia con el sistema real, en horario de oficina
+  en: Switch off a single copy of the real system, in office hours
+- es: Comparar lo que ha pasado con lo que se esperaba
+  en: Compare what happened with what was expected
+- es: Arreglar lo que haya fallado
+  en: Fix whatever failed
+- es: Repetirlo de forma automática cada semana
+  en: Repeat it automatically every week
+pistas:
+- es: Sin saber qué se espera, no se puede decir si ha ido bien.
+  en: Without knowing what to expect, you cannot say whether it went well.
+explicacion:
+  es: De lo seguro a lo real, y de una vez a siempre.
+  en: From safe to real, and from once to always.

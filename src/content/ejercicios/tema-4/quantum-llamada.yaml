@@ -1,0 +1,52 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- quantum-de-arquitectura
+enunciado:
+  es: ¿Cuántos *quanta* hay, si Tienda espera la respuesta de Facturas antes de contestar?
+  en: How many quanta are there, if Shop waits for Invoices' answer before replying?
+figura:
+  diagrama:
+    tipo: arquitectura
+    piezas:
+      tie:
+        nombre: Tienda|Shop
+        en:
+        - 0.0
+        - 0.0
+      bt:
+        tipo: base
+        nombre: Pedidos|Orders
+        en:
+        - 0.0
+        - 1.2
+      fac:
+        nombre: Facturas|Invoices
+        en:
+        - 1.6
+        - 0.0
+      bf:
+        tipo: base
+        nombre: Facturas|Invoices
+        en:
+        - 1.6
+        - 1.2
+    llamadas:
+    - de: tie
+      a: bt
+    - de: tie
+      a: fac
+      texto: espera|waits
+    - de: fac
+      a: bf
+respuestas:
+  es:
+  - '1'
+  en:
+  - '1'
+pistas:
+- es: Si Facturas va lenta, ¿cómo va Tienda?
+  en: If Invoices is slow, how is Shop?
+explicacion:
+  es: Cada uno tiene su base de datos, pero mientras se esperan funcionan como uno solo.
+  en: Each has its own database, but while they wait for each other they work as one.

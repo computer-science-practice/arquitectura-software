@@ -1,0 +1,63 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- disponibilidad-de-varias-piezas
+- medir-la-disponibilidad
+enunciado:
+  es: Un sistema necesita web, datos y pagos. ¿La medida mejora la disponibilidad del conjunto?
+  en: A system needs website, data and payments. Does the action improve the availability of the whole?
+grupos:
+- id: si
+  nombre:
+    es: La mejora
+    en: Improves it
+- id: 'no'
+  nombre:
+    es: No la mejora
+    en: Does not improve it
+- id: emp
+  nombre:
+    es: La empeora
+    en: Makes it worse
+elementos:
+- texto:
+    es: Que los pagos vuelvan en 1 minuto en vez de en 10
+    en: Payments coming back in 1 minute instead of 10
+  grupo: si
+  porque:
+    es: Menos tiempo parado.
+    en: Less stopped time.
+- texto:
+    es: Esperar también la respuesta de un servicio de consejos
+    en: Also waiting for the answer of a tips service
+  grupo: emp
+  porque:
+    es: Una pieza obligatoria más.
+    en: One more required piece.
+- texto:
+    es: Apuntar en un documento cuántas veces se cae
+    en: Writing down how many times it goes down
+  grupo: 'no'
+  porque:
+    es: Medir ayuda, pero por sí solo no cambia nada.
+    en: Measuring helps, but by itself changes nothing.
+- texto:
+    es: Que la web venda aunque no lleguen los consejos
+    en: The website selling even if the tips do not arrive
+  grupo: si
+  porque:
+    es: Una pieza deja de ser obligatoria.
+    en: One piece stops being required.
+- texto:
+    es: Una copia de los datos en otra ciudad, lista para usarse
+    en: A copy of the data in another city, ready to use
+  grupo: si
+  porque:
+    es: Basta con una de las dos.
+    en: One of the two is enough.
+pistas:
+- es: ¿Añade una pieza obligatoria, la quita, la copia o la arregla antes?
+  en: Does it add a required piece, remove one, copy one or fix it sooner?
+explicacion:
+  es: Quitar una espera es tan bueno como añadir una copia, y más barato.
+  en: Removing a wait is as good as adding a copy, and cheaper.

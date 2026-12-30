@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- caracteristicas-por-quantum
+enunciado:
+  es: Una web de recetas quiere separar partes en *quanta* propios. ¿Hay motivo?
+  en: A recipe website wants to separate parts into their own quanta. Is there a reason?
+grupos:
+- id: si
+  nombre:
+    es: Hay motivo
+    en: There is a reason
+- id: 'no'
+  nombre:
+    es: No lo hay
+    en: There is none
+elementos:
+- texto:
+    es: Las recetas de postres y las de carne
+    en: Dessert recipes and meat recipes
+  grupo: 'no'
+  porque:
+    es: Son lo mismo por dentro.
+    en: They are the same inside.
+- texto:
+    es: La búsqueda recibe el 95 % de las visitas
+    en: Search gets 95% of the visits
+  grupo: si
+  porque:
+    es: Conviene ampliarla sola.
+    en: It is worth enlarging on its own.
+- texto:
+    es: La página "quiénes somos" y la de contacto
+    en: The "about us" page and the contact page
+  grupo: 'no'
+  porque:
+    es: 'Necesitan lo mismo: casi nada.'
+    en: 'They need the same: almost nothing.'
+- texto:
+    es: Convertir vídeos tarda horas y ahoga al resto
+    en: Converting videos takes hours and chokes the rest
+  grupo: si
+  porque:
+    es: Necesita otra potencia.
+    en: It needs different power.
+- texto:
+    es: Los pagos tienen que seguir aunque falle la web
+    en: Payments must carry on even if the website fails
+  grupo: si
+  porque:
+    es: Otra disponibilidad.
+    en: Different availability.
+pistas:
+- es: ¿Necesita algo distinto de las demás?
+  en: Does it need something different from the others?
+explicacion:
+  es: El motivo es una característica distinta.
+  en: The reason is a different characteristic.

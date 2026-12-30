@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- medir-la-disponibilidad
+- compromiso
+enunciado:
+  es: Una tienda está al 99,9 % y pierde 100 € por cada hora parada. Pasar al 99,99 % cuesta 5000 € al
+    año. ¿Compensa?
+  en: A shop is at 99,9% and loses 100 € for each hour stopped. Moving to 99,99% costs 5000 € a year.
+    Is it worth it?
+opciones:
+- texto:
+    es: 'Sí: con un nueve más vende diez veces más'
+    en: 'Yes: with one more nine it sells ten times more'
+  porque:
+    es: Se divide el tiempo parado, no crecen las ventas.
+    en: The stopped time is divided; sales do not grow.
+- texto:
+    es: 'No: ya no se puede mejorar un 99,9 %'
+    en: 'No: 99,9% can no longer be improved'
+  porque:
+    es: Se puede, pero aquí es caro.
+    en: It can, but here it is expensive.
+- texto:
+    es: 'Sí: la disponibilidad siempre compensa'
+    en: 'Yes: availability is always worth it'
+  porque:
+    es: Depende de lo que cueste parar.
+    en: It depends on what stopping costs.
+- texto:
+    es: 'No: ahorra unas ocho horas, unos 800 €'
+    en: 'No: it saves about eight hours, about 800 €'
+  correcta: true
+  porque:
+    es: De 8,76 h a 0,88 h.
+    en: From 8,76 h to 0,88 h.
+pistas:
+- es: Horas que se ahorran, por lo que vale cada una.
+  en: Hours saved, times what each is worth.
+explicacion:
+  es: Un hospital haría la misma cuenta con otro precio.
+  en: A hospital would do the same sum with another price.

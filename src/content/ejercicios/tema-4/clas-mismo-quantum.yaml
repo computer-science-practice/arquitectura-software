@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- quantum-de-arquitectura
+enunciado:
+  es: ¿Forman un solo *quantum* o son dos?
+  en: Do they form a single quantum or two?
+grupos:
+- id: uno
+  nombre:
+    es: Uno
+    en: One
+- id: dos
+  nombre:
+    es: Dos
+    en: Two
+elementos:
+- texto:
+    es: Comparten la base de datos
+    en: They share the database
+  grupo: uno
+  porque:
+    es: No se pueden separar.
+    en: They cannot be separated.
+- texto:
+    es: Van dentro del mismo programa
+    en: They are inside the same program
+  grupo: uno
+  porque:
+    es: Se publican juntos.
+    en: They are released together.
+- texto:
+    es: Cada uno tiene la suya y se dejan mensajes
+    en: Each has its own and they leave messages
+  grupo: dos
+  porque:
+    es: Ninguno espera al otro.
+    en: Neither waits for the other.
+- texto:
+    es: No se conocen ni comparten nada
+    en: They do not know each other or share anything
+  grupo: dos
+  porque:
+    es: Cada uno va por su lado.
+    en: Each goes its own way.
+- texto:
+    es: Uno llama al otro y espera su respuesta para contestar
+    en: One calls the other and waits for its answer before replying
+  grupo: uno
+  porque:
+    es: Si uno se cae, el otro también falla.
+    en: If one goes down, the other fails too.
+pistas:
+- es: ¿Puede uno seguir si el otro se para?
+  en: Can one carry on if the other stops?
+explicacion:
+  es: 'Base de datos común o llamadas que esperan: un solo *quantum*.'
+  en: 'A shared database or calls that wait: a single quantum.'

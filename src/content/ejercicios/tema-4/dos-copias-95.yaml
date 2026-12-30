@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- disponibilidad-de-varias-piezas
+enunciado:
+  es: Dos copias de un servicio, cada una al 95 %, en edificios distintos. Basta con una. ¿Cuál es la
+    disponibilidad?
+  en: Two copies of a service, each at 95%, in different buildings. One is enough. What is the availability?
+opciones:
+- texto:
+    es: 90,25 %
+    en: 90,25%
+  porque:
+    es: 'Es 0,95 · 0,95: la cuenta de cuando hacen falta las dos.'
+    en: 'That is 0,95 · 0,95: the sum for when both are needed.'
+- texto:
+    es: 100 %
+    en: 100%
+  porque:
+    es: Pueden fallar las dos a la vez.
+    en: Both can fail at once.
+- texto:
+    es: 95 %
+    en: 95%
+  porque:
+    es: Sería la de una sola.
+    en: That would be a single one.
+- texto:
+    es: 99,75 %
+    en: 99,75%
+  correcta: true
+  porque:
+    es: Fallan las dos 0,05 · 0,05 = 0,0025 de las veces.
+    en: Both fail 0,05 · 0,05 = 0,0025 of the time.
+pistas:
+- es: ¿Cuánto falla cada una?
+  en: How much does each one fail?
+- es: Multiplica lo que fallan y réstalo de 1.
+  en: Multiply how much they fail and subtract it from 1.
+explicacion:
+  es: 1 − 0,0025 = 0,9975.
+  en: 1 − 0,0025 = 0,9975.

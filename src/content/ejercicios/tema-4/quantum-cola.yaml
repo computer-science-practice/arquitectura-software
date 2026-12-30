@@ -1,0 +1,61 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- quantum-de-arquitectura
+enunciado:
+  es: ¿Cuántos *quanta* hay?
+  en: How many quanta are there?
+figura:
+  diagrama:
+    tipo: arquitectura
+    piezas:
+      tie:
+        nombre: Tienda|Shop
+        en:
+        - 0.0
+        - 0.0
+      bt:
+        tipo: base
+        nombre: Pedidos|Orders
+        en:
+        - 0.0
+        - 1.2
+      cola:
+        tipo: cola
+        nombre: Pedidos hechos|Orders placed
+        en:
+        - 1.4
+        - 0.0
+      fac:
+        nombre: Facturas|Invoices
+        en:
+        - 2.8
+        - 0.0
+      bf:
+        tipo: base
+        nombre: Facturas|Invoices
+        en:
+        - 2.8
+        - 1.2
+    llamadas:
+    - de: tie
+      a: bt
+    - de: tie
+      a: cola
+      tipo: mensaje
+    - de: cola
+      a: fac
+      tipo: mensaje
+    - de: fac
+      a: bf
+respuestas:
+  es:
+  - '2'
+  en:
+  - '2'
+pistas:
+- es: ¿Comparten base de datos? ¿Se esperan?
+  en: Do they share a database? Do they wait for each other?
+explicacion:
+  es: 'Cada uno con sus datos, y entre ellos solo hay mensajes: dos.'
+  en: 'Each with its own data, and only messages between them: two.'

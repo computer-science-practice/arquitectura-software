@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- medida-objetiva
+enunciado:
+  es: ¿Es una medida objetiva o solo un deseo?
+  en: Is it an objective measure or just a wish?
+grupos:
+- id: med
+  nombre:
+    es: Medida objetiva
+    en: Objective measure
+- id: des
+  nombre:
+    es: Deseo
+    en: Wish
+elementos:
+- texto:
+    es: El 99 % de las búsquedas tarda menos de 1 s un lunes normal
+    en: 99% of searches take under 1 s on a normal Monday
+  grupo: med
+  porque:
+    es: Situación y límite.
+    en: Situation and limit.
+- texto:
+    es: Se vuelve a funcionar en menos de 5 minutos tras un apagón
+    en: It works again in under 5 minutes after a power cut
+  grupo: med
+  porque:
+    es: Se puede cronometrar.
+    en: It can be timed.
+- texto:
+    es: Ningún método pasa de 10 de complejidad
+    en: No method exceeds 10 in complexity
+  grupo: med
+  porque:
+    es: Lo cuenta un programa.
+    en: A program counts it.
+- texto:
+    es: Que dé gusto usarla
+    en: It should be a pleasure to use
+  grupo: des
+  porque:
+    es: Cada uno opina una cosa.
+    en: Everyone has a different opinion.
+- texto:
+    es: Que el sistema sea robusto
+    en: The system should be robust
+  grupo: des
+  porque:
+    es: No dice cuánto ni cómo se ve.
+    en: It does not say how much or how to see it.
+pistas:
+- es: ¿Podría comprobarlo un programa?
+  en: Could a program check it?
+explicacion:
+  es: 'Un deseo es un buen comienzo: falta ponerle número.'
+  en: 'A wish is a good start: it still needs a number.'

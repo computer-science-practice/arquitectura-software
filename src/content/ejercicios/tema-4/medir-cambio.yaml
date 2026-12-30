@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- medida-objetiva
+enunciado:
+  es: ¿Qué medida sirve mejor para "que sea fácil de cambiar"?
+  en: Which measure works best for "easy to change"?
+opciones:
+- texto:
+    es: Días que pasan desde la petición hasta el uso
+    en: Days from requesting a change until it is in use
+  correcta: true
+  porque:
+    es: Mide lo que de verdad importa.
+    en: It measures what really matters.
+- texto:
+    es: Número de líneas que tiene el programa entero
+    en: Number of lines in the whole program
+  porque:
+    es: Un programa largo puede cambiarse bien.
+    en: A long program may be easy to change.
+- texto:
+    es: Número de personas que usan el programa al día
+    en: Number of people using the program per day
+  porque:
+    es: No tiene que ver.
+    en: It is unrelated.
+- texto:
+    es: Segundos que tarda en abrirse la primera pantalla
+    en: Seconds the first screen takes to open
+  porque:
+    es: Eso es rendimiento.
+    en: That is performance.
+pistas:
+- es: ¿Qué espera quien pide el cambio?
+  en: What does whoever requests the change expect?
+explicacion:
+  es: Se puede completar con medidas del código, como la complejidad.
+  en: It can be complemented with code measures, such as complexity.
