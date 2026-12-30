@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- contrato-de-un-complemento
+enunciado:
+  es: El contrato de unos complementos es `double aplicar(double precio)`. Un cliente pide un descuento
+    que depende del día. ¿Qué diseño del contrato lo habría evitado sin adivinar el futuro?
+  en: Some plug-ins' contract is `double apply(double price)`. A customer asks for a discount that depends
+    on the day. Which contract design would have avoided it without guessing the future?
+opciones:
+- texto:
+    es: Hacer una interfaz distinta para cada cliente
+    en: Making a different interface for each customer
+  porque:
+    es: El núcleo tendría que conocerlas todas.
+    en: The core would have to know them all.
+- texto:
+    es: Pasar un objeto con los datos de la venta
+    en: Passing an object with the sale's data
+  correcta: true
+  porque:
+    es: Se le añade un campo y los demás ni se enteran.
+    en: A field is added and the others do not notice.
+- texto:
+    es: Pasar cien números, por si hacen falta
+    en: Passing a hundred numbers, just in case
+  porque:
+    es: Nadie sabría cuál es cuál.
+    en: Nobody would know which is which.
+- texto:
+    es: Dejar que cada complemento lea la base de datos
+    en: Letting each plug-in read the database
+  porque:
+    es: Se atarían a las tablas del núcleo.
+    en: They would be tied to the core's tables.
+pistas:
+- es: ¿Cómo se puede añadir un dato sin cambiar el método?
+  en: How can data be added without changing the method?
+explicacion:
+  es: Con solo un número, cada dato nuevo cambia el contrato y todos los complementos.
+  en: With just a number, each new piece of data changes the contract and every plug-in.

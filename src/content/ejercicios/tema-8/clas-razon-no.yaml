@@ -1,0 +1,63 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- tuberia-y-filtros
+- micronucleo
+enunciado:
+  es: Alguien propone un estilo que **no** encaja. ¿Por qué no?
+  en: Someone proposes a style that does **not** fit. Why not?
+grupos:
+- id: vue
+  nombre:
+    es: Hay que ir y volver
+    en: You have to go back and forth
+- id: cen
+  nombre:
+    es: Lo que cambia es el centro
+    en: What changes is the centre
+- id: con
+  nombre:
+    es: Las variantes no se parecen
+    en: The variants are not alike
+elementos:
+- texto:
+    es: Micronúcleo para un juego cuyas reglas principales se reescriben cada mes
+    en: Microkernel for a game whose main rules are rewritten every month
+  grupo: cen
+  porque:
+    es: El núcleo debe ser estable.
+    en: The core must be stable.
+- texto:
+    es: Tubería para rellenar un formulario que se corrige página a página
+    en: Pipeline for filling in a form that is corrected page by page
+  grupo: vue
+  porque:
+    es: Se vuelve a páginas anteriores.
+    en: You go back to earlier pages.
+- texto:
+    es: Micronúcleo con un complemento para enviar correos, otro para jugar al ajedrez y otro para nóminas
+    en: Microkernel with one plug-in to send emails, another to play chess and another for payroll
+  grupo: con
+  porque:
+    es: Ningún contrato les vale a los tres.
+    en: No contract suits all three.
+- texto:
+    es: Tubería para un chat de atención al cliente
+    en: Pipeline for a customer support chat
+  grupo: vue
+  porque:
+    es: Pregunta, respuesta, pregunta…
+    en: Question, answer, question…
+- texto:
+    es: Micronúcleo para una tienda que cambia su forma de vender cada semana
+    en: Microkernel for a shop that changes the way it sells every week
+  grupo: cen
+  porque:
+    es: Cambia lo común.
+    en: What is shared changes.
+pistas:
+- es: Una fila sin vuelta; un centro quieto; piezas parecidas.
+  en: A row with no return; a still centre; similar pieces.
+explicacion:
+  es: Los tres motivos son lo que pide cada estilo, al revés.
+  en: The three reasons are what each style asks for, turned round.

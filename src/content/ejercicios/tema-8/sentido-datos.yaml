@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tuberia-y-filtros
+enunciado:
+  es: ¿En qué sentido van los datos en una tubería?
+  en: Which way does data go in a pipeline?
+opciones:
+- texto:
+    es: Solo hacia delante
+    en: Only forward
+  correcta: true
+  porque:
+    es: Un filtro no devuelve nada al anterior.
+    en: A filter gives nothing back to the previous one.
+- texto:
+    es: De todos a todos
+    en: From everyone to everyone
+  porque:
+    es: Cada uno solo pasa al siguiente.
+    en: Each one only passes to the next.
+- texto:
+    es: Hacia delante y hacia atrás
+    en: Forward and back
+  porque:
+    es: No vuelven.
+    en: It does not come back.
+- texto:
+    es: Del centro hacia fuera
+    en: From the centre outwards
+  porque:
+    es: No hay centro.
+    en: There is no centre.
+pistas:
+- es: Piensa en el agua.
+  en: Think of water.
+explicacion:
+  es: Por eso no sirve para conversar con una persona.
+  en: That is why it is no use for conversing with a person.

@@ -1,0 +1,25 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- contrato-de-un-complemento
+- estado-de-una-decision
+enunciado:
+  es: Hay que cambiar el contrato de 40 complementos sin que ningún cliente se quede parado. Ordena.
+  en: The contract of 40 plug-ins must change without any customer being stopped. Put it in order.
+pasos:
+- es: Publicar el contrato nuevo, y que el núcleo acepte los dos
+  en: Release the new contract, with the core accepting both
+- es: Avisar a quienes hacen complementos y darles una fecha
+  en: Tell the plug-in makers and give them a date
+- es: Pasar los complementos al nuevo, uno a uno
+  en: Move the plug-ins to the new one, one by one
+- es: Comprobar en el registro que ya nadie usa el viejo
+  en: Check in the registry that nobody uses the old one
+- es: Quitar del núcleo el contrato viejo
+  en: Remove the old contract from the core
+pistas:
+- es: El viejo es lo último que se quita.
+  en: The old one is the last to go.
+explicacion:
+  es: Es caro, y por eso el contrato se piensa tanto al principio.
+  en: It is expensive, which is why the contract is thought out so carefully at the start.

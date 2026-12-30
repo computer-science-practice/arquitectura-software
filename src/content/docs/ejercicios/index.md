@@ -24,3 +24,4 @@ Al final de cada tema hay unos pocos para justificar una decisión por escrito, 
 ## Estilos
 
 7. [Monolitos: en capas y modular](tema-7/) · [examen](tema-7/examen/)
+8. [Tuberías y micronúcleo](tema-8/) · [examen](tema-8/examen/)

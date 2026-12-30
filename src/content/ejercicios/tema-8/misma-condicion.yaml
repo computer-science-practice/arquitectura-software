@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tipos-de-filtro
+- tuberia-y-filtros
+enunciado:
+  es: 'Orden actual: quitar compras de menos de 10 € → sumar 5 € de envío → guardar. Alguien cambia el
+    orden de los dos primeros. ¿Da lo mismo?'
+  en: 'Current order: drop purchases under 10 € → add 5 € delivery → store. Someone swaps the first two.
+    Is it the same?'
+opciones:
+- texto:
+    es: 'No: una compra de 12 € dejaría de guardarse'
+    en: 'No: a 12 € purchase would no longer be stored'
+  porque:
+    es: 17 no es menor de 10.
+    en: 17 is not under 10.
+- texto:
+    es: 'Sí: los filtros no se conocen entre ellos'
+    en: 'Yes: filters do not know each other'
+  porque:
+    es: No se conocen, pero el dato ya ha cambiado.
+    en: They do not, but the data has changed by then.
+- texto:
+    es: 'No: una compra de 7 € pasaría a guardarse'
+    en: 'No: a 7 € purchase would now be stored'
+  correcta: true
+  porque:
+    es: 7 + 5 = 12, y ya no es menor de 10.
+    en: 7 + 5 = 12, no longer under 10.
+- texto:
+    es: 'Sí: al final se suman 5 € a todas igual'
+    en: 'Yes: in the end 5 € is added to all of them'
+  porque:
+    es: Pero no quedan las mismas.
+    en: But not the same ones remain.
+pistas:
+- es: Prueba con 7 €.
+  en: Try with 7 €.
+explicacion:
+  es: Independientes no quiere decir que el orden dé igual.
+  en: Independent does not mean that the order does not matter.

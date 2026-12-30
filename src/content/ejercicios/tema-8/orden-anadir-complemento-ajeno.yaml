@@ -1,0 +1,26 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- cuando-se-instala
+- contrato-de-un-complemento
+enunciado:
+  es: Una empresa de fuera entrega un complemento nuevo que se instalará en marcha. Ordena los pasos prudentes.
+  en: An outside company delivers a new plug-in to be installed while running. Put the careful steps in
+    order.
+pasos:
+- es: Comprobar que cumple el contrato, con pruebas propias
+  en: Check that it meets the contract, with your own tests
+- es: Instalarlo en un sistema de ensayo
+  en: Install it in a rehearsal system
+- es: Activarlo para un solo cliente
+  en: Activate it for a single customer
+- es: Vigilar sus errores y sus tiempos unos días
+  en: Watch its errors and times for a few days
+- es: Activarlo para todos
+  en: Activate it for everyone
+pistas:
+- es: De menos riesgo a más.
+  en: From less risk to more.
+explicacion:
+  es: Como está en el registro, quitarlo es tan fácil como ponerlo.
+  en: Since it is in the registry, removing it is as easy as adding it.

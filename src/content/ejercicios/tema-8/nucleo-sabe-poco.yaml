@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- micronucleo
+- contrato-de-un-complemento
+- complementos-independientes
+enunciado:
+  es: En un editor de fotos, cada efecto es un complemento. El de "sepia" quiere saber si antes se ha
+    aplicado "blanco y negro", porque entonces sobra. ¿Qué diseño lo resuelve sin que se conozcan?
+  en: In a photo editor, each effect is a plug-in. "Sepia" wants to know whether "black and white" was
+    applied before, because then it is unnecessary. Which design solves it without them knowing each other?
+opciones:
+- texto:
+    es: Que los dos efectos sean un solo complemento
+    en: Making both effects a single plug-in
+  porque:
+    es: Ya no se podría quitar uno.
+    en: One could no longer be removed.
+- texto:
+    es: Que el núcleo le diga si la foto tiene color
+    en: The core telling it whether the photo has colour
+  correcta: true
+  porque:
+    es: Es un dato de la foto, no de otro efecto.
+    en: It is a fact about the photo, not about another effect.
+- texto:
+    es: Que "sepia" busque "blanco y negro" en el registro
+    en: '"Sepia" looking up "black and white" in the registry'
+  porque:
+    es: Se conocerían por el nombre.
+    en: They would know each other by name.
+- texto:
+    es: Que "blanco y negro" avise a "sepia" al terminar
+    en: '"Black and white" telling "sepia" when it finishes'
+  porque:
+    es: También se conocerían.
+    en: They would know each other too.
+pistas:
+- es: '¿Qué necesita saber en realidad: qué efecto hubo o cómo está la foto?'
+  en: 'What does it really need to know: which effect there was or what the photo is like?'
+explicacion:
+  es: Si mañana hay otro efecto que quite el color, "sepia" seguirá funcionando.
+  en: If tomorrow another effect removes colour, "sepia" will still work.

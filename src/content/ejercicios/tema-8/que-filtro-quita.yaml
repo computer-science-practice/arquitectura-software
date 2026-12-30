@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tipos-de-filtro
+enunciado:
+  es: Un filtro mira cada correo y solo deja pasar los que no son basura. ¿Qué tipo es?
+  en: A filter looks at each email and only lets through those that are not spam. What kind is it?
+opciones:
+- texto:
+    es: Transformador
+    en: Transformer
+  porque:
+    es: No cambia los correos.
+    en: It does not change the emails.
+- texto:
+    es: Consumidor
+    en: Consumer
+  porque:
+    es: No es el final.
+    en: It is not the end.
+- texto:
+    es: Productor
+    en: Producer
+  porque:
+    es: No empieza la tubería.
+    en: It does not start the pipeline.
+- texto:
+    es: Comprobador
+    en: Tester
+  correcta: true
+  porque:
+    es: Mira una condición y deja pasar o no.
+    en: It looks at a condition and lets through or not.
+pistas:
+- es: ¿Cambia los datos o decide si siguen?
+  en: Does it change the data or decide whether it goes on?
+explicacion:
+  es: Los que pasan salen tal como entraron.
+  en: The ones that pass come out just as they came in.

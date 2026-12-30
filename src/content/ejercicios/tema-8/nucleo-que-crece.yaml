@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- micronucleo
+enunciado:
+  es: En un micronúcleo, nueve de cada diez cambios del último año han tocado el núcleo. ¿Qué indica?
+  en: In a microkernel, nine out of ten changes last year touched the core. What does it show?
+opciones:
+- texto:
+    es: Que el registro debería estar en una base de datos
+    en: The registry should be in a database
+  porque:
+    es: No tiene que ver.
+    en: It is unrelated.
+- texto:
+    es: Que faltan más complementos iguales a los de ahora
+    en: More plug-ins like the current ones are missing
+  porque:
+    es: No quitarían esos cambios.
+    en: They would not remove those changes.
+- texto:
+    es: 'Que va bien: el núcleo está para cambiarlo'
+    en: 'It is fine: the core is there to be changed'
+  porque:
+    es: Debería ser lo más estable.
+    en: It should be the most stable part.
+- texto:
+    es: Que lo que cambia no está en los complementos
+    en: What changes is not in the plug-ins
+  correcta: true
+  porque:
+    es: El corte está mal hecho o el estilo no encaja.
+    en: The cut is wrong or the style does not fit.
+pistas:
+- es: ¿Qué parte debería moverse poco?
+  en: Which part should move little?
+explicacion:
+  es: Se revisa qué cambia de verdad y se corta por ahí.
+  en: Review what really changes and cut there.

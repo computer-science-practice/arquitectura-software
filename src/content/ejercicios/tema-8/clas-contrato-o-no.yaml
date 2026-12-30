@@ -1,0 +1,69 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- contrato-de-un-complemento
+enunciado:
+  es: Un programa de alarmas admite sensores de muchas marcas. ¿Qué debe estar en el contrato?
+  en: An alarm program accepts sensors of many brands. What should be in the contract?
+grupos:
+- id: con
+  nombre:
+    es: En el contrato
+    en: In the contract
+- id: com
+  nombre:
+    es: Dentro del complemento
+    en: Inside the plug-in
+- id: nuc
+  nombre:
+    es: En el núcleo
+    en: In the core
+elementos:
+- texto:
+    es: Llamar a la policía si hay dos alarmas seguidas
+    en: Calling the police if there are two alarms in a row
+  grupo: nuc
+  porque:
+    es: Vale para cualquier marca.
+    en: It holds for any brand.
+- texto:
+    es: Que la marca Norte habla por radio y manda tres números
+    en: That the Norte brand talks by radio and sends three numbers
+  grupo: com
+  porque:
+    es: Es cómo lo hace una.
+    en: It is how one of them does it.
+- texto:
+    es: '"Dame tu nombre, para enseñarlo"'
+    en: '"Give me your name, to show it"'
+  grupo: con
+  porque:
+    es: Se le pide a todos.
+    en: It is asked of all of them.
+- texto:
+    es: Avisar a la dueña por el móvil
+    en: Notifying the owner by phone
+  grupo: nuc
+  porque:
+    es: No depende del sensor.
+    en: It does not depend on the sensor.
+- texto:
+    es: '"Dame tu estado: tranquilo o alarma"'
+    en: '"Give me your state: calm or alarm"'
+  grupo: con
+  porque:
+    es: Se le pide a todos.
+    en: It is asked of all of them.
+- texto:
+    es: Volver a intentarlo si falla la radio de esa marca
+    en: Trying again if that brand's radio fails
+  grupo: com
+  porque:
+    es: Es un detalle de una.
+    en: It is a detail of one of them.
+pistas:
+- es: ¿Lo tienen que contestar todas, lo sabe una o da igual la marca?
+  en: Must they all answer it, does one know it or does the brand not matter?
+explicacion:
+  es: Si el contrato hablara de radios, no valdría para un sensor con cable.
+  en: If the contract talked about radios, a wired sensor would not fit.

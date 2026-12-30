@@ -1,0 +1,69 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- monolito-en-capas
+- monolito-modular
+- tuberia-y-filtros
+- micronucleo
+enunciado:
+  es: Todos van en un solo programa. ¿Qué estilo encaja?
+  en: They are all single programs. Which style fits?
+grupos:
+- id: cap
+  nombre:
+    es: En capas
+    en: Layered
+- id: mod
+  nombre:
+    es: Modular
+    en: Modular
+- id: tub
+  nombre:
+    es: Tubería
+    en: Pipeline
+- id: mic
+  nombre:
+    es: Micronúcleo
+    en: Microkernel
+elementos:
+- texto:
+    es: Un colegio con matrículas, comedor y transporte, cada uno con sus normas cambiantes
+    en: A school with enrolment, canteen and transport, each with changing rules
+  grupo: mod
+  porque:
+    es: Partes del negocio.
+    en: Parts of the business.
+- texto:
+    es: Un programa de imprenta que admite impresoras de cualquier marca
+    en: A printing program that accepts printers of any brand
+  grupo: mic
+  porque:
+    es: Un centro y una parte que cambia.
+    en: A centre and a part that changes.
+- texto:
+    es: Un programa de contabilidad con un formato de factura por país
+    en: An accounting program with one invoice format per country
+  grupo: mic
+  porque:
+    es: Cambia una parte según el país.
+    en: One part changes with the country.
+- texto:
+    es: Una web sencilla para un congreso, lista en tres semanas
+    en: A simple website for a conference, ready in three weeks
+  grupo: cap
+  porque:
+    es: Rápido y conocido.
+    en: Quick and well known.
+- texto:
+    es: Cada noche, juntar los archivos de 30 tiendas, quitar errores y sumarlos
+    en: Every night, gather files from 30 shops, drop errors and add them up
+  grupo: tub
+  porque:
+    es: Fila fija de pasos.
+    en: A fixed row of steps.
+pistas:
+- es: Fila, centro, partes del negocio o prisa.
+  en: Row, centre, business parts or hurry.
+explicacion:
+  es: Se busca la forma del problema antes que el nombre del estilo.
+  en: Look for the shape of the problem before the name of the style.

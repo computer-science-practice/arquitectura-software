@@ -1,0 +1,68 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- micronucleo
+- contrato-de-un-complemento
+- registro-de-complementos
+enunciado:
+  es: Un programa de recetas permite añadir países. ¿Qué es cada pieza?
+  en: A recipe program lets you add countries. What is each piece?
+grupos:
+- id: nuc
+  nombre:
+    es: Núcleo
+    en: Core
+- id: ctr
+  nombre:
+    es: Contrato
+    en: Contract
+- id: reg
+  nombre:
+    es: Registro
+    en: Registry
+- id: com
+  nombre:
+    es: Complemento
+    en: Plug-in
+elementos:
+- texto:
+    es: '`Map<String, Cocina> instaladas`'
+    en: '`Map<String, Cuisine> installed`'
+  grupo: reg
+  porque:
+    es: La lista de los que hay.
+    en: The list of those there are.
+- texto:
+    es: '`class CocinaGallega implements Cocina`'
+    en: '`class GalicianCuisine implements Cuisine`'
+  grupo: com
+  porque:
+    es: Añade otro caso.
+    en: It adds another case.
+- texto:
+    es: La pantalla que busca y enseña platos de cualquier cocina
+    en: The screen that searches and shows dishes of any cuisine
+  grupo: nuc
+  porque:
+    es: Vale para todas.
+    en: It works for all of them.
+- texto:
+    es: '`interface Cocina { List<Plato> platos(); }`'
+    en: '`interface Cuisine { List<Dish> dishes(); }`'
+  grupo: ctr
+  porque:
+    es: Lo que todos cumplen.
+    en: What they all follow.
+- texto:
+    es: '`class CocinaPeruana implements Cocina`'
+    en: '`class PeruvianCuisine implements Cuisine`'
+  grupo: com
+  porque:
+    es: Añade un caso.
+    en: It adds one case.
+pistas:
+- es: Interfaz, clase que la cumple, lista o lo común.
+  en: Interface, class that follows it, list or what is shared.
+explicacion:
+  es: Para añadir Japón basta una clase y una línea en el registro.
+  en: To add Japan, one class and one line in the registry are enough.

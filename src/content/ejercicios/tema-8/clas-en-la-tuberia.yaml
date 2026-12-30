@@ -1,0 +1,65 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- tuberia-y-filtros
+- filtro-independiente
+enunciado:
+  es: '¿Qué filtros hay que tocar en cada cambio? Tubería: leer (CSV) → quitar menores → calcular cuota
+    → guardar.'
+  en: 'Which filters must be touched in each change? Pipeline: read (CSV) → drop minors → work out fee
+    → store.'
+grupos:
+- id: uno
+  nombre:
+    es: Solo uno
+    en: Just one
+- id: nue
+  nombre:
+    es: 'Ninguno: se añade otro'
+    en: 'None: another is added'
+- id: var
+  nombre:
+    es: Varios
+    en: Several
+elementos:
+- texto:
+    es: La cuota sube un euro
+    en: The fee goes up by a euro
+  grupo: uno
+  porque:
+    es: Solo Calcular.
+    en: Only Work out.
+- texto:
+    es: Se guarda en otra base de datos
+    en: It is stored in another database
+  grupo: uno
+  porque:
+    es: Solo Guardar.
+    en: Only Store.
+- texto:
+    es: Quitar también a quien se ha dado de baja, que ya viene marcado
+    en: Also drop those who have left, already marked
+  grupo: nue
+  porque:
+    es: Un comprobador más.
+    en: One more tester.
+- texto:
+    es: La cuota dependerá de la ciudad, un dato que hoy no se lee
+    en: The fee will depend on the city, which is not read today
+  grupo: var
+  porque:
+    es: Hay que leerla, pasarla y usarla.
+    en: It must be read, passed on and used.
+- texto:
+    es: El archivo pasa a ser JSON
+    en: The file becomes JSON
+  grupo: uno
+  porque:
+    es: Solo Leer.
+    en: Only Read.
+pistas:
+- es: ¿Cambia lo que pasa por los tubos?
+  en: Does what goes through the pipes change?
+explicacion:
+  es: Cambiar un paso es barato; cambiar los datos que pasan, no tanto.
+  en: Changing a step is cheap; changing the data that passes, less so.

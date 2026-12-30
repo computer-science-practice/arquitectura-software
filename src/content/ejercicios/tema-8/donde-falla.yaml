@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- tuberia-y-filtros
+- facilidad-de-probar
+enunciado:
+  es: Una tubería de cinco filtros da un total equivocado. ¿Qué ventaja da el estilo para encontrar el
+    error?
+  en: A five-filter pipeline gives a wrong total. What advantage does the style give for finding the error?
+opciones:
+- texto:
+    es: 'Ninguna: hay que leer los cinco filtros enteros'
+    en: 'None: all five filters must be read in full'
+  porque:
+    es: Basta con probar cada uno.
+    en: Testing each one is enough.
+- texto:
+    es: Mirar qué sale de cada filtro hasta ver el malo
+    en: Looking at what comes out of each filter until the bad one shows
+  correcta: true
+  porque:
+    es: Cada tubo es un sitio donde mirar.
+    en: Each pipe is a place to look.
+- texto:
+    es: Volver hacia atrás desde el último hasta el primero
+    en: Sending the data back from the last to the first
+  porque:
+    es: Los datos solo avanzan.
+    en: Data only moves forward.
+- texto:
+    es: El núcleo avisa de qué complemento ha fallado
+    en: The core tells which plug-in failed
+  porque:
+    es: No hay núcleo.
+    en: There is no core.
+pistas:
+- es: ¿Qué puedes ver entre filtro y filtro?
+  en: What can you see between filters?
+explicacion:
+  es: Y después se deja una prueba solo para ese filtro.
+  en: And then a test is left just for that filter.

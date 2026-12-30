@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tuberia-y-filtros
+enunciado:
+  es: ¿Qué estilo recuerda esta orden de la terminal?
+  en: Which style does this terminal command recall?
+figura:
+  codigo:
+    es: cat notas.txt | grep APROBADO | sort | head -3
+    en: cat marks.txt | grep PASS | sort | head -3
+opciones:
+- texto:
+    es: Tubería
+    en: Pipeline
+  correcta: true
+  porque:
+    es: Cada programa pasa su resultado al siguiente.
+    en: Each program passes its result to the next.
+- texto:
+    es: Modular
+    en: Modular
+  porque:
+    es: No son partes de un negocio.
+    en: They are not parts of a business.
+- texto:
+    es: En capas
+    en: Layered
+  porque:
+    es: No hay pantallas ni reglas.
+    en: There are no screens or rules.
+- texto:
+    es: Micronúcleo
+    en: Microkernel
+  porque:
+    es: No hay un núcleo que los llame.
+    en: There is no core calling them.
+pistas:
+- es: Mira qué hay entre programa y programa.
+  en: Look at what is between one program and the next.
+explicacion:
+  es: La barra `|` es el tubo.
+  en: The `|` bar is the pipe.

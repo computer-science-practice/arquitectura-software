@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tuberia-y-filtros
+- micronucleo
+enunciado:
+  es: 'Un programa pasa documentos de cualquier formato a cualquier otro: lee, normaliza y escribe. Cada
+    mes aparece un formato. ¿Qué diseño encaja mejor?'
+  en: 'A program converts documents from any format to any other: it reads, normalises and writes. A format
+    appears every month. Which design fits best?'
+opciones:
+- texto:
+    es: Tres pasos fijos, con complementos para leer y escribir
+    en: Three fixed steps, with plug-ins for reading and writing
+  correcta: true
+  porque:
+    es: La fila no cambia; los formatos, sí.
+    en: The row does not change; the formats do.
+- texto:
+    es: Un solo filtro con un `if` para cada formato
+    en: A single filter with an `if` for each format
+  porque:
+    es: Crecería todos los meses.
+    en: It would grow every month.
+- texto:
+    es: Una tubería distinta por cada pareja de formatos
+    en: A different pipeline for each pair of formats
+  porque:
+    es: Con 20 formatos serían 380.
+    en: With 20 formats that would be 380.
+- texto:
+    es: Un complemento por cada pareja de formatos
+    en: A plug-in for each pair of formats
+  porque:
+    es: También serían 380.
+    en: That would be 380 too.
+pistas:
+- es: ¿Qué es fijo y qué crece?
+  en: What is fixed and what grows?
+explicacion:
+  es: Con 20 formatos bastan 20 lectores y 20 escritores.
+  en: With 20 formats, 20 readers and 20 writers are enough.

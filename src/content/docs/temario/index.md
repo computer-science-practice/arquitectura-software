@@ -20,7 +20,7 @@ Explicación completa de cada tema de la asignatura.
 ## Estilos
 
 7. [Monolitos: en capas y modular](tema-7/)
-8. Tuberías y micronúcleo
+8. [Tuberías y micronúcleo](tema-8/)
 9. Sistemas distribuidos: qué se complica
 10. Basados en servicios, SOA y basada en espacio
 11. Arquitectura dirigida por eventos

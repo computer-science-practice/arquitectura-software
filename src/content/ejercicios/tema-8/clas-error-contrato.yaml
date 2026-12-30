@@ -1,0 +1,63 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- contrato-de-un-complemento
+- complementos-independientes
+enunciado:
+  es: ¿Qué regla se incumple?
+  en: Which rule is broken?
+grupos:
+- id: con
+  nombre:
+    es: El núcleo conoce un caso
+    en: The core knows a case
+- id: ent
+  nombre:
+    es: Un complemento conoce a otro
+    en: A plug-in knows another
+- id: tab
+  nombre:
+    es: Toca los datos del núcleo
+    en: It touches the core's data
+elementos:
+- texto:
+    es: El de Noruega borra clientes antiguos para ir más rápido
+    en: Norway's deletes old customers to go faster
+  grupo: tab
+  porque:
+    es: Los datos no son suyos.
+    en: The data is not its own.
+- texto:
+    es: El de Chipre crea un objeto del de Grecia
+    en: Cyprus's creates an object of Greece's
+  grupo: ent
+  porque:
+    es: No deben conocerse.
+    en: They must not know each other.
+- texto:
+    es: El núcleo tiene un botón que solo funciona con el de Suiza
+    en: The core has a button that only works with Switzerland's
+  grupo: con
+  porque:
+    es: El núcleo depende de uno.
+    en: The core depends on one.
+- texto:
+    es: '`if (pais.equals("Italia")) sumar(2)` dentro del núcleo'
+    en: '`if (country.equals("Italy")) add(2)` inside the core'
+  grupo: con
+  porque:
+    es: Lo particular va fuera.
+    en: What is particular goes outside.
+- texto:
+    es: El de Malta escribe en la tabla de ventas
+    en: Malta's writes to the sales table
+  grupo: tab
+  porque:
+    es: Debe devolver un resultado.
+    en: It should return a result.
+pistas:
+- es: ¿Qué pieza sabe lo que no debe?
+  en: Which piece knows what it should not?
+explicacion:
+  es: En los tres casos deja de poderse quitar o cambiar una pieza sin mirar las otras.
+  en: In all three, a piece can no longer be removed or changed without looking at the others.

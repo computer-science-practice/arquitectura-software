@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- contrato-de-un-complemento
+enunciado:
+  es: Una empresa vende un corrector con su propia interfaz, distinta de tu contrato. ¿Cómo lo usas como
+    complemento?
+  en: A company sells a spell checker with its own interface, different from your contract. How do you
+    use it as a plug-in?
+opciones:
+- texto:
+    es: Poniendo un `if` para ese corrector en el núcleo
+    en: Adding an `if` for that checker in the core
+  porque:
+    es: El núcleo conocería un caso particular.
+    en: The core would know a particular case.
+- texto:
+    es: Con un adaptador que cumpla tu contrato
+    en: With an adapter that meets your contract
+  correcta: true
+  porque:
+    es: El núcleo ni se entera.
+    en: The core does not even notice.
+- texto:
+    es: 'No se puede: solo valen complementos propios'
+    en: 'You cannot: only your own plug-ins will do'
+  porque:
+    es: Se puede.
+    en: You can.
+- texto:
+    es: Cambiando tu contrato para que sea el suyo
+    en: Changing your contract to match theirs
+  porque:
+    es: Romperías los demás.
+    en: You would break the others.
+pistas:
+- es: Un patrón de diseño une dos interfaces que no encajan.
+  en: A design pattern joins two interfaces that do not fit.
+explicacion:
+  es: Si la empresa cambia su interfaz, solo se toca el adaptador.
+  en: If the company changes its interface, only the adapter is touched.

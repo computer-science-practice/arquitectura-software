@@ -1,0 +1,55 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- tuberia-y-filtros
+enunciado:
+  es: 'Entran 200 pedidos: 40 están anulados y, de los demás, la mitad son de fuera. ¿Cuántos llegan al
+    final?'
+  en: '200 orders come in: 40 are cancelled and, of the rest, half are from abroad. How many reach the
+    end?'
+figura:
+  diagrama:
+    tipo: arquitectura
+    piezas:
+      a:
+        tipo: modulo
+        nombre: Leer|Read
+        en:
+        - 0.0
+        - 0.0
+      b:
+        tipo: modulo
+        nombre: Quitar anulados|Drop cancelled
+        en:
+        - 1.3
+        - 0.0
+      c:
+        tipo: modulo
+        nombre: Quitar extranjeros|Drop foreign
+        en:
+        - 1.3
+        - 1.2
+      d:
+        tipo: modulo
+        nombre: Guardar|Store
+        en:
+        - 0.0
+        - 1.2
+    llamadas:
+    - de: a
+      a: b
+    - de: b
+      a: c
+    - de: c
+      a: d
+respuestas:
+  es:
+  - '80'
+  en:
+  - '80'
+pistas:
+- es: Aplica cada filtro a lo que deja el anterior.
+  en: Apply each filter to what the previous one leaves.
+explicacion:
+  es: 200 − 40 = 160, y la mitad son 80.
+  en: 200 − 40 = 160, and half is 80.

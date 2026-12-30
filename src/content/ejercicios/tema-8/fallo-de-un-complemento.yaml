@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- micronucleo
+- tolerancia-a-fallos
+enunciado:
+  es: Un complemento que dibuja mapas falla a menudo y tira el programa entero. ¿Qué cambio lo evita mejor?
+  en: A plug-in that draws maps fails often and brings down the whole program. Which change best avoids
+    it?
+opciones:
+- texto:
+    es: Añadir un método al contrato que diga si va a fallar
+    en: Adding a method to the contract saying whether it will fail
+  porque:
+    es: No se sabe antes.
+    en: You cannot know beforehand.
+- texto:
+    es: Quitarlo del registro y llamarlo desde otro complemento
+    en: Removing it from the registry and calling it from another
+  porque:
+    es: Seguiría dentro.
+    en: It would still be inside.
+- texto:
+    es: Instalarlo dos veces con dos nombres distintos
+    en: Installing it twice under two different names
+  porque:
+    es: Fallaría el doble.
+    en: It would fail twice as often.
+- texto:
+    es: Ponerlo en un servicio aparte al que llama el núcleo
+    en: Putting it in a separate service that the core calls
+  correcta: true
+  porque:
+    es: Su fallo ya no comparte programa.
+    en: Its failure no longer shares a program.
+pistas:
+- es: ¿Qué comparten ahora el núcleo y el mapa?
+  en: What do the core and the map share now?
+explicacion:
+  es: 'A cambio, la llamada pasa por la red: tarda más y puede fallar.'
+  en: 'In exchange, the call goes over the network: it takes longer and may fail.'

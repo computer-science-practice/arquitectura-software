@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- filtro-independiente
+enunciado:
+  es: ¿Es un buen filtro?
+  en: Is it a good filter?
+grupos:
+- id: si
+  nombre:
+    es: Sí
+    en: 'Yes'
+- id: 'no'
+  nombre:
+    es: 'No'
+    en: 'No'
+elementos:
+- texto:
+    es: Pregunta al filtro anterior de dónde ha sacado el dato
+    en: Asks the previous filter where it got the data
+  grupo: 'no'
+  porque:
+    es: No debe conocerlo.
+    en: It must not know it.
+- texto:
+    es: Convierte euros en dólares con el cambio que recibe
+    en: Turns euros into dollars with the rate it receives
+  grupo: si
+  porque:
+    es: Una cosa.
+    en: One thing.
+- texto:
+    es: Deja pasar los números positivos
+    en: Lets positive numbers through
+  grupo: si
+  porque:
+    es: Una condición.
+    en: One condition.
+- texto:
+    es: Pasa las letras a mayúsculas
+    en: Turns letters into capitals
+  grupo: si
+  porque:
+    es: Una cosa y sin memoria.
+    en: One thing and no memory.
+- texto:
+    es: Lee el archivo, lo traduce, lo ordena y lo imprime
+    en: Reads the file, translates it, sorts it and prints it
+  grupo: 'no'
+  porque:
+    es: Hace cuatro cosas.
+    en: It does four things.
+pistas:
+- es: Una sola cosa, sin conocer a los vecinos.
+  en: One thing only, without knowing the neighbours.
+explicacion:
+  es: Un buen filtro se puede usar en otra tubería.
+  en: A good filter can be used in another pipeline.

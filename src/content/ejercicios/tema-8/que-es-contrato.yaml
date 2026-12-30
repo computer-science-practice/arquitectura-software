@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- contrato-de-un-complemento
+enunciado:
+  es: ¿Qué es el contrato de los complementos?
+  en: What is the plug-ins' contract?
+opciones:
+- texto:
+    es: La interfaz que todos cumplen
+    en: The interface they all follow
+  correcta: true
+  porque:
+    es: Dice qué se les pide y qué devuelven.
+    en: It says what is asked of them and what they return.
+- texto:
+    es: El primer complemento que se instala
+    en: The first plug-in to be installed
+  porque:
+    es: No es un complemento.
+    en: It is not a plug-in.
+- texto:
+    es: La lista de los que están instalados
+    en: The list of the installed ones
+  porque:
+    es: Eso es el registro.
+    en: That is the registry.
+- texto:
+    es: El precio que paga el cliente por cada uno
+    en: The price the customer pays for each
+  porque:
+    es: No es un contrato de compra.
+    en: It is not a purchase contract.
+pistas:
+- es: En Java sería un `interface`.
+  en: In Java it would be an `interface`.
+explicacion:
+  es: Gracias a él, el núcleo los trata a todos igual.
+  en: Thanks to it, the core treats them all the same.

@@ -1,0 +1,68 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- contrato-de-un-complemento
+- registro-de-complementos
+- micronucleo
+enunciado:
+  es: 'Programa de seguros con un complemento por tipo: coche, hogar, viaje. ¿Dónde cae cada cambio?'
+  en: 'Insurance program with a plug-in per kind: car, home, travel. Where does each change fall?'
+grupos:
+- id: uno
+  nombre:
+    es: Un complemento
+    en: One plug-in
+- id: nue
+  nombre:
+    es: Un complemento nuevo
+    en: A new plug-in
+- id: nuc
+  nombre:
+    es: El núcleo
+    en: The core
+- id: tod
+  nombre:
+    es: El contrato y todos
+    en: The contract and all of them
+elementos:
+- texto:
+    es: Los coches de más de diez años pagan más
+    en: Cars over ten years old pay more
+  grupo: uno
+  porque:
+    es: Es de Coche.
+    en: It belongs to Car.
+- texto:
+    es: En el de hogar, el agua cubre 5000 €
+    en: In home, water covers 5000 €
+  grupo: uno
+  porque:
+    es: Es de Hogar.
+    en: It belongs to Home.
+- texto:
+    es: El núcleo pedirá a cada seguro un dato más para calcular el precio
+    en: The core will ask each insurance for one more piece of data to work out the price
+  grupo: tod
+  porque:
+    es: Cambia lo que se les pide.
+    en: It changes what is asked of them.
+- texto:
+    es: Empezar a vender seguros de bicicleta
+    en: Starting to sell bicycle insurance
+  grupo: nue
+  porque:
+    es: Es otro tipo.
+    en: It is another kind.
+- texto:
+    es: Que cualquier póliza se pueda pagar con el móvil
+    en: Letting any policy be paid by phone
+  grupo: nuc
+  porque:
+    es: Es común a todas y no pasa por el contrato.
+    en: It is common to all and does not go through the contract.
+pistas:
+- es: ¿Es de uno, es nuevo, es de todos o cambia el acuerdo?
+  en: Is it for one, is it new, is it for all or does it change the agreement?
+explicacion:
+  es: Si casi todos los cambios fueran de los dos últimos, el estilo no encajaría.
+  en: If almost every change were one of the last two, the style would not fit.

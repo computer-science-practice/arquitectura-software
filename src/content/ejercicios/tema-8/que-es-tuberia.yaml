@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tuberia-y-filtros
+enunciado:
+  es: ¿Cómo se organiza el trabajo en el estilo de tubería?
+  en: How is work organised in the pipeline style?
+opciones:
+- texto:
+    es: En pasos en fila, y cada uno hace una sola cosa
+    en: In steps in a row, each doing one thing
+  correcta: true
+  porque:
+    es: El resultado de uno es lo que recibe el siguiente.
+    en: One's result is what the next one gets.
+- texto:
+    es: En un centro que llama a las piezas de alrededor
+    en: As a centre that calls the pieces around it
+  porque:
+    es: Eso es un micronúcleo.
+    en: That is a microkernel.
+- texto:
+    es: En módulos, uno por cada parte del negocio
+    en: In modules, one per part of the business
+  porque:
+    es: Eso es el modular.
+    en: That is the modular one.
+- texto:
+    es: En capas, y cada una usa la que tiene debajo
+    en: In layers, each using the one below
+  porque:
+    es: Eso es el estilo en capas.
+    en: That is the layered style.
+pistas:
+- es: Como una cadena de montaje.
+  en: Like an assembly line.
+explicacion:
+  es: Los pasos se llaman filtros, y lo que los une, tubos.
+  en: The steps are called filters, and what joins them, pipes.

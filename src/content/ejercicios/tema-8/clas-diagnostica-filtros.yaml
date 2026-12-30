@@ -1,0 +1,67 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- filtro-independiente
+- tipos-de-filtro
+enunciado:
+  es: Se quieren cambiar de orden, quitar o repetir filtros. ¿Qué lo impide en cada uno?
+  en: Filters are to be reordered, removed or repeated. What prevents it in each?
+grupos:
+- id: mem
+  nombre:
+    es: Guarda algo
+    en: It keeps something
+- id: con
+  nombre:
+    es: Conoce a otro
+    en: It knows another
+- id: dos
+  nombre:
+    es: Hace dos trabajos
+    en: It does two jobs
+- id: nad
+  nombre:
+    es: Nada
+    en: Nothing
+elementos:
+- texto:
+    es: Lee una variable que rellena el filtro de limpieza
+    en: Reads a variable the cleaning filter fills in
+  grupo: con
+  porque:
+    es: Sin ese filtro no funciona.
+    en: Without that filter it does not work.
+- texto:
+    es: Se salta su trabajo si el siguiente es "Imprimir"
+    en: Skips its work if the next one is "Print"
+  grupo: con
+  porque:
+    es: Sabe quién va después.
+    en: It knows who comes after.
+- texto:
+    es: Quita repetidos y, de paso, manda un correo
+    en: Drops repeats and, by the way, sends an email
+  grupo: dos
+  porque:
+    es: No se puede quitar uno sin perder el otro.
+    en: You cannot remove one without losing the other.
+- texto:
+    es: Cambia puntos por comas en cada línea
+    en: Changes dots into commas in each line
+  grupo: nad
+  porque:
+    es: Una cosa, sin memoria.
+    en: One thing, no memory.
+- texto:
+    es: Suma en una variable todo lo que ha visto
+    en: Adds up in a variable everything it has seen
+  grupo: mem
+  porque:
+    es: Dos copias darían dos sumas.
+    en: Two copies would give two sums.
+pistas:
+- es: ¿Recuerda, conoce o hace de más?
+  en: Does it remember, know or do too much?
+explicacion:
+  es: Cada estorbo quita una ventaja de la tubería.
+  en: Each hindrance takes away one of the pipeline's advantages.

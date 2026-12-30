@@ -1,0 +1,47 @@
+tipo: test
+dificultad: media
+conceptos:
+- tipos-de-filtro
+enunciado:
+  es: ¿Qué tipo de filtro es la línea `.map(...)`?
+  en: What kind of filter is the `.map(...)` line?
+figura:
+  java:
+    es: "class Lista {\n    List<String> adultos(List<Socio> socios) {\n        return socios.stream()\n\
+      \            .filter(s -> s.edad() >= 18)\n            .map(s -> s.nombre().toUpperCase())\n   \
+      \         .toList();\n    }\n}"
+    en: "class Roll {\n    List<String> adults(List<Member> members) {\n        return members.stream()\n\
+      \            .filter(m -> m.age() >= 18)\n            .map(m -> m.name().toUpperCase())\n      \
+      \      .toList();\n    }\n}"
+opciones:
+- texto:
+    es: Transformador
+    en: Transformer
+  correcta: true
+  porque:
+    es: Convierte cada persona en su nombre en mayúsculas.
+    en: It turns each person into their name in capitals.
+- texto:
+    es: Consumidor
+    en: Consumer
+  porque:
+    es: El consumidor es `toList()`.
+    en: The consumer is `toList()`.
+- texto:
+    es: Comprobador
+    en: Tester
+  porque:
+    es: El comprobador es `filter`.
+    en: The tester is `filter`.
+- texto:
+    es: Productor
+    en: Producer
+  porque:
+    es: El productor es `stream()`.
+    en: The producer is `stream()`.
+pistas:
+- es: ¿Salen tantos datos como entran? ¿Son iguales?
+  en: Does as much data come out as goes in? Is it the same?
+explicacion:
+  es: Entran personas y salen textos.
+  en: People go in and texts come out.

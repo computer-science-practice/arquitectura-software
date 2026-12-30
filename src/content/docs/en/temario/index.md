@@ -20,7 +20,7 @@ A full explanation of each topic in the subject.
 ## Styles
 
 7. [Monoliths: layered and modular](tema-7/)
-8. Pipeline and microkernel
+8. [Pipeline and microkernel](tema-8/)
 9. Distributed systems: what gets harder
 10. Service-based, SOA and space-based
 11. Event-driven architecture

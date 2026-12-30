@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- micronucleo
+- monolito-modular
+enunciado:
+  es: Un monolito modular tiene un módulo Impuestos con un complemento por país. ¿Es un error mezclar
+    estilos?
+  en: A modular monolith has a Taxes module with one plug-in per country. Is mixing styles a mistake?
+opciones:
+- texto:
+    es: 'No: cada estilo se usa donde ayuda'
+    en: 'No: each style is used where it helps'
+  correcta: true
+  porque:
+    es: El micronúcleo queda dentro de un módulo.
+    en: The microkernel stays inside a module.
+- texto:
+    es: 'Sí: un sistema solo puede tener un estilo'
+    en: 'Yes: a system can only have one style'
+  porque:
+    es: Se combinan a menudo.
+    en: They are often combined.
+- texto:
+    es: 'Sí: los complementos tienen que ser módulos'
+    en: 'Yes: plug-ins must be modules'
+  porque:
+    es: Pueden ir dentro de uno.
+    en: They can go inside one.
+- texto:
+    es: No, pero entonces hay que publicar dos programas
+    en: No, but then two programs must be released
+  porque:
+    es: Sigue habiendo uno.
+    en: There is still one.
+pistas:
+- es: ¿Molesta a los demás módulos?
+  en: Does it bother the other modules?
+explicacion:
+  es: Desde fuera, Impuestos sigue teniendo una sola entrada.
+  en: From outside, Taxes still has a single entrance.

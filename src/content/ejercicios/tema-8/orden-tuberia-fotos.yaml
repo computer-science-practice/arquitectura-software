@@ -1,0 +1,22 @@
+tipo: ordenar
+dificultad: baja
+conceptos:
+- tuberia-y-filtros
+enunciado:
+  es: Una tubería publica fotos con el nombre de la autora escrito encima. Ordena los filtros.
+  en: A pipeline publishes photos with the author's name written on them. Put the filters in order.
+pasos:
+- es: Leer las fotos de la cámara
+  en: Read the photos from the camera
+- es: Quitar las que no tienen autora
+  en: Drop the ones without an author
+- es: Escribir el nombre encima
+  en: Write the name on top
+- es: Subirlas a la web
+  en: Upload them to the website
+pistas:
+- es: Antes de escribir un nombre tiene que haberlo.
+  en: Before writing a name there must be one.
+explicacion:
+  es: Productor, comprobador, transformador y consumidor.
+  en: Producer, tester, transformer and consumer.

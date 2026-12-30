@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tipos-de-filtro
+enunciado:
+  es: Un comprobador tira los pagos sin número de cuenta. A final de mes faltan 3000 € y nadie sabe por
+    qué. ¿Qué cambio respeta el estilo?
+  en: A tester throws away payments without an account number. At the end of the month 3000 € are missing
+    and nobody knows why. Which change respects the style?
+opciones:
+- texto:
+    es: Devolverlos al primer filtro, para que los arregle
+    en: Send them back to the first filter, to be fixed
+  porque:
+    es: Los datos no vuelven atrás.
+    en: Data does not go back.
+- texto:
+    es: Desviarlos a otra salida, para revisarlos
+    en: Divert them to another output, to be reviewed
+  correcta: true
+  porque:
+    es: Un comprobador puede dejar pasar o desviar.
+    en: A tester can let through or divert.
+- texto:
+    es: Dejarlos pasar, y que se arregle el último
+    en: Let them through, and let the last one cope
+  porque:
+    es: El consumidor haría dos trabajos.
+    en: The consumer would do two jobs.
+- texto:
+    es: Inventar un número de cuenta para esos pagos
+    en: Make up an account number for those payments
+  porque:
+    es: Sería peor que perderlos.
+    en: That would be worse than losing them.
+pistas:
+- es: ¿Qué más puede hacer un comprobador, además de dejar pasar?
+  en: What else can a tester do, besides letting through?
+explicacion:
+  es: Lo que se descarta sin dejar rastro acaba siendo un misterio.
+  en: What is dropped without a trace ends up as a mystery.

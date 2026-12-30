@@ -1,0 +1,47 @@
+tipo: test
+dificultad: alta
+conceptos:
+- micronucleo
+- registro-de-complementos
+- contrato-de-un-complemento
+enunciado:
+  es: Este núcleo dice ser un micronúcleo. ¿Qué lo delata?
+  en: This core claims to be a microkernel. What gives it away?
+figura:
+  java:
+    es: "class Nucleo {\n    double precio(String tipo, double kilos) {\n        Envio e = tipo.equals(\"\
+      tren\") ? new EnvioTren() : new EnvioBarco();\n        return e.precio(kilos);\n    }\n}"
+    en: "class Core {\n    double price(String kind, double kilos) {\n        Delivery d = kind.equals(\"\
+      train\") ? new TrainDelivery() : new ShipDelivery();\n        return d.price(kilos);\n    }\n}"
+opciones:
+- texto:
+    es: 'Conoce las clases: falta un registro'
+    en: 'It knows the classes: a registry is missing'
+  correcta: true
+  porque:
+    es: Para añadir el avión hay que tocar el núcleo.
+    en: Adding planes means touching the core.
+- texto:
+    es: Los envíos se llaman entre ellos
+    en: The deliveries call each other
+  porque:
+    es: No se llaman.
+    en: They do not.
+- texto:
+    es: Falta un contrato que cumplan los envíos
+    en: A contract that deliveries follow is missing
+  porque:
+    es: 'Está: es la interfaz.'
+    en: 'It is there: the interface.'
+- texto:
+    es: Los envíos tocan los datos del núcleo
+    en: The deliveries touch the core's data
+  porque:
+    es: Solo devuelven un precio.
+    en: They only return a price.
+pistas:
+- es: ¿Qué hay que cambiar para añadir otro?
+  en: What must change to add another?
+explicacion:
+  es: 'Tener una interfaz no basta: el núcleo no puede nombrar a los complementos.'
+  en: 'Having an interface is not enough: the core must not name the plug-ins.'

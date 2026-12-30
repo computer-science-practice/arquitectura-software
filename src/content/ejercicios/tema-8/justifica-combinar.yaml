@@ -1,0 +1,79 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- tuberia-y-filtros
+- micronucleo
+- monolito-modular
+- compromiso
+enunciado:
+  es: 'Una editorial recibe manuscritos en formatos distintos (cada mes acepta uno nuevo). A todos se
+    les hace lo mismo: pasar a texto, corregir, maquetar y publicar. Además tiene autores, contratos y
+    pagos. Son cuatro programadores. Propón cómo montar el sistema y qué estilo usar en cada parte.'
+  en: 'A publisher gets manuscripts in different formats (it accepts a new one every month). The same
+    is done to all of them: turn into text, correct, lay out and publish. It also has authors, contracts
+    and payments. There are four programmers. Propose how to set up the system and which style to use
+    in each part.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 110
+  max: 210
+criterios:
+- es: Elige una forma general y la justifica con el tamaño del equipo
+  en: It chooses a general shape and justifies it with the team's size
+- es: Usa una tubería para los pasos del manuscrito
+  en: It uses a pipeline for the manuscript's steps
+- es: Usa complementos para los formatos nuevos
+  en: It uses plug-ins for new formats
+- es: No fuerza un estilo donde no hace falta
+  en: It does not force a style where it is not needed
+- es: Dice qué se pierde o cuándo se revisaría
+  en: It says what is lost or when it would be reviewed
+ejemplo:
+  es: 'Haría un solo programa, un monolito modular, con los módulos Manuscritos, Autores, Contratos y
+    Pagos. Son cuatro personas y ninguna parte necesita características especiales, así que varios programas
+    serían un gasto sin motivo.
+
+
+    Dentro de Manuscritos pondría una tubería. Todos los libros pasan por los mismos pasos y en el mismo
+    orden: pasar a texto, corregir, maquetar y publicar. Cada paso se puede probar solo.
+
+
+    El primer paso es el que cambia cada mes. Ahí usaría complementos: una interfaz que recibe un archivo
+    y devuelve el texto en una forma común. Un formato nuevo sería una clase más, apuntada en un registro,
+    y los demás pasos no se enterarían.
+
+
+    En Autores, Contratos y Pagos no pondría nada especial. No hay una fila de pasos ni variantes.
+
+
+    Se pierde poder ampliar solo una parte. Si la maquetación llegara a tardar horas y molestara a los
+    pagos, sacaría ese filtro a otro programa. También cuidaría la forma común del texto: si se cambia,
+    hay que tocar todos los formatos.'
+  en: 'I would make a single program, a modular monolith, with the modules Manuscripts, Authors, Contracts
+    and Payments. There are four people and no part needs special characteristics, so several programs
+    would be an expense without a reason.
+
+
+    Inside Manuscripts I would put a pipeline. All books go through the same steps in the same order:
+    turn into text, correct, lay out and publish. Each step can be tested on its own.
+
+
+    The first step is the one that changes every month. There I would use plug-ins: an interface that
+    gets a file and returns the text in a common form. A new format would be one more class, noted in
+    a registry, and the other steps would not notice.
+
+
+    In Authors, Contracts and Payments I would add nothing special. There is no row of steps and there
+    are no variants.
+
+
+    The ability to enlarge just one part is lost. If layout came to take hours and bothered payments,
+    I would move that filter to another program. I would also look after the common form of the text:
+    if it changes, every format must be touched.'
+pistas:
+- es: Busca la fila, busca lo que cambia cada mes, y deja lo demás sencillo.
+  en: Look for the row, look for what changes every month, and keep the rest simple.
+explicacion:
+  es: 'Combinar estilos no es complicar: cada uno está solo donde resuelve algo.'
+  en: 'Combining styles is not complicating: each one is only where it solves something.'

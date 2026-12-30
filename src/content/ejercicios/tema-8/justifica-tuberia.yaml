@@ -1,0 +1,51 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- tuberia-y-filtros
+- tipos-de-filtro
+enunciado:
+  es: Un ayuntamiento recibe cada noche un archivo con las multas del día. Hay que quitar las repetidas,
+    calcular el descuento y enviar una carta por cada una. Explica por qué encaja una tubería y di qué
+    filtros pondrías.
+  en: Every night a town council gets a file with the day's fines. Repeated ones must be dropped, the
+    discount worked out and a letter sent for each. Explain why a pipeline fits and say which filters
+    you would use.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 40
+  max: 90
+criterios:
+- es: Explica que son pasos fijos, en fila y sin vuelta atrás
+  en: It explains that they are fixed steps, in a row and with no going back
+- es: Nombra los filtros en un orden que funciona
+  en: It names the filters in an order that works
+- es: Dice una ventaja para este caso
+  en: It states an advantage for this case
+ejemplo:
+  es: 'Encaja porque el trabajo es siempre igual: las multas pasan por unos pasos en fila y nadie tiene
+    que contestar nada en medio.
+
+
+    Pondría cuatro filtros. El primero lee el archivo. El segundo quita las repetidas. El tercero calcula
+    el descuento. El último prepara y envía la carta.
+
+
+    Si el año que viene cambia el descuento, solo se toca el tercero. Y si una noche sale algo mal, se
+    puede mirar qué ha salido de cada filtro.'
+  en: 'It fits because the work is always the same: the fines go through steps in a row and nobody has
+    to answer anything in between.
+
+
+    I would use four filters. The first reads the file. The second drops the repeated ones. The third
+    works out the discount. The last prepares and sends the letter.
+
+
+    If the discount changes next year, only the third is touched. And if something goes wrong one night,
+    you can look at what came out of each filter.'
+pistas:
+- es: ¿Tiene que volver algún dato atrás?
+  en: Does any data have to go back?
+explicacion:
+  es: Quitar las repetidas antes de calcular ahorra trabajo, pero el resultado es el mismo.
+  en: Dropping the repeated ones before working out the discount saves work, but the result is the same.

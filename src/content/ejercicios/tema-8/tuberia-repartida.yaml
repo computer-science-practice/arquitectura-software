@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tuberia-y-filtros
+- quantum-de-arquitectura
+- elasticidad-del-sistema
+enunciado:
+  es: En una tubería de vídeo, un filtro tarda cien veces más que los otros. Todo va en un programa. Hace
+    falta el doble de velocidad y las máquinas son caras. ¿Qué propones?
+  en: In a video pipeline, one filter takes a hundred times longer than the others. It is all one program.
+    Twice the speed is needed and machines are expensive. What do you propose?
+opciones:
+- texto:
+    es: Partir los filtros rápidos en otros más pequeños
+    en: Split the fast filters into smaller ones
+  porque:
+    es: No son los que frenan.
+    en: They are not the ones slowing things.
+- texto:
+    es: Copiar todo el programa las veces que haga falta
+    en: Copy the whole program as often as needed
+  porque:
+    es: Se paga también por los rápidos.
+    en: You also pay for the fast ones.
+- texto:
+    es: Poner el lento al principio y no en medio
+    en: Put the slow one first instead of in the middle
+  porque:
+    es: Tardaría lo mismo.
+    en: It would take the same.
+- texto:
+    es: Sacar ese filtro y poner copias solo de él
+    en: Take that filter out and copy only it
+  correcta: true
+  porque:
+    es: Los tubos pasan a ser colas de mensajes.
+    en: The pipes become message queues.
+pistas:
+- es: ¿Dónde se acumula el trabajo?
+  en: Where does the work pile up?
+explicacion:
+  es: 'Un filtro sin memoria se puede separar y repetir: esa es la ventaja de que sean independientes.'
+  en: 'A filter without memory can be separated and repeated: that is the advantage of their being independent.'

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tuberia-y-filtros
+- micronucleo
+enunciado:
+  es: Una empresa quiere que cada cliente elija qué pasos sufre su documento, y en qué orden, sin publicar
+    otra versión. ¿Qué combinación lo permite?
+  en: A company wants each customer to choose which steps their document goes through, and in what order,
+    without releasing another version. Which combination allows it?
+opciones:
+- texto:
+    es: Filtros que preguntan al anterior qué toca ahora
+    en: Filters that ask the previous one what comes next
+  porque:
+    es: Dejarían de ser independientes.
+    en: They would stop being independent.
+- texto:
+    es: Filtros con un mismo contrato y la lista en un archivo
+    en: Filters with one contract and the list in a file
+  correcta: true
+  porque:
+    es: La fila se monta leyendo la configuración.
+    en: The row is put together by reading the configuration.
+- texto:
+    es: Una tubería escrita en el código por cada cliente
+    en: One pipeline written in the code per customer
+  porque:
+    es: Cada cambio obliga a publicar.
+    en: Every change means releasing.
+- texto:
+    es: Un núcleo con un `if` por cliente y por paso
+    en: A core with one `if` per customer and step
+  porque:
+    es: También obliga a publicar.
+    en: That means releasing too.
+pistas:
+- es: ¿Dónde se guarda lo que cambia de un cliente a otro?
+  en: Where do you keep what changes from one customer to another?
+explicacion:
+  es: Los filtros son los complementos y la configuración hace de registro.
+  en: The filters are the plug-ins and the configuration acts as the registry.

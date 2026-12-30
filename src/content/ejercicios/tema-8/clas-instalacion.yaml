@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- cuando-se-instala
+enunciado:
+  es: ¿Al construir o en marcha?
+  en: When building or while running?
+grupos:
+- id: con
+  nombre:
+    es: Al construir
+    en: When building
+- id: mar
+  nombre:
+    es: En marcha
+    en: While running
+elementos:
+- texto:
+    es: Un administrador activa el de Italia sin apagar nada
+    en: An administrator activates Italy's without switching anything off
+  grupo: mar
+  porque:
+    es: No se para.
+    en: It does not stop.
+- texto:
+    es: Se añade una clase y se publica la versión 8
+    en: A class is added and version 8 is released
+  grupo: con
+  porque:
+    es: Hay que publicar.
+    en: It must be released.
+- texto:
+    es: El usuario pulsa "instalar" y sigue trabajando
+    en: The user clicks "install" and carries on working
+  grupo: mar
+  porque:
+    es: No se para.
+    en: It does not stop.
+- texto:
+    es: El programa mira una carpeta cada minuto por si hay complementos nuevos
+    en: The program checks a folder every minute for new plug-ins
+  grupo: mar
+  porque:
+    es: Los carga solo.
+    en: It loads them by itself.
+- texto:
+    es: El complemento va escrito dentro del registro del código
+    en: The plug-in is written into the registry in the code
+  grupo: con
+  porque:
+    es: Cambiarlo es cambiar el programa.
+    en: Changing it means changing the program.
+pistas:
+- es: ¿Hace falta una versión nueva del programa?
+  en: Is a new version of the program needed?
+explicacion:
+  es: Si los complementos cambian dos veces al año, al construir basta.
+  en: If plug-ins change twice a year, when building is enough.

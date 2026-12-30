@@ -1,0 +1,25 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- tuberia-y-filtros
+- rendimiento
+enunciado:
+  es: Todos estos filtros son comprobadores y dejan pasar la mitad. El orden no cambia el resultado. ¿En
+    qué orden conviene ponerlos para ir más rápido?
+  en: All these filters are testers and let half through. The order does not change the result. In which
+    order should they go to be fastest?
+pasos:
+- es: Mirar si el campo está vacío (0,001 s)
+  en: Check whether the field is empty (0,001 s)
+- es: Buscar el correo en una lista en memoria (0,01 s)
+  en: Look the email up in a list in memory (0,01 s)
+- es: Consultar la base de datos (0,1 s)
+  en: Query the database (0,1 s)
+- es: Preguntar a otra empresa por la red (2 s)
+  en: Ask another company over the network (2 s)
+pistas:
+- es: El caro, que vea los menos posibles.
+  en: The expensive one should see as few as possible.
+explicacion:
+  es: Así solo uno de cada ocho llega a la llamada de 2 s.
+  en: That way only one in eight reaches the 2 s call.

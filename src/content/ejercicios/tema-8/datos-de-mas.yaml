@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- filtro-independiente
+enunciado:
+  es: Cada filtro pasa la ficha completa de la clienta (40 campos), y los siguientes solo usan el correo.
+    ¿Qué conviene?
+  en: Each filter passes the customer's full record (40 fields), and the next ones only use the email.
+    What is best?
+opciones:
+- texto:
+    es: Pasar la ficha por si acaso
+    en: Pass the record just in case
+  porque:
+    es: Un cambio en cualquier campo los afecta.
+    en: A change in any field affects them.
+- texto:
+    es: Guardarla en una variable común
+    en: Keep it in a shared variable
+  porque:
+    es: Los filtros dejarían de ser independientes.
+    en: The filters would stop being independent.
+- texto:
+    es: Pasar solo el correo
+    en: Pass only the email
+  correcta: true
+  porque:
+    es: Menos datos y menos motivos para romperse.
+    en: Less data and fewer reasons to break.
+- texto:
+    es: Que cada filtro la lea otra vez
+    en: Have each filter read it again
+  porque:
+    es: Repite trabajo y los ata a los datos.
+    en: It repeats work and ties them to the data.
+pistas:
+- es: ¿Qué necesita saber el siguiente?
+  en: What does the next one need to know?
+explicacion:
+  es: 'Lo que pasa por el tubo es un acuerdo: mejor pequeño.'
+  en: 'What goes through the pipe is an agreement: better small.'

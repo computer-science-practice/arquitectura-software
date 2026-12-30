@@ -1,0 +1,20 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- micronucleo
+enunciado:
+  es: El programa de impuestos de una empresa funciona en 12 países, uno por complemento. Se añade Chile.
+    ¿Cuántos complementos de los que ya había hay que cambiar?
+  en: A company's tax program works in 12 countries, one per plug-in. Chile is added. How many of the
+    existing plug-ins must be changed?
+respuestas:
+  es:
+  - '0'
+  en:
+  - '0'
+pistas:
+- es: Los complementos no se conocen.
+  en: Plug-ins do not know each other.
+explicacion:
+  es: Se escribe uno nuevo y se apunta en el registro.
+  en: A new one is written and noted in the registry.

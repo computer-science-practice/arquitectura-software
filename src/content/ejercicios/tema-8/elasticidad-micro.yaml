@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- micronucleo
+- quantum-de-arquitectura
+enunciado:
+  es: Un micronúcleo tiene los 20 complementos en servicios aparte. ¿Cuántos *quanta* hay, si el núcleo
+    espera la respuesta de cada uno antes de contestar?
+  en: A microkernel has its 20 plug-ins in separate services. How many quanta are there, if the core waits
+    for each one's answer before replying?
+opciones:
+- texto:
+    es: 'Dos: el núcleo por un lado y el resto por otro'
+    en: 'Two: the core on one side and the rest on the other'
+  porque:
+    es: El núcleo los espera.
+    en: The core waits for them.
+- texto:
+    es: 'Uno: todo pasa por el núcleo y se espera'
+    en: 'One: everything goes through the core and waits'
+  correcta: true
+  porque:
+    es: Nadie trabaja sin él.
+    en: Nobody works without it.
+- texto:
+    es: 'Veintiuno: uno por cada servicio y el núcleo'
+    en: 'Twenty-one: one per service plus the core'
+  porque:
+    es: No funcionan por separado.
+    en: They do not work separately.
+- texto:
+    es: 'Veinte: el núcleo no cuenta como parte'
+    en: 'Twenty: the core does not count as a part'
+  porque:
+    es: Es la más importante.
+    en: It is the most important one.
+pistas:
+- es: ¿Quién puede trabajar si el núcleo está parado?
+  en: Who can work if the core is stopped?
+explicacion:
+  es: Separar los complementos aísla sus fallos, pero no cambia la forma.
+  en: Separating the plug-ins isolates their failures, but does not change the shape.

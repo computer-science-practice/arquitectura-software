@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- micronucleo
+- cuando-se-instala
+- funcion-de-aptitud
+enunciado:
+  es: Los complementos los escriben otras empresas y van dentro del programa. Uno entra en un bucle sin
+    fin y todo se para. La dirección quiere seguir aceptándolos. ¿Qué decisión protege mejor al núcleo?
+  en: Plug-ins are written by other companies and run inside the program. One gets into an endless loop
+    and everything stops. Management wants to keep accepting them. Which decision best protects the core?
+opciones:
+- texto:
+    es: Que cada complemento vigile al siguiente
+    en: Having each plug-in watch the next
+  porque:
+    es: No deben conocerse.
+    en: They must not know each other.
+- texto:
+    es: Ejecutarlos aparte y no esperar más de un tiempo
+    en: Running them separately and waiting only so long
+  correcta: true
+  porque:
+    es: Si no contestan, el núcleo sigue.
+    en: If they do not answer, the core carries on.
+- texto:
+    es: Pedir por escrito que no hagan bucles sin fin
+    en: Asking in writing for no endless loops
+  porque:
+    es: No lo impide.
+    en: It does not prevent it.
+- texto:
+    es: Instalarlos al construir y no en marcha
+    en: Installing them when building, not while running
+  porque:
+    es: El bucle seguiría dentro.
+    en: The loop would still be inside.
+pistas:
+- es: ¿Se puede parar algo que va dentro del mismo programa?
+  en: Can you stop something running inside the same program?
+explicacion:
+  es: Con código que no controlas, compartir programa es un riesgo.
+  en: With code you do not control, sharing a program is a risk.

@@ -1,0 +1,68 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- micronucleo
+- contrato-de-un-complemento
+enunciado:
+  es: Una empresa vende un programa para clínicas veterinarias en nueve países. Casi todo es igual, pero
+    cada país pide un informe de vacunas con otro formato y otras reglas. Hoy hay un método con nueve
+    casos. ¿Usarías un micronúcleo? Explica qué iría en el núcleo, cuál sería el contrato y qué riesgo
+    ves.
+  en: A company sells a program for vet clinics in nine countries. Almost everything is the same, but
+    each country asks for a vaccine report with a different format and rules. Today there is a method
+    with nine cases. Would you use a microkernel? Explain what would go in the core, what the contract
+    would be and what risk you see.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 80
+  max: 150
+criterios:
+- es: Relaciona el estilo con que solo cambia una parte según el país
+  en: It links the style to only one part changing with the country
+- es: Dice qué va en el núcleo
+  en: It says what goes in the core
+- es: 'Describe el contrato: qué recibe y qué devuelve'
+  en: 'It describes the contract: what it gets and what it returns'
+- es: Señala un riesgo, como cambiar el contrato
+  en: It points out a risk, such as changing the contract
+ejemplo:
+  es: 'Sí. Los nueve países comparten casi todo y solo cambia el informe de vacunas. Es lo que pide este
+    estilo: un centro estable y una parte que varía.
+
+
+    En el núcleo irían las citas, los animales, los cobros y la lista de vacunas puestas. Cada país sería
+    un complemento.
+
+
+    El contrato sería una interfaz con un método: recibe los datos del animal y sus vacunas, y devuelve
+    el informe hecho. El complemento no leería la base de datos: el núcleo le daría todo. Un registro
+    diría qué complemento toca según el país de la clínica.
+
+
+    El riesgo es el contrato. Si un país pide mañana un dato que no le pasamos, habrá que cambiarlo, y
+    eso afecta a los nueve. Por eso pasaría un objeto al que se le puedan añadir campos, y miraría antes
+    los nueve informes para ver qué usan todos.'
+  en: 'Yes. The nine countries share almost everything and only the vaccine report changes. It is what
+    this style asks for: a stable centre and a part that varies.
+
+
+    The core would hold appointments, animals, charges and the list of vaccines given. Each country would
+    be a plug-in.
+
+
+    The contract would be an interface with one method: it gets the animal''s data and its vaccines, and
+    returns the finished report. The plug-in would not read the database: the core would give it everything.
+    A registry would say which plug-in applies depending on the clinic''s country.
+
+
+    The risk is the contract. If tomorrow a country asks for data we do not pass, it will have to change,
+    and that affects all nine. That is why I would pass an object to which fields can be added, and I
+    would first look at the nine reports to see what they all use.'
+pistas:
+- es: ¿Qué es igual en los nueve y qué no?
+  en: What is the same in all nine and what is not?
+explicacion:
+  es: Si un día dos países piden cosas que no se parecen en nada, el contrato lo notará el primero.
+  en: If one day two countries ask for things that are nothing alike, the contract will be the first to
+    notice.

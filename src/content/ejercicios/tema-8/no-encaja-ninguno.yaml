@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- micronucleo
+- tuberia-y-filtros
+enunciado:
+  es: 'Una red social cambia cada semana lo que hacen todas sus partes: muro, mensajes y grupos. No hay
+    una fila de pasos ni un centro estable. ¿Qué se puede decir?'
+  en: 'A social network changes what all its parts do every week: wall, messages and groups. There is
+    no row of steps or stable centre. What can be said?'
+opciones:
+- texto:
+    es: Que ninguno de los dos estilos le va bien
+    en: That neither style suits it
+  correcta: true
+  porque:
+    es: Le falta la forma que piden.
+    en: It lacks the shape they need.
+- texto:
+    es: Que va mejor una tubería de tres filtros
+    en: That a three-filter pipeline is better
+  porque:
+    es: No hay una fila.
+    en: There is no row.
+- texto:
+    es: Que va mejor un micronúcleo con tres complementos
+    en: That a microkernel with three plug-ins is better
+  porque:
+    es: Lo que cambia es el centro.
+    en: What changes is the centre.
+- texto:
+    es: Que hay que usar los dos a la vez
+    en: That both must be used at once
+  porque:
+    es: No resuelve lo que falta.
+    en: It does not solve what is missing.
+pistas:
+- es: Busca la fila o el centro.
+  en: Look for the row or the centre.
+explicacion:
+  es: Un estilo a medida solo sirve si el problema tiene su medida.
+  en: A made-to-measure style only works if the problem has its measurements.

@@ -1,0 +1,64 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- tuberia-y-filtros
+- micronucleo
+- monolito-modular
+enunciado:
+  es: Una empresa de fotos escolares tiene un monolito modular. ¿Qué ayuda más en cada parte?
+  en: A school photo company has a modular monolith. What helps most in each part?
+grupos:
+- id: tub
+  nombre:
+    es: Una tubería
+    en: A pipeline
+- id: mic
+  nombre:
+    es: Un micronúcleo
+    en: A microkernel
+- id: nad
+  nombre:
+    es: Nada especial
+    en: Nothing special
+elementos:
+- texto:
+    es: Cambiar la contraseña de una cuenta
+    en: Changing an account's password
+  grupo: nad
+  porque:
+    es: Es una operación suelta.
+    en: It is a single operation.
+- texto:
+    es: Los álbumes tienen un diseño distinto para cada colegio
+    en: Albums have a different design for each school
+  grupo: mic
+  porque:
+    es: Una parte cambia según el cliente.
+    en: One part changes with the customer.
+- texto:
+    es: Juntar los pedidos, quitar los no pagados y mandarlos a imprimir
+    en: Gather the orders, drop the unpaid ones and send them to print
+  grupo: tub
+  porque:
+    es: Fila de pasos.
+    en: A row of steps.
+- texto:
+    es: La lista de colegios con su teléfono
+    en: The list of schools with their phone numbers
+  grupo: nad
+  porque:
+    es: Solo se guarda y se enseña.
+    en: It is only stored and shown.
+- texto:
+    es: 'Cada tarde: recortar, ajustar la luz y poner el nombre a mil fotos'
+    en: 'Every afternoon: crop, adjust the light and put the name on a thousand photos'
+  grupo: tub
+  porque:
+    es: Fila de pasos.
+    en: A row of steps.
+pistas:
+- es: ¿Hay fila, hay variantes o no hay ninguna de las dos?
+  en: Is there a row, are there variants or neither?
+explicacion:
+  es: No hay que usar un estilo en todas partes.
+  en: You do not have to use a style everywhere.

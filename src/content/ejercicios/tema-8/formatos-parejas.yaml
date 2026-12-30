@@ -1,0 +1,22 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- micronucleo
+enunciado:
+  es: El programa anterior usa un lector y un escritor por formato. Tiene 12 formatos y se añade uno más.
+    ¿Cuántas piezas nuevas hay que escribir para poder pasar **entre todos**?
+  en: The program uses one reader and one writer per format. It has 12 formats and one more is added.
+    How many new pieces must be written to convert **between all of them**?
+respuestas:
+  es:
+  - '2'
+  en:
+  - '2'
+pistas:
+- es: No cuentes parejas.
+  en: Do not count pairs.
+explicacion:
+  es: 'Un lector y un escritor. Sin la forma común en medio, harían falta 24: una para ir y otra para
+    volver con cada uno de los 12.'
+  en: 'One reader and one writer. Without the common form in the middle, 24 would be needed: one each
+    way for each of the 12.'

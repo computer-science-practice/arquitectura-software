@@ -1,0 +1,20 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- tipos-de-filtro
+enunciado:
+  es: 'Tubería: leer fotos → quitar las borrosas → reducir el tamaño → quitar las repetidas → guardar.
+    ¿Cuántos filtros **comprobadores** tiene?'
+  en: 'Pipeline: read photos → drop the blurry ones → reduce size → drop repeated ones → store. How many
+    **tester** filters does it have?'
+respuestas:
+  es:
+  - '2'
+  en:
+  - '2'
+pistas:
+- es: ¿Cuáles deciden si una foto sigue?
+  en: Which ones decide whether a photo goes on?
+explicacion:
+  es: Quitar las borrosas y quitar las repetidas. Reducir es un transformador.
+  en: Dropping the blurry ones and dropping the repeated ones. Reducing is a transformer.

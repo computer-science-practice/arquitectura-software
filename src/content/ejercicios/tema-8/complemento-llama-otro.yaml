@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- complementos-independientes
+enunciado:
+  es: El complemento de Francia llama al de España para no repetir una cuenta. Un cliente solo compra
+    Francia. ¿Qué ocurre?
+  en: France's plug-in calls Spain's to avoid repeating a calculation. A customer only buys France. What
+    happens?
+opciones:
+- texto:
+    es: 'Nada: cada uno lleva todo lo suyo'
+    en: 'Nothing: each carries everything it needs'
+  porque:
+    es: Este no.
+    en: This one does not.
+- texto:
+    es: El núcleo instala España sin avisar
+    en: The core installs Spain without warning
+  porque:
+    es: No es su trabajo.
+    en: That is not its job.
+- texto:
+    es: Francia falla, porque falta España
+    en: France fails, because Spain is missing
+  correcta: true
+  porque:
+    es: Se conocían, y no debían.
+    en: They knew each other, and should not.
+- texto:
+    es: Falla el núcleo para todos los clientes
+    en: The core fails for every customer
+  porque:
+    es: Los que tienen los dos no lo notan.
+    en: Those with both do not notice.
+pistas:
+- es: ¿Se puede quitar uno sin tocar el otro?
+  en: Can one be removed without touching the other?
+explicacion:
+  es: Lo común a varios va en el núcleo o en una biblioteca, no en un complemento.
+  en: What several share goes in the core or in a library, not in a plug-in.

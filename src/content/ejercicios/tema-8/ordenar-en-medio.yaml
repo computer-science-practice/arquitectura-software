@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- filtro-independiente
+- tuberia-y-filtros
+enunciado:
+  es: Una tubería recibe datos sin parar, día y noche. Alguien añade en medio un filtro que los ordena
+    todos por fecha. ¿Qué pasará?
+  en: A pipeline receives data non-stop, day and night. Someone adds in the middle a filter that sorts
+    them all by date. What will happen?
+opciones:
+- texto:
+    es: Saldrán en el orden en que han ido entrando
+    en: They will come out in the order they came in
+  porque:
+    es: Entonces no ordena.
+    en: Then it does not sort.
+- texto:
+    es: 'No saldrá nada: espera un final que no llega'
+    en: 'Nothing will come out: it waits for an end that never comes'
+  correcta: true
+  porque:
+    es: Para ordenar todo hay que tenerlo todo.
+    en: To sort everything you need everything.
+- texto:
+    es: Saldrán ordenados, pero con un poco de retraso
+    en: They will come out sorted, but slightly late
+  porque:
+    es: ¿Hasta cuándo esperaría?
+    en: How long would it wait?
+- texto:
+    es: Los filtros de antes dejarán de funcionar
+    en: The earlier filters will stop working
+  porque:
+    es: No saben qué hay después.
+    en: They do not know what comes after.
+pistas:
+- es: ¿Cuándo sabe que ya no llega ninguno anterior?
+  en: When does it know that no earlier one is coming?
+explicacion:
+  es: Se puede ordenar por trozos, por ejemplo cada minuto.
+  en: It can sort in chunks, for example every minute.

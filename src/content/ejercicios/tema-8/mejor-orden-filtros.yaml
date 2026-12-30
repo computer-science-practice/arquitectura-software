@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- tuberia-y-filtros
+- rendimiento
+enunciado:
+  es: Una tubería reduce cada foto (2 s por foto) y después quita las borrosas (0,01 s). Ocho de cada
+    diez son borrosas. ¿Qué cambio la hace mucho más rápida sin cambiar el resultado?
+  en: A pipeline shrinks each photo (2 s per photo) and then drops the blurry ones (0,01 s). Eight out
+    of ten are blurry. Which change makes it much faster without changing the result?
+opciones:
+- texto:
+    es: Juntar los dos filtros en uno solo
+    en: Join both filters into one
+  porque:
+    es: Haría el mismo trabajo.
+    en: It would do the same work.
+- texto:
+    es: Reducir cada foto dos veces seguidas
+    en: Shrink each photo twice in a row
+  porque:
+    es: Tarda el doble.
+    en: It takes twice as long.
+- texto:
+    es: Quitar las borrosas antes de reducir
+    en: Drop the blurry ones before shrinking
+  correcta: true
+  porque:
+    es: Se reducen dos de cada diez.
+    en: Only two out of ten are shrunk.
+- texto:
+    es: Guardarlas todas antes de empezar
+    en: Store them all before starting
+  porque:
+    es: No quita trabajo.
+    en: It does not remove work.
+pistas:
+- es: ¿Cuántas fotos se reducen para nada?
+  en: How many photos are shrunk for nothing?
+explicacion:
+  es: Se puede cambiar el orden porque los filtros no se conocen.
+  en: The order can be changed because filters do not know each other.

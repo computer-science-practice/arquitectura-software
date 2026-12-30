@@ -1,0 +1,33 @@
+tipo: test
+dificultad: baja
+conceptos:
+- complementos-independientes
+enunciado:
+  es: En un micronúcleo, ¿quién llama a los complementos?
+  en: In a microkernel, who calls the plug-ins?
+opciones:
+- texto:
+    es: Otro complemento cualquiera
+    en: Any other plug-in
+  porque:
+    es: No se conocen entre ellos.
+    en: They do not know each other.
+- texto:
+    es: El complemento anterior
+    en: The previous plug-in
+  porque:
+    es: Eso parece una tubería.
+    en: That sounds like a pipeline.
+- texto:
+    es: El núcleo
+    en: The core
+  correcta: true
+  porque:
+    es: Busca en el registro y usa el contrato.
+    en: It looks in the registry and uses the contract.
+pistas:
+- es: ¿Qué pieza está en el centro?
+  en: Which piece is in the centre?
+explicacion:
+  es: Si se llamaran entre ellos, no se podría quitar ninguno.
+  en: If they called each other, none could be removed.

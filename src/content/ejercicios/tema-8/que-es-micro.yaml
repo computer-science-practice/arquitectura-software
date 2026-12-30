@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- micronucleo
+enunciado:
+  es: ¿Qué hay en el estilo de micronúcleo?
+  en: What is there in the microkernel style?
+opciones:
+- texto:
+    es: Muchos servicios muy pequeños que se llaman
+    en: Many very small services that call each other
+  porque:
+    es: El nombre engaña, pero no es eso.
+    en: The name is misleading, but it is not that.
+- texto:
+    es: Un núcleo mínimo y complementos que añaden cosas
+    en: A minimal core and plug-ins that add things
+  correcta: true
+  porque:
+    es: Como un navegador con extensiones.
+    en: Like a browser with extensions.
+- texto:
+    es: Un programa muy pequeño que no se puede ampliar
+    en: A very small program that cannot be extended
+  porque:
+    es: Está hecho para ampliarse.
+    en: It is made to be extended.
+- texto:
+    es: Una fila de pasos por la que pasan los datos
+    en: A row of steps the data goes through
+  porque:
+    es: Eso es una tubería.
+    en: That is a pipeline.
+pistas:
+- es: Núcleo y…
+  en: Core and…
+explicacion:
+  es: El núcleo no cambia al añadir un complemento.
+  en: The core does not change when a plug-in is added.

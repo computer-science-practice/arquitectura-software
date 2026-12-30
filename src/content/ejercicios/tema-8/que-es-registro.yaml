@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- registro-de-complementos
+enunciado:
+  es: ¿Para qué sirve el registro?
+  en: What is the registry for?
+opciones:
+- texto:
+    es: Para guardar por qué se eligió este estilo
+    en: To keep the reason this style was chosen
+  porque:
+    es: Eso es un registro de decisión.
+    en: That is a decision record.
+- texto:
+    es: Para que el núcleo sepa qué complementos hay
+    en: So that the core knows which plug-ins there are
+  correcta: true
+  porque:
+    es: Y cómo encontrar cada uno.
+    en: And how to find each one.
+- texto:
+    es: Para apuntar los errores que da cada complemento
+    en: To note down the errors each plug-in gives
+  porque:
+    es: Sería otro tipo de registro.
+    en: That would be another kind of log.
+- texto:
+    es: Para que los complementos se llamen entre ellos
+    en: So that plug-ins can call each other
+  porque:
+    es: No deben conocerse.
+    en: They must not know each other.
+pistas:
+- es: Es una lista.
+  en: It is a list.
+explicacion:
+  es: Puede ser un mapa en memoria, un archivo o una tabla.
+  en: It can be a map in memory, a file or a table.

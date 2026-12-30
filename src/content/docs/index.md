@@ -41,7 +41,7 @@ Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
 ### Estilos
 
 7. [Monolitos: en capas y modular](temario/tema-7/) · [resumen](resumen/tema-7/) · [ejercicios](ejercicios/tema-7/) · [examen](ejercicios/tema-7/examen/)
-8. Tuberías y micronúcleo
+8. [Tuberías y micronúcleo](temario/tema-8/) · [resumen](resumen/tema-8/) · [ejercicios](ejercicios/tema-8/) · [examen](ejercicios/tema-8/examen/)
 9. Sistemas distribuidos: qué se complica
 10. Basados en servicios, SOA y basada en espacio
 11. Arquitectura dirigida por eventos

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tuberia-y-filtros
+enunciado:
+  es: ¿Para qué **no** sirve una tubería?
+  en: What is a pipeline **no** good for?
+opciones:
+- texto:
+    es: Para limpiar datos antes de analizarlos
+    en: Cleaning data before analysing it
+  porque:
+    es: Pasos fijos y en fila.
+    en: Fixed steps in a row.
+- texto:
+    es: Para pasar mil facturas de un formato a otro
+    en: Converting a thousand invoices from one format to another
+  porque:
+    es: Es un caso típico.
+    en: It is a typical case.
+- texto:
+    es: Para recortar, girar y guardar fotos
+    en: Cropping, rotating and storing photos
+  porque:
+    es: Pasos fijos y en fila.
+    en: Fixed steps in a row.
+- texto:
+    es: Para un asistente en el que la persona va y vuelve
+    en: A wizard in which the person goes back and forth
+  correcta: true
+  porque:
+    es: Los datos no vuelven atrás.
+    en: Data does not go back.
+pistas:
+- es: ¿Cuál no es una fila de pasos fijos?
+  en: Which is not a row of fixed steps?
+explicacion:
+  es: Si hay que conversar, hace falta otro estilo.
+  en: If conversation is needed, another style is required.

@@ -1,0 +1,59 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- tuberia-y-filtros
+- micronucleo
+enunciado:
+  es: Los dos estilos, en un solo programa. ¿Se les da bien o mal?
+  en: Both styles, in a single program. Are they good or bad at it?
+grupos:
+- id: bie
+  nombre:
+    es: Bien
+    en: Good
+- id: mal
+  nombre:
+    es: Mal
+    en: Bad
+elementos:
+- texto:
+    es: Probar una pieza sola
+    en: Testing one piece alone
+  grupo: bie
+  porque:
+    es: Filtro o complemento, por separado.
+    en: Filter or plug-in, separately.
+- texto:
+    es: Aguantar golpes de mucha gente
+    en: Coping with sudden crowds
+  grupo: mal
+  porque:
+    es: Se copia el programa entero.
+    en: The whole program is copied.
+- texto:
+    es: Costar poco
+    en: Costing little
+  grupo: bie
+  porque:
+    es: Hay una pieza que instalar.
+    en: There is one piece to install.
+- texto:
+    es: Seguir si una pieza agota la memoria
+    en: Carrying on if a piece uses up the memory
+  grupo: mal
+  porque:
+    es: Comparten programa.
+    en: They share a program.
+- texto:
+    es: Añadir una pieza más
+    en: Adding one more piece
+  grupo: bie
+  porque:
+    es: Las demás no se tocan.
+    en: The others are not touched.
+pistas:
+- es: 'Son monolitos: ya sabes qué les cuesta.'
+  en: 'They are monoliths: you already know what they find hard.'
+explicacion:
+  es: Comparten lo bueno y lo malo de ir en un solo programa.
+  en: They share the good and the bad of being a single program.

@@ -1,0 +1,25 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- micronucleo
+- contrato-de-un-complemento
+enunciado:
+  es: Un método con muchos `if`, uno por país, se pasa a micronúcleo. Ordena.
+  en: A method with many `if`s, one per country, is moved to a microkernel. Put it in order.
+pasos:
+- es: Ver qué es igual en todos y qué cambia
+  en: See what is the same in all and what changes
+- es: Escribir la interfaz de lo que cambia
+  en: Write the interface for what changes
+- es: Pasar cada `if` a una clase que la cumpla
+  en: Move each `if` to a class that follows it
+- es: Apuntar las clases en el registro
+  en: Note the classes in the registry
+- es: Cambiar los `if` del método por una búsqueda en el registro
+  en: Replace the method's `if`s with a registry lookup
+pistas:
+- es: La clase no puede cumplir una interfaz que no existe.
+  en: A class cannot follow an interface that does not exist.
+explicacion:
+  es: 'El primer paso es el importante: decide el contrato.'
+  en: 'The first step is the important one: it decides the contract.'

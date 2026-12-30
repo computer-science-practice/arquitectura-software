@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- micronucleo
+- contrato-de-un-complemento
+enunciado:
+  es: Una cadena de cafeterías tiene 30 locales. Entre uno y otro solo cambian la hora de cierre y el
+    precio del café. ¿Merece la pena un micronúcleo con un complemento por local?
+  en: A chain of cafés has 30 branches. Between one and another only the closing time and the price of
+    coffee change. Is a microkernel with one plug-in per branch worth it?
+opciones:
+- texto:
+    es: 'Sí: hay 30 variantes de un mismo programa'
+    en: 'Yes: there are 30 variants of one program'
+  porque:
+    es: Las 30 clases serían iguales.
+    en: The 30 classes would be the same.
+- texto:
+    es: 'No: basta una tabla con dos datos por local'
+    en: 'No: a table with two values per branch is enough'
+  correcta: true
+  porque:
+    es: Cambian los datos, no lo que se hace.
+    en: The data changes, not what is done.
+- texto:
+    es: 'No: hacen falta 30 programas distintos'
+    en: 'No: 30 different programs are needed'
+  porque:
+    es: Aún más repetición.
+    en: Even more repetition.
+- texto:
+    es: 'Sí: los precios siempre van en complementos'
+    en: 'Yes: prices always go in plug-ins'
+  porque:
+    es: Solo si se calculan de formas distintas.
+    en: Only if they are worked out in different ways.
+pistas:
+- es: ¿Cambia un número o cambia el comportamiento?
+  en: Does a number change or does behaviour change?
+explicacion:
+  es: Un complemento se justifica cuando hay código distinto dentro.
+  en: A plug-in is justified when there is different code inside.

@@ -1,0 +1,33 @@
+tipo: test
+dificultad: baja
+conceptos:
+- cuando-se-instala
+enunciado:
+  es: Se añade un complemento sin apagar el programa. ¿Cómo se instala?
+  en: A plug-in is added without switching the program off. How is it installed?
+opciones:
+- texto:
+    es: En marcha
+    en: While running
+  correcta: true
+  porque:
+    es: No hace falta publicar otra vez.
+    en: There is no need to release again.
+- texto:
+    es: No se puede
+    en: It cannot be done
+  porque:
+    es: Se puede, aunque cuesta más hacerlo.
+    en: It can, though it is harder to do.
+- texto:
+    es: Al construir
+    en: When building
+  porque:
+    es: Habría que publicar el programa de nuevo.
+    en: The program would have to be released again.
+pistas:
+- es: ¿El programa estaba funcionando?
+  en: Was the program running?
+explicacion:
+  es: Es más cómodo para quien lo usa y más difícil de programar.
+  en: It is more convenient for users and harder to program.

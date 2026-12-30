@@ -1,0 +1,66 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- tipos-de-filtro
+enunciado:
+  es: Una tubería prepara el boletín de una biblioteca. ¿Qué filtro es cada uno?
+  en: A pipeline prepares a library's newsletter. Which filter is each?
+grupos:
+- id: pro
+  nombre:
+    es: Productor
+    en: Producer
+- id: tra
+  nombre:
+    es: Transformador
+    en: Transformer
+- id: com
+  nombre:
+    es: Comprobador
+    en: Tester
+- id: con
+  nombre:
+    es: Consumidor
+    en: Consumer
+elementos:
+- texto:
+    es: Envía el boletín a los socios
+    en: Sends the newsletter to the members
+  grupo: con
+  porque:
+    es: Es el final.
+    en: It is the end.
+- texto:
+    es: Acorta cada resumen a dos líneas
+    en: Shortens each summary to two lines
+  grupo: tra
+  porque:
+    es: Cambia los datos.
+    en: It changes the data.
+- texto:
+    es: Saca de la base de datos los libros nuevos
+    en: Takes the new books from the database
+  grupo: pro
+  porque:
+    es: Es el principio.
+    en: It is the start.
+- texto:
+    es: Traduce el título
+    en: Translates the title
+  grupo: tra
+  porque:
+    es: Cambia los datos.
+    en: It changes the data.
+- texto:
+    es: Deja solo los infantiles
+    en: Keeps only the children's ones
+  grupo: com
+  porque:
+    es: Mira una condición.
+    en: It looks at a condition.
+pistas:
+- es: ¿Empieza, cambia, elige o termina?
+  en: Does it start, change, choose or end?
+explicacion:
+  es: Puede haber varios del mismo tipo.
+  en: There can be several of the same kind.

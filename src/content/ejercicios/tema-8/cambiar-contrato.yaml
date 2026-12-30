@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- contrato-de-un-complemento
+- acoplamiento-entrante-y-saliente
+enunciado:
+  es: Hay 40 complementos, la mitad hechos por otras empresas. Se quiere añadir a la interfaz un método
+    obligatorio. ¿Por qué es una mala noticia?
+  en: There are 40 plug-ins, half of them made by other companies. A mandatory method is to be added to
+    the interface. Why is it bad news?
+opciones:
+- texto:
+    es: El núcleo ya no puede llamar a ninguno a la vez
+    en: The core can no longer call any at once
+  porque:
+    es: El problema no es ese.
+    en: That is not the problem.
+- texto:
+    es: Los clientes tienen que comprar otro núcleo
+    en: Customers have to buy another core
+  porque:
+    es: Lo que hay que cambiar son los complementos.
+    en: It is the plug-ins that must change.
+- texto:
+    es: El registro solo admite interfaces de un método
+    en: The registry only accepts one-method interfaces
+  porque:
+    es: No hay ese límite.
+    en: There is no such limit.
+- texto:
+    es: Los 40 dejan de cumplirla hasta que se cambien
+    en: All 40 stop meeting it until they are changed
+  correcta: true
+  porque:
+    es: Y veinte no son tuyos.
+    en: And twenty are not yours.
+pistas:
+- es: ¿Quién depende del contrato?
+  en: Who depends on the contract?
+explicacion:
+  es: 'El contrato tiene que ser lo más estable: se piensa con calma.'
+  en: 'The contract must be the most stable thing: it is thought out calmly.'

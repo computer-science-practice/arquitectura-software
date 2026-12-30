@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- filtro-independiente
+enunciado:
+  es: Un filtro cuenta en una variable cuántas ventas lleva y pone el número en cada factura. Se quieren
+    poner dos copias del filtro para ir más rápido. ¿Qué pasa?
+  en: A filter counts in a variable how many sales it has seen and puts the number on each invoice. Two
+    copies of the filter are wanted to go faster. What happens?
+opciones:
+- texto:
+    es: Salen facturas con el número repetido
+    en: Invoices with repeated numbers come out
+  correcta: true
+  porque:
+    es: Cada copia lleva su cuenta.
+    en: Each copy keeps its own count.
+- texto:
+    es: Van el doble de rápido y todo sigue bien
+    en: They go twice as fast and all is well
+  porque:
+    es: Las cuentas no se comparten.
+    en: The counts are not shared.
+- texto:
+    es: El tubo se cierra al llegar a la segunda
+    en: The pipe closes on reaching the second
+  porque:
+    es: No tiene por qué.
+    en: There is no reason for that.
+- texto:
+    es: La segunda copia no recibe ninguna venta
+    en: The second copy receives no sales
+  porque:
+    es: Se reparten entre las dos.
+    en: They are shared between both.
+pistas:
+- es: ¿Dónde está guardada la cuenta?
+  en: Where is the count kept?
+explicacion:
+  es: Un filtro sin memoria se puede repetir sin miedo.
+  en: A filter without memory can be repeated safely.

@@ -1,0 +1,59 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- tuberia-y-filtros
+- micronucleo
+enunciado:
+  es: ¿Qué estilo encaja mejor?
+  en: Which style fits best?
+grupos:
+- id: tub
+  nombre:
+    es: Tubería
+    en: Pipeline
+- id: mic
+  nombre:
+    es: Micronúcleo
+    en: Microkernel
+elementos:
+- texto:
+    es: Un juego en el que la comunidad añade mapas
+    en: A game to which the community adds maps
+  grupo: mic
+  porque:
+    es: Un centro y añadidos.
+    en: A centre and add-ons.
+- texto:
+    es: Un reproductor de música al que se le añaden formatos nuevos
+    en: A music player to which new formats are added
+  grupo: mic
+  porque:
+    es: Un centro y añadidos.
+    en: A centre and add-ons.
+- texto:
+    es: Leer sensores, quitar valores raros y guardar la media
+    en: Reading sensors, dropping odd values and storing the average
+  grupo: tub
+  porque:
+    es: Pasos en fila.
+    en: Steps in a row.
+- texto:
+    es: 'Convertir grabaciones: limpiar el ruido, cortar los silencios y pasarlas a texto'
+    en: 'Converting recordings: clean the noise, cut silences and turn them into text'
+  grupo: tub
+  porque:
+    es: Pasos en fila.
+    en: Steps in a row.
+- texto:
+    es: Un programa de nóminas con normas distintas en cada país
+    en: A payroll program with different rules in each country
+  grupo: mic
+  porque:
+    es: Cambia una parte según el país.
+    en: One part changes with the country.
+pistas:
+- es: ¿Una fila o un centro?
+  en: A row or a centre?
+explicacion:
+  es: 'Fila de pasos o centro con añadidos: la forma del problema da el estilo.'
+  en: 'A row of steps or a centre with add-ons: the shape of the problem gives the style.'

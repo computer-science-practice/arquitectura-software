@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- micronucleo
+enunciado:
+  es: Un editor de textos con complementos. ¿Qué va en el núcleo?
+  en: A text editor with plug-ins. What goes in the core?
+grupos:
+- id: nuc
+  nombre:
+    es: Núcleo
+    en: Core
+- id: com
+  nombre:
+    es: Complemento
+    en: Plug-in
+elementos:
+- texto:
+    es: Contar sílabas para escribir poemas
+    en: Counting syllables for writing poems
+  grupo: com
+  porque:
+    es: Es muy particular.
+    en: It is very particular.
+- texto:
+    es: Colorear código de Python
+    en: Colouring Python code
+  grupo: com
+  porque:
+    es: Solo lo usa quien programa en Python.
+    en: Only those programming in Python use it.
+- texto:
+    es: Abrir y guardar un archivo
+    en: Opening and saving a file
+  grupo: nuc
+  porque:
+    es: Lo necesita todo el mundo.
+    en: Everyone needs it.
+- texto:
+    es: Escribir y borrar letras
+    en: Typing and deleting letters
+  grupo: nuc
+  porque:
+    es: Sin eso no hay editor.
+    en: Without that there is no editor.
+- texto:
+    es: Corregir la ortografía en gallego
+    en: Checking spelling in Galician
+  grupo: com
+  porque:
+    es: Es para algunas personas.
+    en: It is for some people.
+pistas:
+- es: ¿Lo necesitan todos o solo algunos?
+  en: Does everyone need it or only some?
+explicacion:
+  es: El núcleo, cuanto más pequeño y estable, mejor.
+  en: The smaller and more stable the core, the better.

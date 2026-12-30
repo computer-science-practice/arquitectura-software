@@ -1,0 +1,25 @@
+tipo: ordenar
+dificultad: baja
+conceptos:
+- registro-de-complementos
+- contrato-de-un-complemento
+enunciado:
+  es: Un núcleo tiene que calcular el impuesto de Portugal. Ordena lo que hace.
+  en: A core has to work out Portugal's tax. Put what it does in order.
+pasos:
+- es: Recibe una venta de Portugal
+  en: It receives a sale from Portugal
+- es: Busca "Portugal" en el registro
+  en: It looks up "Portugal" in the registry
+- es: Llama al complemento con el contrato
+  en: It calls the plug-in through the contract
+- es: Suma el impuesto que devuelve
+  en: It adds the tax returned
+- es: Guarda la venta
+  en: It stores the sale
+pistas:
+- es: Antes de llamarlo hay que encontrarlo.
+  en: Before calling it, it must be found.
+explicacion:
+  es: El núcleo hace los mismos pasos para cualquier país.
+  en: The core takes the same steps for any country.

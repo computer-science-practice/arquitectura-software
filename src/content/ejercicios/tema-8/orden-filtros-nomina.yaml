@@ -1,0 +1,24 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- tuberia-y-filtros
+enunciado:
+  es: Una tubería paga las horas extra. El impuesto se calcula sobre el importe final. Ordena.
+  en: A pipeline pays overtime. Tax is worked out on the final amount. Put it in order.
+pasos:
+- es: Leer las horas de cada persona
+  en: Read each person's hours
+- es: Dejar solo a quien pasa de 40
+  en: Keep only those over 40
+- es: Convertir las horas de más en euros
+  en: Turn the extra hours into euros
+- es: Restar el impuesto
+  en: Subtract the tax
+- es: Ordenar la transferencia
+  en: Order the transfer
+pistas:
+- es: El impuesto necesita euros.
+  en: Tax needs euros.
+explicacion:
+  es: Cada filtro necesita lo que ha dejado listo el anterior.
+  en: Each filter needs what the previous one left ready.
