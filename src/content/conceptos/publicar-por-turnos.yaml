@@ -1,0 +1,7 @@
+nombre: { es: "Publicar por turnos", en: "Rolling release" }
+tipo: metodo
+definicion:
+  es: "Las copias se cambian de una en una, esperando a que cada nueva esté lista."
+  en: "Copies are changed one by one, waiting for each new one to be ready."
+alias: { es: ["Rolling"], en: ["Rolling update"] }
+relacionados: [vivo-o-listo, dos-versiones-a-la-vez]

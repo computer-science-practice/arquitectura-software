@@ -1,0 +1,7 @@
+nombre: { es: "Después de un fallo", en: "After a fault" }
+tipo: metodo
+definicion:
+  es: "Se escribe qué pasó, por qué fue posible y qué se cambia, sin buscar culpables."
+  en: "You write down what happened, why it was possible and what will change, without blaming anyone."
+alias: { es: ["Postmortem"], en: ["Postmortem"] }
+relacionados: [volver-atras, avisos-que-sirven]

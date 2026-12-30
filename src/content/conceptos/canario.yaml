@@ -1,0 +1,7 @@
+nombre: { es: "Canario", en: "Canary" }
+tipo: metodo
+definicion:
+  es: "La versión nueva la ven primero unos pocos usuarios, y se comparan sus números con los de los demás."
+  en: "A few users see the new version first, and their numbers are compared with everyone else's."
+alias: { es: ["Canary"], en: ["Canary release"] }
+relacionados: [publicar-no-es-encender, cuatro-senales]

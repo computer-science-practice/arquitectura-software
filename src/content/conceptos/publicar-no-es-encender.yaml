@@ -1,0 +1,6 @@
+nombre: { es: "Publicar no es encender", en: "Deploying is not turning on" }
+tipo: regla
+definicion:
+  es: "Publicar pone el código en marcha; encender hace que los usuarios lo vean."
+  en: "Deploying gets the code running; turning it on lets users see it."
+relacionados: [interruptor, canario]

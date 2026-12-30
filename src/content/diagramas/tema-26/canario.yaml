@@ -1,0 +1,32 @@
+tipo: versiones
+descripcion: Publicación con canario, en cuatro momentos.|A canary release, in four moments.
+momentos:
+- nombre: Antes|Before
+  copias:
+  - '1'
+  - '1'
+  - '1'
+  - '1'
+  nuevos: 0
+- nombre: Canario|Canary
+  copias:
+  - '1'
+  - '1'
+  - '1'
+  - '1'
+  - '2'
+  nuevos: 5
+- nombre: A medias|Halfway
+  copias:
+  - '1'
+  - '1'
+  - '2'
+  - '2'
+  nuevos: 50
+- nombre: Al final|At the end
+  copias:
+  - '2'
+  - '2'
+  - '2'
+  - '2'
+  nuevos: 100

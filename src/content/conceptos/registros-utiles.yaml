@@ -1,0 +1,6 @@
+nombre: { es: "Registros útiles", en: "Useful logs" }
+tipo: regla
+definicion:
+  es: "Cortos, con campos, en un sitio común y sin datos personales ni claves."
+  en: "Short, with fields, in a shared place and with no personal data or passwords."
+relacionados: [registros-metricas-trazas, contenedor-desechable]

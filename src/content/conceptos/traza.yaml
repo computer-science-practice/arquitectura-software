@@ -1,0 +1,10 @@
+nombre: { es: "Traza", en: "Trace" }
+tipo: definicion
+definicion:
+  es: "El camino de una petición por todos los servicios, con lo que tarda cada tramo."
+  en: "The path of one request through all the services, with how long each span takes."
+alias: { es: ["Tramo", "Span", "OpenTelemetry"], en: ["Span", "OpenTelemetry"] }
+relacionados: [seguir-una-peticion, registros-metricas-trazas]
+errores:
+  - es: "Sumar todos los tramos: los de fuera ya incluyen a los de dentro."
+    en: "Adding up all the spans: the outer ones already include the inner ones."

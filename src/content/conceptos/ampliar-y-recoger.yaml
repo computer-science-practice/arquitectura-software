@@ -1,0 +1,9 @@
+nombre: { es: "Ampliar y recoger", en: "Expand and contract" }
+tipo: regla
+definicion:
+  es: "Primero se añade lo nuevo, después se usa, y al final se quita lo viejo, en publicaciones distintas."
+  en: "First you add the new, then use it, and finally remove the old, in separate releases."
+relacionados: [dos-versiones-a-la-vez, volver-atras]
+errores:
+  - es: "Cambiar el nombre de una columna de golpe."
+    en: "Renaming a column in one go."

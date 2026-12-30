@@ -1,0 +1,7 @@
+nombre: { es: "Volver atrás", en: "Going back" }
+tipo: regla
+definicion:
+  es: "Se vuelve a la versión anterior primero y se investiga después; solo si aún entiende los datos."
+  en: "You return to the previous version first and investigate later; only if it still understands the data."
+alias: { es: ["Rollback"], en: ["Rollback"] }
+relacionados: [ampliar-y-recoger, recuperacion]

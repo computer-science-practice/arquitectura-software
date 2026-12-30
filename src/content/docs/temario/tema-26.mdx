@@ -1,0 +1,158 @@
+---
+title: 'Tema 26. Publicar sin parar el servicio y observar qué pasa'
+description: 'Cambiar de versión con la gente comprando, volver atrás en un minuto si va mal y saber qué pasa dentro de un sistema con muchas piezas.'
+sidebar:
+  label: '26. Publicar sin parar el servicio y observar qué pasa'
+  order: 26
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Es la tarde en que empiezan las vacaciones y media ciudad compra billetes. Hoy sale la compra nueva. Antes se hacía de madrugada, con la web cerrada y todos despiertos.
+
+Publicar a las cuatro de la mañana no lo hace más seguro: el fallo aparece a las nueve, con todos dormidos. Mejor hacerlo **de día, sin cerrar y poco a poco**, y mirando qué pasa.
+
+## Publicar no es enseñar
+
+<Explica concepto="publicar-no-es-encender">
+
+**Publicar** es poner el código nuevo en marcha. **Encenderlo** es que los usuarios lo vean. Con un **interruptor** se hacen en días distintos, y se puede encender solo para algunos: primero los empleados, luego una ciudad.
+
+</Explica>
+
+## Tres maneras de cambiar de versión
+
+<Explica concepto="publicar-por-turnos">
+
+**Por turnos** (*rolling*): se cambian las copias **de una en una**. Entra una nueva, se espera a que esté lista y sale una vieja. Es lo que hacen los orquestadores si no se les dice otra cosa.
+
+</Explica>
+
+<Explica concepto="azul-verde">
+
+**Azul y verde** (*blue-green*): se monta la versión nueva **entera al lado** de la vieja, sin usuarios. Se prueba y se pasa **a todos de golpe**. Para volver, se cambia otra vez. Hacen falta **el doble** de máquinas durante un rato.
+
+</Explica>
+
+<Explica concepto="canario">
+
+**Canario** (*canary*): la versión nueva la ven primero **unos pocos usuarios de verdad**, por ejemplo un 5 %. Se comparan sus números con los de los demás. Si van bien, se sube; si no, **solo lo han sufrido unos pocos**.
+
+</Explica>
+
+El nombre viene de los canarios que se bajaban a las minas: notaban el gas antes que las personas.
+
+<Diagrama nombre="tema-26/canario" />
+
+<Explica concepto="dos-versiones-a-la-vez">
+
+En las tres, durante un rato **conviven las dos versiones**, y usan la misma base y las mismas colas. La vieja tiene que entender lo que escribe la nueva, **y al revés**.
+
+</Explica>
+
+<Explica concepto="ampliar-y-recoger">
+
+Por eso los cambios de la base van **en varias publicaciones**: primero **ampliar** (añadir lo nuevo sin quitar nada), después usarlo, y al final **recoger** (quitar lo viejo, cuando ya nadie lo use).
+
+</Explica>
+
+Cambiar el nombre de una columna de golpe rompe la versión vieja, que sigue atendiendo a gente.
+
+<Explica concepto="volver-atras">
+
+**Volver atrás** tiene que ser **rápido y ensayado**: se vuelve a la versión anterior y se investiga después. Solo se puede si la anterior **sigue entendiendo los datos**. Lo ya hecho, como un correo enviado, no vuelve.
+
+</Explica>
+
+## Saber qué pasa dentro
+
+La compra tarda nueve segundos. ¿Dónde? Hay ocho servicios y treinta copias.
+
+<Explica concepto="observabilidad">
+
+Un sistema es **observable** cuando, con lo que cuenta de sí mismo, puedes contestar a preguntas **que no habías previsto**, sin tener que cambiarlo.
+
+</Explica>
+
+<Explica concepto="registros-metricas-trazas">
+
+Cuenta tres clases de cosas:
+
+| Qué | Contesta a | Ejemplo |
+|---|---|---|
+| **Métricas** | ¿Va bien o mal, y desde cuándo? | 42 compras por minuto |
+| **Trazas** | ¿Dónde se va el tiempo de una petición? | Los pasos de una compra, con su duración |
+| **Registros** (*logs*) | ¿Qué pasó exactamente? | "Cupón VERANO rechazado: caducado" |
+
+</Explica>
+
+Se suele ir en ese orden. Una métrica avisa, una traza señala el servicio y sus registros cuentan la causa.
+
+<Explica concepto="traza">
+
+Una **traza** sigue **una** petición por todos los servicios. Funciona porque todos se pasan el **mismo identificador**, el del tema 9. Cada paso se llama **tramo** (*span*).
+
+</Explica>
+
+| Tramo de una compra | Tarda |
+|---|---|
+| Puerta de entrada | 9,4 s |
+| → Billetes | 9,3 s |
+| → → Descuentos | 8,9 s |
+| → → → Base de Descuentos | 8,8 s |
+| → → Pagos | 0,2 s |
+
+Los de fuera **incluyen** a los de dentro. Los nueve segundos no son de la puerta ni de Billetes: están en una consulta de Descuentos. *OpenTelemetry* es la manera común de recoger todo esto, sirva quien sirva los paneles.
+
+<Explica concepto="registros-utiles">
+
+Un registro útil es **corto, con campos** (servicio, identificador, resultado) y **en un sitio común**: si se queda en el contenedor, se pierde con él. **Sin datos personales ni claves.**
+
+</Explica>
+
+<Explica concepto="cuatro-senales">
+
+De cada servicio, cuatro métricas dicen casi todo: **cuánto tarda**, **cuánto trabajo recibe**, **cuántas peticiones fallan** y **cómo de lleno está**.
+
+</Explica>
+
+Y al lado, **una del negocio**: billetes vendidos por minuto. Si todo está verde y no se vende nada, algo pasa.
+
+## ¿Cuándo hay que despertar a alguien?
+
+<Explica concepto="objetivo-de-servicio">
+
+Un **objetivo de servicio** (*SLO*) dice cuánto es "ir bien", con un número: "el 99,9 % de las compras, sin error, cada 30 días". No es el 100 %: cada nueve más cuesta mucho, y el usuario no lo nota.
+
+</Explica>
+
+<Explica concepto="presupuesto-de-errores">
+
+Lo que falta hasta el 100 % es el **presupuesto de errores**. Con un millón de compras y un 99,9 %, pueden fallar mil. Si queda, se publica con tranquilidad; **si se gasta, se para y se arregla** lo que falla.
+
+</Explica>
+
+<Explica concepto="avisos-que-sirven">
+
+Un aviso despierta a alguien solo si **los usuarios lo notan y hay algo que hacer ya**. "El procesador va al 85 %" no despierta a nadie; "fallan 3 de cada 100 compras", sí. Con muchos avisos falsos, se deja de mirarlos.
+
+</Explica>
+
+<Explica concepto="despues-de-un-fallo">
+
+Después de un fallo serio se escribe **qué pasó, por qué fue posible y qué se cambia**, **sin buscar culpables**. Si se castiga a quien se equivoca, la próxima vez nadie lo contará.
+
+</Explica>
+
+## Lo que hace Vencejo
+
+La compra nueva sale a las cinco de la tarde para el 5 % de la gente. A los diez minutos, al canario le fallan 3 de cada 100 compras; a los demás, 2 de cada 1000. El cambio se deshace solo, en un minuto.
+
+La traza lleva a Descuentos: con dos cupones, la consulta lee la tabla entera. Se arregla y sale otra vez el lunes, sin que nadie cierre nada. En la hoja de lo ocurrido, Nora escribe: "faltaba una prueba con dos cupones". No escribe quién lo programó.
+
+Hace unos años Vencejo solo vendía en la taquilla. Ha cambiado muchas veces, y volverá a cambiar. Nora no acertó siempre, pero **dejó escrito por qué** hizo cada cosa y **se podía deshacer**. En eso consiste, casi todo, la arquitectura.
+
+## Para practicar
+
+En los ejercicios elegirás cómo publicar, dirás qué cambios de base rompen algo, leerás trazas, harás cuentas con el presupuesto y decidirás qué aviso despierta a alguien.

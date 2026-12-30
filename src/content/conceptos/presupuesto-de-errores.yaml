@@ -1,0 +1,6 @@
+nombre: { es: "Presupuesto de errores", en: "Error budget" }
+tipo: definicion
+definicion:
+  es: "Lo que puede fallar sin faltar al objetivo; si se gasta, se para de publicar y se arregla."
+  en: "What may fail without missing the objective; if it runs out, you stop releasing and fix."
+relacionados: [objetivo-de-servicio]

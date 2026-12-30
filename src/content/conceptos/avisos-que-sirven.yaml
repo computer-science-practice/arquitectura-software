@@ -1,0 +1,6 @@
+nombre: { es: "Avisos que sirven", en: "Alerts that help" }
+tipo: regla
+definicion:
+  es: "Despiertan a alguien solo si los usuarios lo notan y hay algo que hacer ya."
+  en: "They wake someone only if users notice and there is something to do right now."
+relacionados: [objetivo-de-servicio, quien-lo-hace-lo-cuida]

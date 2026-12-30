@@ -1,0 +1,6 @@
+nombre: { es: "Dos versiones a la vez", en: "Two versions at once" }
+tipo: regla
+definicion:
+  es: "Mientras se publica conviven la vieja y la nueva, y cada una tiene que entender lo que escribe la otra."
+  en: "While releasing, old and new live together, and each has to understand what the other writes."
+relacionados: [ampliar-y-recoger, cambio-compatible]

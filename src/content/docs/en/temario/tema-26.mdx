@@ -1,0 +1,158 @@
+---
+title: 'Topic 26. Releasing without stopping the service and observing what happens'
+description: 'Changing version while people are buying, going back within a minute if it goes wrong, and knowing what happens inside a system with many parts.'
+sidebar:
+  label: '26. Releasing without stopping the service and observing what happens'
+  order: 26
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+It is the afternoon the holidays begin and half the city is buying tickets. Today the new purchase goes out. It used to be done in the small hours, with the website closed and everyone awake.
+
+Releasing at four in the morning does not make it safer: the fault appears at nine, with everyone asleep. Better to do it **by day, without closing and little by little**, watching what happens.
+
+## Releasing is not showing
+
+<Explica concepto="publicar-no-es-encender">
+
+**Deploying** is getting the new code running. **Turning it on** is letting users see it. With a **feature flag** they happen on different days, and you can turn it on just for some: first the employees, then one city.
+
+</Explica>
+
+## Three ways of changing version
+
+<Explica concepto="publicar-por-turnos">
+
+**In turns** (*rolling*): copies are changed **one by one**. A new one comes in, you wait until it is ready and an old one leaves. It is what orchestrators do unless told otherwise.
+
+</Explica>
+
+<Explica concepto="azul-verde">
+
+**Blue-green**: the new version is set up **whole, beside** the old one, with no users. It is tested and **everyone is moved at once**. To go back, you switch again. It needs **twice** the machines for a while.
+
+</Explica>
+
+<Explica concepto="canario">
+
+**Canary**: the new version is first seen by **a few real users**, say 5%. Their numbers are compared with everyone else's. If they are good, the share goes up; if not, **only a few have suffered it**.
+
+</Explica>
+
+The name comes from the canaries taken down the mines: they noticed the gas before people did.
+
+<Diagrama nombre="tema-26/canario" />
+
+<Explica concepto="dos-versiones-a-la-vez">
+
+In all three, **both versions live together** for a while, and use the same database and the same queues. The old one has to understand what the new one writes, **and the other way round**.
+
+</Explica>
+
+<Explica concepto="ampliar-y-recoger">
+
+That is why database changes go **in several releases**: first **expand** (add the new without removing anything), then use it, and finally **contract** (remove the old, once nobody uses it).
+
+</Explica>
+
+Renaming a column in one go breaks the old version, which is still serving people.
+
+<Explica concepto="volver-atras">
+
+**Going back** has to be **fast and rehearsed**: you return to the previous version and investigate later. It is only possible if the previous one **still understands the data**. What is already done, such as an email sent, does not come back.
+
+</Explica>
+
+## Knowing what happens inside
+
+The purchase takes nine seconds. Where? There are eight services and thirty copies.
+
+<Explica concepto="observabilidad">
+
+A system is **observable** when, from what it tells about itself, you can answer questions **you had not foreseen**, without having to change it.
+
+</Explica>
+
+<Explica concepto="registros-metricas-trazas">
+
+It tells three kinds of things:
+
+| What | Answers | Example |
+|---|---|---|
+| **Metrics** | Is it going well or badly, and since when? | 42 purchases a minute |
+| **Traces** | Where does a request's time go? | The steps of a purchase, with their duration |
+| **Logs** | What exactly happened? | "Coupon VERANO rejected: expired" |
+
+</Explica>
+
+You usually go in that order. A metric warns, a trace points to the service, and its logs tell the cause.
+
+<Explica concepto="traza">
+
+A **trace** follows **one** request through all the services. It works because they all pass on the **same identifier**, the one from topic 9. Each step is called a **span**.
+
+</Explica>
+
+| Span of a purchase | Takes |
+|---|---|
+| API gateway | 9,4 s |
+| → Tickets | 9,3 s |
+| → → Discounts | 8,9 s |
+| → → → Discounts database | 8,8 s |
+| → → Payments | 0,2 s |
+
+The outer ones **include** the inner ones. The nine seconds belong neither to the gateway nor to Tickets: they are in a Discounts query. *OpenTelemetry* is the common way to collect all this, whoever provides the dashboards.
+
+<Explica concepto="registros-utiles">
+
+A useful log is **short, with fields** (service, identifier, result) and **in a shared place**: if it stays in the container, it is lost with it. **With no personal data or passwords.**
+
+</Explica>
+
+<Explica concepto="cuatro-senales">
+
+For each service, four metrics say almost everything: **how long it takes**, **how much work it gets**, **how many requests fail** and **how full it is**.
+
+</Explica>
+
+And next to them, **one from the business**: tickets sold per minute. If everything is green and nothing is being sold, something is going on.
+
+## When should someone be woken up?
+
+<Explica concepto="objetivo-de-servicio">
+
+A **service level objective** (*SLO*) says how much "going well" is, with a number: "99,9% of purchases without error, every 30 days". It is not 100%: each extra nine costs a lot, and the user does not notice.
+
+</Explica>
+
+<Explica concepto="presupuesto-de-errores">
+
+What is left up to 100% is the **error budget**. With a million purchases and 99,9%, a thousand may fail. If some is left, you release with peace of mind; **if it runs out, you stop and fix** what fails.
+
+</Explica>
+
+<Explica concepto="avisos-que-sirven">
+
+An alert wakes someone only if **users notice and there is something to do right now**. "The processor is at 85%" wakes nobody; "3 in every 100 purchases fail" does. With many false alerts, people stop looking at them.
+
+</Explica>
+
+<Explica concepto="despues-de-un-fallo">
+
+After a serious fault you write down **what happened, why it was possible and what will change**, **without looking for someone to blame**. If whoever makes a mistake is punished, next time nobody will say so.
+
+</Explica>
+
+## What Vencejo does
+
+The new purchase goes out at five in the afternoon to 5% of people. Ten minutes later, 3 in every 100 purchases fail for the canary; for the rest, 2 in every 1000. The change undoes itself, within a minute.
+
+The trace leads to Discounts: with two coupons, the query reads the whole table. It is fixed and goes out again on Monday, with nobody closing anything. On the sheet about what happened, Nora writes: "a test with two coupons was missing". She does not write who programmed it.
+
+A few years ago Vencejo only sold at the ticket office. It has changed many times, and will change again. Nora was not always right, but **she wrote down why** she did each thing and **it could be undone**. That is, nearly all of it, what architecture is about.
+
+## Practice
+
+In the exercises you will choose how to release, say which database changes break something, read traces, work out error budgets and decide which alert wakes someone.

@@ -1,0 +1,6 @@
+nombre: { es: "Las cuatro señales", en: "The four signals" }
+tipo: definicion
+definicion:
+  es: "Cuánto tarda, cuánto trabajo recibe, cuántas peticiones fallan y cómo de lleno está."
+  en: "How long it takes, how much work it gets, how many requests fail and how full it is."
+relacionados: [registros-metricas-trazas, percentil]

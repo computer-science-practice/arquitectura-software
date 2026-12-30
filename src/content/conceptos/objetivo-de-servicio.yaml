@@ -1,0 +1,7 @@
+nombre: { es: "Objetivo de servicio", en: "Service level objective" }
+tipo: definicion
+definicion:
+  es: "Un número que dice cuánto es ir bien, durante un tiempo dado."
+  en: "A number that says how much going well is, over a given time."
+alias: { es: ["SLO"], en: ["SLO"] }
+relacionados: [presupuesto-de-errores, medir-la-disponibilidad]

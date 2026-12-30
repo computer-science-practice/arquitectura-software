@@ -1,0 +1,7 @@
+nombre: { es: "Métricas, trazas y registros", en: "Metrics, traces and logs" }
+tipo: definicion
+definicion:
+  es: "Las métricas dicen si va mal; las trazas, dónde; los registros, por qué."
+  en: "Metrics say whether it goes badly; traces, where; logs, why."
+alias: { es: ["Logs", "Métricas"], en: ["Metrics", "Logs"] }
+relacionados: [traza, registros-utiles, cuatro-senales]

@@ -1,0 +1,6 @@
+nombre: { es: "Observabilidad", en: "Observability" }
+tipo: definicion
+definicion:
+  es: "Poder contestar preguntas no previstas sobre el sistema con lo que cuenta de sí mismo."
+  en: "Being able to answer unforeseen questions about the system from what it tells about itself."
+relacionados: [registros-metricas-trazas]

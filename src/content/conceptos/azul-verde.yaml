@@ -1,0 +1,7 @@
+nombre: { es: "Azul y verde", en: "Blue-green" }
+tipo: metodo
+definicion:
+  es: "La versión nueva se monta entera al lado de la vieja y se pasa a todos de golpe."
+  en: "The new version is set up whole beside the old one and everyone is moved at once."
+alias: { es: ["Blue-green"], en: ["Blue-green deployment"] }
+relacionados: [canario, volver-atras]
