@@ -1,0 +1,51 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- rama-rota
+enunciado:
+  es: La rama principal está rota. ¿Se puede hacer esto?
+  en: The main branch is broken. Can this be done?
+grupos:
+- id: si
+  nombre:
+    es: Sí
+    en: 'Yes'
+- id: 'no'
+  nombre:
+    es: 'No'
+    en: 'No'
+elementos:
+- texto:
+    es: Deshacer el último cambio
+    en: Undoing the last change
+  grupo: si
+  porque:
+    es: Vuelve a pasar.
+    en: It passes again.
+- texto:
+    es: Marcar la prueba como "ignorada" y seguir
+    en: Marking the test as "ignored" and carrying on
+  grupo: 'no'
+  porque:
+    es: Sigue rota, y sin aviso.
+    en: Still broken, and with no warning.
+- texto:
+    es: Juntar el arreglo
+    en: Joining the fix
+  grupo: si
+  porque:
+    es: Es lo que hace falta.
+    en: That is what is needed.
+- texto:
+    es: Juntar otra cosa encima
+    en: Joining something else on top
+  grupo: 'no'
+  porque:
+    es: Habrá dos cosas que mirar.
+    en: There will be two things to look at.
+pistas:
+- es: ¿Ayuda a que vuelva a pasar de verdad?
+  en: Does it help it really pass again?
+explicacion:
+  es: Primero, verde. Lo demás espera.
+  en: Green first. The rest waits.

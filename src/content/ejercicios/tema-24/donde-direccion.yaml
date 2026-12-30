@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- configuracion-fuera
+enunciado:
+  es: La dirección de la base de datos es distinta en ensayo y en la calle. ¿Dónde se pone?
+  en: The database address differs between staging and the real one. Where does it go?
+opciones:
+- texto:
+    es: Dentro del código, y se cambia al publicar
+    en: Inside the code, changed on release
+  porque:
+    es: Alguien lo olvidará.
+    en: Somebody will forget.
+- texto:
+    es: En dos paquetes distintos
+    en: In two different packages
+  porque:
+    es: Se probaría uno y se publicaría otro.
+    en: One would be tested and another released.
+- texto:
+    es: En un correo al equipo
+    en: In an email to the team
+  porque:
+    es: El programa no lee correos.
+    en: The program does not read emails.
+- texto:
+    es: Fuera del paquete, y se da al arrancar
+    en: Outside the package, given on starting
+  correcta: true
+  porque:
+    es: El paquete sirve para los dos.
+    en: The package works for both.
+pistas:
+- es: El paquete tiene que ser el mismo.
+  en: The package must be the same.
+explicacion:
+  es: Lo que cambia de sitio en sitio va fuera.
+  en: What changes from place to place stays outside.

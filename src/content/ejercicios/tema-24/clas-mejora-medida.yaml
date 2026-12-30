@@ -1,0 +1,55 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- medir-la-entrega
+enunciado:
+  es: ¿Qué medida mejora **antes que nada** con cada cambio?
+  en: Which measure does each change improve **first of all**?
+grupos:
+- id: tie
+  nombre:
+    es: Tiempo de entrega
+    en: Lead time
+- id: rec
+  nombre:
+    es: Recuperación
+    en: Recovery
+- id: fal
+  nombre:
+    es: Cambios que fallan
+    en: Change fail rate
+elementos:
+- texto:
+    es: Tener un botón que vuelve a la versión anterior
+    en: Having a button that returns to the previous version
+  grupo: rec
+  porque:
+    es: Se arregla antes.
+    en: It gets fixed sooner.
+- texto:
+    es: Añadir pruebas de contrato
+    en: Adding contract tests
+  grupo: fal
+  porque:
+    es: Se cuelan menos fallos.
+    en: Fewer faults slip through.
+- texto:
+    es: Que la línea pase de dos horas a diez minutos
+    en: The pipeline going from two hours to ten minutes
+  grupo: tie
+  porque:
+    es: Se espera menos.
+    en: Less waiting.
+- texto:
+    es: Que un cambio no espere tres días a que alguien lo revise
+    en: A change not waiting three days for a review
+  grupo: tie
+  porque:
+    es: Es parte del camino.
+    en: It is part of the journey.
+pistas:
+- es: ¿Llega antes, falla menos o se arregla antes?
+  en: Does it arrive sooner, fail less or get fixed sooner?
+explicacion:
+  es: Primero se mira cuál va peor.
+  en: First look at which is doing worst.

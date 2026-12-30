@@ -1,0 +1,54 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- devops
+- linea-de-publicacion
+- construir-una-vez
+- cambios-pequenos
+enunciado:
+  es: ¿Es cierto?
+  en: Is it true?
+grupos:
+- id: cie
+  nombre:
+    es: Cierto
+    en: 'True'
+- id: fal
+  nombre:
+    es: Falso
+    en: 'False'
+elementos:
+- texto:
+    es: Los pasos de la línea se guardan con el código
+    en: The pipeline steps are kept with the code
+  grupo: cie
+  porque:
+    es: En un archivo.
+    en: In a file.
+- texto:
+    es: Conviene compilar otra vez justo antes de publicar
+    en: It is best to build again just before release
+  grupo: fal
+  porque:
+    es: Sería un paquete sin probar.
+    en: It would be an untested package.
+- texto:
+    es: Publicar más a menudo siempre da más fallos
+    en: Releasing more often always brings more failures
+  grupo: fal
+  porque:
+    es: Si los cambios son pequeños, suele ser al revés.
+    en: If changes are small, it tends to be the opposite.
+- texto:
+    es: Todo cambio pasa por los mismos pasos
+    en: Every change goes through the same steps
+  grupo: cie
+  porque:
+    es: También los urgentes.
+    en: Urgent ones too.
+pistas:
+- es: Piensa en qué da confianza.
+  en: Think about what gives confidence.
+explicacion:
+  es: Repetir lo mismo muchas veces lo hace aburrido, y eso es bueno.
+  en: Repeating the same thing often makes it boring, and that is good.

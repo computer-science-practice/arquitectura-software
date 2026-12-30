@@ -1,0 +1,51 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- configuracion-fuera
+enunciado:
+  es: ¿Va dentro del paquete o se da al arrancar?
+  en: Does it go inside the package or is it given on starting?
+grupos:
+- id: den
+  nombre:
+    es: Dentro
+    en: Inside
+- id: fue
+  nombre:
+    es: Al arrancar
+    en: On starting
+elementos:
+- texto:
+    es: La dirección de la cola
+    en: The queue's address
+  grupo: fue
+  porque:
+    es: Cambia de un entorno a otro.
+    en: It changes between environments.
+- texto:
+    es: La clave de la base de datos
+    en: The database password
+  grupo: fue
+  porque:
+    es: Cambia, y además es un secreto.
+    en: It changes, and is a secret too.
+- texto:
+    es: Las reglas para calcular el precio
+    en: The rules for working out the price
+  grupo: den
+  porque:
+    es: Son iguales en todas partes.
+    en: They are the same everywhere.
+- texto:
+    es: Las plantillas de los correos
+    en: The email templates
+  grupo: den
+  porque:
+    es: Son parte del programa.
+    en: They are part of the program.
+pistas:
+- es: ¿Cambia entre ensayo y la calle?
+  en: Does it change between staging and the real one?
+explicacion:
+  es: Si cambia de sitio en sitio, fuera.
+  en: If it changes from place to place, outside.

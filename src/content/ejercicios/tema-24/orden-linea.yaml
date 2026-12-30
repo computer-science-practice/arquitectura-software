@@ -1,0 +1,24 @@
+tipo: ordenar
+dificultad: baja
+conceptos:
+- linea-de-publicacion
+enunciado:
+  es: Ordena una línea de publicación.
+  en: Put a release pipeline in order.
+pasos:
+- es: Alguien guarda un cambio
+  en: Someone saves a change
+- es: Se compila
+  en: It is built
+- es: Pasan las pruebas
+  en: The tests pass
+- es: Se guarda el paquete
+  en: The package is stored
+- es: Se publica
+  en: It is released
+pistas:
+- es: Lo que no compila no se puede probar.
+  en: What does not build cannot be tested.
+explicacion:
+  es: Siempre los mismos pasos y en el mismo orden.
+  en: Always the same steps in the same order.

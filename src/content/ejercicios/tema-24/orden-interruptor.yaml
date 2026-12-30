@@ -1,0 +1,24 @@
+tipo: ordenar
+dificultad: baja
+conceptos:
+- interruptor
+enunciado:
+  es: Ordena la vida de un interruptor.
+  en: Put the life of a feature flag in order.
+pasos:
+- es: Se crea, apagado
+  en: It is created, off
+- es: Se junta el código a medias
+  en: Half-done code is joined
+- es: Se termina la función
+  en: The feature is finished
+- es: Se enciende
+  en: It is turned on
+- es: Se borra del código
+  en: It is deleted from the code
+pistas:
+- es: No se enciende algo sin terminar.
+  en: You do not turn on something unfinished.
+explicacion:
+  es: El último paso es el que más se olvida.
+  en: The last step is the most forgotten.

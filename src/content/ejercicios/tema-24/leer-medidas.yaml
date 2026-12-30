@@ -1,0 +1,20 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- medir-la-entrega
+enunciado:
+  es: En un mes, un equipo publica 40 veces y tiene que arreglar enseguida 6 de esas publicaciones. ¿Qué
+    **tanto por ciento** de cambios fallan?
+  en: In a month, a team releases 40 times and has to fix 6 of those releases straight away. What **percentage**
+    of changes fail?
+respuestas:
+  es:
+  - '15'
+  en:
+  - '15'
+pistas:
+- es: 6 de 40.
+  en: 6 out of 40.
+explicacion:
+  es: '6 / 40 = 0,15: un 15 %.'
+  en: '6 / 40 = 0,15: 15%.'

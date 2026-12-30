@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- cambios-pequenos
+enunciado:
+  es: Se publican tres líneas y algo falla. ¿Qué ventaja hay frente a publicar el trabajo de un mes?
+  en: Three lines are released and something fails. What is the advantage over releasing a month's work?
+opciones:
+- texto:
+    es: No hacen falta pruebas
+    en: No tests are needed
+  porque:
+    es: Tres líneas también rompen cosas.
+    en: Three lines can break things too.
+- texto:
+    es: Se sabe enseguida dónde mirar
+    en: You know at once where to look
+  correcta: true
+  porque:
+    es: Solo hay tres sitios.
+    en: There are only three places.
+- texto:
+    es: El fallo se arregla solo
+    en: The fault fixes itself
+  porque:
+    es: Ojalá.
+    en: If only.
+- texto:
+    es: Los usuarios no lo notan
+    en: Users do not notice
+  porque:
+    es: Pueden notarlo igual.
+    en: They may notice all the same.
+pistas:
+- es: ¿Cuántas cosas han podido ser?
+  en: How many things could it have been?
+explicacion:
+  es: Y también es más fácil deshacerlo.
+  en: And it is easier to undo.

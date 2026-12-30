@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- infraestructura-como-codigo
+enunciado:
+  es: ¿Qué es la **infraestructura como código**?
+  en: What is **infrastructure as code**?
+opciones:
+- texto:
+    es: Describir máquinas y redes en archivos
+    en: Describing machines and networks in files
+  correcta: true
+  porque:
+    es: Se guardan y se revisan.
+    en: They are stored and reviewed.
+- texto:
+    es: Un dibujo de la sala de servidores
+    en: A drawing of the server room
+  porque:
+    es: Un dibujo no crea máquinas.
+    en: A drawing creates no machines.
+- texto:
+    es: Comprar los servidores ya montados
+    en: Buying servers already set up
+  porque:
+    es: No tiene que ver.
+    en: Unrelated.
+- texto:
+    es: Escribir el código dentro de un servidor
+    en: Writing the code inside a server
+  porque:
+    es: No va de dónde se escribe.
+    en: It is not about where it is written.
+pistas:
+- es: '"Como código".'
+  en: '"As code".'
+explicacion:
+  es: Así se repite igual y se sabe quién cambió qué.
+  en: So it is repeated the same way and you know who changed what.

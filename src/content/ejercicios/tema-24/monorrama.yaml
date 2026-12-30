@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ramas-cortas
+- interruptor
+enunciado:
+  es: Cambiar el pago entero llevará dos meses. El equipo quiere juntar cada día sin que nadie lo vea
+    a medias. ¿Qué hace?
+  en: Changing the whole payment will take two months. The team wants to join every day without anyone
+    seeing it half done. What does it do?
+opciones:
+- texto:
+    es: Se borra el viejo el primer día y se avisa a los usuarios
+    en: The old one is deleted on day one and users are told
+  porque:
+    es: Dos meses sin cobrar.
+    en: Two months without charging.
+- texto:
+    es: Se para el trabajo de los demás equipos durante dos meses
+    en: The other teams' work stops for two months
+  porque:
+    es: Muy caro.
+    en: Very expensive.
+- texto:
+    es: Una rama de dos meses, puesta al día con `main` cada semana
+    en: A two-month branch, updated from `main` every week
+  porque:
+    es: Los demás no ven nada de lo suyo.
+    en: The others see none of their work.
+- texto:
+    es: El pago nuevo crece al lado del viejo, detrás de un interruptor
+    en: The new payment grows beside the old one, behind a feature flag
+  correcta: true
+  porque:
+    es: Se junta y se prueba cada día.
+    en: It is joined and tested every day.
+pistas:
+- es: Hay que juntar sin enseñar.
+  en: Join without showing.
+explicacion:
+  es: Cuando el nuevo esté encendido y vaya bien, se borran el viejo y el interruptor.
+  en: Once the new one is on and works well, delete the old one and the flag.

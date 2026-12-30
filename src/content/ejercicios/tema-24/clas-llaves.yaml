@@ -1,0 +1,51 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- llaves-de-la-linea
+enunciado:
+  es: ¿Es prudente en una línea de publicación?
+  en: Is it wise in a release pipeline?
+grupos:
+- id: si
+  nombre:
+    es: Prudente
+    en: Wise
+- id: 'no'
+  nombre:
+    es: Peligroso
+    en: Dangerous
+elementos:
+- texto:
+    es: El paso de las pruebas no puede publicar
+    en: The test step cannot release
+  grupo: si
+  porque:
+    es: No le hace falta.
+    en: It does not need to.
+- texto:
+    es: Escribir la clave en los mensajes, para ver si llega bien
+    en: Printing the password in the logs, to check it arrives
+  grupo: 'no'
+  porque:
+    es: Los lee mucha gente.
+    en: Many people read them.
+- texto:
+    es: Cambiar las claves cada cierto tiempo
+    en: Changing the keys every so often
+  grupo: si
+  porque:
+    es: Una clave robada deja de servir.
+    en: A stolen key stops working.
+- texto:
+    es: Usar un programa ajeno sin fijar la versión
+    en: Using someone else's program without pinning the version
+  grupo: 'no'
+  porque:
+    es: Mañana puede ser otro.
+    en: Tomorrow it may be a different one.
+pistas:
+- es: Imagina que alguien malo entra ahí.
+  en: Imagine someone bad gets in.
+explicacion:
+  es: Quien controla la línea controla lo que llega a los usuarios.
+  en: Whoever controls the pipeline controls what reaches users.

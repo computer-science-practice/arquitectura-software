@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- llaves-de-la-linea
+enunciado:
+  es: La línea usa un programa de otra persona, "la última versión que haya". Un día le roban la cuenta
+    y cambia el programa. ¿Qué pasa?
+  en: The pipeline uses someone else's program, "whatever the latest version is". One day their account
+    is stolen and the program is changed. What happens?
+opciones:
+- texto:
+    es: Que se ejecuta con las llaves de tu línea
+    en: It runs with your pipeline's keys
+  correcta: true
+  porque:
+    es: Puede publicar en tu nombre.
+    en: It can release in your name.
+- texto:
+    es: Que la línea se para y avisa
+    en: The pipeline stops and warns
+  porque:
+    es: No nota la diferencia.
+    en: It does not notice the difference.
+- texto:
+    es: Nada, porque solo se usa para probar
+    en: Nothing, because it is only used for testing
+  porque:
+    es: La línea también publica.
+    en: The pipeline also releases.
+- texto:
+    es: Que las pruebas de contrato lo ven
+    en: The contract tests see it
+  porque:
+    es: Miran otra cosa.
+    en: They look at something else.
+pistas:
+- es: ¿Qué puede hacer la línea?
+  en: What can the pipeline do?
+explicacion:
+  es: Se fija la versión exacta, y cada paso lleva solo los permisos que usa.
+  en: Pin the exact version, and give each step only the permissions it uses.

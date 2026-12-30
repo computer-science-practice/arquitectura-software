@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- medir-la-entrega
+enunciado:
+  es: Se da un premio al equipo que más publica. Un equipo empieza a publicar cambios de texto de uno
+    en uno, 30 al día. ¿Qué ha pasado?
+  en: A prize is given to the team that releases most. One team starts releasing text changes one by one,
+    30 a day. What has happened?
+opciones:
+- texto:
+    es: Que la medida estaba mal contada
+    en: The measure was miscounted
+  porque:
+    es: Está bien contada.
+    en: It is counted correctly.
+- texto:
+    es: Ha mejorado el número, no el trabajo
+    en: The number improved, not the work
+  correcta: true
+  porque:
+    es: La medida se ha vuelto la meta.
+    en: The measure became the goal.
+- texto:
+    es: Que los cambios pequeños son malos
+    en: Small changes are bad
+  porque:
+    es: Son buenos cuando son de verdad.
+    en: They are good when they are real.
+- texto:
+    es: Que es el mejor equipo
+    en: It is the best team
+  porque:
+    es: Solo es el que más publica.
+    en: It only releases the most.
+pistas:
+- es: ¿Qué han ganado los usuarios?
+  en: What did users gain?
+explicacion:
+  es: Las medidas son para mirarse uno mismo.
+  en: Measures are for looking at yourself.

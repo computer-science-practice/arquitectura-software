@@ -1,0 +1,20 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- medir-la-entrega
+enunciado:
+  es: 'Antes: 4 publicaciones al mes y falla el 50 %. Ahora: 40 al mes y falla el 10 %. Los fallos duraban
+    6 horas; ahora, 15 minutos. ¿Cuántas **horas** al mes con fallos se ahorran?'
+  en: 'Before: 4 releases a month and 50% fail. Now: 40 a month and 10% fail. Faults lasted 6 hours; now,
+    15 minutes. How many **hours** a month of faults are saved?'
+respuestas:
+  es:
+  - '11'
+  en:
+  - '11'
+pistas:
+- es: Calcula cuántas fallan y cuánto dura cada una, antes y ahora.
+  en: Work out how many fail and how long each lasts, before and now.
+explicacion:
+  es: Antes, 2 · 6 = 12 horas. Ahora, 4 · 0,25 = 1 hora. Hay más fallos, pero hacen mucho menos daño.
+  en: Before, 2 · 6 = 12 hours. Now, 4 · 0,25 = 1 hour. There are more faults, but they do far less harm.

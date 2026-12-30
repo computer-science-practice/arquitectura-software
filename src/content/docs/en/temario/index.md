@@ -45,6 +45,6 @@ A full explanation of each topic in the subject.
 
 ## Taking it to production
 
-24. DevOps, continuous integration and delivery
+24. [DevOps, continuous integration and delivery](tema-24/)
 25. Containers and orchestration
 26. Releasing without stopping the service and observing what happens

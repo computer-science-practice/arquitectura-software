@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- configuracion-fuera
+- construir-una-vez
+enunciado:
+  es: 'El mismo paquete arranca en ensayo y falla en la calle: "no encuentro la dirección de la cola".
+    ¿Qué es lo más probable?'
+  en: 'The same package starts in staging and fails for real: "cannot find the queue address". What is
+    most likely?'
+opciones:
+- texto:
+    es: Que hay que compilarlo otra vez
+    en: It must be built again
+  porque:
+    es: Saldría lo mismo, sin probar.
+    en: The same would come out, untested.
+- texto:
+    es: Que en la calle no se le ha dado ese dato
+    en: It was not given that value for real
+  correcta: true
+  porque:
+    es: El paquete es el mismo; cambia lo que recibe.
+    en: The package is the same; what it receives changes.
+- texto:
+    es: Que faltan pruebas unitarias del envío
+    en: Unit tests of the sending are missing
+  porque:
+    es: No miran direcciones de verdad.
+    en: They do not look at real addresses.
+- texto:
+    es: Que el paquete se estropeó por el camino
+    en: The package was damaged on the way
+  porque:
+    es: Entonces fallaría de otra manera.
+    en: Then it would fail differently.
+pistas:
+- es: ¿Qué es distinto entre los dos sitios?
+  en: What differs between the two places?
+explicacion:
+  es: Y es bueno que falle al arrancar, y no con la primera compra.
+  en: And it is good that it fails on starting, not on the first purchase.

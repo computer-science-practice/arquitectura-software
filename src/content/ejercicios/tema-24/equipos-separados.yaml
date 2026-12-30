@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- devops
+- quien-lo-hace-lo-cuida
+enunciado:
+  es: A Desarrollo lo premian por sacar novedades. A Sistemas, porque nada se caiga. ¿Qué pasará?
+  en: Development is rewarded for shipping new things. Operations, for nothing going down. What will happen?
+opciones:
+- texto:
+    es: Que cada uno vigilará lo del otro, y saldrá mejor
+    en: Each will watch the other, and it will go better
+  porque:
+    es: Más bien se echan la culpa.
+    en: Rather, they blame each other.
+- texto:
+    es: Que chocarán en cada publicación
+    en: They will clash at every release
+  correcta: true
+  porque:
+    es: Tienen metas contrarias.
+    en: They have opposite goals.
+- texto:
+    es: Que habrá menos fallos y más novedades
+    en: There will be fewer faults and more news
+  porque:
+    es: Es lo que se quería, y no sale solo.
+    en: That is the wish, and it does not come by itself.
+- texto:
+    es: Que no pasará nada, porque son todos de la misma empresa
+    en: Nothing, because they all belong to the same company
+  porque:
+    es: La empresa les pide cosas contrarias.
+    en: The company asks them for opposite things.
+pistas:
+- es: ¿Qué quiere cada uno el día de publicar?
+  en: What does each want on release day?
+explicacion:
+  es: Con una meta común, publicar bien interesa a los dos.
+  en: With a shared goal, releasing well suits both.

@@ -1,0 +1,51 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- linea-rapida
+enunciado:
+  es: Las pruebas necesitan el código ya compilado. ¿Puede ir **a la vez** que las unitarias?
+  en: The tests need the code already built. Can it run **at the same time** as the unit tests?
+grupos:
+- id: si
+  nombre:
+    es: Sí
+    en: 'Yes'
+- id: 'no'
+  nombre:
+    es: 'No'
+    en: 'No'
+elementos:
+- texto:
+    es: Las pruebas de contrato
+    en: The contract tests
+  grupo: si
+  porque:
+    es: No necesitan el resultado de las unitarias.
+    en: They do not need the unit tests' result.
+- texto:
+    es: Compilar
+    en: Building
+  grupo: 'no'
+  porque:
+    es: Va antes.
+    en: It comes first.
+- texto:
+    es: Publicar
+    en: Releasing
+  grupo: 'no'
+  porque:
+    es: Tiene que esperar a todas.
+    en: It must wait for all of them.
+- texto:
+    es: Las de integración, con su propia base
+    en: Integration tests, with their own database
+  grupo: si
+  porque:
+    es: No comparten nada.
+    en: They share nothing.
+pistas:
+- es: ¿Qué necesita cada paso para empezar?
+  en: What does each step need to start?
+explicacion:
+  es: Solo hace falta esperar a lo que de verdad se necesita.
+  en: You only need to wait for what is really needed.

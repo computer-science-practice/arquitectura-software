@@ -46,3 +46,7 @@ Al final de cada tema hay unos pocos para justificar una decisión por escrito, 
 
 22. [Estrategia de pruebas y pruebas unitarias](tema-22/) · [examen](tema-22/examen/)
 23. [Pruebas de integración, de contrato y de extremo a extremo](tema-23/) · [examen](tema-23/examen/)
+
+## Llevarlo a producción
+
+24. [DevOps, integración y entrega continuas](tema-24/) · [examen](tema-24/examen/)

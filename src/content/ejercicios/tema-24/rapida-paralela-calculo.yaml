@@ -1,0 +1,22 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- linea-rapida
+enunciado:
+  es: 'La línea: compilar (3 min); después, a la vez, integración (8 min) y navegador (14 min). Solo se
+    puede acelerar una cosa: compilar pasa a 1 min, integración pasa a 2 min o navegador se parte en dos
+    mitades iguales que van a la vez. ¿Cuántos **minutos** tarda con la mejor elección?'
+  en: 'The pipeline: build (3 min); then, at the same time, integration (8 min) and browser (14 min).
+    Only one thing can be sped up: build drops to 1 min, integration drops to 2 min, or browser is split
+    into two equal halves that run at once. How many **minutes** does it take with the best choice?'
+respuestas:
+  es:
+  - '11'
+  en:
+  - '11'
+pistas:
+- es: Prueba las tres. Después de partir navegador, ¿cuál es la más larga?
+  en: Try all three. After splitting browser, which is the longest?
+explicacion:
+  es: 'Compilar: 1 + 14 = 15. Integración: 3 + 14 = 17. Navegador: 3 + 8 = 11, porque ahora manda integración.'
+  en: 'Build: 1 + 14 = 15. Integration: 3 + 14 = 17. Browser: 3 + 8 = 11, because integration now rules.'

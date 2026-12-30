@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- quien-lo-hace-lo-cuida
+enunciado:
+  es: Un programa avisa cada noche por una tontería. ¿Quién tarda menos en arreglarla?
+  en: A program raises an alert every night over something silly. Who fixes it soonest?
+opciones:
+- texto:
+    es: El usuario
+    en: The user
+  porque:
+    es: Ni se entera.
+    en: They do not even know.
+- texto:
+    es: 'Nadie: los avisos son normales'
+    en: 'Nobody: alerts are normal'
+  porque:
+    es: Uno falso cada noche, no.
+    en: A false one every night is not.
+- texto:
+    es: Otro equipo, que solo puede reiniciarlo
+    en: Another team, which can only restart it
+  porque:
+    es: No puede cambiar el código.
+    en: It cannot change the code.
+- texto:
+    es: El equipo que lo hizo, si le despierta a él
+    en: The team that made it, if they get woken up
+  correcta: true
+  porque:
+    es: Lo sufre y puede cambiarlo.
+    en: They suffer it and can change it.
+pistas:
+- es: ¿Quién lo sufre y puede cambiarlo?
+  en: Who suffers it and can change it?
+explicacion:
+  es: Quien lo hace, lo cuida.
+  en: Whoever makes it looks after it.

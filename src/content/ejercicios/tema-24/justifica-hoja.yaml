@@ -1,0 +1,77 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- linea-de-publicacion
+- construir-una-vez
+- configuracion-fuera
+enunciado:
+  es: 'Un equipo publica a mano: compila en el portátil de Rosa, cambia dos direcciones en un archivo,
+    copia el programa al servidor y mira si la web abre. La última vez falló porque Rosa estaba de vacaciones,
+    y la anterior, porque nadie cambió una dirección. Propón una línea de publicación y explica qué problema
+    quita cada parte.'
+  en: 'A team releases by hand: it builds on Rosa''s laptop, changes two addresses in a file, copies the
+    program to the server and checks whether the website opens. Last time it failed because Rosa was on
+    holiday, and the time before, because nobody changed an address. Propose a release pipeline and explain
+    which problem each part removes.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 70
+  max: 140
+criterios:
+- es: Los pasos los da una máquina, sin depender de Rosa
+  en: A machine takes the steps, without depending on Rosa
+- es: Incluye pruebas antes de publicar
+  en: It includes tests before releasing
+- es: Construye un solo paquete
+  en: It builds a single package
+- es: La configuración va fuera y se da al arrancar
+  en: Configuration goes outside and is given on starting
+ejemplo:
+  es: 'Con cada cambio, una máquina haría siempre lo mismo.
+
+
+    Primero compila y crea un paquete. Ya no depende del portátil de Rosa ni de lo que tenga instalado.
+
+
+    Después lanza las pruebas. Ahora solo miran si la web abre, y eso no dice si se puede comprar. Si
+    algo falla, se para ahí.
+
+
+    Ese mismo paquete se publica en ensayo y luego en la calle, sin volver a compilar. Así lo que llega
+    a la gente es lo que se ha probado.
+
+
+    Las dos direcciones salen del paquete: cada servidor se las da al programa al arrancar. Nadie tiene
+    que acordarse de cambiarlas.
+
+
+    Los pasos se guardan en un archivo con el código. Al principio dejaría un botón para que alguien decida
+    cuándo se publica.'
+  en: 'With each change, a machine would always do the same.
+
+
+    First it builds and creates a package. It no longer depends on Rosa''s laptop or on what is installed
+    there.
+
+
+    Then it runs the tests. Today they only check whether the website opens, and that does not say whether
+    you can buy. If something fails, it stops there.
+
+
+    That same package is released to staging and then for real, without building again. So what reaches
+    people is what was tested.
+
+
+    The two addresses leave the package: each server gives them to the program on starting. Nobody has
+    to remember to change them.
+
+
+    The steps are kept in a file with the code. At first I would leave a button so that someone decides
+    when to release.'
+pistas:
+- es: ¿Qué falló cada vez, y qué parte lo evita?
+  en: What failed each time, and which part prevents it?
+explicacion:
+  es: Una máquina no se va de vacaciones ni se salta el paso siete.
+  en: A machine does not go on holiday or skip step seven.

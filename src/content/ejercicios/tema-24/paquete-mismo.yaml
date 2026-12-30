@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- construir-una-vez
+enunciado:
+  es: El paquete A ha pasado todas las pruebas. ¿Cuál se publica?
+  en: Package A has passed all the tests. Which one is released?
+opciones:
+- texto:
+    es: El paquete A
+    en: Package A
+  correcta: true
+  porque:
+    es: Es el que se ha probado.
+    en: It is the one that was tested.
+- texto:
+    es: Uno nuevo, compilado para publicar
+    en: A new one, built for release
+  porque:
+    es: A ese no lo ha probado nadie.
+    en: Nobody has tested that one.
+- texto:
+    es: El de la semana pasada
+    en: Last week's
+  porque:
+    es: No lleva el cambio.
+    en: It lacks the change.
+- texto:
+    es: El que tenga Iván en su portátil
+    en: The one on Iván's laptop
+  porque:
+    es: Nadie sabe qué lleva.
+    en: Nobody knows what is in it.
+pistas:
+- es: ¿De cuál sabes algo?
+  en: Which one do you know anything about?
+explicacion:
+  es: Se construye una vez y se lleva de un sitio a otro.
+  en: Build once and carry it from place to place.

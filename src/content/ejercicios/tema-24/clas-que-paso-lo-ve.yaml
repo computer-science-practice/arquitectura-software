@@ -1,0 +1,60 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- linea-de-publicacion
+- prueba-de-contrato
+enunciado:
+  es: ¿En qué paso se para cada cambio, si los anteriores van bien?
+  en: At which step does each change stop, if the earlier ones pass?
+grupos:
+- id: com
+  nombre:
+    es: Compilar
+    en: Build
+- id: uni
+  nombre:
+    es: Unitarias
+    en: Unit tests
+- id: int
+  nombre:
+    es: Integración
+    en: Integration
+- id: con
+  nombre:
+    es: Contratos
+    en: Contracts
+elementos:
+- texto:
+    es: Una consulta SQL con una coma de más
+    en: An SQL query with an extra comma
+  grupo: int
+  porque:
+    es: La lee la base.
+    en: The database reads it.
+- texto:
+    es: El descuento se aplica dos veces
+    en: The discount is applied twice
+  grupo: uni
+  porque:
+    es: Una regla en memoria.
+    en: A rule in memory.
+- texto:
+    es: Se quita un campo que lee otro servicio
+    en: A field another service reads is removed
+  grupo: con
+  porque:
+    es: El trato está roto.
+    en: The deal is broken.
+- texto:
+    es: Se llama a un método que ya no existe
+    en: A method that no longer exists is called
+  grupo: com
+  porque:
+    es: Java lo ve.
+    en: Java sees it.
+pistas:
+- es: ¿Quién es el primero que puede verlo?
+  en: Who is the first able to see it?
+explicacion:
+  es: Cada paso para una clase de fallos.
+  en: Each step stops one kind of fault.

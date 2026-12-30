@@ -1,0 +1,47 @@
+tipo: test
+dificultad: alta
+conceptos:
+- linea-de-publicacion
+enunciado:
+  es: ¿Cuándo se publica con este archivo?
+  en: When does this file release?
+figura:
+  codigo:
+    es: "on:\n  push:\n    branches: [main]\n  pull_request:\n\njobs:\n  probar:\n    steps:\n      -\
+      \ run: mvn --batch-mode verify\n  publicar:\n    needs: probar\n    if: github.ref == 'refs/heads/main'\n\
+      \    steps:\n      - run: ./publicar.sh"
+    en: "on:\n  push:\n    branches: [main]\n  pull_request:\n\njobs:\n  test:\n    steps:\n      - run:\
+      \ mvn --batch-mode verify\n  release:\n    needs: test\n    if: github.ref == 'refs/heads/main'\n\
+      \    steps:\n      - run: ./release.sh"
+opciones:
+- texto:
+    es: Con cada cambio en `main` que pasa las pruebas
+    en: With each change on `main` that passes the tests
+  correcta: true
+  porque:
+    es: Pide las dos cosas.
+    en: It asks for both.
+- texto:
+    es: Cuando alguien pulsa un botón
+    en: When someone presses a button
+  porque:
+    es: No hay ninguno.
+    en: There is none.
+- texto:
+    es: Con cada propuesta de cambio
+    en: With each proposed change
+  porque:
+    es: Esas solo se prueban.
+    en: Those are only tested.
+- texto:
+    es: Con cada cambio en `main`, pasen o no las pruebas
+    en: With each change on `main`, whether or not tests pass
+  porque:
+    es: '`needs` espera a que vayan bien.'
+    en: '`needs` waits for them to pass.'
+pistas:
+- es: Mira `needs` y el `if`.
+  en: Look at `needs` and the `if`.
+explicacion:
+  es: Es despliegue continuo.
+  en: This is continuous deployment.

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- entorno-de-ensayo
+enunciado:
+  es: En ensayo hay 50 viajes; en la calle, 200 000. Una búsqueda va bien en ensayo y en la calle tarda
+    40 segundos. ¿Qué se aprende?
+  en: Staging has 50 trips; the real one, 200 000. A search is fine in staging and takes 40 seconds for
+    real. What is the lesson?
+opciones:
+- texto:
+    es: Que un entorno de ensayo no sirve para nada
+    en: That a staging environment is useless
+  porque:
+    es: Sirve para lo que se parece.
+    en: It is useful for what is similar.
+- texto:
+    es: Que el ensayo se parecía poco en los datos
+    en: That staging was too different in its data
+  correcta: true
+  porque:
+    es: La cantidad también cuenta.
+    en: Quantity matters too.
+- texto:
+    es: Que faltan pruebas unitarias
+    en: That unit tests are missing
+  porque:
+    es: Con 50 filas en memoria tampoco se ve.
+    en: With 50 rows in memory it does not show either.
+- texto:
+    es: Que hay que borrar viajes en la calle
+    en: That trips must be deleted for real
+  porque:
+    es: Hacen falta.
+    en: They are needed.
+pistas:
+- es: ¿En qué se diferencian los dos sitios?
+  en: How do the two places differ?
+explicacion:
+  es: Se llena el ensayo con muchos datos inventados.
+  en: Fill staging with plenty of made-up data.

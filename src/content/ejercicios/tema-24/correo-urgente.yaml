@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- linea-de-publicacion
+- rama-rota
+enunciado:
+  es: Hay un fallo grave en la calle y el arreglo es de una línea. Alguien propone subirlo a mano "por
+    esta vez". ¿Qué harías?
+  en: There is a serious fault in real use and the fix is one line. Someone suggests uploading it by hand
+    "just this once". What would you do?
+opciones:
+- texto:
+    es: Subirlo a mano y probarlo después
+    en: Upload it by hand and test it later
+  porque:
+    es: Puede empeorarlo.
+    en: It may make it worse.
+- texto:
+    es: Esperar a la publicación del mes
+    en: Wait for the monthly release
+  porque:
+    es: El fallo es grave.
+    en: The fault is serious.
+- texto:
+    es: Pasarlo por la línea, como todos
+    en: Send it through the pipeline, like any other
+  correcta: true
+  porque:
+    es: Con prisa es cuando más se falla.
+    en: Rushing is when most mistakes are made.
+- texto:
+    es: Subirlo a mano, sin guardarlo en el código
+    en: Upload it by hand, without saving it in the code
+  porque:
+    es: La próxima publicación lo borraría.
+    en: The next release would erase it.
+pistas:
+- es: ¿Qué día hacen más falta las pruebas?
+  en: On which day are tests most needed?
+explicacion:
+  es: 'Por eso la línea tiene que ser rápida: si tarda una hora, se la saltarán.'
+  en: 'That is why the pipeline must be fast: if it takes an hour, people will skip it.'

@@ -67,7 +67,7 @@ Each topic builds on the previous ones, so it is best to follow the order.
 
 ### Taking it to production
 
-24. DevOps, continuous integration and delivery
+24. [DevOps, continuous integration and delivery](temario/tema-24/) · [summary](resumen/tema-24/) · [exercises](ejercicios/tema-24/) · [exam](ejercicios/tema-24/examen/)
 25. Containers and orchestration
 26. Releasing without stopping the service and observing what happens
 

@@ -1,0 +1,62 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- linea-de-publicacion
+- entorno-de-ensayo
+- configuracion-fuera
+- infraestructura-como-codigo
+enunciado:
+  es: '"En ensayo iba bien y en la calle no." ¿Qué era distinto?'
+  en: '"It worked in staging but not for real." What was different?'
+grupos:
+- id: paq
+  nombre:
+    es: El paquete
+    en: The package
+- id: con
+  nombre:
+    es: La configuración
+    en: The configuration
+- id: maq
+  nombre:
+    es: La máquina
+    en: The machine
+- id: dat
+  nombre:
+    es: Los datos
+    en: The data
+elementos:
+- texto:
+    es: Se compiló otra vez y entró una biblioteca más nueva
+    en: It was built again and a newer library got in
+  grupo: paq
+  porque:
+    es: Se construye una sola vez.
+    en: Build only once.
+- texto:
+    es: El tiempo límite de Pagos vale 2 segundos en un sitio y 20 en otro
+    en: The Payments time limit is 2 seconds in one place and 20 in the other
+  grupo: con
+  porque:
+    es: Se le dio otro valor al arrancar.
+    en: It was given another value on starting.
+- texto:
+    es: En la calle hay clientes con apellidos de 60 letras
+    en: The real one has customers with 60-letter surnames
+  grupo: dat
+  porque:
+    es: Se inventan casos así para ensayo.
+    en: Make up such cases for staging.
+- texto:
+    es: En la calle hay una versión de Java más antigua, instalada a mano
+    en: The real one has an older Java, installed by hand
+  grupo: maq
+  porque:
+    es: Se describe en un archivo y sale igual.
+    en: Described in a file, it comes out the same.
+pistas:
+- es: ¿Qué cambiarías para que fueran iguales?
+  en: What would you change to make them the same?
+explicacion:
+  es: Cuatro diferencias, cuatro arreglos.
+  en: Four differences, four fixes.

@@ -1,0 +1,43 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- cambios-pequenos
+- integracion-continua
+enunciado:
+  es: 'Un compañero dice: "Yo junto lo mío cuando esté terminado, dentro de un mes. Así no molesto a nadie".
+    Explícale qué problemas tendrá y qué le propones.'
+  en: 'A colleague says: "I will join my work when it is finished, in a month. That way I bother nobody".
+    Explain which problems they will have and what you suggest.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 40
+  max: 90
+criterios:
+- es: Dice que chocará con lo que han cambiado los demás
+  en: It says it will clash with what others have changed
+- es: Dice que un fallo será difícil de encontrar
+  en: It says a fault will be hard to find
+- es: Propone trozos pequeños cada día, o un interruptor
+  en: It suggests small pieces every day, or a feature flag
+ejemplo:
+  es: 'Durante ese mes, los demás también cambian cosas. Cuando juntes lo tuyo, chocará con lo de todos
+    a la vez. Y si algo falla, habrá un mes de cambios donde buscar.
+
+
+    Te propongo juntar un trozo pequeño cada día. Si algo está a medias, lo dejas apagado detrás de un
+    interruptor: está en el programa, pero nadie lo ve. Las pruebas te avisarán enseguida si rompe algo.
+    Molestas mucho menos así que con un cambio enorme al final.'
+  en: 'During that month, everyone else changes things too. When you join your work, it will clash with
+    everybody''s at once. And if something fails, there will be a month of changes to search.
+
+
+    I suggest joining a small piece every day. If something is half done, leave it off behind a feature
+    flag: it is in the program, but nobody sees it. The tests will tell you at once if it breaks anything.
+    You bother people far less that way than with a huge change at the end.'
+pistas:
+- es: ¿Qué hacen los demás durante ese mes?
+  en: What do the others do during that month?
+explicacion:
+  es: Juntar poco y a menudo duele menos.
+  en: Joining little and often hurts less.

@@ -1,0 +1,20 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- linea-rapida
+enunciado:
+  es: Una línea compila (2 min). Después lanza **a la vez** unitarias (1 min), integración (6 min) y contratos
+    (3 min). Cuando acaban las tres, publica (1 min). ¿Cuántos **minutos** tarda?
+  en: A pipeline builds (2 min). Then it runs **at the same time** unit (1 min), integration (6 min) and
+    contract tests (3 min). When all three finish, it releases (1 min). How many **minutes** does it take?
+respuestas:
+  es:
+  - '9'
+  en:
+  - '9'
+pistas:
+- es: De las que van a la vez, cuenta la más larga.
+  en: Of those running at once, count the longest.
+explicacion:
+  es: 2 + 6 + 1 = 9. En fila serían 13.
+  en: 2 + 6 + 1 = 9. In a row it would be 13.

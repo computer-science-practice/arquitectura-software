@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- quien-lo-hace-lo-cuida
+enunciado:
+  es: Desde que cada equipo cuida lo suyo, una persona atiende **todas** las noches los avisos de Búsqueda.
+    ¿Qué está mal?
+  en: Since each team looks after its own, one person handles Search's alerts **every** night. What is
+    wrong?
+opciones:
+- texto:
+    es: 'Nada: es quien mejor conoce el programa'
+    en: 'Nothing: they know the program best'
+  porque:
+    es: Se agotará, y un día se irá.
+    en: They will burn out, and one day leave.
+- texto:
+    es: Que hay que apagar los avisos por la noche
+    en: That alerts must be off at night
+  porque:
+    es: Los fallos seguirían ahí.
+    en: The faults would still be there.
+- texto:
+    es: Que cuida una persona, y no el equipo
+    en: That one person looks after it, not the team
+  correcta: true
+  porque:
+    es: Se turnan, y se arregla lo que despierta.
+    en: They take turns, and fix what wakes them.
+- texto:
+    es: Que debería cuidarlo otro departamento
+    en: That another department should do it
+  porque:
+    es: Volverían a separarse.
+    en: They would be split again.
+pistas:
+- es: '¿Quién lo hizo: una persona o un equipo?'
+  en: 'Who made it: a person or a team?'
+explicacion:
+  es: Y si hay avisos cada noche, lo primero es quitarles la causa.
+  en: And if there are alerts every night, first remove their cause.

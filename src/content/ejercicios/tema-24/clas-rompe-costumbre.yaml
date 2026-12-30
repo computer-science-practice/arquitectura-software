@@ -1,0 +1,62 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- integracion-continua
+- construir-una-vez
+- configuracion-fuera
+- infraestructura-como-codigo
+enunciado:
+  es: ¿Qué regla se rompe?
+  en: Which rule is broken?
+grupos:
+- id: jun
+  nombre:
+    es: Juntar cada día
+    en: Join every day
+- id: una
+  nombre:
+    es: Construir una vez
+    en: Build once
+- id: fue
+  nombre:
+    es: Configuración fuera
+    en: Configuration outside
+- id: inf
+  nombre:
+    es: Infraestructura en archivos
+    en: Infrastructure in files
+elementos:
+- texto:
+    es: Alguien abrió a mano un puerto del servidor y no lo apuntó
+    en: Someone opened a server port by hand and wrote it down nowhere
+  grupo: inf
+  porque:
+    es: Nadie sabrá repetirlo.
+    en: Nobody will be able to repeat it.
+- texto:
+    es: Lo de Ana lleva doce días en su portátil
+    en: Ana's work has been on her laptop for twelve days
+  grupo: jun
+  porque:
+    es: No está con lo de los demás.
+    en: It is not with everyone else's.
+- texto:
+    es: Hay un `if (ensayo)` con la dirección de cada base
+    en: There is an `if (staging)` with the address of each database
+  grupo: fue
+  porque:
+    es: El código sabe dónde está.
+    en: The code knows where it is.
+- texto:
+    es: Se compila otra vez para la calle, "con más optimización"
+    en: It is built again for real use, "with more optimisation"
+  grupo: una
+  porque:
+    es: Otro paquete.
+    en: Another package.
+pistas:
+- es: ¿Qué sorpresa dará cada una?
+  en: What surprise will each bring?
+explicacion:
+  es: Todas acaban en "en mi ordenador funcionaba".
+  en: They all end in "it worked on my computer".

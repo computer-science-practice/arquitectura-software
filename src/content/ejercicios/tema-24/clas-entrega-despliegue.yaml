@@ -1,0 +1,51 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- entrega-continua
+enunciado:
+  es: ¿Qué es?
+  en: Which is it?
+grupos:
+- id: ent
+  nombre:
+    es: Entrega continua
+    en: Continuous delivery
+- id: des
+  nombre:
+    es: Despliegue continuo
+    en: Continuous deployment
+elementos:
+- texto:
+    es: Está listo, y Marta decide publicarlo a las diez
+    en: It is ready, and Marta decides to release it at ten
+  grupo: ent
+  porque:
+    es: Decide una persona.
+    en: A person decides.
+- texto:
+    es: No hay botón
+    en: There is no button
+  grupo: des
+  porque:
+    es: Nadie decide cada vez.
+    en: Nobody decides each time.
+- texto:
+    es: Pasa las pruebas y a los cinco minutos lo ven todos
+    en: It passes the tests and five minutes later everyone sees it
+  grupo: des
+  porque:
+    es: Sale solo.
+    en: It goes out by itself.
+- texto:
+    es: Hay un botón de "publicar"
+    en: There is a "release" button
+  grupo: ent
+  porque:
+    es: Alguien lo pulsa.
+    en: Someone presses it.
+pistas:
+- es: ¿Lo decide alguien cada vez?
+  en: Does someone decide each time?
+explicacion:
+  es: En las dos, el cambio está siempre listo.
+  en: In both, the change is always ready.

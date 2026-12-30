@@ -1,0 +1,19 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- linea-rapida
+enunciado:
+  es: 'Una línea tiene cuatro pasos, uno detrás de otro: 1, 2, 5 y 4 minutos. ¿Cuántos **minutos** tarda?'
+  en: 'A pipeline has four steps, one after another: 1, 2, 5 and 4 minutes. How many **minutes** does
+    it take?'
+respuestas:
+  es:
+  - '12'
+  en:
+  - '12'
+pistas:
+- es: 'Uno detrás de otro: se suman.'
+  en: 'One after another: add them up.'
+explicacion:
+  es: 1 + 2 + 5 + 4 = 12.
+  en: 1 + 2 + 5 + 4 = 12.

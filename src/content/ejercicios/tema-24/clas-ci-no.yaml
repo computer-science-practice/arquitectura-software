@@ -1,0 +1,52 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- integracion-continua
+- ramas-cortas
+enunciado:
+  es: ¿Es propio de la integración continua?
+  en: Does it belong to continuous integration?
+grupos:
+- id: si
+  nombre:
+    es: Sí
+    en: 'Yes'
+- id: 'no'
+  nombre:
+    es: 'No'
+    en: 'No'
+elementos:
+- texto:
+    es: Juntar lo de hoy antes de irse
+    en: Joining today's work before leaving
+  grupo: si
+  porque:
+    es: Cada día.
+    en: Every day.
+- texto:
+    es: Una "semana de juntarlo todo" al final
+    en: A "week for joining everything" at the end
+  grupo: 'no'
+  porque:
+    es: Es justo lo que evita.
+    en: That is just what it avoids.
+- texto:
+    es: Una máquina prueba cada cambio
+    en: A machine tests each change
+  grupo: si
+  porque:
+    es: Cada vez.
+    en: Every time.
+- texto:
+    es: Una rama abierta desde hace dos meses
+    en: A branch open for two months
+  grupo: 'no'
+  porque:
+    es: Se aleja de los demás.
+    en: It drifts from the rest.
+pistas:
+- es: ¿Se junta poco y a menudo?
+  en: Is it joined little and often?
+explicacion:
+  es: La máquina ayuda; lo importante es la costumbre.
+  en: The machine helps; what matters is the habit.

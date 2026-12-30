@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- linea-rapida
+enunciado:
+  es: Seis de cada diez cambios que fallan, fallan en las unitarias (20 s). La línea lanza antes las de
+    navegador (15 min). ¿Qué cambiarías?
+  en: Six in ten failing changes fail in the unit tests (20 s). The pipeline runs the browser tests (15
+    min) first. What would you change?
+opciones:
+- texto:
+    es: Poner las unitarias delante
+    en: Put the unit tests first
+  correcta: true
+  porque:
+    es: La mayoría se entera en segundos.
+    en: Most find out in seconds.
+- texto:
+    es: Lanzarlo todo solo de noche
+    en: Run everything only at night
+  porque:
+    es: Se enterarían al día siguiente.
+    en: They would find out the next day.
+- texto:
+    es: Publicar antes de probar
+    en: Release before testing
+  porque:
+    es: Los verían los usuarios.
+    en: Users would see them.
+- texto:
+    es: Quitar las unitarias
+    en: Remove the unit tests
+  porque:
+    es: Son las que más fallos ven.
+    en: They see the most faults.
+pistas:
+- es: ¿Cuánto se tarda en saber que algo va mal?
+  en: How long does it take to know something is wrong?
+explicacion:
+  es: Lo rápido y que más falla, primero.
+  en: What is fast and fails most goes first.

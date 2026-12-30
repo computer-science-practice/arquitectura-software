@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- rama-rota
+enunciado:
+  es: La rama principal deja de pasar las pruebas. ¿Qué se hace?
+  en: The main branch stops passing the tests. What is done?
+opciones:
+- texto:
+    es: Publicar deprisa, antes de que empeore
+    en: Release quickly, before it gets worse
+  porque:
+    es: Se publicaría algo roto.
+    en: Something broken would be released.
+- texto:
+    es: Quitar las pruebas que fallan
+    en: Remove the failing tests
+  porque:
+    es: Esconde el problema.
+    en: It hides the problem.
+- texto:
+    es: Arreglarla o deshacer el cambio, ya
+    en: Fix it or undo the change, now
+  correcta: true
+  porque:
+    es: Va antes que lo demás.
+    en: It comes before the rest.
+- texto:
+    es: Seguir, y mirarlo el viernes
+    en: Carry on, and look on Friday
+  porque:
+    es: Nadie sabrá si lo suyo está bien.
+    en: Nobody will know if their work is fine.
+pistas:
+- es: Todos trabajan encima de ella.
+  en: Everyone works on top of it.
+explicacion:
+  es: Mientras está roja, nadie se fía.
+  en: While it is red, nobody trusts it.

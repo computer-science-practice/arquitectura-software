@@ -1,0 +1,52 @@
+tipo: test
+dificultad: media
+conceptos:
+- linea-de-publicacion
+- construir-una-vez
+enunciado:
+  es: Mira la línea. ¿Qué tiene de malo?
+  en: Look at the pipeline. What is wrong with it?
+figura:
+  diagrama:
+    tipo: linea-publicacion
+    pasos:
+    - nombre: Compilar|Build
+      nota: paquete A|package A
+    - nombre: Pruebas|Tests
+      nota: con A|with A
+    - nombre: Compilar|Build
+      nota: paquete B|package B
+    - nombre: Publicar|Release
+      nota: publica B|releases B
+opciones:
+- texto:
+    es: Se publica un paquete que no se ha probado
+    en: It releases a package that was not tested
+  correcta: true
+  porque:
+    es: Se probó A y sale B.
+    en: A was tested and B goes out.
+- texto:
+    es: Las pruebas deberían ir antes de compilar
+    en: Tests should come before building
+  porque:
+    es: Sin compilar no hay qué probar.
+    en: Without building there is nothing to test.
+- texto:
+    es: Falta una persona que lo apruebe
+    en: A person to approve it is missing
+  porque:
+    es: No es obligatorio.
+    en: Not compulsory.
+- texto:
+    es: Tiene demasiados pasos
+    en: It has too many steps
+  porque:
+    es: El problema es cuál sobra.
+    en: The problem is which one is extra.
+pistas:
+- es: Sigue el paquete A.
+  en: Follow package A.
+explicacion:
+  es: B puede llevar otra versión de una biblioteca, por ejemplo.
+  en: B may carry another version of a library, for example.

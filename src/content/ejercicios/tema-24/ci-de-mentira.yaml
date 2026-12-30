@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- integracion-continua
+enunciado:
+  es: Un equipo tiene una máquina que prueba cada rama. Las ramas duran tres semanas. ¿Hace integración
+    continua?
+  en: A team has a machine that tests every branch. Branches last three weeks. Do they do continuous integration?
+opciones:
+- texto:
+    es: 'No: cada uno prueba lo suyo sin lo de los demás'
+    en: 'No: each tests their own work without the others'''
+  correcta: true
+  porque:
+    es: No se integra nada durante semanas.
+    en: Nothing is integrated for weeks.
+- texto:
+    es: 'Sí: hay una máquina que prueba'
+    en: 'Yes: a machine does the testing'
+  porque:
+    es: Prueba, pero no junta.
+    en: It tests, but does not join.
+- texto:
+    es: 'No: hace falta que publiquen cada día'
+    en: 'No: they must release every day'
+  porque:
+    es: Eso es otra cosa.
+    en: That is something else.
+- texto:
+    es: Sí, si las pruebas pasan siempre
+    en: Yes, if the tests always pass
+  porque:
+    es: Pasan por separado.
+    en: They pass separately.
+pistas:
+- es: ¿Qué se integra cada día?
+  en: What is integrated each day?
+explicacion:
+  es: La herramienta sin la costumbre no sirve.
+  en: The tool without the habit is no use.

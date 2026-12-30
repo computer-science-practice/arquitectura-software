@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- entorno-de-ensayo
+- entrega-continua
+enunciado:
+  es: Ocho equipos comparten **un** entorno de ensayo y se piden turno. Cada servicio ya tiene contratos
+    y pruebas de integración. ¿Qué quita antes la cola?
+  en: Eight teams share **one** staging environment and take turns. Each service already has contracts
+    and integration tests. What removes the queue soonest?
+opciones:
+- texto:
+    es: Juntar los ocho servicios en uno
+    en: Joining the eight services into one
+  porque:
+    es: Muchísimo trabajo para una cola.
+    en: A huge amount of work for a queue.
+- texto:
+    es: Un calendario de turnos más estricto
+    en: A stricter schedule of turns
+  porque:
+    es: Ordena la cola, no la quita.
+    en: It tidies the queue, it does not remove it.
+- texto:
+    es: Que todos publiquen allí a la vez el viernes
+    en: Everyone releasing there at once on Friday
+  porque:
+    es: Nadie sabría quién lo rompió.
+    en: Nobody would know who broke it.
+- texto:
+    es: Que un servicio pueda salir sin esperar turno allí
+    en: Letting a service go out without waiting its turn there
+  correcta: true
+  porque:
+    es: Los contratos ya dicen si encaja.
+    en: The contracts already say whether it fits.
+pistas:
+- es: ¿Qué aporta el turno que no se sepa ya?
+  en: What does the turn add that is not already known?
+explicacion:
+  es: Un sitio común por el que todos pasan vuelve a atar a los equipos.
+  en: A shared place everyone goes through ties the teams together again.

@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- entrega-continua
+enunciado:
+  es: Una aplicación de móvil tiene que pasar la revisión de la tienda, que tarda un día. ¿Qué puede hacer
+    el equipo?
+  en: A mobile app has to pass the store's review, which takes a day. What can the team do?
+opciones:
+- texto:
+    es: Saltarse la revisión de la tienda
+    en: Skip the store's review
+  porque:
+    es: No se puede.
+    en: It cannot be done.
+- texto:
+    es: 'Nada de esto: solo sirve para webs'
+    en: 'None of this: it is only for websites'
+  porque:
+    es: Integrar y probar sirve igual.
+    en: Joining and testing works just as well.
+- texto:
+    es: 'Entrega continua: tenerla siempre lista para enviar'
+    en: 'Continuous delivery: always have it ready to submit'
+  correcta: true
+  porque:
+    es: El último paso depende de otros.
+    en: The last step depends on others.
+- texto:
+    es: 'Despliegue continuo: cada cambio llega en minutos'
+    en: 'Continuous deployment: each change arrives in minutes'
+  porque:
+    es: La revisión lo impide.
+    en: The review prevents that.
+pistas:
+- es: ¿Hasta dónde llega lo que controla el equipo?
+  en: How far does the team's control reach?
+explicacion:
+  es: También pueden apagar y encender cosas con interruptores.
+  en: They can also turn things on and off with feature flags.

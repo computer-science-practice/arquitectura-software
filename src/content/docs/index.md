@@ -66,7 +66,7 @@ Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
 
 ### Llevarlo a producción
 
-24. DevOps, integración y entrega continuas
+24. [DevOps, integración y entrega continuas](temario/tema-24/) · [resumen](resumen/tema-24/) · [ejercicios](ejercicios/tema-24/) · [examen](ejercicios/tema-24/examen/)
 25. Contenedores y orquestación
 26. Publicar sin parar el servicio y observar qué pasa
 

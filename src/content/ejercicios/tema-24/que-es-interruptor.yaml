@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- interruptor
+enunciado:
+  es: ¿Para qué sirve un **interruptor** en el código?
+  en: What is a **feature flag** for?
+opciones:
+- texto:
+    es: Para juntar algo a medias, apagado
+    en: To join something half done, switched off
+  correcta: true
+  porque:
+    es: Está, pero nadie lo ve.
+    en: It is there, but nobody sees it.
+- texto:
+    es: Para saltarse las pruebas
+    en: To skip the tests
+  porque:
+    es: Se prueba igual.
+    en: It is still tested.
+- texto:
+    es: Para borrar código viejo
+    en: To delete old code
+  porque:
+    es: No borra nada.
+    en: It deletes nothing.
+- texto:
+    es: Para apagar el servidor de noche
+    en: To switch off the server at night
+  porque:
+    es: No es de luz.
+    en: It is not about power.
+pistas:
+- es: Encendido y apagado.
+  en: On and off.
+explicacion:
+  es: Se enciende cuando esté listo, y después se borra.
+  en: It is turned on when ready, and later deleted.

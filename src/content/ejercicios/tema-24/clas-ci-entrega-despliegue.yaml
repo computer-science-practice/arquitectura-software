@@ -1,0 +1,56 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- integracion-continua
+- entrega-continua
+enunciado:
+  es: ¿Hasta dónde llega cada equipo?
+  en: How far does each team go?
+grupos:
+- id: int
+  nombre:
+    es: Solo integración continua
+    en: Only continuous integration
+- id: ent
+  nombre:
+    es: Hasta entrega continua
+    en: Up to continuous delivery
+- id: des
+  nombre:
+    es: Hasta despliegue continuo
+    en: Up to continuous deployment
+elementos:
+- texto:
+    es: Sale solo hasta ensayo, y el jefe de producto lo aprueba para la calle
+    en: It goes out by itself to staging, and the product manager approves it for real
+  grupo: ent
+  porque:
+    es: El último paso lo da una persona.
+    en: A person takes the last step.
+- texto:
+    es: Cualquier versión verde se publica con un clic
+    en: Any green version can be released with one click
+  grupo: ent
+  porque:
+    es: Lista, con botón.
+    en: Ready, with a button.
+- texto:
+    es: Quien junta un cambio lo ve en la calle a los quince minutos, sin hacer nada más
+    en: Whoever joins a change sees it live fifteen minutes later, doing nothing else
+  grupo: des
+  porque:
+    es: Sin botón.
+    en: No button.
+- texto:
+    es: Juntan y prueban cada día; para publicar, alguien prepara el paquete a mano durante una tarde
+    en: They join and test daily; to release, someone prepares the package by hand for an afternoon
+  grupo: int
+  porque:
+    es: El cambio no está listo.
+    en: The change is not ready.
+pistas:
+- es: ¿Qué falta para que lo use la gente?
+  en: What is missing before people use it?
+explicacion:
+  es: Cada una necesita la anterior.
+  en: Each needs the previous one.

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- infraestructura-como-codigo
+enunciado:
+  es: Una máquina se configuró a mano hace tres años y se estropea. El equipo tarda seis días en tener
+    otra igual. ¿Qué característica faltaba más?
+  en: A machine was set up by hand three years ago and breaks. The team takes six days to get another
+    like it. Which characteristic was most lacking?
+opciones:
+- texto:
+    es: La elasticidad
+    en: Elasticity
+  porque:
+    es: No va de subidas y bajadas.
+    en: It is not about ups and downs.
+- texto:
+    es: La escalabilidad
+    en: Scalability
+  porque:
+    es: No crecía la gente.
+    en: There were no more users.
+- texto:
+    es: El rendimiento
+    en: Performance
+  porque:
+    es: No iba lenta.
+    en: It was not slow.
+- texto:
+    es: La recuperación
+    en: Recovery
+  correcta: true
+  porque:
+    es: Nadie sabía repetirla.
+    en: Nobody knew how to repeat it.
+pistas:
+- es: ¿Qué es lo que duró seis días?
+  en: What took six days?
+explicacion:
+  es: Con sus pasos en archivos, otra igual sale en minutos.
+  en: With its steps in files, another like it takes minutes.

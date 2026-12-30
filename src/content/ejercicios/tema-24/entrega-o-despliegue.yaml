@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- entrega-continua
+enunciado:
+  es: Todo cambio que pasa la línea se publica **solo**, sin que nadie pulse nada. ¿Cómo se llama?
+  en: Every change that passes the pipeline is released **by itself**, with nobody pressing anything.
+    What is it called?
+opciones:
+- texto:
+    es: Entorno de ensayo
+    en: Staging environment
+  porque:
+    es: Es un sitio.
+    en: That is a place.
+- texto:
+    es: Entrega continua
+    en: Continuous delivery
+  porque:
+    es: Ahí decide una persona.
+    en: There a person decides.
+- texto:
+    es: Despliegue continuo
+    en: Continuous deployment
+  correcta: true
+  porque:
+    es: No hay botón.
+    en: There is no button.
+- texto:
+    es: Integración continua
+    en: Continuous integration
+  porque:
+    es: Es juntar el trabajo.
+    en: That is joining the work.
+pistas:
+- es: ¿Hay botón?
+  en: Is there a button?
+explicacion:
+  es: Las dos primeras se abrevian CD.
+  en: The first two are shortened to CD.

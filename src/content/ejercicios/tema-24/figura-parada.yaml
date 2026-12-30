@@ -1,0 +1,51 @@
+tipo: test
+dificultad: baja
+conceptos:
+- linea-de-publicacion
+enunciado:
+  es: Según la figura, ¿qué pasa con este cambio?
+  en: According to the figure, what happens to this change?
+figura:
+  diagrama:
+    tipo: linea-publicacion
+    pasos:
+    - nombre: Compilar|Build
+      estado: bien
+    - nombre: Pruebas|Tests
+      estado: mal
+    - nombre: Empaquetar|Package
+      estado: parado
+    - nombre: Publicar|Release
+      estado: parado
+opciones:
+- texto:
+    es: Se publica con un aviso
+    en: It is released with a warning
+  porque:
+    es: Los pasos siguientes no se ejecutan.
+    en: The next steps do not run.
+- texto:
+    es: No compila
+    en: It does not build
+  porque:
+    es: Ese paso va bien.
+    en: That step passes.
+- texto:
+    es: No llega a los usuarios
+    en: It does not reach users
+  correcta: true
+  porque:
+    es: Se para en las pruebas.
+    en: It stops at the tests.
+- texto:
+    es: Se publica a medias
+    en: It is half released
+  porque:
+    es: Ni se empaqueta.
+    en: It is not even packaged.
+pistas:
+- es: Mira los dos últimos pasos.
+  en: Look at the last two steps.
+explicacion:
+  es: Si uno falla, los demás esperan.
+  en: If one fails, the rest wait.

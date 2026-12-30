@@ -45,6 +45,6 @@ Explicación completa de cada tema de la asignatura.
 
 ## Llevarlo a producción
 
-24. DevOps, integración y entrega continuas
+24. [DevOps, integración y entrega continuas](tema-24/)
 25. Contenedores y orquestación
 26. Publicar sin parar el servicio y observar qué pasa

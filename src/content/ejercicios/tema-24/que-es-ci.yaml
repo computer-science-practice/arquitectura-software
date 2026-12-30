@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- integracion-continua
+enunciado:
+  es: ¿Cada cuánto junta su trabajo cada persona en la **integración continua**?
+  en: How often does each person join their work in **continuous integration**?
+opciones:
+- texto:
+    es: Cuando termina el proyecto
+    en: When the project ends
+  porque:
+    es: Demasiado tarde.
+    en: Far too late.
+- texto:
+    es: Cuando lo pide el cliente
+    en: When the customer asks
+  porque:
+    es: No depende de él.
+    en: It is not up to them.
+- texto:
+    es: Una vez al mes, todos a la vez
+    en: Once a month, all at once
+  porque:
+    es: Sería el gran atasco.
+    en: That would be the big jam.
+- texto:
+    es: Al menos una vez al día
+    en: At least once a day
+  correcta: true
+  porque:
+    es: Así nadie se aleja mucho.
+    en: So nobody drifts far.
+pistas:
+- es: '"Continua".'
+  en: '"Continuous".'
+explicacion:
+  es: Y cada vez, una máquina lo compila y lo prueba.
+  en: And each time, a machine builds and tests it.

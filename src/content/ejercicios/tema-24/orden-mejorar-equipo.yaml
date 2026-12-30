@@ -1,0 +1,28 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- linea-rapida
+- cambios-pequenos
+- entrega-continua
+enunciado:
+  es: Un equipo sin pruebas, que publica a mano cada dos meses, quiere llegar al despliegue continuo.
+    Ordena el camino.
+  en: A team with no tests, releasing by hand every two months, wants to reach continuous deployment.
+    Put the path in order.
+pasos:
+- es: Escribir pruebas de lo más importante
+  en: Write tests for what matters most
+- es: Lanzarlas solas con cada cambio
+  en: Run them automatically with each change
+- es: Automatizar los pasos de publicar, con botón
+  en: Automate the release steps, with a button
+- es: Publicar cada semana y mirar las medidas
+  en: Release weekly and look at the measures
+- es: Quitar el botón cuando casi nunca haga falta decir que no
+  en: Remove the button when you hardly ever need to say no
+pistas:
+- es: No se lanza solo lo que aún no existe.
+  en: You cannot automate what does not exist yet.
+explicacion:
+  es: Cada paso ya sirve por sí mismo, aunque no se llegue al último.
+  en: Each step is useful by itself, even if the last is never reached.

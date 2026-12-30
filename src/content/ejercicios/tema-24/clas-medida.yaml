@@ -1,0 +1,59 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- medir-la-entrega
+enunciado:
+  es: ¿Qué medida es?
+  en: Which measure is it?
+grupos:
+- id: tie
+  nombre:
+    es: Tiempo de entrega
+    en: Lead time
+- id: fre
+  nombre:
+    es: Frecuencia
+    en: Frequency
+- id: rec
+  nombre:
+    es: Recuperación
+    en: Recovery
+- id: fal
+  nombre:
+    es: Cambios que fallan
+    en: Change fail rate
+elementos:
+- texto:
+    es: Publicamos dos veces al día
+    en: We release twice a day
+  grupo: fre
+  porque:
+    es: Cada cuánto.
+    en: How often.
+- texto:
+    es: De veinte publicaciones, hubo que arreglar una
+    en: Of twenty releases, one had to be fixed
+  grupo: fal
+  porque:
+    es: Una parte del total.
+    en: A share of the total.
+- texto:
+    es: Lo guardé el lunes y se publicó el jueves
+    en: I saved it on Monday and it was released on Thursday
+  grupo: tie
+  porque:
+    es: Desde guardarlo hasta estar en marcha.
+    en: From saving to running.
+- texto:
+    es: La publicación salió mal y en diez minutos estaba arreglada
+    en: The release went wrong and was fixed in ten minutes
+  grupo: rec
+  porque:
+    es: Lo que se tardó en arreglar.
+    en: How long the fix took.
+pistas:
+- es: ¿Un tiempo, cuántas veces o qué parte?
+  en: A time, how many times or what share?
+explicacion:
+  es: 'Dos son tiempos: uno cuando va bien y otro cuando va mal.'
+  en: 'Two are times: one when it goes well and one when it goes wrong.'

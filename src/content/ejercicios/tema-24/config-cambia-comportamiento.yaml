@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- configuracion-fuera
+- interruptor
+enunciado:
+  es: Un cambio en la configuración, sin tocar el código, tiró la web durante una hora. No pasó por la
+    línea "porque no era código". ¿Qué se aprende?
+  en: A configuration change, with no code touched, took the website down for an hour. It skipped the
+    pipeline "because it was not code". What is the lesson?
+opciones:
+- texto:
+    es: Solo la puede cambiar la persona con más experiencia
+    en: Only the most experienced person may change it
+  porque:
+    es: También se equivoca.
+    en: They make mistakes too.
+- texto:
+    es: La configuración también se guarda, se revisa y se prueba
+    en: Configuration is also stored, reviewed and tested
+  correcta: true
+  porque:
+    es: Cambia lo que hace el programa.
+    en: It changes what the program does.
+- texto:
+    es: No hay que cambiar nunca la configuración
+    en: Configuration must never be changed
+  porque:
+    es: Está para eso.
+    en: That is what it is for.
+- texto:
+    es: Hay que meter la configuración dentro del paquete
+    en: Configuration must go inside the package
+  porque:
+    es: Habría uno por entorno.
+    en: There would be one per environment.
+pistas:
+- es: ¿Quién miró ese cambio antes de los usuarios?
+  en: Who looked at that change before the users?
+explicacion:
+  es: Fuera del paquete no quiere decir fuera de control.
+  en: Outside the package does not mean out of control.

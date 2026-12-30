@@ -1,0 +1,82 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- medir-la-entrega
+- entrega-continua
+- linea-rapida
+enunciado:
+  es: 'Estas son las medidas de un equipo que hace una web de citas médicas: publica una vez al mes; un
+    cambio tarda 24 días en llegar; falla una de cada tres publicaciones; tarda 30 minutos en recuperarse.
+    La línea dura 70 minutos y tiene pocas pruebas. Dirección propone "revisar cada publicación en una
+    reunión de seis personas". Di qué te dicen los números, si la reunión ayudará, qué harías primero
+    y si elegirías entrega o despliegue continuo.'
+  en: 'These are the measures of a team that makes a medical appointments website: it releases once a
+    month; a change takes 24 days to arrive; one in three releases fails; recovery takes 30 minutes. The
+    pipeline takes 70 minutes and has few tests. Management proposes "reviewing each release in a six-person
+    meeting". Say what the numbers tell you, whether the meeting will help, what you would do first and
+    whether you would choose continuous delivery or deployment.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 120
+  max: 220
+criterios:
+- es: Señala lo que va bien y lo que va mal según los números
+  en: It points out what goes well and badly according to the numbers
+- es: Explica por qué la reunión puede empeorarlo
+  en: It explains why the meeting may make things worse
+- es: Propone mejores pruebas y una línea más rápida
+  en: It proposes better tests and a faster pipeline
+- es: Propone publicar menos cosas y más a menudo
+  en: It proposes releasing less and more often
+- es: Elige entrega o despliegue con un motivo
+  en: It chooses delivery or deployment with a reason
+ejemplo:
+  es: 'Los números dicen que se recuperan bien, en 30 minutos. Lo demás va mal: se publica poco, cada
+    cambio espera semanas y falla una de cada tres. Creo que las dos cosas están unidas. En un mes se
+    juntan muchos cambios, y es difícil saber cuál rompe algo.
+
+
+    La reunión no lo arregla. Seis personas no pueden ver en una hora los fallos de un mes de trabajo.
+    Además, añade una espera, así que cada publicación será aún mayor.
+
+
+    Primero escribiría pruebas de lo que ha fallado en las últimas publicaciones y de pedir y anular una
+    cita. A la vez, acortaría la línea: lo rápido delante, y lo que no depende entre sí, a la vez. Con
+    70 minutos, nadie quiere publicar a menudo.
+
+
+    Después publicaría cada dos semanas, luego cada semana, y miraría si falla menos. Si no baja, pararía
+    a ver por qué.
+
+
+    Elegiría entrega continua. Todo está siempre listo, pero una persona decide cuándo. Con tan pocas
+    pruebas, publicar solo sería peligroso, y es una web de la que depende gente enferma. El despliegue
+    continuo lo miraría dentro de un año.'
+  en: 'The numbers say they recover well, in 30 minutes. The rest goes badly: they release rarely, each
+    change waits for weeks and one in three fails. I think both things are linked. Many changes pile up
+    in a month, and it is hard to know which one breaks something.
+
+
+    The meeting does not fix that. Six people cannot see in one hour the faults in a month''s work. Besides,
+    it adds a wait, so each release will be even bigger.
+
+
+    First I would write tests for what failed in the latest releases and for booking and cancelling an
+    appointment. Meanwhile, I would shorten the pipeline: fast things first, and independent things at
+    the same time. At 70 minutes, nobody wants to release often.
+
+
+    Then I would release every two weeks, later every week, and check whether it fails less. If it does
+    not drop, I would stop to see why.
+
+
+    I would choose continuous delivery. Everything is always ready, but a person decides when. With so
+    few tests, releasing automatically would be dangerous, and ill people depend on this website. I would
+    look at continuous deployment in a year''s time.'
+pistas:
+- es: ¿Qué relación hay entre publicar poco y fallar mucho?
+  en: How are releasing rarely and failing often related?
+explicacion:
+  es: Más control a mano no siempre es más seguridad.
+  en: More manual control is not always more safety.

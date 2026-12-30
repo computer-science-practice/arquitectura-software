@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- interruptor
+enunciado:
+  es: Un programa tiene 12 interruptores que nadie ha borrado, y cada uno puede estar encendido o apagado.
+    ¿Cuál es el problema?
+  en: A program has 12 feature flags nobody deleted, and each can be on or off. What is the problem?
+opciones:
+- texto:
+    es: Que solo se puede encender uno a la vez
+    en: That only one can be on at a time
+  porque:
+    es: No hay ese límite.
+    en: There is no such limit.
+- texto:
+    es: Que hay miles de combinaciones sin probar
+    en: That there are thousands of untested combinations
+  correcta: true
+  porque:
+    es: 2 elevado a 12 son 4096.
+    en: 2 to the 12th is 4096.
+- texto:
+    es: Ninguno, porque están apagados
+    en: None, because they are off
+  porque:
+    es: Algún día alguien toca uno.
+    en: One day someone touches one.
+- texto:
+    es: Que el programa deja de compilar
+    en: That the program stops building
+  porque:
+    es: Compila igual.
+    en: It still builds.
+pistas:
+- es: ¿Cuántos programas distintos hay ahí dentro?
+  en: How many different programs are in there?
+explicacion:
+  es: Un interruptor que ya no hace falta se borra.
+  en: A flag no longer needed is deleted.

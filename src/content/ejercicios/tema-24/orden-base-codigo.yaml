@@ -1,0 +1,29 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- linea-de-publicacion
+- cambio-compatible
+enunciado:
+  es: Hay que cambiar una columna `nombre` por dos, sin parar. Durante un rato conviven el programa viejo
+    y el nuevo. Ordena las publicaciones.
+  en: A `name` column must be replaced by two, without stopping. For a while the old and the new program
+    live together. Put the releases in order.
+pasos:
+- es: Se añaden las dos columnas nuevas, vacías
+  en: The two new columns are added, empty
+- es: El programa escribe en las tres
+  en: The program writes to all three
+- es: Se rellenan las filas antiguas
+  en: The old rows are filled in
+- es: El programa lee solo las nuevas
+  en: The program reads only the new ones
+- es: El programa deja de escribir en la vieja
+  en: The program stops writing to the old one
+- es: Se quita la columna vieja
+  en: The old column is removed
+pistas:
+- es: Primero ampliar y al final quitar.
+  en: First expand, and remove at the end.
+explicacion:
+  es: En cada momento, el programa de antes sigue funcionando.
+  en: At every moment, the previous program still works.

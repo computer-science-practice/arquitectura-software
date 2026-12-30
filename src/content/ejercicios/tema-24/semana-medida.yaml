@@ -1,0 +1,20 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- medir-la-entrega
+enunciado:
+  es: Un cambio se guarda el lunes a las 10. Lo revisan el martes a las 10, y se publica el jueves a las
+    10. ¿Cuántas **horas** de tiempo de entrega son?
+  en: A change is saved on Monday at 10. It is reviewed on Tuesday at 10, and released on Thursday at
+    10. How many **hours** of lead time is that?
+respuestas:
+  es:
+  - '72'
+  en:
+  - '72'
+pistas:
+- es: De guardarlo a estar en marcha, con las esperas.
+  en: From saving to running, waits included.
+explicacion:
+  es: 'Tres días enteros: 72 horas. La espera cuenta.'
+  en: 'Three whole days: 72 hours. Waiting counts.'

@@ -1,0 +1,60 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- medir-la-entrega
+- cambios-pequenos
+enunciado:
+  es: Cuatro equipos. ¿Qué le falta a cada uno?
+  en: Four teams. What does each lack?
+grupos:
+- id: pru
+  nombre:
+    es: Pruebas de fiar
+    en: Trustworthy tests
+- id: peq
+  nombre:
+    es: Cambios pequeños
+    en: Small changes
+- id: vue
+  nombre:
+    es: Saber volver atrás
+    en: Knowing how to go back
+- id: esp
+  nombre:
+    es: Quitar esperas
+    en: Removing waits
+elementos:
+- texto:
+    es: Tiene buenas pruebas, y cada publicación junta 300 cambios de seis personas
+    en: It has good tests, and each release joins 300 changes by six people
+  grupo: peq
+  porque:
+    es: Imposible saber cuál fue.
+    en: Impossible to know which one it was.
+- texto:
+    es: Publica bien, pero cada cambio lleva dos semanas listo
+    en: It releases well, but each change sits ready for two weeks
+  grupo: esp
+  porque:
+    es: Nadie le da salida.
+    en: Nobody lets it out.
+- texto:
+    es: Falla poco, pero cada fallo dura nueve horas
+    en: It fails rarely, but each fault lasts nine hours
+  grupo: vue
+  porque:
+    es: Tarda en recuperarse.
+    en: Recovery is slow.
+- texto:
+    es: Publica cambios de pocas líneas, y uno de cada tres rompe algo que ya funcionaba
+    en: It releases changes of a few lines, and one in three breaks something that already worked
+  grupo: pru
+  porque:
+    es: Nada lo avisa antes.
+    en: Nothing warns beforehand.
+pistas:
+- es: ¿Qué número va peor en cada uno?
+  en: Which number is worst for each?
+explicacion:
+  es: 'Las medidas no arreglan nada: dicen dónde mirar.'
+  en: 'Measures fix nothing: they say where to look.'

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- medir-la-entrega
+- linea-rapida
+enunciado:
+  es: 'Un cambio tarda: programarlo 4 horas; esperar revisión, 3 días; revisarlo, 20 minutos; la línea,
+    12 minutos; esperar al día de publicar, 5 días. ¿Qué mejorarías primero?'
+  en: 'A change takes: 4 hours to program; 3 days waiting for review; 20 minutes of review; 12 minutes
+    in the pipeline; 5 days waiting for release day. What would you improve first?'
+opciones:
+- texto:
+    es: Que no haya un día fijo para publicar
+    en: Having no fixed release day
+  correcta: true
+  porque:
+    es: Son cinco días sin hacer nada.
+    en: Five days of nothing happening.
+- texto:
+    es: Revisar en 10 minutos en vez de 20
+    en: Reviewing in 10 minutes instead of 20
+  porque:
+    es: El problema es la espera.
+    en: The problem is the wait.
+- texto:
+    es: Programar el doble de deprisa
+    en: Programming twice as fast
+  porque:
+    es: Dos horas de ocho días.
+    en: Two hours out of eight days.
+- texto:
+    es: Hacer que la línea tarde solo 6 minutos
+    en: Making the pipeline take just 6 minutes
+  porque:
+    es: Ganas 6 minutos de 8 días.
+    en: You gain 6 minutes out of 8 days.
+pistas:
+- es: ¿Dónde se va casi todo el tiempo?
+  en: Where does nearly all the time go?
+explicacion:
+  es: Casi siempre el tiempo se va en esperar, no en trabajar.
+  en: Time nearly always goes on waiting, not on working.

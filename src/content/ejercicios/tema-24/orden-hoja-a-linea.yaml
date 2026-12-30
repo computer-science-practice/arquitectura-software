@@ -1,0 +1,24 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- linea-de-publicacion
+enunciado:
+  es: Un equipo publica a mano con una hoja de pasos. Ordena cómo pasa a una línea.
+  en: A team releases by hand with a list of steps. Put its move to a pipeline in order.
+pasos:
+- es: Escribir los pasos que se dan de verdad
+  en: Write down the steps really taken
+- es: Automatizar compilar y probar con cada cambio
+  en: Automate building and testing with each change
+- es: Guardar el paquete que ha pasado
+  en: Store the package that passed
+- es: Automatizar la publicación en ensayo
+  en: Automate the release to staging
+- es: Usar esos mismos pasos para publicar en la calle
+  en: Use those same steps for the real release
+pistas:
+- es: Primero lo que no toca a los usuarios.
+  en: First what does not touch users.
+explicacion:
+  es: Cuando llega a la calle, los pasos ya se han repetido muchas veces.
+  en: By the time it reaches the real one, the steps have been repeated many times.

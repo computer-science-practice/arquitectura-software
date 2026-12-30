@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- entrega-continua
+enunciado:
+  es: Un equipo tiene 12 pruebas y nadie mira qué pasa después de publicar. Quiere pasar al **despliegue
+    continuo**. ¿Qué le dirías?
+  en: A team has 12 tests and nobody watches what happens after releasing. It wants to move to **continuous
+    deployment**. What would you say?
+opciones:
+- texto:
+    es: Que primero necesita microservicios
+    en: It needs microservices first
+  porque:
+    es: Un monolito también puede.
+    en: A monolith can do it too.
+- texto:
+    es: Que antes necesita pruebas y vigilancia de fiar
+    en: First it needs tests and monitoring it can trust
+  correcta: true
+  porque:
+    es: Nadie mirará cada cambio.
+    en: Nobody will look at each change.
+- texto:
+    es: 'Adelante: cuanto antes, mejor'
+    en: 'Go ahead: the sooner, the better'
+  porque:
+    es: Los fallos llegarían solos a los usuarios.
+    en: Faults would reach users by themselves.
+- texto:
+    es: Que es imposible con menos de mil pruebas
+    en: It is impossible with fewer than a thousand tests
+  porque:
+    es: No hay un número mágico.
+    en: There is no magic number.
+pistas:
+- es: Se quita a la persona. ¿Qué queda?
+  en: The person is removed. What remains?
+explicacion:
+  es: 'Mientras tanto, entrega continua: listo siempre, y con botón.'
+  en: 'Meanwhile, continuous delivery: always ready, with a button.'

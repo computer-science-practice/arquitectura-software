@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- cambios-pequenos
+- medir-la-entrega
+enunciado:
+  es: Tras un fallo serio, dirección pide publicar una vez al trimestre "para ir seguros". ¿Qué es lo
+    más probable?
+  en: After a serious fault, management asks to release once a quarter "to be safe". What is most likely?
+opciones:
+- texto:
+    es: Que el equipo tenga más tiempo libre
+    en: The team will have more free time
+  porque:
+    es: Pasará semanas juntando y probando.
+    en: It will spend weeks joining and testing.
+- texto:
+    es: Que se tarde menos en encontrar cada fallo
+    en: Each fault will be found sooner
+  porque:
+    es: Hay muchos más sitios donde mirar.
+    en: There are many more places to look.
+- texto:
+    es: Que cada publicación sea enorme y falle más
+    en: Each release will be huge and fail more
+  correcta: true
+  porque:
+    es: Tres meses de cambios de golpe.
+    en: Three months of changes at once.
+- texto:
+    es: Que haya los mismos cambios, con menos riesgo
+    en: The same changes, with less risk
+  porque:
+    es: El riesgo se junta, no se va.
+    en: The risk piles up, it does not go away.
+pistas:
+- es: ¿Cuánto cambia el programa en cada publicación?
+  en: How much does the program change in each release?
+explicacion:
+  es: El freno parece prudente y hace lo contrario.
+  en: The brake looks cautious and does the opposite.

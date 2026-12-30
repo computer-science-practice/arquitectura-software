@@ -1,0 +1,25 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- rama-rota
+- linea-de-publicacion
+enunciado:
+  es: Se publica un cambio y la web deja de cobrar. Ordena lo que se hace.
+  en: A change is released and the website stops charging. Put what is done in order.
+pasos:
+- es: Volver a la versión anterior
+  en: Return to the previous version
+- es: Comprobar que se cobra otra vez
+  en: Check that it charges again
+- es: Buscar la causa con calma
+  en: Look for the cause calmly
+- es: Escribir una prueba que la reproduzca
+  en: Write a test that reproduces it
+- es: Arreglarlo y pasarlo por la línea
+  en: Fix it and send it through the pipeline
+pistas:
+- es: Primero, la gente.
+  en: People first.
+explicacion:
+  es: Entender puede esperar; cobrar, no.
+  en: Understanding can wait; charging cannot.

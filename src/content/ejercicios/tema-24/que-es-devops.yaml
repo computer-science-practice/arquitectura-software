@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- devops
+enunciado:
+  es: ¿Qué es **DevOps**?
+  en: What is **DevOps**?
+opciones:
+- texto:
+    es: Un programa que se instala en el servidor de la empresa
+    en: A program installed on the company's server
+  porque:
+    es: Hay herramientas que ayudan, pero no es eso.
+    en: Tools help, but that is not it.
+- texto:
+    es: El nombre del último que toca el programa antes de publicarlo
+    en: The name of the last person to touch the program before release
+  porque:
+    es: No es un puesto.
+    en: It is not a job title.
+- texto:
+    es: Una manera de escribir documentos largos sobre las publicaciones
+    en: A way of writing long documents about releases
+  porque:
+    es: Más bien quita papeles.
+    en: If anything, it removes paperwork.
+- texto:
+    es: Que quien hace el programa y quien lo mantiene trabajen como un equipo
+    en: Those who make the program and those who run it working as one team
+  correcta: true
+  porque:
+    es: Con la misma meta.
+    en: With the same goal.
+pistas:
+- es: 'Une dos palabras: desarrollo y operaciones.'
+  en: 'It joins two words: development and operations.'
+explicacion:
+  es: Es una forma de trabajar.
+  en: It is a way of working.

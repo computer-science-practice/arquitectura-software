@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- entorno-de-ensayo
+enunciado:
+  es: ¿Cómo tiene que ser el entorno de **ensayo**?
+  en: What should the **staging** environment be like?
+opciones:
+- texto:
+    es: Sin base de datos, para no romperla
+    en: With no database, so as not to break it
+  porque:
+    es: Se parecería muy poco.
+    en: It would be very unlike it.
+- texto:
+    es: Mucho más potente, para ir deprisa
+    en: Much more powerful, to go fast
+  porque:
+    es: Escondería los problemas.
+    en: It would hide problems.
+- texto:
+    es: Abierto a todos los clientes
+    en: Open to all customers
+  porque:
+    es: Es para el equipo.
+    en: It is for the team.
+- texto:
+    es: Lo más parecido posible al de verdad
+    en: As similar as possible to the real one
+  correcta: true
+  porque:
+    es: Si no, lo que pasa allí no dice nada.
+    en: Otherwise what happens there tells you nothing.
+pistas:
+- es: Un ensayo de teatro.
+  en: A theatre rehearsal.
+explicacion:
+  es: Con trajes y luces, pero sin público.
+  en: With costumes and lights, but no audience.

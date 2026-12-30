@@ -1,0 +1,28 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- linea-de-publicacion
+- construir-una-vez
+- entorno-de-ensayo
+enunciado:
+  es: Ordena la línea de un servicio con entrega continua.
+  en: Put in order the pipeline of a service with continuous delivery.
+pasos:
+- es: Compilar y pasar las unitarias
+  en: Build and pass the unit tests
+- es: Pasar integración y contratos
+  en: Pass integration and contracts
+- es: Guardar el paquete
+  en: Store the package
+- es: Publicarlo en ensayo
+  en: Release it to staging
+- es: Una persona pulsa el botón
+  en: A person presses the button
+- es: Publicar ese mismo paquete en la calle
+  en: Release that same package for real
+pistas:
+- es: El botón va justo antes de la calle.
+  en: The button comes just before the real one.
+explicacion:
+  es: Con despliegue continuo sería igual, sin el quinto paso.
+  en: With continuous deployment it would be the same, without the fifth step.
