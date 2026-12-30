@@ -1,0 +1,189 @@
+---
+title: 'Tema 7. Monolitos: en capas y modular'
+description: 'Qué es un estilo de arquitectura, el monolito en capas (cerradas y abiertas), el monolito modular, cómo hacer que los módulos no se mezclen y cuándo conviene cada uno.'
+sidebar:
+  label: '7. Monolitos: en capas y modular'
+  order: 7
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+La primera web de Vencejo la hizo Iván en tres semanas: pantallas arriba, reglas en medio y datos abajo. Funcionó a la primera. Dos años después, cambiar el precio de los billetes de niño obliga a tocar once archivos. Nadie sabe ya qué usa qué.
+
+En este tema empiezan los **estilos**: formas conocidas de montar un sistema entero. Los dos primeros tienen algo en común. Todo va en un solo programa.
+
+## Qué es un estilo
+
+<Explica concepto="estilo-de-arquitectura">
+
+Un **estilo de arquitectura** es una forma conocida de organizar un sistema: qué tipo de piezas hay, cómo se despliegan y cómo se comunican. Cada uno trae, casi puestas, unas características buenas y otras malas.
+
+</Explica>
+
+No es lo mismo que un patrón de diseño. El patrón resuelve un problema concreto dentro del código, y en un sistema hay muchos. El estilo da la forma general.
+
+<Explica concepto="monolito">
+
+Un **monolito** es un sistema que se despliega como **un solo programa**. Se publica entero, se copia entero y se para entero. Casi siempre tiene una sola base de datos: es un solo *quantum*.
+
+</Explica>
+
+La palabra suena mal, pero no es un insulto. Un monolito es **sencillo y barato**: una cosa que instalar, una que vigilar y llamadas entre partes que no fallan ni tardan, porque no salen de la memoria.
+
+<Explica concepto="bola-de-barro">
+
+Una **gran bola de barro** es un programa sin arquitectura: todo usa todo y nadie sabe qué se rompe al cambiar algo. Se llega a ella sin querer, atajo tras atajo.
+
+</Explica>
+
+Lo malo es la bola de barro, no el monolito. Con varios servicios también se puede hacer una, y sale peor.
+
+## En capas
+
+Ya conoces las [capas](https://computer-science-practice.github.io/diseno-software/temario/tema-13/) de Diseño de Software. Aquí son la forma de todo el sistema.
+
+<Explica concepto="monolito-en-capas">
+
+En el estilo **en capas**, el programa se divide por tipo de código (división técnica) y cada capa usa la de debajo. Lo normal son cuatro: **presentación**, **negocio**, **acceso a datos** y **base de datos**.
+
+</Explica>
+
+<Diagrama nombre="tema-7/capas" />
+
+<Explica concepto="capa-cerrada-o-abierta">
+
+Una capa **cerrada** no se puede saltar: hay que pasar por ella. Una capa **abierta** sí se puede saltar.
+
+</Explica>
+
+Cerrar las capas las **aísla**. Si la presentación nunca llega a los datos, se puede cambiar de base de datos sin tocar una pantalla. Por eso, si no hay un motivo, se cierran.
+
+A veces se añade una capa con piezas comunes, como fechas o registros de errores, debajo de la de negocio. Obligar a pasar por ella para llegar a los datos no aporta nada, así que esa se deja abierta. Y se apunta el motivo, como viste en el tema 6.
+
+<Explica concepto="capas-de-paso">
+
+Hay **capas de paso** cuando una petición atraviesa capas que no hacen nada con ella: solo se la dan a la siguiente.
+
+</Explica>
+
+```java
+class ServicioViajes {
+    private final DatosViajes datos;
+
+    ServicioViajes(DatosViajes datos) { this.datos = datos; }
+
+    Viaje buscar(String codigo) {
+        return datos.buscar(codigo);
+    }
+}
+```
+
+Que pase alguna vez es normal. Si pasa en **casi todas** las peticiones, las capas estorban y este estilo no encaja. Como orientación, dos de cada diez está bien. Ocho de cada diez, no.
+
+### Lo que da y lo que quita
+
+| | En capas |
+|---|---|
+| Sencillez y coste | Muy buenos: todo el mundo lo conoce |
+| Primer programa | Rápido de montar |
+| Cambios del negocio | Malos: cada uno cruza todas las capas |
+| Publicar | Todo entero, aunque cambie una línea |
+| Probar | Regular: hay que montar bastante para probar una parte |
+| Elasticidad | Mala: solo se puede copiar todo |
+| Si algo falla | Un error de memoria en una parte para el programa entero |
+
+Es un buen comienzo para sistemas pequeños, con poco dinero o poco tiempo. También cuando aún no se sabe qué hará falta.
+
+## Modular
+
+<Explica concepto="monolito-modular">
+
+El **monolito modular** es también un solo programa, pero se divide **por partes del negocio** (división por dominio). Cada módulo lleva dentro sus pantallas, sus reglas y sus datos.
+
+</Explica>
+
+<Diagrama nombre="tema-7/modular" />
+
+El precio del billete de niño vive ahora en un solo sitio: Billetes. Y se conserva lo bueno del monolito: una cosa que instalar.
+
+<Explica concepto="entrada-de-un-modulo">
+
+Cada módulo tiene una **entrada**: unas pocas clases o interfaces públicas que los demás pueden usar. Todo lo demás es **interno** y nadie de fuera lo toca.
+
+</Explica>
+
+En Java, lo que no lleva `public` solo se ve dentro de su paquete:
+
+```java
+// Paquete vencejo.pagos
+public interface Pagos {                   // la entrada
+    boolean cobrar(String viajero, double importe);
+}
+
+class PagosConTarjeta implements Pagos {   // interno: sin public
+    public boolean cobrar(String viajero, double importe) {
+        return importe > 0;
+    }
+}
+```
+
+<Explica concepto="tablas-de-cada-modulo">
+
+Las **tablas también tienen dueño**. Aunque haya una sola base de datos, cada módulo lee y escribe solo las suyas. Si necesita un dato de otro, se lo pide por su entrada.
+
+</Explica>
+
+Esta es la regla que más se rompe. Hacer una consulta que une las tablas de Billetes y las de Pagos es muy cómodo. Pero ata los dos módulos sin que se vea en el código: un día Pagos cambia una columna y Billetes deja de funcionar.
+
+### Por qué se estropea
+
+Llamar a una clase de otro módulo cuesta lo mismo que llamar a una propia. El editor hasta la sugiere. Sin vigilancia, en un año vuelve la bola de barro.
+
+<Explica concepto="proteger-los-modulos">
+
+Los módulos se protegen de tres maneras:
+
+1. con el **lenguaje**: solo es público lo de la entrada;
+2. con una **función de aptitud** que falla si alguien se salta la entrada;
+3. con pocas **llamadas entre módulos**: si dos se llaman sin parar, quizá sean uno.
+
+</Explica>
+
+<Explica concepto="comunicar-modulos">
+
+Los módulos se comunican de dos formas:
+
+- **directa**: Billetes llama a la entrada de Pagos. Sencilla, y basta casi siempre.
+- **con un intermediario**: Billetes anuncia "billete vendido" y quien quiera lo escucha. Los módulos no se conocen, pero cuesta más seguir qué pasa.
+
+</Explica>
+
+### Lo que da y lo que quita
+
+| | Modular |
+|---|---|
+| Sencillez y coste | Buenos, si se vigilan los límites |
+| Cambios del negocio | Buenos: casi siempre en un módulo |
+| Equipos | Uno por módulo, sin estorbarse mucho |
+| Publicar | Todo entero, como en capas |
+| Elasticidad | Mala: solo se puede copiar todo |
+| Pasar a servicios | Más fácil: los cortes ya están hechos |
+
+## Cuál elegir
+
+| Si… | Mejor |
+|---|---|
+| El programa es pequeño, urgente o va a durar poco | En capas |
+| Cambian sobre todo las reglas del negocio | Modular |
+| Hay equipos por parte del negocio | Modular |
+| Cambia sobre todo la tecnología | En capas |
+| Una parte necesita características muy distintas | Ninguno de los dos: hacen falta varios *quanta* |
+
+La última fila es el límite de todo monolito, y no se arregla dividiendo mejor por dentro.
+
+Vencejo pasa su programa a modular. No de golpe: primero Avisos, el más pequeño, después Pagos, y así hasta el final. Con dos programadores y seis ciudades, no necesita más. El 22 de diciembre sigue siendo un problema, pero por ahora sale más barato alquilar tres copias del programa esa semana que montar servicios todo el año.
+
+## Para practicar
+
+En los ejercicios distinguirás los dos estilos, contarás los módulos y las capas que toca un cambio, buscarás quién se salta una entrada y elegirás uno u otro según el caso.

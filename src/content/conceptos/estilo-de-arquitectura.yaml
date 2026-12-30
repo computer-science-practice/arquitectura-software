@@ -1,0 +1,9 @@
+nombre: { es: "Estilo de arquitectura", en: "Architecture style" }
+tipo: definicion
+definicion:
+  es: "Forma conocida de organizar un sistema entero: qué piezas hay, cómo se despliegan y cómo se comunican."
+  en: "A well-known way of organising a whole system: which pieces there are, how they are deployed and how they communicate."
+relacionados: [monolito, monolito-en-capas, monolito-modular]
+errores:
+  - es: "Confundirlo con un patrón de diseño, que resuelve un problema dentro del código."
+    en: "Confusing it with a design pattern, which solves a problem inside the code."

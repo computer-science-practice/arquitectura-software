@@ -1,0 +1,61 @@
+tipo: arquitectura
+piezas:
+  via:
+    tipo: modulo
+    nombre: Viajes|Trips
+    en:
+    - 0.0
+    - 0.0
+  bil:
+    tipo: modulo
+    nombre: Billetes|Tickets
+    en:
+    - 1.5
+    - 0.0
+  pag:
+    tipo: modulo
+    nombre: Pagos|Payments
+    en:
+    - 3.0
+    - 0.0
+  avi:
+    tipo: modulo
+    nombre: Avisos|Notices
+    en:
+    - 4.5
+    - 0.0
+  bd:
+    tipo: base
+    nombre: Datos|Data
+    en:
+    - 2.25
+    - 1.6
+    nota: tablas por módulo|tables by module
+areas:
+- nombre: Un solo programa|A single program
+  piezas:
+  - via
+  - bil
+  - pag
+  - avi
+llamadas:
+- de: bil
+  a: via
+- de: bil
+  a: pag
+- de: via
+  a: bd
+- de: bil
+  a: bd
+- de: pag
+  a: bd
+- de: avi
+  a: bd
+- de: bil
+  a: avi
+  tipo: mensaje
+  por:
+  - - 1.5
+    - -0.8
+  - - 4.5
+    - -0.8

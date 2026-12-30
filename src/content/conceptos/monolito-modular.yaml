@@ -1,0 +1,6 @@
+nombre: { es: "Monolito modular", en: "Modular monolith" }
+tipo: definicion
+definicion:
+  es: "Un solo programa dividido por partes del negocio."
+  en: "A single program divided by parts of the business."
+relacionados: [division-por-dominio, entrada-de-un-modulo, tablas-de-cada-modulo, proteger-los-modulos]

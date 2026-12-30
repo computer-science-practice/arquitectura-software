@@ -1,0 +1,6 @@
+nombre: { es: "Arquitectura en capas", en: "Layered architecture" }
+tipo: definicion
+definicion:
+  es: "Un solo programa dividido por tipo de código; cada capa usa la de debajo."
+  en: "A single program divided by kind of code; each layer uses the one below."
+relacionados: [division-tecnica, capa-cerrada-o-abierta, capas-de-paso, monolito-modular]

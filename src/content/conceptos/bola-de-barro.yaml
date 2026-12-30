@@ -1,0 +1,6 @@
+nombre: { es: "Gran bola de barro", en: "Big ball of mud" }
+tipo: definicion
+definicion:
+  es: "Programa sin arquitectura, en el que todo usa todo."
+  en: "A program without architecture, in which everything uses everything."
+relacionados: [modularidad, proteger-los-modulos]

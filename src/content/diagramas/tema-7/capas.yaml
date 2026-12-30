@@ -1,0 +1,42 @@
+tipo: arquitectura
+piezas:
+  pre:
+    tipo: modulo
+    nombre: Presentación|Presentation
+    en:
+    - 0.0
+    - 0.0
+    nota: pantallas|screens
+  neg:
+    tipo: modulo
+    nombre: Negocio|Business
+    en:
+    - 0.0
+    - 1.15
+    nota: reglas|rules
+  acc:
+    tipo: modulo
+    nombre: Acceso a datos|Data access
+    en:
+    - 0.0
+    - 2.3
+    nota: consultas|queries
+  bd:
+    tipo: base
+    nombre: Datos|Data
+    en:
+    - 0.0
+    - 3.5
+areas:
+- nombre: Un solo programa|A single program
+  piezas:
+  - pre
+  - neg
+  - acc
+llamadas:
+- de: pre
+  a: neg
+- de: neg
+  a: acc
+- de: acc
+  a: bd

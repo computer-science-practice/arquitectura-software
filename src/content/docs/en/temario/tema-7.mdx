@@ -1,0 +1,189 @@
+---
+title: 'Topic 7. Monoliths: layered and modular'
+description: 'What an architecture style is, the layered monolith (closed and open layers), the modular monolith, how to stop modules from getting mixed up and when each one is worth it.'
+sidebar:
+  label: '7. Monoliths: layered and modular'
+  order: 7
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Iván made Vencejo's first website in three weeks: screens on top, rules in the middle and data at the bottom. It worked first time. Two years later, changing the price of children's tickets means touching eleven files. Nobody knows any more what uses what.
+
+This topic is where the **styles** begin: well-known ways of putting together a whole system. The first two have something in common. Everything goes in a single program.
+
+## What a style is
+
+<Explica concepto="estilo-de-arquitectura">
+
+An **architecture style** is a well-known way of organising a system: what kind of pieces there are, how they are deployed and how they communicate. Each one comes with some good characteristics and some bad ones almost built in.
+
+</Explica>
+
+It is not the same as a design pattern. A pattern solves a specific problem inside the code, and a system has many. The style gives the general shape.
+
+<Explica concepto="monolito">
+
+A **monolith** is a system deployed as **a single program**. It is released whole, copied whole and stopped whole. It almost always has a single database: it is a single *quantum*.
+
+</Explica>
+
+The word sounds bad, but it is not an insult. A monolith is **simple and cheap**: one thing to install, one to look after, and calls between parts that neither fail nor take long, because they never leave memory.
+
+<Explica concepto="bola-de-barro">
+
+A **big ball of mud** is a program without architecture: everything uses everything and nobody knows what breaks when something changes. You get there without meaning to, shortcut after shortcut.
+
+</Explica>
+
+The ball of mud is what is bad, not the monolith. You can make one with several services too, and it turns out worse.
+
+## Layered
+
+You already know [layers](https://computer-science-practice.github.io/diseno-software/en/temario/tema-13/) from Software Design. Here they are the shape of the whole system.
+
+<Explica concepto="monolito-en-capas">
+
+In the **layered** style, the program is divided by kind of code (technical division) and each layer uses the one below. There are usually four: **presentation**, **business**, **data access** and **database**.
+
+</Explica>
+
+<Diagrama nombre="tema-7/capas" />
+
+<Explica concepto="capa-cerrada-o-abierta">
+
+A **closed** layer cannot be skipped: you have to go through it. An **open** layer can be skipped.
+
+</Explica>
+
+Closing layers **isolates** them. If presentation never reaches the data, you can change database without touching a screen. That is why, unless there is a reason, they are closed.
+
+Sometimes a layer with shared pieces, such as dates or error logs, is added under the business one. Forcing everyone through it to reach the data adds nothing, so that one is left open. And the reason is written down, as you saw in topic 6.
+
+<Explica concepto="capas-de-paso">
+
+There are **pass-through layers** when a request crosses layers that do nothing with it: they just hand it to the next one.
+
+</Explica>
+
+```java
+class TripService {
+    private final TripData data;
+
+    TripService(TripData data) { this.data = data; }
+
+    Trip find(String code) {
+        return data.find(code);
+    }
+}
+```
+
+It is normal for this to happen sometimes. If it happens in **almost all** requests, the layers get in the way and this style does not fit. As a guide, two out of ten is fine. Eight out of ten is not.
+
+### What it gives and what it takes away
+
+| | Layered |
+|---|---|
+| Simplicity and cost | Very good: everyone knows it |
+| First program | Quick to set up |
+| Business changes | Bad: each one crosses every layer |
+| Releasing | All of it, even if one line changes |
+| Testing | Fair: quite a lot has to be set up to test one part |
+| Elasticity | Bad: you can only copy everything |
+| If something fails | A memory error in one part stops the whole program |
+
+It is a good start for small systems, with little money or little time. Also when you do not know yet what will be needed.
+
+## Modular
+
+<Explica concepto="monolito-modular">
+
+The **modular monolith** is also a single program, but it is divided **by parts of the business** (division by domain). Each module holds its own screens, rules and data.
+
+</Explica>
+
+<Diagrama nombre="tema-7/modular" />
+
+The price of a child's ticket now lives in a single place: Tickets. And the good side of the monolith is kept: one thing to install.
+
+<Explica concepto="entrada-de-un-modulo">
+
+Each module has an **entrance**: a few public classes or interfaces that the others can use. Everything else is **internal** and nobody outside touches it.
+
+</Explica>
+
+In Java, anything without `public` is only visible inside its package:
+
+```java
+// Package vencejo.payments
+public interface Payments {                // the entrance
+    boolean charge(String passenger, double amount);
+}
+
+class CardPayments implements Payments {   // internal: no public
+    public boolean charge(String passenger, double amount) {
+        return amount > 0;
+    }
+}
+```
+
+<Explica concepto="tablas-de-cada-modulo">
+
+**Tables have an owner too**. Even if there is a single database, each module reads and writes only its own. If it needs data from another, it asks through its entrance.
+
+</Explica>
+
+This is the rule most often broken. Writing a query that joins the tables of Tickets and those of Payments is very convenient. But it ties the two modules without the code showing it: one day Payments changes a column and Tickets stops working.
+
+### Why it goes bad
+
+Calling a class in another module costs the same as calling your own. The editor even suggests it. Without watching, in a year the ball of mud is back.
+
+<Explica concepto="proteger-los-modulos">
+
+Modules are protected in three ways:
+
+1. with the **language**: only the entrance is public;
+2. with a **fitness function** that fails if someone skips the entrance;
+3. with few **calls between modules**: if two call each other all the time, perhaps they are one.
+
+</Explica>
+
+<Explica concepto="comunicar-modulos">
+
+Modules communicate in two ways:
+
+- **directly**: Tickets calls Payments' entrance. Simple, and almost always enough.
+- **through a go-between**: Tickets announces "ticket sold" and whoever wants to listens. The modules do not know each other, but it is harder to follow what happens.
+
+</Explica>
+
+### What it gives and what it takes away
+
+| | Modular |
+|---|---|
+| Simplicity and cost | Good, if the boundaries are watched |
+| Business changes | Good: almost always in one module |
+| Teams | One per module, without getting in each other's way much |
+| Releasing | All of it, as with layers |
+| Elasticity | Bad: you can only copy everything |
+| Moving to services | Easier: the cuts are already made |
+
+## Which one to choose
+
+| If… | Better |
+|---|---|
+| The program is small, urgent or will not last long | Layered |
+| Business rules are what changes most | Modular |
+| There are teams by part of the business | Modular |
+| Technology is what changes most | Layered |
+| One part needs very different characteristics | Neither: several *quanta* are needed |
+
+The last row is the limit of every monolith, and it cannot be fixed by dividing better inside.
+
+Vencejo moves its program to modular. Not all at once: first Notices, the smallest, then Payments, and so on to the end. With two programmers and six cities, it needs no more. 22 December is still a problem, but for now it is cheaper to rent three copies of the program that week than to set up services all year round.
+
+## Practice
+
+In the exercises you will tell the two styles apart, count the modules and layers a change touches, look for whoever skips an entrance and choose one or the other depending on the case.

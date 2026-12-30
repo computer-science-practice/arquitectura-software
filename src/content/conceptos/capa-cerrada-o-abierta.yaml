@@ -1,0 +1,6 @@
+nombre: { es: "Capa cerrada y capa abierta", en: "Closed layer and open layer" }
+tipo: definicion
+definicion:
+  es: "Una capa cerrada no se puede saltar; una abierta, sí."
+  en: "A closed layer cannot be skipped; an open one can."
+relacionados: [monolito-en-capas]

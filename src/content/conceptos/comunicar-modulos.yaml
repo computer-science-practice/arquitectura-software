@@ -1,0 +1,6 @@
+nombre: { es: "Comunicar módulos", en: "Communicating modules" }
+tipo: metodo
+definicion:
+  es: "Llamando a la entrada del otro o anunciando un suceso a un intermediario."
+  en: "Calling the other's entrance or announcing an event to a go-between."
+relacionados: [entrada-de-un-modulo, monolito-modular]

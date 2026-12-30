@@ -1,0 +1,9 @@
+nombre: { es: "Cada módulo, sus tablas", en: "Each module, its own tables" }
+tipo: regla
+definicion:
+  es: "Un módulo solo lee y escribe sus tablas; lo de otros lo pide por su entrada."
+  en: "A module only reads and writes its own tables; it asks for others' data through their entrance."
+relacionados: [entrada-de-un-modulo, monolito-modular]
+errores:
+  - es: "Unir en una consulta las tablas de dos módulos."
+    en: "Joining two modules' tables in one query."

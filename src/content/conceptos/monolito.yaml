@@ -1,0 +1,9 @@
+nombre: { es: "Monolito", en: "Monolith" }
+tipo: definicion
+definicion:
+  es: "Sistema que se despliega como un solo programa."
+  en: "A system deployed as a single program."
+relacionados: [quantum-de-arquitectura, bola-de-barro, monolito-en-capas, monolito-modular]
+errores:
+  - es: "Creer que es siempre malo: es sencillo y barato."
+    en: "Believing it is always bad: it is simple and cheap."

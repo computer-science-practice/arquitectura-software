@@ -1,0 +1,6 @@
+nombre: { es: "Entrada de un módulo", en: "Entrance of a module" }
+tipo: definicion
+definicion:
+  es: "Las pocas clases o interfaces públicas que los demás pueden usar."
+  en: "The few public classes or interfaces the others can use."
+relacionados: [monolito-modular, proteger-los-modulos]

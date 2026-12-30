@@ -1,0 +1,10 @@
+nombre: { es: "Capas de paso", en: "Pass-through layers" }
+tipo: definicion
+definicion:
+  es: "Capas que solo entregan la petición a la siguiente, sin hacer nada con ella."
+  en: "Layers that just hand the request to the next one, doing nothing with it."
+alias: { es: ["Sumidero", "sinkhole"], en: ["Sinkhole"] }
+relacionados: [monolito-en-capas, capa-cerrada-o-abierta]
+errores:
+  - es: "Preocuparse porque pase alguna vez: solo importa si pasa casi siempre."
+    en: "Worrying because it happens sometimes: it only matters if it happens almost always."

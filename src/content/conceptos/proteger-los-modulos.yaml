@@ -1,0 +1,6 @@
+nombre: { es: "Proteger los módulos", en: "Protecting the modules" }
+tipo: metodo
+definicion:
+  es: "Visibilidad del lenguaje, funciones de aptitud y pocas llamadas entre módulos."
+  en: "Language visibility, fitness functions and few calls between modules."
+relacionados: [funcion-de-aptitud, entrada-de-un-modulo, bola-de-barro]
