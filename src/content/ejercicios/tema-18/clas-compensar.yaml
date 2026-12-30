@@ -1,0 +1,62 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- compensacion
+enunciado:
+  es: Une cada paso con su compensación.
+  en: Match each step with its compensation.
+grupos:
+- id: sue
+  nombre:
+    es: Soltar
+    en: Release
+- id: dev
+  nombre:
+    es: Devolver
+    en: Return
+- id: per
+  nombre:
+    es: Pedir perdón
+    en: Apologise
+elementos:
+- texto:
+    es: Apartar un libro
+    en: Setting a book aside
+  grupo: sue
+  porque:
+    es: Otro puede llevárselo.
+    en: Someone else can take it.
+- texto:
+    es: Guardar una habitación
+    en: Holding a room
+  grupo: sue
+  porque:
+    es: Vuelve a estar libre.
+    en: It is free again.
+- texto:
+    es: Mandar un SMS
+    en: Sending a text message
+  grupo: per
+  porque:
+    es: No se puede desenviar.
+    en: It cannot be unsent.
+- texto:
+    es: Gastar 200 puntos
+    en: Spending 200 points
+  grupo: dev
+  porque:
+    es: Vuelven a la cuenta.
+    en: They go back to the account.
+- texto:
+    es: Cobrar 40 €
+    en: Charging €40
+  grupo: dev
+  porque:
+    es: Se devuelven.
+    en: They are refunded.
+pistas:
+- es: ¿Qué deja las cosas razonablemente bien?
+  en: What leaves things reasonably right?
+explicacion:
+  es: Cuanto más difícil de compensar, más tarde debe ir.
+  en: The harder to compensate, the later it should go.

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- estado-de-la-saga
+- bandeja-de-salida
+enunciado:
+  es: Un director guarda "paso 2 pedido" en su base y después manda la orden por una cola. Si se apaga
+    entre las dos cosas y **nunca vuelve a mirar** las sagas a medias, ¿qué pasa?
+  en: A director stores "step 2 requested" in its database and then sends the order through a queue. If
+    it goes off between the two and **never looks again** at half-done sagas, what happens?
+opciones:
+- texto:
+    es: El paso 2 se hace dos veces
+    en: Step 2 is done twice
+  porque:
+    es: No se hace ninguna.
+    en: It is not done at all.
+- texto:
+    es: La cola lo recuerda por él
+    en: The queue remembers it on its behalf
+  porque:
+    es: No le llegó nada.
+    en: Nothing reached it.
+- texto:
+    es: La saga se queda parada para siempre
+    en: The saga stays stuck forever
+  correcta: true
+  porque:
+    es: Consta como pedido, pero nadie lo recibió.
+    en: It is down as requested, but nobody received it.
+- texto:
+    es: El servicio del paso 2 lo pregunta
+    en: The step 2 service asks about it
+  porque:
+    es: No sabe que existe.
+    en: It does not know it exists.
+pistas:
+- es: Es el hueco entre guardar y publicar.
+  en: It is the gap between storing and publishing.
+explicacion:
+  es: Se guarda la orden en la bandeja de salida, o se buscan las paradas al arrancar.
+  en: Store the order in the outbox, or look for stuck ones on starting.

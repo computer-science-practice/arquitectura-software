@@ -1,0 +1,59 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- compensacion
+- saga-a-la-vista
+enunciado:
+  es: ¿Es una buena compensación?
+  en: Is it a good compensation?
+grupos:
+- id: bue
+  nombre:
+    es: Buena
+    en: Good
+- id: mal
+  nombre:
+    es: Mala
+    en: Bad
+elementos:
+- texto:
+    es: Para deshacer "sumar 5", escribir el valor que había antes
+    en: To undo "add 5", writing the previous value
+  grupo: mal
+  porque:
+    es: Pisa los cambios de otros.
+    en: It overwrites others' changes.
+- texto:
+    es: Borrar la factura emitida, como si no hubiera existido
+    en: Deleting an issued invoice, as if it had never existed
+  grupo: mal
+  porque:
+    es: Ya la tiene el cliente.
+    en: The customer already has it.
+- texto:
+    es: Restar 5, sin nada que reconozca la repetición
+    en: Subtracting 5, with nothing to recognise a repeat
+  grupo: mal
+  porque:
+    es: Podría restar 10.
+    en: It might subtract 10.
+- texto:
+    es: Emitir una factura que anula la anterior
+    en: Issuing an invoice that cancels the previous one
+  grupo: bue
+  porque:
+    es: Queda la historia.
+    en: The history remains.
+- texto:
+    es: Para deshacer "sumar 5", restar 5 con el número de operación
+    en: To undo "add 5", subtracting 5 with the operation number
+  grupo: bue
+  porque:
+    es: Respeta lo de los demás.
+    en: It respects others' changes.
+pistas:
+- es: ¿Aguanta repetirse y que otros cambien cosas?
+  en: Does it survive repeats and others' changes?
+explicacion:
+  es: Una compensación es una operación del negocio, no un "deshacer".
+  en: A compensation is a business operation, not an "undo".

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- compensacion
+- saga
+enunciado:
+  es: Una saga alquila un local, contrata la luz **a nombre de ese local** y falla al cobrar. ¿Por qué
+    se compensa primero la luz?
+  en: A saga rents premises, sets up electricity **in the name of those premises** and fails to charge.
+    Why is the electricity compensated first?
+opciones:
+- texto:
+    es: Porque es el servicio más rápido
+    en: Because it is the fastest service
+  porque:
+    es: Tampoco la velocidad.
+    en: Nor does speed.
+- texto:
+    es: Porque la luz depende del local
+    en: Because the electricity depends on the premises
+  correcta: true
+  porque:
+    es: Sin local, quizá ya no se pueda dar de baja.
+    en: Without the premises, it may no longer be possible to cancel it.
+- texto:
+    es: Porque la luz es más barata
+    en: Because electricity is cheaper
+  porque:
+    es: El precio no manda.
+    en: Price does not rule.
+- texto:
+    es: Porque el local no necesita compensación
+    en: Because the premises need no compensation
+  porque:
+    es: También la necesita.
+    en: They need one too.
+pistas:
+- es: ¿Qué paso se apoya en el otro?
+  en: Which step leans on the other?
+explicacion:
+  es: Por eso se va del último al primero.
+  en: That is why you go from last to first.

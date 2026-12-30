@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- dos-fases
+enunciado:
+  es: En una confirmación en dos fases, los tres servicios han dicho "sí" y el coordinador se cae antes
+    de dar la orden. ¿Qué puede hacer un servicio por su cuenta?
+  en: In a two-phase commit, the three services have said "yes" and the coordinator goes down before giving
+    the order. What can a service do on its own?
+opciones:
+- texto:
+    es: Esperar, con sus datos bloqueados
+    en: Wait, with its data locked
+  correcta: true
+  porque:
+    es: No sabe qué se ha dicho a los demás.
+    en: It does not know what the others were told.
+- texto:
+    es: 'Confirmar: todos dijeron que sí'
+    en: 'Commit: they all said yes'
+  porque:
+    es: Eso no lo sabe.
+    en: It does not know that.
+- texto:
+    es: Compensar
+    en: Compensate
+  porque:
+    es: Aún no ha confirmado nada.
+    en: It has committed nothing yet.
+- texto:
+    es: 'Deshacer: ha pasado un rato'
+    en: 'Undo: a while has passed'
+  porque:
+    es: Quizá otro ya haya recibido la orden de confirmar.
+    en: Another may already have been told to commit.
+pistas:
+- es: ¿Qué prometió al decir "sí"?
+  en: What did it promise by saying "yes"?
+explicacion:
+  es: Ese es el precio de prometer.
+  en: That is the price of promising.

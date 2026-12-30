@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- orden-de-los-pasos
+enunciado:
+  es: Una saga tiene dos pasos que pueden fallar antes del cobro. A falla el 30 % de las veces y su vuelta
+    atrás cuesta 1 €. B falla el 2 % y la suya cuesta 5 €. Son independientes. ¿Qué orden gasta menos
+    en compensaciones por fallos de estos dos?
+  en: A saga has two steps that can fail before the charge. A fails 30% of the time and undoing it costs
+    €1. B fails 2% and undoing it costs €5. They are independent. Which order spends less on compensations
+    caused by these two failing?
+opciones:
+- texto:
+    es: Depende de cuánto valga el cobro
+    en: It depends on how much the charge is
+  porque:
+    es: Aún no se ha cobrado.
+    en: Nothing has been charged yet.
+- texto:
+    es: B y después A
+    en: B and then A
+  porque:
+    es: 'Se compensa B si falla A: 0,98 · 0,30 · 5 € = 1,47 €.'
+    en: 'B is compensated if A fails: 0,98 · 0,30 · €5 = €1,47.'
+- texto:
+    es: 'Da lo mismo: se hacen los dos'
+    en: 'No difference: both are done'
+  porque:
+    es: Solo se compensa el primero.
+    en: Only the first is compensated.
+- texto:
+    es: A y después B
+    en: A and then B
+  correcta: true
+  porque:
+    es: 'Solo se compensa A si falla B: 0,70 · 0,02 · 1 € = 1,4 céntimos.'
+    en: 'A is compensated only if B fails: 0,70 · 0,02 · €1 = 1,4 cents.'
+pistas:
+- es: Se compensa el primero cuando falla el segundo.
+  en: The first is compensated when the second fails.
+explicacion:
+  es: Primero lo que más falla y menos cuesta deshacer.
+  en: First what fails most and costs least to undo.

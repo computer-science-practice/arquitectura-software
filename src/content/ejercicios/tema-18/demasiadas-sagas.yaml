@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- saga-no
+enunciado:
+  es: En un sistema, 14 de cada 20 cambios necesitan una saga entre Clientes y Direcciones. ¿Qué indica?
+  en: In a system, 14 out of 20 changes need a saga between Customers and Addresses. What does it suggest?
+opciones:
+- texto:
+    es: Que quizá deberían ser un solo servicio
+    en: That they should perhaps be one service
+  correcta: true
+  porque:
+    es: Cambian juntos casi siempre.
+    en: They nearly always change together.
+- texto:
+    es: Que hay que dividirlos más
+    en: That they should be split further
+  porque:
+    es: Habría aún más sagas.
+    en: There would be even more sagas.
+- texto:
+    es: Que falta un director más rápido
+    en: That a faster director is missing
+  porque:
+    es: El problema es la frontera.
+    en: The problem is the boundary.
+- texto:
+    es: Que todo va bien
+    en: That all is well
+  porque:
+    es: Se paga de más en cada cambio.
+    en: Every change is overpaid.
+pistas:
+- es: ¿Quién cambia con quién?
+  en: Who changes with whom?
+explicacion:
+  es: Una transacción lo haría gratis.
+  en: A transaction would do it for free.

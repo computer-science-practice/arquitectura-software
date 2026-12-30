@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- estado-pendiente
+- saga-a-la-vista
+enunciado:
+  es: Un informe de un teatro da más entradas vendidas de las que se cobran. Cuenta también las que están
+    "guardadas". ¿Qué se corrige?
+  en: A theatre report shows more tickets sold than are charged. It also counts those "held". What is
+    corrected?
+opciones:
+- texto:
+    es: 'El informe: que sume solo las "vendidas"'
+    en: 'The report: add up only those "sold"'
+  correcta: true
+  porque:
+    es: Lo pendiente puede soltarse.
+    en: What is pending may be released.
+- texto:
+    es: 'Nada: ya cuadrará al cierre del año'
+    en: 'Nothing: it will add up by year end'
+  porque:
+    es: El informe de hoy engaña.
+    en: Today's report misleads.
+- texto:
+    es: 'El cobro: que se haga dos veces'
+    en: 'The charge: do it twice'
+  porque:
+    es: Eso no arregla la suma.
+    en: That does not fix the sum.
+- texto:
+    es: 'La saga: que guarde las entradas al final'
+    en: 'The saga: hold the tickets at the end'
+  porque:
+    es: Se vendería dos veces el mismo asiento.
+    en: The same seat would be sold twice.
+pistas:
+- es: ¿Qué quiere decir "guardada"?
+  en: What does "held" mean?
+explicacion:
+  es: Quien lee tiene que conocer los estados a medias.
+  en: Readers need to know the half-done states.

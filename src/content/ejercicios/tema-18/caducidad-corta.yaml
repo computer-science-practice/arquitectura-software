@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- estado-pendiente
+enunciado:
+  es: Un cine guarda los asientos **1 minuto** mientras se paga. Pagar cuesta unos 3. ¿Qué pasará?
+  en: A cinema holds seats for **1 minute** during payment. Paying takes about 3. What will happen?
+opciones:
+- texto:
+    es: Muchos perderán el asiento mientras pagan
+    en: Many will lose the seat while paying
+  correcta: true
+  porque:
+    es: La caducidad no da tiempo.
+    en: The expiry leaves no time.
+- texto:
+    es: Los asientos quedarán bloqueados siempre
+    en: Seats will be locked forever
+  porque:
+    es: Eso pasa sin caducidad.
+    en: That happens without an expiry.
+- texto:
+    es: Nada, si la web es rápida
+    en: Nothing, if the website is fast
+  porque:
+    es: Quien tarda es la persona.
+    en: The person is the slow one.
+- texto:
+    es: Se venderán más entradas
+    en: More tickets will be sold
+  porque:
+    es: Se perderán ventas.
+    en: Sales will be lost.
+pistas:
+- es: Compara los dos tiempos.
+  en: Compare the two times.
+explicacion:
+  es: Ni tan corta que eche a la gente ni tan larga que vacíe la sala.
+  en: Not so short that it throws people out, nor so long that it empties the room.

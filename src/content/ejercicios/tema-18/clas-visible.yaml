@@ -1,0 +1,59 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- saga-a-la-vista
+- estado-pendiente
+- saga-no
+enunciado:
+  es: Una tienda cuenta con sagas. ¿Qué remedio va mejor?
+  en: A shop uses sagas. Which remedy fits better?
+grupos:
+- id: pen
+  nombre:
+    es: Estado pendiente
+    en: Pending state
+- id: ord
+  nombre:
+    es: Cambiar el orden de los pasos
+    en: Changing the order of the steps
+- id: jun
+  nombre:
+    es: Juntar en una transacción
+    en: Merging into a transaction
+elementos:
+- texto:
+    es: Cada día se devuelven cien cobros porque no quedaba producto
+    en: A hundred charges a day are refunded because there was no product left
+  grupo: ord
+  porque:
+    es: El producto, antes que el cobro.
+    en: The product, before the charge.
+- texto:
+    es: Nunca, ni un instante, puede verse el cargo sin el abono; los dos están en servicios del mismo
+      equipo
+    en: Never, not for a moment, may the debit be seen without the credit; both are in services of the
+      same team
+  grupo: jun
+  porque:
+    es: Solo una transacción lo esconde.
+    en: Only a transaction hides it.
+- texto:
+    es: Se manda "pedido confirmado" y a veces hay que desmentirlo
+    en: '"Order confirmed" is sent and sometimes has to be denied'
+  grupo: ord
+  porque:
+    es: El aviso, al final.
+    en: The notice, last.
+- texto:
+    es: Otra persona ve un vale gastado que quizá vuelva
+    en: Another person sees a used voucher that may come back
+  grupo: pen
+  porque:
+    es: Que ponga "en uso".
+    en: Let it say "in use".
+pistas:
+- es: ¿Basta con avisar, con ordenar o no puede verse nunca?
+  en: Is labelling enough, or ordering, or must it never be seen?
+explicacion:
+  es: Si no se admite ni un instante, la saga no sirve.
+  en: If not even a moment is acceptable, a saga will not do.

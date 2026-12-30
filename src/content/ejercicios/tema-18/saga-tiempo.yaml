@@ -1,0 +1,23 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- saga-a-la-vista
+- estado-pendiente
+enunciado:
+  es: De cada 200 compras de un festival, 60 se abandonan y retienen la entrada los 15 minutos completos.
+    Las otras 140 la retienen 3. ¿Cuántos **minutos de entrada retenida** suman las 200?
+  en: Out of every 200 festival purchases, 60 are abandoned and hold the ticket for the full 15 minutes.
+    The other 140 hold it for 3. How many **ticket-holding minutes** do the 200 add up to?
+respuestas:
+  es:
+  - '1320'
+  en:
+  - '1320'
+pistas:
+- es: Suma los dos grupos.
+  en: Add up both groups.
+explicacion:
+  es: '60 · 15 + 140 · 3 = 900 + 420 = 1320. Dos tercios los gastan quienes no compran: quizá convenga
+    una caducidad menor.'
+  en: '60 · 15 + 140 · 3 = 900 + 420 = 1320. Two thirds are spent by those who do not buy: a shorter expiry
+    may be worthwhile.'

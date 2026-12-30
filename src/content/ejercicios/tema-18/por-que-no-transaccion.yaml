@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- transaccion-repartida
+enunciado:
+  es: Un cambio toca los datos de tres servicios. ¿Por qué no basta una transacción normal?
+  en: A change touches three services' data. Why is an ordinary transaction not enough?
+opciones:
+- texto:
+    es: Porque tres es impar
+    en: Because three is odd
+  porque:
+    es: El número da igual.
+    en: The number does not matter.
+- texto:
+    es: Porque las transacciones son lentas
+    en: Because transactions are slow
+  porque:
+    es: No es eso.
+    en: That is not it.
+- texto:
+    es: Porque solo sirven para leer
+    en: Because they are only for reading
+  porque:
+    es: Sirven sobre todo para escribir.
+    en: They are mainly for writing.
+- texto:
+    es: Porque solo llega a su propia base de datos
+    en: Because it only reaches its own database
+  correcta: true
+  porque:
+    es: Hay tres.
+    en: There are three.
+pistas:
+- es: ¿Dónde están los datos?
+  en: Where is the data?
+explicacion:
+  es: Ninguna base de datos manda en las otras.
+  en: No database rules the others.

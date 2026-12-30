@@ -1,0 +1,48 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- compensacion
+- saga
+enunciado:
+  es: 'Una amiga dice: "Compensar es lo mismo que deshacer una transacción". Explícale la diferencia con
+    un ejemplo.'
+  en: 'A friend says: "Compensating is the same as undoing a transaction". Explain the difference to them
+    with an example.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 40
+  max: 90
+criterios:
+- es: Dice que al deshacer una transacción no queda rastro
+  en: It says undoing a transaction leaves no trace
+- es: Dice que compensar es otra operación
+  en: It says compensating is another operation
+- es: Pone un ejemplo
+  en: It gives an example
+ejemplo:
+  es: 'No es lo mismo. Al deshacer una transacción, es como si nada hubiera pasado, y nadie ha visto nada.
+
+
+    En una saga, el paso ya está hecho y otros lo han podido ver. Compensar es hacer otra operación que
+    arregla el efecto.
+
+
+    Por ejemplo, si te cobro 30 € y falla la entrega, te los devuelvo. En tu cuenta verás dos apuntes,
+    el cobro y la devolución. Durante un rato has tenido 30 € menos.'
+  en: 'It is not the same. When a transaction is undone, it is as if nothing had happened, and nobody
+    has seen anything.
+
+
+    In a saga, the step is already done and others may have seen it. Compensating means doing another
+    operation that repairs the effect.
+
+
+    For instance, if I charge you €30 and the delivery fails, I refund it. Your account will show two
+    entries, the charge and the refund. For a while you had €30 less.'
+pistas:
+- es: ¿Qué se ve en la cuenta del banco?
+  en: What does the bank account show?
+explicacion:
+  es: Compensar arregla; no borra.
+  en: Compensating repairs; it does not erase.

@@ -1,0 +1,64 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- paso-sin-vuelta
+- estado-de-la-saga
+- compensacion-que-falla
+enunciado:
+  es: El cobro es el paso sin vuelta. ¿Qué hace el director?
+  en: The charge is the point of no return. What does the director do?
+grupos:
+- id: com
+  nombre:
+    es: Compensar
+    en: Compensate
+- id: rep
+  nombre:
+    es: Repetir el mismo paso
+    en: Repeat the same step
+- id: per
+  nombre:
+    es: Avisar a una persona
+    en: Alert a person
+elementos:
+- texto:
+    es: El hotel contesta "completo", antes del cobro
+    en: The hotel answers "full", before the charge
+  grupo: com
+  porque:
+    es: Es un no claro.
+    en: It is a clear no.
+- texto:
+    es: Tras cobrar, el correo da un 503
+    en: After charging, email gives a 503
+  grupo: rep
+  porque:
+    es: Ya solo se avanza.
+    en: Only forward now.
+- texto:
+    es: El hotel no contesta a tiempo
+    en: The hotel does not answer in time
+  grupo: rep
+  porque:
+    es: 'No se sabe: se pregunta otra vez.'
+    en: 'Unknown: ask again.'
+- texto:
+    es: El banco contesta "saldo insuficiente"
+    en: The bank answers "insufficient funds"
+  grupo: com
+  porque:
+    es: El paso decisivo dice no.
+    en: The decisive step says no.
+- texto:
+    es: La devolución del cupón lleva 40 intentos fallidos
+    en: The coupon return has failed 40 times
+  grupo: per
+  porque:
+    es: Las máquinas no pueden.
+    en: The machines cannot.
+pistas:
+- es: Un "no" y un silencio no son lo mismo.
+  en: A "no" and silence are not the same.
+explicacion:
+  es: Compensar ante un silencio puede deshacer algo que salió bien.
+  en: Compensating on silence may undo something that worked.

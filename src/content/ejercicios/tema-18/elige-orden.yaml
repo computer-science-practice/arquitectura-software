@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- orden-de-los-pasos
+enunciado:
+  es: Una floristería tiene que cobrar, comprobar que hay flores (falla mucho) y mandar al repartidor
+    (difícil de parar). ¿Qué orden es mejor?
+  en: A florist has to charge, check there are flowers (often fails) and send the courier (hard to stop).
+    Which order is best?
+opciones:
+- texto:
+    es: Cobro, flores, repartidor
+    en: Charge, flowers, courier
+  porque:
+    es: Habría que devolver muchos cobros.
+    en: Many charges would have to be refunded.
+- texto:
+    es: Flores, repartidor, cobro
+    en: Flowers, courier, charge
+  porque:
+    es: Si no paga, el ramo ya va de camino.
+    en: If they do not pay, the bunch is already on its way.
+- texto:
+    es: Repartidor, cobro, flores
+    en: Courier, charge, flowers
+  porque:
+    es: Saldría sin flores y sin cobrar.
+    en: The courier would leave without flowers or payment.
+- texto:
+    es: Flores, cobro, repartidor
+    en: Flowers, charge, courier
+  correcta: true
+  porque:
+    es: Lo que falla, primero; lo que no se para, al final.
+    en: What fails first; what cannot be stopped last.
+pistas:
+- es: ¿Qué falla a menudo y qué no se puede parar?
+  en: What often fails, and what cannot be stopped?
+explicacion:
+  es: Cuanto antes falle, menos hay que deshacer.
+  en: The sooner it fails, the less there is to undo.

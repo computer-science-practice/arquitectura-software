@@ -1,0 +1,25 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- estado-pendiente
+- paso-sin-vuelta
+enunciado:
+  es: Ordena la compra bien hecha, con una reserva que caduca.
+  en: Put a well-made purchase in order, with a hold that expires.
+pasos:
+- es: Se guarda la entrada 10 minutos
+  en: The ticket is held for 10 minutes
+- es: La persona escribe su tarjeta
+  en: The person types in their card
+- es: El director comprueba que sigue guardada y alarga el plazo
+  en: The director checks it is still held and extends the time
+- es: Se cobra
+  en: It is charged
+- es: La entrada pasa a "vendida"
+  en: The ticket becomes "sold"
+pistas:
+- es: Asegurar antes de cobrar.
+  en: Secure before charging.
+explicacion:
+  es: Si había caducado, no se cobra y se avisa.
+  en: If it had expired, nothing is charged and the person is told.

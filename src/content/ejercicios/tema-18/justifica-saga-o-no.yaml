@@ -1,0 +1,78 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- saga-no
+- saga
+- saga-con-director
+- estado-pendiente
+enunciado:
+  es: 'Una cadena de gimnasios tiene Socios, Cuotas, Clases y Taquillas en cuatro servicios, de un mismo
+    equipo de cinco personas. Dar de alta a un socio toca los cuatro, y hoy se hace con llamadas seguidas:
+    cada semana quedan altas a medias. Unos quieren una saga con director; otros, juntar servicios. Decide,
+    explica por qué, di qué cambiaría tu decisión y cómo tratarías el cobro de la cuota, que se hace en
+    un banco externo.'
+  en: 'A gym chain has Members, Fees, Classes and Lockers in four services, all run by one team of five.
+    Signing up a member touches all four, and today it is done with calls in a row: every week some sign-ups
+    are left halfway. Some want a saga with a director; others, merging services. Decide, explain why,
+    say what would change your decision and how you would handle the fee charge, done by an external bank.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 120
+  max: 220
+criterios:
+- es: Toma una decisión clara
+  en: It makes a clear decision
+- es: 'La apoya en datos del caso: el equipo, los cambios que van juntos'
+  en: 'It backs it with facts from the case: the team, the changes that go together'
+- es: Reconoce el coste de lo elegido
+  en: It admits the cost of the choice
+- es: Dice qué haría cambiar la decisión
+  en: It says what would change the decision
+- es: Trata el cobro externo aparte, porque no cabe en la transacción
+  en: It handles the external charge separately, because it does not fit in the transaction
+ejemplo:
+  es: 'Juntaría Socios, Cuotas, Clases y Taquillas en un solo servicio, con cuatro módulos dentro. Los
+    lleva un equipo de cinco personas, y el alta los toca todos. No hay equipos que se estorben ni partes
+    que crezcan de manera distinta. Con una base de datos, el alta cabe en una transacción: o queda entera,
+    o no queda.
+
+
+    Una saga con director también lo arreglaría. Pero habría que escribir cuatro compensaciones, guardar
+    el estado y tratar lo que se ve a medias. Es mucho trabajo para sostener una frontera que no nos da
+    nada.
+
+
+    Pierdo poder publicar cada parte por su lado, y si el servicio se cae, se cae todo. Cambiaría de idea
+    si Clases pasara a otro equipo, o si tuviera mucha más carga que el resto.
+
+
+    El banco sigue fuera, y no cabe en ninguna transacción. Ahí sí hace falta una saga, pero pequeña.
+    Primero guardo el alta como "pendiente de pago", con una caducidad de una hora. Después cobro, con
+    un número de operación. Si el banco dice que no, la anulo y suelto la taquilla. Si no contesta, repito
+    con el mismo número. Cuando cobra, el alta pasa a "activa". El correo de bienvenida va al final.'
+  en: 'I would merge Members, Fees, Classes and Lockers into one service, with four modules inside. A
+    team of five runs them, and signing up touches them all. There are no teams in each other''s way and
+    no parts growing differently. With one database, the sign-up fits in a transaction: either all of
+    it stays, or none.
+
+
+    A saga with a director would fix it too. But we would have to write four compensations, store the
+    state and deal with what is seen half done. That is a lot of work to hold up a boundary that gives
+    us nothing.
+
+
+    I lose the ability to release each part on its own, and if the service goes down, everything does.
+    I would change my mind if Classes moved to another team, or if it had far more load than the rest.
+
+
+    The bank is still outside, and fits in no transaction. A saga is needed there, but a small one. First
+    I store the sign-up as "awaiting payment", with a one-hour expiry. Then I charge, with an operation
+    number. If the bank says no, I cancel it and release the locker. If it does not answer, I repeat with
+    the same number. When it charges, the sign-up becomes "active". The welcome email goes last.'
+pistas:
+- es: ¿Qué gana este equipo teniendo cuatro servicios?
+  en: What does this team gain from having four services?
+explicacion:
+  es: Primero se quita la frontera que sobra; después se hace la saga que quede.
+  en: First remove the unnecessary boundary; then write whatever saga is left.

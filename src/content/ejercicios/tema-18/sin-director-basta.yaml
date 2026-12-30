@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- saga-sin-director
+enunciado:
+  es: Al darse de baja un socio, Socios lo marca y Taquillas libera la suya. Son dos pasos y no fallan
+    casi nunca. ¿Qué basta?
+  en: When a member leaves, Members marks it and Lockers frees theirs. There are two steps and they hardly
+    ever fail. What is enough?
+opciones:
+- texto:
+    es: Confirmación en dos fases
+    en: Two-phase commit
+  porque:
+    es: Bloquea para nada.
+    en: It locks for nothing.
+- texto:
+    es: Un director con su tabla de estados, su panel y sus avisos
+    en: A director with its state table, panel and alerts
+  porque:
+    es: Mucho para dos pasos.
+    en: A lot for two steps.
+- texto:
+    es: Un evento "socio dado de baja" y que Taquillas reaccione
+    en: A "member left" event, with Lockers reacting
+  correcta: true
+  porque:
+    es: Dos pasos, sin nadie al cargo.
+    en: Two steps, with nobody in charge.
+- texto:
+    es: Juntar los dos servicios en una base común
+    en: Merging both into a shared database
+  porque:
+    es: No hace falta para esto.
+    en: Not needed for this.
+pistas:
+- es: ¿Cuántos pasos hay que seguir?
+  en: How many steps are there to follow?
+explicacion:
+  es: Lo más sencillo que funcione.
+  en: The simplest thing that works.

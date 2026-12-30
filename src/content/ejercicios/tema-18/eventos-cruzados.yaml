@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- saga-sin-director
+enunciado:
+  es: En una saga sin director, Almacén escucha "pago hecho" y "pago rechazado". Alguien añade un paso
+    de Fraude entre los dos servicios. ¿Qué pasa si solo cambia Fraude?
+  en: In a saga without a director, Warehouse listens for "payment made" and "payment rejected". Someone
+    adds a Fraud step between the two services. What happens if only Fraud changes?
+opciones:
+- texto:
+    es: Almacén sigue sin esperar a Fraude
+    en: Warehouse still does not wait for Fraud
+  correcta: true
+  porque:
+    es: Reacciona a "pago hecho", como antes.
+    en: It reacts to "payment made", as before.
+- texto:
+    es: Todo se adapta solo, porque nadie manda
+    en: Everything adapts by itself, as nobody is in charge
+  porque:
+    es: El orden está escrito en quién escucha a quién.
+    en: The order is written in who listens to whom.
+- texto:
+    es: Pagos deja de funcionar
+    en: Payments stops working
+  porque:
+    es: No ha cambiado.
+    en: It has not changed.
+- texto:
+    es: Fraude se convierte en director
+    en: Fraud becomes the director
+  porque:
+    es: Solo escucha.
+    en: It only listens.
+pistas:
+- es: ¿Qué evento espera Almacén?
+  en: Which event is Warehouse waiting for?
+explicacion:
+  es: Añadir quien escuche es fácil; añadir un paso en medio, no.
+  en: Adding a listener is easy; adding a step in the middle is not.

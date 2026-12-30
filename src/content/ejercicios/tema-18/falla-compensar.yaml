@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- compensacion-que-falla
+enunciado:
+  es: Una compensación falla una vez tras otra. ¿Qué se hace al final?
+  en: A compensation fails time after time. What is done in the end?
+opciones:
+- texto:
+    es: Dar la compra por buena
+    en: Take the purchase as good
+  porque:
+    es: No se ha pagado.
+    en: It has not been paid.
+- texto:
+    es: Compensar la compensación
+    en: Compensate the compensation
+  porque:
+    es: No se acabaría nunca.
+    en: It would never end.
+- texto:
+    es: Borrar la saga
+    en: Delete the saga
+  porque:
+    es: Nadie sabría que quedó a medias.
+    en: Nobody would know it was left halfway.
+- texto:
+    es: Avisar a una persona
+    en: Alert a person
+  correcta: true
+  porque:
+    es: Alguien tiene que arreglarlo.
+    en: Someone has to fix it.
+pistas:
+- es: Las máquinas ya lo han intentado.
+  en: The machines have already tried.
+explicacion:
+  es: Primero se reintenta; después, una persona.
+  en: First it is retried; then, a person.

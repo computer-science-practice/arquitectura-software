@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- orden-de-los-pasos
+enunciado:
+  es: ¿Qué paso conviene dejar para el **final** de la saga?
+  en: Which step should be left for the **end** of the saga?
+opciones:
+- texto:
+    es: Comprobar los datos
+    en: Checking the data
+  porque:
+    es: Puede fallar pronto y sin coste.
+    en: It can fail early at no cost.
+- texto:
+    es: Reservar la mesa
+    en: Booking the table
+  porque:
+    es: Se suelta con facilidad.
+    en: It is easily released.
+- texto:
+    es: Mandar el correo
+    en: Sending the email
+  correcta: true
+  porque:
+    es: No se puede "desenviar".
+    en: It cannot be "unsent".
+- texto:
+    es: Apartar el producto
+    en: Setting the product aside
+  porque:
+    es: Se vuelve a poner en venta.
+    en: It goes back on sale.
+pistas:
+- es: ¿Cuál no se puede deshacer?
+  en: Which cannot be undone?
+explicacion:
+  es: Lo que no tiene vuelta, cuando ya no pueda fallar lo demás.
+  en: What has no return, when nothing else can fail.

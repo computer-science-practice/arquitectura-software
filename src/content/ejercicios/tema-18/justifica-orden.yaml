@@ -1,0 +1,66 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- orden-de-los-pasos
+- paso-sin-vuelta
+- compensacion
+enunciado:
+  es: 'Una web vende cursos con una saga: 1) manda el correo de bienvenida, 2) cobra, 3) guarda la plaza.
+    Hay quejas de gente que ha pagado y no tiene plaza, y de otra que recibe la bienvenida sin haber pagado.
+    Propón otro orden, di cuál es el paso sin vuelta y qué se hace si falla cada paso.'
+  en: 'A website sells courses with a saga: 1) send the welcome email, 2) charge, 3) hold the place. There
+    are complaints from people who paid and have no place, and from others who get the welcome without
+    paying. Propose another order, say which is the point of no return and what is done if each step fails.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 70
+  max: 140
+criterios:
+- es: Pone la plaza antes que el cobro
+  en: It puts the place before the charge
+- es: Pone el correo al final
+  en: It puts the email last
+- es: Señala el cobro como paso sin vuelta
+  en: It points to the charge as the point of no return
+- es: Dice qué se hace si falla cada paso
+  en: It says what is done if each step fails
+ejemplo:
+  es: 'El orden sería: guardar la plaza, cobrar y mandar el correo.
+
+
+    La plaza va primero porque puede no haber, y es fácil de soltar. Si no hay, se avisa y ya está: no
+    se ha cobrado nada. La guardaría como pendiente, con una caducidad de 15 minutos.
+
+
+    El cobro es el paso sin vuelta. Si el banco dice que no, se compensa soltando la plaza. Si no contesta,
+    no doy nada por hecho: repito con el mismo número de compra.
+
+
+    Una vez cobrado, solo se avanza. Se marca la plaza como ocupada y se manda el correo. Si el correo
+    falla, se reintenta hasta que salga. No se devuelve el dinero por eso.
+
+
+    Así nadie paga sin plaza, y nadie recibe la bienvenida sin haber pagado.'
+  en: 'The order would be: hold the place, charge and send the email.
+
+
+    The place goes first because there may be none, and it is easy to release. If there is none, we say
+    so and that is it: nothing has been charged. I would hold it as pending, with a 15-minute expiry.
+
+
+    The charge is the point of no return. If the bank says no, we compensate by releasing the place. If
+    it does not answer, I take nothing for granted: I repeat with the same purchase number.
+
+
+    Once charged, we only go forward. The place is marked as taken and the email is sent. If the email
+    fails, it is retried until it goes out. We do not refund the money for that.
+
+
+    This way nobody pays without a place, and nobody gets the welcome without having paid.'
+pistas:
+- es: ¿Qué puede fallar y qué no se puede deshacer?
+  en: What can fail, and what cannot be undone?
+explicacion:
+  es: El orden evita más problemas que las compensaciones.
+  en: The order avoids more problems than the compensations.

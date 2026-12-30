@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- compensacion
+- estado-de-la-saga
+enunciado:
+  es: Una saga pide una grúa. ¿Con qué respuesta se puede compensar **enseguida**, sin averiguar nada
+    más?
+  en: A saga requests a crane. With which answer can it compensate **at once**, without finding out anything
+    else?
+opciones:
+- texto:
+    es: '500: fallo interno'
+    en: '500: internal failure'
+  porque:
+    es: Pudo fallar después de apuntarla.
+    en: It may have failed after noting it.
+- texto:
+    es: 'Ninguna: venció el tiempo límite'
+    en: 'None: the timeout expired'
+  porque:
+    es: Quizá la grúa esté pedida.
+    en: The crane may be booked.
+- texto:
+    es: '"No queda ninguna libre"'
+    en: '"None are available"'
+  correcta: true
+  porque:
+    es: Es un no claro.
+    en: It is a clear no.
+- texto:
+    es: '503: vuelve a probar dentro de un minuto'
+    en: '503: try again in a minute'
+  porque:
+    es: Conviene probar otra vez.
+    en: It is worth trying again.
+pistas:
+- es: ¿Cuál no deja dudas?
+  en: Which leaves no doubt?
+explicacion:
+  es: Ante la duda, se repite con el mismo número.
+  en: When in doubt, repeat with the same number.

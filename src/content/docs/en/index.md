@@ -55,7 +55,7 @@ Each topic builds on the previous ones, so it is best to follow the order.
 15. [Hexagonal architecture and business logic](temario/tema-15/) · [summary](resumen/tema-15/) · [exercises](ejercicios/tema-15/) · [exam](ejercicios/tema-15/examen/)
 16. [Direct calls: REST, gRPC and what to do when something fails](temario/tema-16/) · [summary](resumen/tema-16/) · [exercises](ejercicios/tema-16/) · [exam](ejercicios/tema-16/examen/)
 17. [Messages and queues](temario/tema-17/) · [summary](resumen/tema-17/) · [exercises](ejercicios/tema-17/) · [exam](ejercicios/tema-17/examen/)
-18. Distributed transactions: sagas
+18. [Distributed transactions: sagas](temario/tema-18/) · [summary](resumen/tema-18/) · [exercises](ejercicios/tema-18/) · [exam](ejercicios/tema-18/examen/)
 19. Storing the events
 20. Queries across services and CQRS
 21. The entry gateway and security

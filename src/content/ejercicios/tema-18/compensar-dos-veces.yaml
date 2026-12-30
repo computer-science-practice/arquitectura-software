@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- compensacion
+- operacion-repetible
+- estado-de-la-saga
+enunciado:
+  es: El director ordena "devolver 25 €", se apaga y, al volver, lo ordena otra vez. ¿Qué evita devolver
+    50 €?
+  en: The director orders "refund €25", goes off and, on returning, orders it again. What prevents refunding
+    €50?
+opciones:
+- texto:
+    es: Que el director no guarde su estado
+    en: The director not storing its state
+  porque:
+    es: Entonces no volvería a nada.
+    en: Then it would not resume anything.
+- texto:
+    es: Que se devuelva la mitad cada vez
+    en: Refunding half each time
+  porque:
+    es: No se sabe cuántas habrá.
+    en: You cannot tell how many there will be.
+- texto:
+    es: Que la devolución vaya la primera
+    en: The refund going first
+  porque:
+    es: El orden no evita repetir.
+    en: The order does not prevent repeats.
+- texto:
+    es: Que la compensación lleve el número de compra
+    en: The compensation carrying the purchase number
+  correcta: true
+  porque:
+    es: Pagos reconoce la repetida.
+    en: Payments recognises the repeat.
+pistas:
+- es: Las compensaciones también se repiten.
+  en: Compensations get repeated too.
+explicacion:
+  es: Igual que los pasos normales.
+  en: Just like ordinary steps.

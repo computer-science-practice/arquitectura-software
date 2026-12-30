@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- saga-no
+enunciado:
+  es: Pedidos y Líneas de pedido son dos servicios, y cada pedido es una saga entre los dos. Un compañero
+    quiere mejorar el director. ¿Qué le propones?
+  en: Orders and Order lines are two services, and every order is a saga between them. A colleague wants
+    to improve the director. What do you propose?
+opciones:
+- texto:
+    es: Pasar a una saga sin director
+    en: Moving to a saga without a director
+  porque:
+    es: Seguiría siendo una saga.
+    en: It would still be a saga.
+- texto:
+    es: Usar las dos fases
+    en: Using two phases
+  porque:
+    es: Bloquea y no arregla la frontera.
+    en: It locks and does not fix the boundary.
+- texto:
+    es: Guardar las líneas en los dos servicios, por si acaso
+    en: Storing the lines in both services, just in case
+  porque:
+    es: Habría que igualarlas.
+    en: They would have to be kept equal.
+- texto:
+    es: 'Juntarlos: un pedido y sus líneas caben en una transacción'
+    en: 'Merging them: an order and its lines fit in a transaction'
+  correcta: true
+  porque:
+    es: Forman un agregado.
+    en: They form an aggregate.
+pistas:
+- es: ¿Puede haber líneas sin pedido?
+  en: Can there be lines without an order?
+explicacion:
+  es: La mejor saga es la que no hace falta.
+  en: The best saga is the one you do not need.

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- estado-de-la-saga
+- operacion-repetible
+- paso-sin-vuelta
+enunciado:
+  es: El cobro no contesta y vence el tiempo límite. ¿Qué hace el director?
+  en: The charge does not answer and the timeout expires. What does the director do?
+opciones:
+- texto:
+    es: Repetirlo con el mismo número de compra
+    en: Repeat it with the same purchase number
+  correcta: true
+  porque:
+    es: Así sabrá si se cobró, sin cobrar dos veces.
+    en: That way it learns whether it was charged, without charging twice.
+- texto:
+    es: Dar la compra por pagada
+    en: Take the purchase as paid
+  porque:
+    es: Quizá no se cobró.
+    en: Maybe it was not charged.
+- texto:
+    es: Repetirlo con un número nuevo
+    en: Repeat it with a new number
+  porque:
+    es: Podría cobrar dos veces.
+    en: It might charge twice.
+- texto:
+    es: 'Compensar: seguro que no se ha cobrado'
+    en: 'Compensate: surely it was not charged'
+  porque:
+    es: Quizá sí, y se habría quedado sin billete.
+    en: Maybe it was, and they would be left without a ticket.
+pistas:
+- es: '"No sé" no es ni sí ni no.'
+  en: '"I don''t know" is neither yes nor no.'
+explicacion:
+  es: Primero saber; después decidir.
+  en: First find out; then decide.

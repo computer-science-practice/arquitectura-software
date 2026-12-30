@@ -1,0 +1,26 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- saga
+- paso-sin-vuelta
+- compensacion
+enunciado:
+  es: Vas a diseñar una saga. Ordena el trabajo.
+  en: You are going to design a saga. Put the work in order.
+pasos:
+- es: Comprobar que de verdad hacen falta varios servicios
+  en: Check that several services are really needed
+- es: Escribir los pasos que hay que dar
+  en: Write down the steps to take
+- es: Elegir cuál es el paso sin vuelta
+  en: Choose the point of no return
+- es: Dar a cada paso anterior su compensación
+  en: Give each earlier step its compensation
+- es: Apagar el director en cada punto y ver que se recupera
+  en: Switch the director off at each point and see it recover
+pistas:
+- es: Sin saber el paso sin vuelta no se sabe qué compensar.
+  en: Without the point of no return you cannot tell what to compensate.
+explicacion:
+  es: Lo primero puede ahorrar todo lo demás.
+  en: The first may save all the rest.

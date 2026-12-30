@@ -1,0 +1,52 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- dos-fases
+- saga
+enunciado:
+  es: ¿Saga o confirmación en dos fases?
+  en: Saga or two-phase commit?
+grupos:
+- id: sag
+  nombre:
+    es: Saga
+    en: Saga
+- id: dos
+  nombre:
+    es: Dos fases
+    en: Two phases
+elementos:
+- texto:
+    es: Todos tienen que decir "puedo" antes de que nadie confirme
+    en: Everyone must say "I can" before anyone commits
+  grupo: dos
+  porque:
+    es: Es la primera fase.
+    en: That is the first phase.
+- texto:
+    es: Se puede ver algo a medias
+    en: Something half done can be seen
+  grupo: sag
+  porque:
+    es: Los pasos ya son visibles.
+    en: The steps are already visible.
+- texto:
+    es: Cada paso queda confirmado nada más hacerse
+    en: Each step is committed as soon as it is done
+  grupo: sag
+  porque:
+    es: Por eso se compensa.
+    en: That is why it is compensated.
+- texto:
+    es: Los datos se bloquean mientras se decide
+    en: Data is locked while deciding
+  grupo: dos
+  porque:
+    es: Nadie los puede tocar.
+    en: Nobody can touch it.
+pistas:
+- es: Bloquear o compensar.
+  en: Lock or compensate.
+explicacion:
+  es: Una esconde y bloquea; la otra enseña y no bloquea.
+  en: One hides and locks; the other shows and does not lock.

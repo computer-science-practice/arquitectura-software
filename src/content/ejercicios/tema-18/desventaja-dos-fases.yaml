@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- dos-fases
+enunciado:
+  es: ¿Qué pega tiene la confirmación en dos fases?
+  en: What is the drawback of two-phase commit?
+opciones:
+- texto:
+    es: Deja ver datos a medias
+    en: It lets half-done data be seen
+  porque:
+    es: 'Al revés: los bloquea.'
+    en: 'On the contrary: it locks them.'
+- texto:
+    es: Necesita muchas compensaciones
+    en: It needs many compensations
+  porque:
+    es: 'No: se deshace como una transacción.'
+    en: 'No: it is undone like a transaction.'
+- texto:
+    es: Bloquea los datos mientras espera
+    en: It locks data while waiting
+  correcta: true
+  porque:
+    es: Y si alguien se cae, la espera se alarga.
+    en: And if someone goes down, the wait gets longer.
+- texto:
+    es: Solo funciona con un servicio
+    en: It only works with one service
+  porque:
+    es: Está pensada para varios.
+    en: It is meant for several.
+pistas:
+- es: Todos esperan al más lento.
+  en: Everyone waits for the slowest.
+explicacion:
+  es: Por eso entre microservicios casi no se usa.
+  en: That is why it is hardly used between microservices.

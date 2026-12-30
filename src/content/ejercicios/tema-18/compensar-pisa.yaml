@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- compensacion
+- saga-a-la-vista
+enunciado:
+  es: Una saga pone el precio de 50 a 40. Mientras tanto, otra persona lo cambia a 45. La saga falla,
+    y compensa escribiendo **50**. ¿Qué error hay?
+  en: A saga changes a price from 50 to 40. Meanwhile, someone else changes it to 45. The saga fails,
+    and compensates by writing **50**. What is the mistake?
+opciones:
+- texto:
+    es: Que debería escribir 40
+    en: It should write 40
+  porque:
+    es: Ese es el paso fallido.
+    en: That is the failed step.
+- texto:
+    es: Que compensa demasiado pronto
+    en: It compensates too early
+  porque:
+    es: Cuanto más tarde, más cambios.
+    en: The later, the more changes.
+- texto:
+    es: 'Ninguno: antes valía 50'
+    en: 'None: it was 50 before'
+  porque:
+    es: Pero ahora valía 45.
+    en: But now it was 45.
+- texto:
+    es: Pisa el cambio del otro
+    en: It overwrites the other's change
+  correcta: true
+  porque:
+    es: Compensar no es volver a poner la foto de antes.
+    en: Compensating is not putting back the earlier snapshot.
+pistas:
+- es: ¿Qué ha pasado entre el paso y la compensación?
+  en: What happened between the step and the compensation?
+explicacion:
+  es: Se comprueba si sigue en 40; si no, no se toca o se avisa.
+  en: Check whether it is still 40; if not, leave it or alert someone.

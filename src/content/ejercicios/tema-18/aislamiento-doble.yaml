@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- saga-a-la-vista
+- estado-pendiente
+enunciado:
+  es: Un cliente tiene 100 € de crédito. Dos sagas, de 80 € cada una, leen "100" a la vez y las dos siguen.
+    ¿Qué se cambia en el primer paso?
+  en: A customer has €100 of credit. Two sagas, of €80 each, read "100" at once and both go on. What is
+    changed in the first step?
+opciones:
+- texto:
+    es: Que aparte los 80
+    en: Set the 80 aside
+  correcta: true
+  porque:
+    es: Así, la segunda encontraría 20.
+    en: The second would find 20.
+- texto:
+    es: Que las sagas tengan un director
+    en: Give the sagas a director
+  porque:
+    es: Cada una tendría el suyo, y las dos leerían 100.
+    en: Each would have its own, and both would read 100.
+- texto:
+    es: Que el paso vaya el último
+    en: Put the step last
+  porque:
+    es: Ya se habría cobrado.
+    en: It would already be charged.
+- texto:
+    es: Que lea el crédito dos veces
+    en: Read the credit twice
+  porque:
+    es: Las dos leerían 100.
+    en: Both would read 100.
+pistas:
+- es: Entre leer y usar pasa tiempo.
+  en: Time passes between reading and using.
+explicacion:
+  es: 'Un "apartado" es un estado pendiente: los demás lo ven y lo respetan.'
+  en: 'An amount "set aside" is a pending state: others see it and respect it.'

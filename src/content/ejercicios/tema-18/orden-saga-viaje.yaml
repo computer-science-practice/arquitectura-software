@@ -1,0 +1,26 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- saga
+- orden-de-los-pasos
+- paso-sin-vuelta
+enunciado:
+  es: 'Ordena los pasos de esta saga: el pago es el paso sin vuelta.'
+  en: 'Put this saga''s steps in order: the payment is the point of no return.'
+pasos:
+- es: Comprobar que las fechas valen
+  en: Check the dates are valid
+- es: Guardar la casa 20 minutos
+  en: Hold the house for 20 minutes
+- es: Cobrar
+  en: Charge
+- es: Marcar la casa como alquilada
+  en: Mark the house as rented
+- es: Mandar el correo con las llaves
+  en: Send the email with the keys
+pistas:
+- es: Barato, reversible, decisivo y sin vuelta.
+  en: Cheap, reversible, decisive and with no return.
+explicacion:
+  es: 'Las llaves, lo último: no se pueden "desenviar".'
+  en: 'The keys, last: they cannot be "unsent".'

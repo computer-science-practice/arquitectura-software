@@ -1,0 +1,59 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- saga-con-director
+- saga-sin-director
+enunciado:
+  es: ¿Con director o sin él?
+  en: With a director or without?
+grupos:
+- id: con
+  nombre:
+    es: Con director
+    en: With a director
+- id: sin
+  nombre:
+    es: Sin director
+    en: Without a director
+elementos:
+- texto:
+    es: Una pieza conoce todos los pasos
+    en: One piece knows every step
+  grupo: con
+  porque:
+    es: Es el director.
+    en: It is the director.
+- texto:
+    es: Se puede preguntar por dónde va la compra 9
+    en: You can ask how far purchase 9 has got
+  grupo: con
+  porque:
+    es: Lo tiene apuntado.
+    en: It is on record.
+- texto:
+    es: Para saber los pasos hay que mirar quién escucha qué
+    en: To know the steps you must look at who listens to what
+  grupo: sin
+  porque:
+    es: Están repartidos.
+    en: They are spread out.
+- texto:
+    es: Una pieza ordena las compensaciones
+    en: One piece orders the compensations
+  grupo: con
+  porque:
+    es: Es su trabajo.
+    en: That is its job.
+- texto:
+    es: Cada servicio reacciona al evento del anterior
+    en: Each service reacts to the previous one's event
+  grupo: sin
+  porque:
+    es: Nadie manda.
+    en: Nobody is in charge.
+pistas:
+- es: ¿Hay alguien al cargo?
+  en: Is anyone in charge?
+explicacion:
+  es: Las dos son sagas.
+  en: Both are sagas.

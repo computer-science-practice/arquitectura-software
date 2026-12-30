@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- paso-sin-vuelta
+- estado-pendiente
+enunciado:
+  es: Tras cobrar, hay que "marcar como vendido" el asiento, pero la reserva caducó durante el cobro y
+    ya es de otra persona. ¿Dónde estaba el error?
+  en: After charging, the seat must be "marked as sold", but the hold expired during the charge and it
+    now belongs to someone else. Where was the mistake?
+opciones:
+- texto:
+    es: El asiento no debería caducar
+    en: The seat should not expire
+  porque:
+    es: Se quedaría bloqueado si alguien se va.
+    en: It would stay locked if someone leaves.
+- texto:
+    es: Se cobró sin asegurar antes la reserva
+    en: It charged without first securing the hold
+  correcta: true
+  porque:
+    es: Hay que alargarla antes del paso sin vuelta.
+    en: It must be extended before the point of no return.
+- texto:
+    es: Faltaron reintentos al marcar
+    en: There were not enough retries on marking
+  porque:
+    es: Reintentar no lo libera.
+    en: Retrying does not free it.
+- texto:
+    es: El cobro debería ir el último, después del correo
+    en: The charge should be last, after the email
+  porque:
+    es: El correo saldría sin haber cobrado.
+    en: The email would go out uncharged.
+pistas:
+- es: Lo que va después del paso sin vuelta no puede fallar.
+  en: What comes after the point of no return cannot fail.
+explicacion:
+  es: Todo lo que pueda decir "no" va delante.
+  en: Everything that can say "no" goes before.

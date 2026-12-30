@@ -1,0 +1,52 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- saga-con-director
+- saga-sin-director
+enunciado:
+  es: Una saga de seis pasos no tiene director. ¿Lo arregla poner uno?
+  en: A six-step saga has no director. Would adding one fix it?
+grupos:
+- id: si
+  nombre:
+    es: Sí
+    en: 'Yes'
+- id: 'no'
+  nombre:
+    es: 'No'
+    en: 'No'
+elementos:
+- texto:
+    es: Para añadir un paso hay que tocar tres servicios
+    en: Adding a step means touching three services
+  grupo: si
+  porque:
+    es: Solo se tocaría el director.
+    en: Only the director would change.
+- texto:
+    es: Un correo ya enviado no se puede deshacer
+    en: An email already sent cannot be undone
+  grupo: 'no'
+  porque:
+    es: Tampoco con director.
+    en: Not with a director either.
+- texto:
+    es: Nadie sabe por dónde va cada compra
+    en: Nobody knows how far each purchase has got
+  grupo: si
+  porque:
+    es: El director lo lleva apuntado.
+    en: The director keeps a record.
+- texto:
+    es: El banco rechaza muchas tarjetas
+    en: The bank rejects many cards
+  grupo: 'no'
+  porque:
+    es: Seguirá rechazándolas.
+    en: It will keep rejecting them.
+pistas:
+- es: ¿Es un problema de seguir el proceso?
+  en: Is it a problem of following the process?
+explicacion:
+  es: El director ordena; no hace milagros.
+  en: The director brings order; it does not work miracles.

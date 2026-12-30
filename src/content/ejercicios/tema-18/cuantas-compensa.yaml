@@ -1,0 +1,20 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- saga
+- compensacion
+enunciado:
+  es: Una saga tiene cinco pasos y falla el **cuarto**, que no llega a hacer nada. ¿Cuántas compensaciones
+    se ejecutan?
+  en: A saga has five steps and the **fourth** fails, without doing anything. How many compensations run?
+respuestas:
+  es:
+  - '3'
+  en:
+  - '3'
+pistas:
+- es: Se compensa lo que se hizo.
+  en: What was done is compensated.
+explicacion:
+  es: Las de los pasos 3, 2 y 1, en ese orden.
+  en: Those of steps 3, 2 and 1, in that order.

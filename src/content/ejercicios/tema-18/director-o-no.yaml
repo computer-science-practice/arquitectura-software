@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- saga-con-director
+- saga-sin-director
+enunciado:
+  es: Una mudanza tiene nueve pasos, siete servicios y clientes que llaman a preguntar por dónde va la
+    suya. ¿Qué saga eliges?
+  en: A house move has nine steps, seven services and customers phoning to ask how theirs is going. Which
+    saga do you choose?
+opciones:
+- texto:
+    es: Con director
+    en: With a director
+  correcta: true
+  porque:
+    es: Conoce los pasos y sabe por dónde va cada una.
+    en: It knows the steps and how far each has got.
+- texto:
+    es: 'Ninguna: una transacción con las siete bases'
+    en: 'Neither: one transaction with all seven databases'
+  porque:
+    es: Bloquearía a los siete.
+    en: It would lock all seven.
+- texto:
+    es: Sin director, porque hay muchos servicios
+    en: Without a director, because there are many services
+  porque:
+    es: Es justo cuando más cuesta seguirla.
+    en: That is precisely when it is hardest to follow.
+- texto:
+    es: Sin director, y que cada servicio conteste al teléfono
+    en: Without a director, and each service answers the phone
+  porque:
+    es: Ninguno sabe el conjunto.
+    en: None knows the whole.
+pistas:
+- es: ¿Quién podría contestar a "por dónde va"?
+  en: Who could answer "how is it going"?
+explicacion:
+  es: Muchos pasos y preguntas sobre el proceso piden un director.
+  en: Many steps and questions about the process call for a director.

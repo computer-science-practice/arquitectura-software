@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- saga-con-director
+enunciado:
+  es: El director de compras calcula descuentos, decide el precio del seguro y comprueba el pasaporte.
+    Los servicios solo guardan lo que él dice. ¿Qué problema hay?
+  en: The purchase director works out discounts, decides the insurance price and checks the passport.
+    The services only store what it says. What is the problem?
+opciones:
+- texto:
+    es: 'Ninguno: para eso es el director'
+    en: 'None: that is what the director is for'
+  porque:
+    es: Dirige el proceso, no el negocio de cada uno.
+    en: It directs the process, not each one's business.
+- texto:
+    es: Que debería haber dos directores
+    en: There should be two directors
+  porque:
+    es: Se repartirían el mismo error.
+    en: They would share the same mistake.
+- texto:
+    es: Que las sagas no pueden tener director
+    en: Sagas cannot have a director
+  porque:
+    es: Sí pueden.
+    en: They can.
+- texto:
+    es: Se ha llevado las reglas de los demás
+    en: It has taken the others' rules
+  correcta: true
+  porque:
+    es: Un director solo dice qué paso toca.
+    en: A director only says which step is next.
+pistas:
+- es: ¿Quién debería saber de seguros?
+  en: Who ought to know about insurance?
+explicacion:
+  es: 'Acabaría como el bus de SOA: todo pasa por él.'
+  en: 'It would end up like SOA''s bus: everything goes through it.'

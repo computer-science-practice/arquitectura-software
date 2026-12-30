@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- saga-no
+enunciado:
+  es: Un cambio toca dos tablas **del mismo servicio**. ¿Qué se usa?
+  en: A change touches two tables **of the same service**. What is used?
+opciones:
+- texto:
+    es: Una transacción normal
+    en: An ordinary transaction
+  correcta: true
+  porque:
+    es: Es lo más sencillo, y no enseña nada a medias.
+    en: It is the simplest, and shows nothing half done.
+- texto:
+    es: Una saga con director
+    en: A saga with a director
+  porque:
+    es: 'Sobra: hay una sola base.'
+    en: 'Not needed: there is one database.'
+- texto:
+    es: Una saga sin director
+    en: A saga without a director
+  porque:
+    es: También sobra.
+    en: Not needed either.
+- texto:
+    es: Confirmación en dos fases
+    en: Two-phase commit
+  porque:
+    es: Es para varias bases.
+    en: That is for several databases.
+pistas:
+- es: ¿Cuántas bases de datos hay?
+  en: How many databases are there?
+explicacion:
+  es: Las sagas son para cuando no queda otro remedio.
+  en: Sagas are for when there is no other way.

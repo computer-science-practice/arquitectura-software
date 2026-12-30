@@ -1,0 +1,54 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- saga
+- compensacion
+- estado-pendiente
+- saga-a-la-vista
+enunciado:
+  es: ¿Es cierto?
+  en: Is it true?
+grupos:
+- id: cie
+  nombre:
+    es: Cierto
+    en: 'True'
+- id: fal
+  nombre:
+    es: Falso
+    en: 'False'
+elementos:
+- texto:
+    es: Compensar borra lo que pasó
+    en: Compensating erases what happened
+  grupo: fal
+  porque:
+    es: Añade otra operación.
+    en: It adds another operation.
+- texto:
+    es: Un estado pendiente necesita una caducidad
+    en: A pending state needs an expiry
+  grupo: cie
+  porque:
+    es: Por si nadie termina.
+    en: In case nobody finishes.
+- texto:
+    es: Una saga nunca falla
+    en: A saga never fails
+  grupo: fal
+  porque:
+    es: Está hecha para fallar bien.
+    en: It is made for failing well.
+- texto:
+    es: Una saga puede verse a medias
+    en: A saga can be seen half done
+  grupo: cie
+  porque:
+    es: Cada paso ya está confirmado.
+    en: Each step is already committed.
+pistas:
+- es: Una saga no es magia.
+  en: A saga is not magic.
+explicacion:
+  es: Es una manera ordenada de volver atrás.
+  en: It is an orderly way of going back.

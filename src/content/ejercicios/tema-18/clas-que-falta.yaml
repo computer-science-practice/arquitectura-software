@@ -1,0 +1,62 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- estado-de-la-saga
+- estado-pendiente
+- compensacion-que-falla
+- compensacion
+enunciado:
+  es: ¿Qué le faltaba a la saga?
+  en: What was the saga missing?
+grupos:
+- id: est
+  nombre:
+    es: Guardar su estado
+    en: Storing its state
+- id: pen
+  nombre:
+    es: Un estado pendiente
+    en: A pending state
+- id: per
+  nombre:
+    es: Avisar a una persona
+    en: Alerting a person
+- id: rep
+  nombre:
+    es: Pasos que se puedan repetir
+    en: Repeatable steps
+elementos:
+- texto:
+    es: Tras un reinicio, nadie recuerda 12 compras a medias
+    en: After a restart, nobody remembers 12 half-done purchases
+  grupo: est
+  porque:
+    es: Estaban en la memoria.
+    en: They were in memory.
+- texto:
+    es: Una devolución lleva un mes fallando en silencio
+    en: A refund has been failing silently for a month
+  grupo: per
+  porque:
+    es: Nadie lo mira.
+    en: Nobody is looking.
+- texto:
+    es: Se contó como venta algo que después se deshizo
+    en: Something later undone was counted as a sale
+  grupo: pen
+  porque:
+    es: Parecía definitivo.
+    en: It looked final.
+- texto:
+    es: Al seguir tras el reinicio, se gastaron dos cupones
+    en: On resuming after the restart, two coupons were used
+  grupo: rep
+  porque:
+    es: No reconoció la repetición.
+    en: It did not recognise the repeat.
+pistas:
+- es: Olvido, confusión, silencio o repetición.
+  en: Forgetting, confusion, silence or repetition.
+explicacion:
+  es: Son las cuatro cosas que suelen olvidarse.
+  en: They are the four things most often forgotten.

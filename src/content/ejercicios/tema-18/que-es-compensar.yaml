@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- compensacion
+enunciado:
+  es: Se ha cobrado un hotel y hay que echarse atrás. ¿Cuál es la **compensación**?
+  en: A hotel has been charged and it has to be reversed. What is the **compensation**?
+opciones:
+- texto:
+    es: Cobrar otra vez
+    en: Charging again
+  porque:
+    es: Lo empeora.
+    en: It makes it worse.
+- texto:
+    es: No hacer nada
+    en: Doing nothing
+  porque:
+    es: El dinero sigue cobrado.
+    en: The money is still charged.
+- texto:
+    es: Borrar el cobro de la historia
+    en: Erasing the charge from history
+  porque:
+    es: El cobro ocurrió.
+    en: The charge happened.
+- texto:
+    es: Devolver el dinero
+    en: Refunding the money
+  correcta: true
+  porque:
+    es: Otra operación que arregla el efecto.
+    en: Another operation that repairs the effect.
+pistas:
+- es: Arreglar no es borrar.
+  en: Repairing is not erasing.
+explicacion:
+  es: En la cuenta quedan los dos apuntes.
+  en: Both entries stay in the account.

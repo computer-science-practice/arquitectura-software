@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- dos-fases
+enunciado:
+  es: En la confirmación en **dos fases**, ¿qué hace el coordinador en la primera?
+  en: In **two-phase commit**, what does the coordinator do in the first one?
+opciones:
+- texto:
+    es: Pregunta a todos si pueden confirmar
+    en: It asks everyone whether they can commit
+  correcta: true
+  porque:
+    es: Después, según lo que digan, ordena.
+    en: Then it gives orders depending on what they say.
+- texto:
+    es: Publica un evento y se olvida
+    en: It publishes an event and forgets
+  porque:
+    es: Espera la respuesta de todos.
+    en: It waits for everyone's answer.
+- texto:
+    es: Confirma él solo
+    en: It commits by itself
+  porque:
+    es: Falta preguntar.
+    en: It has to ask.
+- texto:
+    es: Devuelve el dinero
+    en: It refunds the money
+  porque:
+    es: Eso es una compensación.
+    en: That is a compensation.
+pistas:
+- es: Primero, preguntar.
+  en: First, ask.
+explicacion:
+  es: Con un solo "no", se deshace todo.
+  en: A single "no" undoes everything.

@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- saga-a-la-vista
+- coherencia-final
+enunciado:
+  es: En una saga, el punto de "nadie puede verlo a medias" se pierde. ¿Qué se conserva?
+  en: In a saga, "nobody can see it half done" is lost. What is kept?
+opciones:
+- texto:
+    es: Que los datos coinciden en todo momento
+    en: That data matches at every moment
+  porque:
+    es: Solo al final.
+    en: Only at the end.
+- texto:
+    es: Que dos sagas a la vez no se estorban
+    en: That two sagas at once do not get in each other's way
+  porque:
+    es: Sí pueden estorbarse.
+    en: They can.
+- texto:
+    es: Que al final quedan todos los pasos o ninguno
+    en: That in the end all steps stay or none
+  correcta: true
+  porque:
+    es: Con las compensaciones y los reintentos.
+    en: Through compensations and retries.
+- texto:
+    es: Que ningún cliente ve nunca un cambio de idea
+    en: That no customer ever sees a change of mind
+  porque:
+    es: Lo puede ver.
+    en: They may.
+pistas:
+- es: ¿Cómo queda todo cuando acaba?
+  en: How is everything when it finishes?
+explicacion:
+  es: '"Todo o nada" sí; "sin que se note", no.'
+  en: '"All or nothing", yes; "unnoticed", no.'

@@ -1,0 +1,65 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- paso-sin-vuelta
+- orden-de-los-pasos
+enunciado:
+  es: 'Un taller de bicis: reservar hora, apartar la rueda, **cobrar la señal**, apuntar la cita y avisar
+    por SMS. ¿Qué es cada paso?'
+  en: 'A bike workshop: book a slot, set the wheel aside, **charge the deposit**, record the appointment
+    and send a text. What is each step?'
+grupos:
+- id: com
+  nombre:
+    es: Se compensa
+    en: Is compensated
+- id: vue
+  nombre:
+    es: El paso sin vuelta
+    en: The point of no return
+- id: rei
+  nombre:
+    es: Se reintenta
+    en: Is retried
+elementos:
+- texto:
+    es: Apartar la rueda
+    en: Set the wheel aside
+  grupo: com
+  porque:
+    es: Vuelve al estante.
+    en: It goes back on the shelf.
+- texto:
+    es: Reservar hora
+    en: Book a slot
+  grupo: com
+  porque:
+    es: Se suelta.
+    en: It is released.
+- texto:
+    es: Apuntar la cita
+    en: Record the appointment
+  grupo: rei
+  porque:
+    es: Ya se ha cobrado.
+    en: It has been charged.
+- texto:
+    es: Cobrar la señal
+    en: Charge the deposit
+  grupo: vue
+  porque:
+    es: Decide si se sigue.
+    en: It decides whether to go on.
+- texto:
+    es: Avisar por SMS
+    en: Send a text
+  grupo: rei
+  porque:
+    es: Hasta que salga.
+    en: Until it goes out.
+pistas:
+- es: Mira a qué lado del cobro está.
+  en: See which side of the charge it is on.
+explicacion:
+  es: Antes se vuelve; después se avanza.
+  en: Before, you go back; after, you go forward.

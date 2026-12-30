@@ -1,0 +1,21 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- orden-de-los-pasos
+- paso-sin-vuelta
+enunciado:
+  es: Una academia manda "¡Ya tienes plaza!" y después cobra. El 8 % de los cobros falla. Hubo 500 matrículas.
+    ¿Cuántas personas leyeron algo que no era verdad?
+  en: An academy sends "You have a place!" and then charges. 8% of charges fail. There were 500 enrolments.
+    How many people read something untrue?
+respuestas:
+  es:
+  - '40'
+  en:
+  - '40'
+pistas:
+- es: El 8 % de 500.
+  en: 8% of 500.
+explicacion:
+  es: 40 disculpas. Cambiando el orden, ninguna.
+  en: 40 apologies. Swapping the order, none.

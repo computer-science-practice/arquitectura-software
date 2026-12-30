@@ -1,0 +1,89 @@
+tipo: test
+dificultad: baja
+conceptos:
+- saga
+- compensacion
+enunciado:
+  es: Falla el pago. ¿Qué pone en la caja con "?"?
+  en: The payment fails. What goes in the box marked "?"?
+figura:
+  diagrama:
+    tipo: arquitectura
+    piezas:
+      a:
+        nombre: Taller|Workshop
+        en:
+        - 0.0
+        - 0.0
+        nota: reserva hora|books a slot
+      b:
+        nombre: Piezas|Parts
+        en:
+        - 1.65
+        - 0.0
+        nota: aparta la pieza|sets the part aside
+      c:
+        nombre: Pagos|Payments
+        en:
+        - 3.2
+        - 0.0
+        nota: cobra|charges
+        falla: true
+      b2:
+        nombre: Piezas|Parts
+        en:
+        - 1.65
+        - 1.4
+        nota: '?'
+        resalta: true
+      a2:
+        nombre: Taller|Workshop
+        en:
+        - 0.0
+        - 1.4
+        nota: suelta la hora|frees the slot
+    llamadas:
+    - de: a
+      a: b
+    - de: b
+      a: c
+    - de: c
+      a: b2
+      texto: falla|fails
+      por:
+      - - 3.2
+        - 1.4
+    - de: b2
+      a: a2
+opciones:
+- texto:
+    es: Cobra otra vez
+    en: Charges again
+  porque:
+    es: No es de Piezas.
+    en: That is not for Parts.
+- texto:
+    es: Devuelve el dinero
+    en: Refunds the money
+  porque:
+    es: No se llegó a cobrar.
+    en: Nothing was charged.
+- texto:
+    es: Aparta otra pieza
+    en: Sets another part aside
+  porque:
+    es: Lo repite en vez de arreglarlo.
+    en: It repeats it instead of repairing it.
+- texto:
+    es: Suelta la pieza
+    en: Releases the part
+  correcta: true
+  porque:
+    es: Compensa haberla apartado.
+    en: It compensates having set it aside.
+pistas:
+- es: ¿Qué hizo Piezas antes?
+  en: What did Parts do before?
+explicacion:
+  es: Cada servicio compensa lo suyo.
+  en: Each service compensates its own.

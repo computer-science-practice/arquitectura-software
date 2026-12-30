@@ -1,0 +1,57 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- saga
+- saga-no
+- dos-fases
+enunciado:
+  es: ¿Qué usarías?
+  en: What would you use?
+grupos:
+- id: tra
+  nombre:
+    es: Una transacción
+    en: A transaction
+- id: sag
+  nombre:
+    es: Una saga
+    en: A saga
+- id: eve
+  nombre:
+    es: Basta un evento
+    en: An event is enough
+elementos:
+- texto:
+    es: 'Matricular: plaza en un servicio y cobro en otro'
+    en: 'Enrolling: place in one service and charge in another'
+  grupo: sag
+  porque:
+    es: Si no cobra, se suelta la plaza.
+    en: If the charge fails, the place is released.
+- texto:
+    es: Mover dinero entre dos cuentas que guarda el mismo servicio
+    en: Moving money between two accounts kept by the same service
+  grupo: tra
+  porque:
+    es: Una sola base.
+    en: One database.
+- texto:
+    es: 'Reservar vuelo, hotel y coche en tres servicios: o todo o nada'
+    en: 'Booking flight, hotel and car in three services: all or nothing'
+  grupo: sag
+  porque:
+    es: Hay que poder volver atrás.
+    en: You must be able to go back.
+- texto:
+    es: Sumar una visita en Estadística al abrir una noticia
+    en: Adding a visit in Statistics when a news item is opened
+  grupo: eve
+  porque:
+    es: No hay nada que deshacer.
+    en: There is nothing to undo.
+pistas:
+- es: ¿Cuántos servicios? ¿Hay que deshacer?
+  en: How many services? Is there anything to undo?
+explicacion:
+  es: La saga hace falta si hay varios servicios **y** vuelta atrás.
+  en: A saga is needed if there are several services **and** a way back.

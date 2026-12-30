@@ -33,7 +33,7 @@ A full explanation of each topic in the subject.
 15. [Hexagonal architecture and business logic](tema-15/)
 16. [Direct calls: REST, gRPC and what to do when something fails](tema-16/)
 17. [Messages and queues](tema-17/)
-18. Distributed transactions: sagas
+18. [Distributed transactions: sagas](tema-18/)
 19. Storing the events
 20. Queries across services and CQRS
 21. The entry gateway and security

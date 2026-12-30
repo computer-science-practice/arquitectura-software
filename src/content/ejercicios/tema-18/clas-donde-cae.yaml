@@ -1,0 +1,64 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- estado-de-la-saga
+- compensacion
+enunciado:
+  es: Una saga hace A, B y el cobro C. El director se apaga y vuelve. Según lo último apuntado, ¿qué hace?
+  en: A saga does A, B and the charge C. The director goes off and comes back. Depending on the last note,
+    what does it do?
+grupos:
+- id: ade
+  nombre:
+    es: Repetir el paso pedido
+    en: Repeat the requested step
+- id: atr
+  nombre:
+    es: Seguir compensando
+    en: Go on compensating
+- id: nad
+  nombre:
+    es: 'Nada: ya acabó'
+    en: 'Nothing: it finished'
+elementos:
+- texto:
+    es: '"C pedido"'
+    en: '"C requested"'
+  grupo: ade
+  porque:
+    es: Se pregunta repitiendo.
+    en: It asks by repeating.
+- texto:
+    es: '"B pedido"'
+    en: '"B requested"'
+  grupo: ade
+  porque:
+    es: 'Quizá se hizo: se repite.'
+    en: 'It may be done: repeat it.'
+- texto:
+    es: '"C rechazado, B compensado"'
+    en: '"C rejected, B compensated"'
+  grupo: atr
+  porque:
+    es: Falta compensar A.
+    en: A still has to be compensated.
+- texto:
+    es: '"Compensados B y A"'
+    en: '"B and A compensated"'
+  grupo: nad
+  porque:
+    es: La saga terminó, sin compra.
+    en: The saga ended, without a purchase.
+- texto:
+    es: '"A sin plazas al pedir B"'
+    en: '"No places when requesting B"'
+  grupo: atr
+  porque:
+    es: Se compensa A.
+    en: A is compensated.
+pistas:
+- es: ¿Iba hacia delante o hacia atrás?
+  en: Was it going forward or back?
+explicacion:
+  es: Con buenos apuntes, volver es fácil.
+  en: With good notes, coming back is easy.

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- estado-pendiente
+enunciado:
+  es: Una mesa aparece como "guardada hasta las 18:15". ¿Qué quiere decir?
+  en: A table shows as "held until 18:15". What does it mean?
+opciones:
+- texto:
+    es: Que nadie quiere reservarla
+    en: That nobody wants to book it
+  porque:
+    es: Alguien la está reservando.
+    en: Someone is booking it.
+- texto:
+    es: Que está rota
+    en: That it is broken
+  porque:
+    es: No tiene que ver.
+    en: That is unrelated.
+- texto:
+    es: Que aún no es seguro
+    en: That it is not certain yet
+  correcta: true
+  porque:
+    es: Es un estado pendiente con caducidad.
+    en: It is a pending state with an expiry.
+- texto:
+    es: Que está vendida
+    en: That it is sold
+  porque:
+    es: Todavía no.
+    en: Not yet.
+pistas:
+- es: ¿Ha acabado la saga?
+  en: Has the saga finished?
+explicacion:
+  es: Si a las 18:15 nadie ha terminado, se suelta sola.
+  en: If nobody has finished by 18:15, it is released by itself.

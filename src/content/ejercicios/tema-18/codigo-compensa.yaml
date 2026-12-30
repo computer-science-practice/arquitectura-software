@@ -1,0 +1,50 @@
+tipo: test
+dificultad: media
+conceptos:
+- saga
+- compensacion
+enunciado:
+  es: La grúa **no** está libre. ¿Qué escribe `organiza`?
+  en: The crane is **not** available. What does `arrange` write?
+figura:
+  java:
+    es: "class Obra {\n    void organiza(Paso grua) {\n        System.out.print(\"permiso \");\n     \
+      \   System.out.print(\"equipo \");\n        if (grua.haz()) {\n            System.out.print(\"grúa\"\
+      );\n        } else {\n            System.out.print(\"-equipo \");\n            System.out.print(\"\
+      -permiso\");\n        }\n    }\n}"
+    en: "class Works {\n    void arrange(Step crane) {\n        System.out.print(\"permit \");\n     \
+      \   System.out.print(\"team \");\n        if (crane.run()) {\n            System.out.print(\"crane\"\
+      );\n        } else {\n            System.out.print(\"-team \");\n            System.out.print(\"\
+      -permit\");\n        }\n    }\n}"
+opciones:
+- texto:
+    es: '`-equipo -permiso`'
+    en: '`-team -permit`'
+  porque:
+    es: Los pasos sí se hicieron.
+    en: The steps were done.
+- texto:
+    es: '`permiso equipo -equipo -permiso`'
+    en: '`permit team -team -permit`'
+  correcta: true
+  porque:
+    es: Se compensa del último al primero.
+    en: It compensates from last to first.
+- texto:
+    es: '`permiso equipo grúa`'
+    en: '`permit team crane`'
+  porque:
+    es: La grúa no está libre.
+    en: The crane is not available.
+- texto:
+    es: '`permiso equipo -permiso -equipo`'
+    en: '`permit team -permit -team`'
+  porque:
+    es: 'Se sale por donde se entró: antes, el equipo.'
+    en: 'You leave the way you came in: the team first.'
+pistas:
+- es: Entra en el `else`.
+  en: It goes into the `else`.
+explicacion:
+  es: 'Lo hecho, hecho está: se compensa después.'
+  en: 'What is done is done: it is compensated afterwards.'

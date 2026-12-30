@@ -1,0 +1,24 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- estado-de-la-saga
+enunciado:
+  es: El director se apaga después de ordenar el cobro. Ordena lo que hace bien al volver.
+  en: The director goes off after ordering the charge. Put in order what it does right on returning.
+pasos:
+- es: Busca en su base las sagas sin terminar
+  en: It looks in its database for unfinished sagas
+- es: Ve que la 51 se quedó en "cobro pedido"
+  en: It sees that 51 stopped at "charge requested"
+- es: Repite el cobro con el número 51
+  en: It repeats the charge with number 51
+- es: Pagos reconoce el 51 y contesta que ya se cobró
+  en: Payments recognises 51 and answers that it was charged
+- es: Marca la venta como hecha
+  en: It marks the sale as done
+pistas:
+- es: Repetir es la manera de preguntar.
+  en: Repeating is the way of asking.
+explicacion:
+  es: Sin el estado guardado, la 51 se habría quedado cobrada y sin billete.
+  en: Without the stored state, 51 would have been charged and left without a ticket.

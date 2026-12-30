@@ -37,3 +37,4 @@ At the end of each topic there are a few to justify a decision in writing, which
 15. [Hexagonal architecture and business logic](tema-15/) · [exam](tema-15/examen/)
 16. [Direct calls: REST, gRPC and what to do when something fails](tema-16/) · [exam](tema-16/examen/)
 17. [Messages and queues](tema-17/) · [exam](tema-17/examen/)
+18. [Distributed transactions: sagas](tema-18/) · [exam](tema-18/examen/)

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- estado-de-la-saga
+enunciado:
+  es: ¿Para qué se guarda el **estado de la saga** en la base de datos?
+  en: What is the **saga state** stored in the database for?
+opciones:
+- texto:
+    es: Para no necesitar compensaciones
+    en: So as not to need compensations
+  porque:
+    es: Siguen haciendo falta.
+    en: They are still needed.
+- texto:
+    es: Para cobrar más rápido
+    en: To charge faster
+  porque:
+    es: Escribir cuesta un poco más.
+    en: Writing costs a bit more.
+- texto:
+    es: Para seguir tras un apagón
+    en: To carry on after a shutdown
+  correcta: true
+  porque:
+    es: En la memoria se perdería.
+    en: In memory it would be lost.
+- texto:
+    es: Para que el cliente lo descargue
+    en: So the customer can download it
+  porque:
+    es: No es para eso.
+    en: That is not what it is for.
+pistas:
+- es: Piensa en un apagón a medias.
+  en: Think of a power cut halfway.
+explicacion:
+  es: Al arrancar se buscan las que no han acabado.
+  en: On starting, unfinished ones are looked up.

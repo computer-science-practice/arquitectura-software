@@ -1,0 +1,49 @@
+tipo: test
+dificultad: alta
+conceptos:
+- estado-de-la-saga
+enunciado:
+  es: El programa se apaga **entre** `cobra` y `guarda(..., "COBRADO")`. Al arrancar se vuelve a llamar
+    a `sigue`. ¿Qué tiene que cumplir `cobra` para que salga bien?
+  en: The program goes off **between** `charge` and `store(..., "CHARGED")`. On starting, `resume` is
+    called again. What must `charge` satisfy for this to work?
+figura:
+  java:
+    es: "record Director(Estados estados, Pagos pagos) {\n    void sigue(String compra) {\n        if\
+      \ (estados.lee(compra).equals(\"RESERVADO\")) {\n            pagos.cobra(compra);\n            estados.guarda(compra,\
+      \ \"COBRADO\");\n        }\n    }\n}"
+    en: "record Director(States states, Payments payments) {\n    void resume(String purchase) {\n   \
+      \     if (states.read(purchase).equals(\"HELD\")) {\n            payments.charge(purchase);\n  \
+      \          states.store(purchase, \"CHARGED\");\n        }\n    }\n}"
+opciones:
+- texto:
+    es: 'Nada: `sigue` ya no volverá a cobrar'
+    en: 'Nothing: `resume` will not charge again'
+  porque:
+    es: No se llegó a apuntar "COBRADO".
+    en: '"CHARGED" was never noted.'
+- texto:
+    es: Que devuelva el dinero antes de cobrar
+    en: That it refunds before charging
+  porque:
+    es: No hay nada que devolver.
+    en: There is nothing to refund.
+- texto:
+    es: Que tarde siempre menos tiempo que `guarda`
+    en: That it always takes less time than `store`
+  porque:
+    es: El apagón puede llegar igual.
+    en: The shutdown may still come.
+- texto:
+    es: Que se pueda repetir sin cobrar otra vez
+    en: That it can be repeated without charging again
+  correcta: true
+  porque:
+    es: El estado sigue en "RESERVADO", y se repite.
+    en: The state is still "HELD", so it repeats.
+pistas:
+- es: ¿Qué lee `lee` después del apagón?
+  en: What does `read` return after the shutdown?
+explicacion:
+  es: Estado guardado y pasos repetibles van siempre juntos.
+  en: Stored state and repeatable steps always go together.

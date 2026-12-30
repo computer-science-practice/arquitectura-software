@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- saga
+enunciado:
+  es: ¿Qué es una **saga**?
+  en: What is a **saga**?
+opciones:
+- texto:
+    es: Una cola de mensajes que nunca falla
+    en: A message queue that never fails
+  porque:
+    es: No es una cola, y todo puede fallar.
+    en: It is not a queue, and anything can fail.
+- texto:
+    es: Una transacción muy grande que bloquea todas las bases de datos
+    en: One very big transaction locking every database
+  porque:
+    es: Eso se parece a las dos fases.
+    en: That is closer to two phases.
+- texto:
+    es: Una copia de seguridad de las compras
+    en: A backup of the purchases
+  porque:
+    es: No guarda copias.
+    en: It keeps no copies.
+- texto:
+    es: Varias transacciones pequeñas, una en cada servicio
+    en: Several small transactions, one in each service
+  correcta: true
+  porque:
+    es: Si una falla, se compensan las anteriores.
+    en: If one fails, the previous ones are compensated.
+pistas:
+- es: Una serie de capítulos.
+  en: A series of episodes.
+explicacion:
+  es: Cada servicio solo toca sus propios datos.
+  en: Each service touches only its own data.

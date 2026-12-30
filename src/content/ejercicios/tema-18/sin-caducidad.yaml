@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- estado-pendiente
+- estado-de-la-saga
+enunciado:
+  es: El director y su base de datos se pierden para siempre con 30 asientos "guardados". ¿Qué hace que
+    vuelvan a la venta?
+  en: The director and its database are lost forever with 30 seats "held". What brings them back on sale?
+opciones:
+- texto:
+    es: La caducidad de cada asiento
+    en: Each seat's expiry
+  correcta: true
+  porque:
+    es: No depende de que alguien lo ordene.
+    en: It does not depend on anyone ordering it.
+- texto:
+    es: Nada puede hacerlo
+    en: Nothing can
+  porque:
+    es: Por eso se pone la caducidad.
+    en: That is why an expiry is set.
+- texto:
+    es: El paso sin vuelta
+    en: The point of no return
+  porque:
+    es: No se llegó a él.
+    en: It was never reached.
+- texto:
+    es: La compensación del director
+    en: The director's compensation
+  porque:
+    es: Ya no hay director.
+    en: There is no director any more.
+pistas:
+- es: ¿Quién no necesita al director?
+  en: Who does not need the director?
+explicacion:
+  es: Es la red de seguridad cuando falla lo demás.
+  en: It is the safety net when the rest fails.

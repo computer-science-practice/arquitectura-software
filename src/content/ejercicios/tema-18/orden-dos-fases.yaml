@@ -1,0 +1,24 @@
+tipo: ordenar
+dificultad: baja
+conceptos:
+- dos-fases
+enunciado:
+  es: Ordena una confirmación en dos fases que sale bien.
+  en: Put a successful two-phase commit in order.
+pasos:
+- es: 'El coordinador pregunta: "¿podéis?"'
+  en: 'The coordinator asks: "can you?"'
+- es: Cada uno prepara el cambio y lo bloquea
+  en: Each prepares the change and locks it
+- es: Todos contestan que sí
+  en: They all answer yes
+- es: El coordinador ordena confirmar
+  en: The coordinator orders commit
+- es: Cada uno confirma y suelta el bloqueo
+  en: Each commits and releases the lock
+pistas:
+- es: Preguntar y después ordenar.
+  en: Ask, then order.
+explicacion:
+  es: Entre el "sí" y la orden, nadie puede cambiar de idea.
+  en: Between the "yes" and the order, nobody can change their mind.

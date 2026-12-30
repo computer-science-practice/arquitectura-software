@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- paso-sin-vuelta
+enunciado:
+  es: ¿Qué se hace si falla un paso que va **después** del paso sin vuelta?
+  en: What is done if a step **after** the point of no return fails?
+opciones:
+- texto:
+    es: Compensar todo
+    en: Compensate everything
+  porque:
+    es: Eso es antes.
+    en: That is before it.
+- texto:
+    es: Olvidarlo
+    en: Forget it
+  porque:
+    es: Quedaría a medias.
+    en: It would be left half done.
+- texto:
+    es: Empezar otra saga
+    en: Start another saga
+  porque:
+    es: La misma tiene que acabar.
+    en: The same one has to finish.
+- texto:
+    es: Reintentarlo
+    en: Retry it
+  correcta: true
+  porque:
+    es: 'Hasta que salga: la saga ya ha decidido seguir.'
+    en: 'Until it works: the saga has already decided to go on.'
+pistas:
+- es: Ya no hay marcha atrás.
+  en: There is no going back.
+explicacion:
+  es: Solo se puede ir hacia delante.
+  en: You can only go forward.

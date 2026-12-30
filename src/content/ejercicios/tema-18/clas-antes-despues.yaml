@@ -1,0 +1,51 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- paso-sin-vuelta
+enunciado:
+  es: El cobro es el paso sin vuelta. ¿Qué se hace si algo falla en cada caso?
+  en: The charge is the point of no return. What is done if something fails in each case?
+grupos:
+- id: com
+  nombre:
+    es: Compensar lo anterior
+    en: Compensate what came before
+- id: rei
+  nombre:
+    es: Reintentar
+    en: Retry
+elementos:
+- texto:
+    es: Al apartar el regalo, antes de cobrar
+    en: Setting the gift aside, before charging
+  grupo: com
+  porque:
+    es: Aún se puede volver.
+    en: You can still go back.
+- texto:
+    es: Al mandar el recibo, después de cobrar
+    en: Sending the receipt, after charging
+  grupo: rei
+  porque:
+    es: Ya solo se avanza.
+    en: Only forward now.
+- texto:
+    es: La tarjeta se rechaza
+    en: The card is rejected
+  grupo: com
+  porque:
+    es: La saga no sale adelante.
+    en: The saga does not go ahead.
+- texto:
+    es: Al apuntar la venta, ya cobrada
+    en: Recording the sale, already charged
+  grupo: rei
+  porque:
+    es: 'Se cobró: hay que acabar.'
+    en: 'It was charged: it must finish.'
+pistas:
+- es: ¿Se ha cobrado ya?
+  en: Has it been charged yet?
+explicacion:
+  es: El paso sin vuelta parte la saga en dos.
+  en: The point of no return splits the saga in two.

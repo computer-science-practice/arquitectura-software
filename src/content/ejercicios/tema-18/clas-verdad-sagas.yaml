@@ -1,0 +1,61 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- saga
+- dos-fases
+- compensacion
+- saga-con-director
+enunciado:
+  es: ¿Es cierto?
+  en: Is it true?
+grupos:
+- id: cie
+  nombre:
+    es: Cierto
+    en: 'True'
+- id: fal
+  nombre:
+    es: Falso
+    en: 'False'
+elementos:
+- texto:
+    es: Todo paso tiene una compensación perfecta
+    en: Every step has a perfect compensation
+  grupo: fal
+  porque:
+    es: Un correo, no.
+    en: An email does not.
+- texto:
+    es: Con director, ya no se ve nada a medias
+    en: With a director, nothing is seen half done any more
+  grupo: fal
+  porque:
+    es: Se sigue viendo.
+    en: It still is.
+- texto:
+    es: Las dos fases evitan que los servicios tengan que estar en pie a la vez
+    en: Two phases avoid the need for services to be up at the same time
+  grupo: fal
+  porque:
+    es: 'Al revés: lo exigen.'
+    en: 'On the contrary: they demand it.'
+- texto:
+    es: Dos sagas a la vez pueden estorbarse
+    en: Two sagas at once can get in each other's way
+  grupo: cie
+  porque:
+    es: Cada una ve los pasos de la otra.
+    en: Each sees the other's steps.
+- texto:
+    es: Puede fallar una saga y quedar todo bien
+    en: A saga can fail and everything end up right
+  grupo: cie
+  porque:
+    es: Para eso están las compensaciones.
+    en: That is what compensations are for.
+pistas:
+- es: Cuidado con lo que una saga no promete.
+  en: Watch what a saga does not promise.
+explicacion:
+  es: Una saga da "todo o nada, al final", no "nadie lo ve".
+  en: A saga gives "all or nothing, in the end", not "nobody sees it".

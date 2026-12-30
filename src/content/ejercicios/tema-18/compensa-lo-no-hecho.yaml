@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- compensacion
+- estado-de-la-saga
+enunciado:
+  es: El director pide "gastar cupón", no recibe respuesta y decide abandonar. Ordena "devolver cupón",
+    que llega **antes** que el "gastar", retrasado en la red. ¿Qué tiene que hacer Descuentos?
+  en: The director requests "use coupon", gets no answer and decides to give up. It orders "return coupon",
+    which arrives **before** the "use", delayed in the network. What must Discounts do?
+opciones:
+- texto:
+    es: Dar error al devolver y olvidarse
+    en: Give an error on returning and forget it
+  porque:
+    es: El "gastar" llegaría después y se haría.
+    en: The "use" would arrive later and be done.
+- texto:
+    es: Apuntar la compra como anulada
+    en: Note the purchase as cancelled
+  correcta: true
+  porque:
+    es: Así rechazará el "gastar" cuando llegue; si no, el cupón se gastaría para nada.
+    en: Otherwise the coupon would be used up for nothing.
+- texto:
+    es: Devolver dos cupones
+    en: Return two coupons
+  porque:
+    es: No se gastó ninguno.
+    en: None was used.
+- texto:
+    es: Tratarlos en el orden en que llegan, sin más
+    en: Handle them in arrival order, nothing more
+  porque:
+    es: Acabaría gastado.
+    en: It would end up used.
+pistas:
+- es: ¿Qué pasa cuando llega el segundo mensaje?
+  en: What happens when the second message arrives?
+explicacion:
+  es: Una compensación puede llegar antes que su paso.
+  en: A compensation can arrive before its step.

@@ -1,0 +1,29 @@
+tipo: ordenar
+dificultad: baja
+conceptos:
+- saga
+- compensacion
+enunciado:
+  es: Una saga hace A, B y C, y falla en D. Ordena todo lo que ocurre.
+  en: A saga does A, B and C, and fails at D. Put everything that happens in order.
+pasos:
+- es: Se hace A
+  en: A is done
+- es: Se hace B
+  en: B is done
+- es: Se hace C
+  en: C is done
+- es: Falla D
+  en: D fails
+- es: Se compensa C
+  en: C is compensated
+- es: Se compensa B
+  en: B is compensated
+- es: Se compensa A
+  en: A is compensated
+pistas:
+- es: Se sale por donde se entró.
+  en: You leave the way you came in.
+explicacion:
+  es: Del último al primero, como al quitarse los zapatos y los calcetines.
+  en: From last to first, like taking off shoes and then socks.

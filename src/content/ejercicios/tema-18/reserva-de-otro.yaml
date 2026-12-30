@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- saga-a-la-vista
+- estado-pendiente
+enunciado:
+  es: Quedaba un asiento, y Eva lo ve ocupado. A los diez minutos vuelve a estar libre. ¿Qué ha pasado?
+  en: One seat was left, and Eva sees it taken. Ten minutes later it is free again. What happened?
+opciones:
+- texto:
+    es: La base de datos se ha estropeado
+    en: The database is damaged
+  porque:
+    es: Es lo previsto.
+    en: It is as planned.
+- texto:
+    es: Falló la saga de otra persona
+    en: Another person's saga failed
+  correcta: true
+  porque:
+    es: Se compensó, y Eva vio un paso intermedio.
+    en: Eva saw an intermediate step.
+- texto:
+    es: Alguien lo borró a mano
+    en: Somebody deleted it by hand
+  porque:
+    es: No hace falta.
+    en: No need for that.
+- texto:
+    es: Se vendió dos veces
+    en: It was sold twice
+  porque:
+    es: No se llegó a vender.
+    en: It was never sold.
+pistas:
+- es: ¿Qué se ve mientras dura una saga?
+  en: What can be seen while a saga lasts?
+explicacion:
+  es: Con un aviso de "guardado, puede quedar libre", Eva habría esperado.
+  en: With a "held, may become free" notice, Eva would have waited.
