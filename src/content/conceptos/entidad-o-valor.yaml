@@ -1,0 +1,9 @@
+nombre: { es: "Entidad o valor", en: "Entity or value" }
+tipo: definicion
+definicion:
+  es: "La entidad tiene identidad aunque cambie; el valor es su contenido y no cambia."
+  en: "An entity has identity even if it changes; a value is its content and does not change."
+ejemplo:
+  es: "El viaje 312 es una entidad; 18 €, un valor."
+  en: "Trip 312 is an entity; 18 €, a value."
+relacionados: [agregado]

@@ -1,0 +1,12 @@
+tipo: hexagono
+centro: Billetes|Tickets
+entrada:
+- puerto: Comprar billete|Buy ticket
+  adaptador: Web|Website
+- puerto: Anular viaje|Cancel trip
+  adaptador: Cola de mensajes|Message queue
+salida:
+- puerto: Guardar viajes|Store trips
+  adaptador: Base de datos|Database
+- puerto: Cobrar|Charge
+  adaptador: Servicio Pagos|Payments service

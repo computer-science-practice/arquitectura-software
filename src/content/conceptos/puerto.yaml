@@ -1,0 +1,9 @@
+nombre: { es: "Puerto", en: "Port" }
+tipo: definicion
+definicion:
+  es: "Interfaz que pone el centro y dice qué se necesita, con las palabras del negocio."
+  en: "Interface set by the centre, saying what is needed in the words of the business."
+relacionados: [adaptador, entrada-y-salida, idioma-del-negocio]
+errores:
+  - es: "Ponerle palabras de fuera, como `ejecutarSql`."
+    en: "Giving it words from outside, such as `runSql`."

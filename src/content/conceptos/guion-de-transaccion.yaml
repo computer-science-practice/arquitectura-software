@@ -1,0 +1,6 @@
+nombre: { es: "Guion de transacción", en: "Transaction script" }
+tipo: definicion
+definicion:
+  es: "Un método por operación, con todos los pasos seguidos. Va bien con pocas reglas."
+  en: "One method per operation, with all the steps in a row. It works well with few rules."
+relacionados: [modelo-con-reglas]

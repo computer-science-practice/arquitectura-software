@@ -1,0 +1,219 @@
+---
+title: 'Topic 15. Hexagonal architecture and business logic'
+description: 'How a service is organised inside so that the business rules depend on neither the web nor the database, and where each rule lives: services, entities, values and aggregates.'
+sidebar:
+  label: '15. Hexagonal architecture and business logic'
+  order: 15
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Iván opens the code that books a seat. In the same method there is a web request, three SQL queries, an email and, in the middle, the rule that really matters: **not selling the same seat twice**.
+
+He wants to test that rule. To do so he has to start the website, the database and a mail server. For one line.
+
+## The business in the centre
+
+<Explica concepto="arquitectura-hexagonal">
+
+In **hexagonal architecture**, the business rules are **in the centre** and know nothing about the outside: neither the web, nor the database, nor other companies. What is outside connects at the edges.
+
+</Explica>
+
+It is also called **ports and adapters**, which says better what it is. The six sides of the hexagon mean nothing: it is just a shape with room for several connections.
+
+<Explica concepto="puerto">
+
+A **port** is an **interface** set by the centre, in the words of the business. It says **what** is needed, and not how it is done.
+
+</Explica>
+
+<Explica concepto="adaptador">
+
+An **adapter** joins a port to something outside: the web, a database, a queue or another company's service.
+
+</Explica>
+
+<Diagrama nombre="tema-15/hexagono" />
+
+<Explica concepto="entrada-y-salida">
+
+**Input** ports are what the service **knows how to do**: somebody outside calls them. **Output** ports are what the service **needs**: the centre calls them.
+
+</Explica>
+
+### Who knows whom
+
+<Explica concepto="regla-de-dependencia">
+
+**Dependencies point inwards.** The adapter knows the centre; the centre knows no adapter. In the code it shows in the `import` lines: in the centre there are none for web or database.
+
+</Explica>
+
+```java
+// Output ports: the centre defines them
+interface Trips {
+    Trip find(int number);
+    void save(Trip trip);
+}
+
+interface Notices {
+    void confirm(String email);
+}
+
+// The centre
+class BuyTicket {
+    private final Trips trips;
+    private final Notices notices;
+
+    BuyTicket(Trips trips, Notices notices) {
+        this.trips = trips;
+        this.notices = notices;
+    }
+
+    void buy(Booking b) {
+        Trip trip = trips.find(b.trip());
+        trip.book(b.seat());
+        trips.save(trip);
+        notices.confirm(b.email());
+    }
+}
+```
+
+If the time comes to change the database, another adapter for `Trips` is written. `BuyTicket` is not touched. It is [dependency inversion](https://computer-science-practice.github.io/diseno-software/en/temario/tema-3/), used for the whole service.
+
+This is the input adapter, with Spring:
+
+```java
+@RestController
+class TicketsWeb {
+    private final BuyTicket buy;
+
+    TicketsWeb(BuyTicket buy) { this.buy = buy; }
+
+    @PostMapping("/tickets")
+    void create(@RequestBody Booking booking) {
+        buy.buy(booking);
+    }
+}
+```
+
+Here the input port is the class `BuyTicket` itself. It can also be an interface, but with a single implementation it adds little.
+
+The adapter is short on purpose: it translates and calls. **If it has a business rule, it is in the wrong place.**
+
+<Explica concepto="probar-el-centro">
+
+**Testing the centre** is easy: instead of the database, you connect a fake adapter that stores in memory. The tests of the rules take milliseconds.
+
+</Explica>
+
+## Where the rules live
+
+Now there is a clean centre. How is it organised?
+
+<Explica concepto="guion-de-transaccion">
+
+A **transaction script** is one method per operation, which does all the steps in a row. The data goes in objects without behaviour. It is the simplest thing when there are **few rules**.
+
+</Explica>
+
+It works until "the seat must be free" appears in buying, in changing seats and in booking by phone. One day it is corrected in two places and the third is forgotten.
+
+<Explica concepto="modelo-con-reglas">
+
+In a **model with rules**, each object **looks after its own**: the trip knows which seats are free and does not let you book a taken one. The rule is written once.
+
+</Explica>
+
+```java
+class Trip {
+    private static final int SEATS = 52;
+    private final Set<Integer> taken = new HashSet<>();
+
+    void book(int seat) {
+        if (seat < 1 || seat > SEATS)
+            throw new IllegalArgumentException("There is no seat " + seat);
+        if (!taken.add(seat))
+            throw new IllegalStateException("Already taken: " + seat);
+    }
+
+    int free() { return SEATS - taken.size(); }
+}
+```
+
+<Explica concepto="modelo-vacio">
+
+An **empty model** (*anaemic*) is classes with only data, `get` and `set`, and all the rules outside. It looks like a model, but anyone can leave a trip with seat 90 taken.
+
+</Explica>
+
+### The pieces of the model
+
+<Explica concepto="entidad-o-valor">
+
+An **entity** is someone or something with **identity**: trip 312 is the same one even if its time changes. A **value** is defined by **its content**: 18 € is 18 €, no matter which. Values do not change; another is created.
+
+</Explica>
+
+In Java, a value is usually a `record`.
+
+<Explica concepto="agregado">
+
+An **aggregate** is a group of objects that are **looked after together**, with one in charge: the **root**. From outside you only talk to the root, and so the group's rules are always kept.
+
+</Explica>
+
+<Diagrama nombre="tema-15/agregado" />
+
+<Explica concepto="un-agregado-por-transaccion">
+
+**A transaction changes a single aggregate.** Between different aggregates a while of difference is accepted, and they tell each other with an event. If two things must always match, they go in the same one.
+
+</Explica>
+
+What if two people buy seat 14 at once? Both load the trip, both see it free and both save. The `Trip` class is not enough.
+
+<Explica concepto="version-del-agregado">
+
+The aggregate is stored with a **version number**. On saving, a check is made that nobody has changed it since it was read. The second to arrive gets an error and **starts again**: now it sees the seat taken.
+
+</Explica>
+
+<Explica concepto="nombrar-por-identificador">
+
+An aggregate **names another by its identifier**, and does not keep the object. `Ticket` holds `tripNumber`, not a `Trip`. That way they are loaded separately and, if one day they are spread out, there is nothing to cut.
+
+</Explica>
+
+What size? **The smallest that can keep its rules.** If the aggregate were "the whole company", two people buying at once for different trips would get in each other's way.
+
+<Explica concepto="evento-del-negocio">
+
+A **business event** (*domain event*) is produced by the aggregate when something that matters happens to it: "seat booked". The service publishes it after saving.
+
+</Explica>
+
+## Who does what
+
+| Piece | Job |
+|---|---|
+| Adapter | Translates between outside and inside |
+| Service (`BuyTicket`) | Runs the steps: finds, asks, saves, notifies |
+| Aggregate (`Trip`) | Keeps the rules |
+| Value (`Money`) | A piece of data that cannot be wrong |
+
+## When not to
+
+<Explica concepto="hexagonal-no">
+
+Hexagonal **is not worth it** if there are hardly any rules. For saving and reading records, three layers or a script are enough. Ports and adapters would be paperwork.
+
+</Explica>
+
+Vencejo applies it like this: **Tickets and Discounts**, with a hexagon and a model with rules, because they are the core. **Reports**, with scripts. Services do not all have to be the same inside.
+
+## Practice
+
+In the exercises you will place each class inside or outside, look for reversed dependencies, tell entities from values and decide how far an aggregate reaches.

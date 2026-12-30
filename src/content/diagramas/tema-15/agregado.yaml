@@ -1,0 +1,40 @@
+tipo: arquitectura
+piezas:
+  c:
+    nombre: Fuera|Outside
+    en:
+    - 0.0
+    - 0.5
+  v:
+    tipo: modulo
+    nombre: Viaje|Trip
+    en:
+    - 1.7
+    - 0.5
+    nota: raíz|root
+    resalta: true
+  a:
+    tipo: modulo
+    nombre: Asiento|Seat
+    en:
+    - 3.2
+    - 0.0
+  p:
+    tipo: modulo
+    nombre: Parada|Stop
+    en:
+    - 3.2
+    - 1.0
+areas:
+- nombre: Agregado Viaje|Trip aggregate
+  piezas:
+  - v
+  - a
+  - p
+llamadas:
+- de: c
+  a: v
+- de: v
+  a: a
+- de: v
+  a: p

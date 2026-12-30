@@ -1,0 +1,7 @@
+nombre: { es: "Versión del agregado", en: "Version of the aggregate" }
+tipo: metodo
+definicion:
+  es: "Número que se comprueba al guardar: si otro lo cambió antes, hay que volver a empezar."
+  en: "Number checked on saving: if someone changed it first, you must start again."
+alias: { es: ["Bloqueo optimista"], en: ["Optimistic locking"] }
+relacionados: [un-agregado-por-transaccion, agregado]

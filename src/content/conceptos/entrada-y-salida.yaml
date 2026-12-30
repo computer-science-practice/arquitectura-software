@@ -1,0 +1,6 @@
+nombre: { es: "Puertos de entrada y de salida", en: "Input and output ports" }
+tipo: definicion
+definicion:
+  es: "De entrada, lo que el servicio sabe hacer; de salida, lo que necesita de fuera."
+  en: "Input, what the service knows how to do; output, what it needs from outside."
+relacionados: [puerto, adaptador]

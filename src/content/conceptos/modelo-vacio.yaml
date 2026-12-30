@@ -1,0 +1,7 @@
+nombre: { es: "Modelo vacío", en: "Empty model" }
+tipo: definicion
+definicion:
+  es: "Clases con solo datos y las reglas fuera: cualquiera puede dejarlas mal."
+  en: "Classes with only data and the rules outside: anyone can leave them wrong."
+alias: { es: ["Modelo anémico"], en: ["Anaemic model"] }
+relacionados: [modelo-con-reglas]

@@ -1,0 +1,7 @@
+nombre: { es: "Modelo con reglas", en: "Model with rules" }
+tipo: definicion
+definicion:
+  es: "Cada objeto guarda sus datos y cumple sus reglas."
+  en: "Each object keeps its data and follows its rules."
+alias: { es: ["Modelo de dominio", "modelo rico"], en: ["Domain model", "rich model"] }
+relacionados: [guion-de-transaccion, modelo-vacio, agregado]

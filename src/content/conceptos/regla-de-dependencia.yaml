@@ -1,0 +1,6 @@
+nombre: { es: "Las dependencias apuntan hacia dentro", en: "Dependencies point inwards" }
+tipo: ley
+definicion:
+  es: "El adaptador conoce el centro; el centro no conoce ningún adaptador."
+  en: "The adapter knows the centre; the centre knows no adapter."
+relacionados: [arquitectura-hexagonal, depender-de-lo-estable]

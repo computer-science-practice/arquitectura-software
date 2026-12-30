@@ -1,0 +1,6 @@
+nombre: { es: "Cuándo no usar la hexagonal", en: "When not to use hexagonal" }
+tipo: regla
+definicion:
+  es: "Si casi no hay reglas, tres capas o un guion bastan."
+  en: "If there are hardly any rules, three layers or a script are enough."
+relacionados: [arquitectura-hexagonal, guion-de-transaccion, empezar-por-lo-sencillo]

@@ -1,0 +1,6 @@
+nombre: { es: "Adaptador", en: "Adapter" }
+tipo: definicion
+definicion:
+  es: "Une un puerto con algo de fuera. Traduce y llama, sin reglas del negocio."
+  en: "Joins a port to something outside. It translates and calls, without business rules."
+relacionados: [puerto, capa-traductora]

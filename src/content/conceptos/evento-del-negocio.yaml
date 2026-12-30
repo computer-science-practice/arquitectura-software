@@ -1,0 +1,7 @@
+nombre: { es: "Evento del negocio", en: "Business event" }
+tipo: definicion
+definicion:
+  es: "Lo produce un agregado cuando le pasa algo que importa; se publica después de guardar."
+  en: "Produced by an aggregate when something that matters happens to it; published after saving."
+alias: { es: ["Evento de dominio"], en: ["Domain event"] }
+relacionados: [evento, un-agregado-por-transaccion]

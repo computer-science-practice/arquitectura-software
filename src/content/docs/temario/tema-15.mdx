@@ -1,0 +1,219 @@
+---
+title: 'Tema 15. Arquitectura hexagonal y lógica de negocio'
+description: 'Cómo se ordena un servicio por dentro para que las reglas del negocio no dependan de la web ni de la base de datos, y dónde vive cada regla: servicios, entidades, valores y agregados.'
+sidebar:
+  label: '15. Arquitectura hexagonal y lógica de negocio'
+  order: 15
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Iván abre el código que reserva un asiento. En el mismo método hay una petición web, tres consultas SQL, un correo y, en medio, la regla que de verdad importa: **no vender dos veces el mismo asiento**.
+
+Quiere probar esa regla. Para ello tiene que arrancar la web, la base de datos y un servidor de correo. Por una línea.
+
+## El negocio en el centro
+
+<Explica concepto="arquitectura-hexagonal">
+
+En la **arquitectura hexagonal**, las reglas del negocio están **en el centro** y no conocen nada de fuera: ni la web, ni la base de datos, ni otras empresas. Lo de fuera se conecta por los bordes.
+
+</Explica>
+
+También se llama **puertos y adaptadores**, que dice mejor lo que es. Los seis lados del hexágono no significan nada: es solo una forma con sitio para varias conexiones.
+
+<Explica concepto="puerto">
+
+Un **puerto** es una **interfaz** que pone el centro, con las palabras del negocio. Dice **qué** se necesita, y no cómo se hace.
+
+</Explica>
+
+<Explica concepto="adaptador">
+
+Un **adaptador** une un puerto con algo de fuera: la web, una base de datos, una cola o el servicio de otra empresa.
+
+</Explica>
+
+<Diagrama nombre="tema-15/hexagono" />
+
+<Explica concepto="entrada-y-salida">
+
+Los puertos de **entrada** son lo que el servicio **sabe hacer**: los llama alguien de fuera. Los de **salida** son lo que el servicio **necesita**: los llama el centro.
+
+</Explica>
+
+### Quién conoce a quién
+
+<Explica concepto="regla-de-dependencia">
+
+**Las dependencias apuntan hacia dentro.** El adaptador conoce el centro; el centro no conoce ningún adaptador. En el código se ve en los `import`: en el centro no hay ninguno de web ni de base de datos.
+
+</Explica>
+
+```java
+// Puertos de salida: los define el centro
+interface Viajes {
+    Viaje buscar(int numero);
+    void guardar(Viaje viaje);
+}
+
+interface Avisos {
+    void confirmar(String correo);
+}
+
+// El centro
+class ComprarBillete {
+    private final Viajes viajes;
+    private final Avisos avisos;
+
+    ComprarBillete(Viajes viajes, Avisos avisos) {
+        this.viajes = viajes;
+        this.avisos = avisos;
+    }
+
+    void comprar(Reserva r) {
+        Viaje viaje = viajes.buscar(r.viaje());
+        viaje.reservar(r.asiento());
+        viajes.guardar(viaje);
+        avisos.confirmar(r.correo());
+    }
+}
+```
+
+Si llega el momento de cambiar la base de datos, se escribe otro adaptador de `Viajes`. `ComprarBillete` no se toca. Es la [inversión de dependencias](https://computer-science-practice.github.io/diseno-software/temario/tema-3/), usada para el servicio entero.
+
+Así queda el adaptador de entrada, con Spring:
+
+```java
+@RestController
+class BilletesWeb {
+    private final ComprarBillete comprar;
+
+    BilletesWeb(ComprarBillete comprar) { this.comprar = comprar; }
+
+    @PostMapping("/billetes")
+    void nuevo(@RequestBody Reserva reserva) {
+        comprar.comprar(reserva);
+    }
+}
+```
+
+Aquí el puerto de entrada es la propia clase `ComprarBillete`. También puede ser una interfaz, pero con una sola implementación añade poco.
+
+El adaptador es corto a propósito: traduce y llama. **Si tiene una regla del negocio, está en mal sitio.**
+
+<Explica concepto="probar-el-centro">
+
+**Probar el centro** es fácil: en vez de la base de datos, se conecta un adaptador de mentira que guarda en memoria. Las pruebas de las reglas tardan milisegundos.
+
+</Explica>
+
+## Dónde viven las reglas
+
+Ya hay un centro limpio. ¿Cómo se organiza?
+
+<Explica concepto="guion-de-transaccion">
+
+Un **guion de transacción** es un método por operación, que hace todos los pasos seguidos. Los datos van en objetos sin comportamiento. Es lo más sencillo cuando hay **pocas reglas**.
+
+</Explica>
+
+Funciona hasta que "el asiento tiene que estar libre" aparece en comprar, en cambiar de asiento y en reservar por teléfono. Un día se corrige en dos sitios y se olvida el tercero.
+
+<Explica concepto="modelo-con-reglas">
+
+En un **modelo con reglas**, cada objeto **cuida de lo suyo**: el viaje sabe qué asientos están libres y no deja reservar uno ocupado. La regla está escrita una vez.
+
+</Explica>
+
+```java
+class Viaje {
+    private static final int ASIENTOS = 52;
+    private final Set<Integer> ocupados = new HashSet<>();
+
+    void reservar(int asiento) {
+        if (asiento < 1 || asiento > ASIENTOS)
+            throw new IllegalArgumentException("No existe el asiento " + asiento);
+        if (!ocupados.add(asiento))
+            throw new IllegalStateException("Ya está ocupado el " + asiento);
+    }
+
+    int libres() { return ASIENTOS - ocupados.size(); }
+}
+```
+
+<Explica concepto="modelo-vacio">
+
+Un **modelo vacío** (*anémico*) son clases con solo datos, `get` y `set`, y todas las reglas fuera. Parece un modelo, pero cualquiera puede dejar un viaje con el asiento 90 ocupado.
+
+</Explica>
+
+### Las piezas del modelo
+
+<Explica concepto="entidad-o-valor">
+
+Una **entidad** es alguien o algo con **identidad**: el viaje 312 es el mismo aunque cambie de hora. Un **valor** se define por **su contenido**: 18 € son 18 €, da igual cuáles. Los valores no cambian; se crea otro.
+
+</Explica>
+
+En Java, un valor suele ser un `record`.
+
+<Explica concepto="agregado">
+
+Un **agregado** es un grupo de objetos que **se cuidan juntos**, con uno al mando: la **raíz**. Desde fuera solo se habla con la raíz, y así las reglas del grupo se cumplen siempre.
+
+</Explica>
+
+<Diagrama nombre="tema-15/agregado" />
+
+<Explica concepto="un-agregado-por-transaccion">
+
+**Una transacción cambia un solo agregado.** Entre agregados distintos se admite un rato de diferencia, y se avisan con un evento. Si dos cosas tienen que cuadrar siempre, van en el mismo.
+
+</Explica>
+
+¿Y si dos personas compran el asiento 14 a la vez? Las dos cargan el viaje, las dos lo ven libre y las dos guardan. La clase `Viaje` no basta.
+
+<Explica concepto="version-del-agregado">
+
+El agregado se guarda con un **número de versión**. Al guardar se comprueba que nadie lo ha cambiado desde que se leyó. El segundo en llegar recibe un error y **vuelve a empezar**: ahora ve el asiento ocupado.
+
+</Explica>
+
+<Explica concepto="nombrar-por-identificador">
+
+Un agregado **nombra a otro por su identificador**, y no guarda el objeto. `Billete` lleva `numeroDeViaje`, no un `Viaje`. Así se cargan por separado y, si un día se reparten, no hay nada que cortar.
+
+</Explica>
+
+¿De qué tamaño? **Lo más pequeño que pueda cumplir sus reglas.** Si el agregado fuera "toda la compañía", dos personas que compran a la vez en viajes distintos se estorbarían.
+
+<Explica concepto="evento-del-negocio">
+
+Un **evento del negocio** (*evento de dominio*) lo produce el agregado cuando le pasa algo que importa: "asiento reservado". El servicio lo publica después de guardar.
+
+</Explica>
+
+## Quién hace qué
+
+| Pieza | Trabajo |
+|---|---|
+| Adaptador | Traduce entre fuera y dentro |
+| Servicio (`ComprarBillete`) | Lleva los pasos: busca, pide, guarda, avisa |
+| Agregado (`Viaje`) | Cumple las reglas |
+| Valor (`Dinero`) | Un dato que no puede estar mal |
+
+## Cuándo no
+
+<Explica concepto="hexagonal-no">
+
+La hexagonal **no compensa** si casi no hay reglas. Para guardar y leer fichas, tres capas o un guion bastan. Puertos y adaptadores serían papeleo.
+
+</Explica>
+
+Vencejo lo aplica así: **Billetes y Descuentos**, con hexágono y modelo con reglas, porque son lo central. **Informes**, con guiones. No todos los servicios tienen que ser iguales por dentro.
+
+## Para practicar
+
+En los ejercicios colocarás cada clase dentro o fuera, buscarás dependencias al revés, distinguirás entidades de valores y decidirás hasta dónde llega un agregado.

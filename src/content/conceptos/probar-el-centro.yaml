@@ -1,0 +1,6 @@
+nombre: { es: "Probar el centro", en: "Testing the centre" }
+tipo: metodo
+definicion:
+  es: "Conectar adaptadores de mentira, en memoria, y probar las reglas en milisegundos."
+  en: "Connecting fake in-memory adapters and testing the rules in milliseconds."
+relacionados: [adaptador, facilidad-de-probar]

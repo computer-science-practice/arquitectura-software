@@ -1,0 +1,6 @@
+nombre: { es: "Nombrar por identificador", en: "Naming by identifier" }
+tipo: regla
+definicion:
+  es: "Un agregado guarda el identificador de otro, y no el objeto."
+  en: "An aggregate keeps another's identifier, and not the object."
+relacionados: [agregado, datos-de-cada-servicio]

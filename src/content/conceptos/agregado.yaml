@@ -1,0 +1,9 @@
+nombre: { es: "Agregado", en: "Aggregate" }
+tipo: definicion
+definicion:
+  es: "Grupo de objetos que se cuidan juntos, con una raíz con la que se habla desde fuera."
+  en: "Group of objects looked after together, with a root that the outside talks to."
+relacionados: [un-agregado-por-transaccion, nombrar-por-identificador, entidad-o-valor]
+errores:
+  - es: "Hacerlo enorme: todos se estorban al cambiarlo."
+    en: "Making it huge: everyone gets in each other's way when changing it."

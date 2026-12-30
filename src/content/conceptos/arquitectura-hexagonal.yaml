@@ -1,0 +1,7 @@
+nombre: { es: "Arquitectura hexagonal", en: "Hexagonal architecture" }
+tipo: definicion
+definicion:
+  es: "Las reglas del negocio en el centro, sin conocer lo de fuera, que se conecta por los bordes."
+  en: "The business rules in the centre, knowing nothing about the outside, which connects at the edges."
+alias: { es: ["Puertos y adaptadores"], en: ["Ports and adapters"] }
+relacionados: [puerto, adaptador, regla-de-dependencia, monolito-en-capas]

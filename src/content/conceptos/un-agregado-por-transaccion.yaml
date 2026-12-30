@@ -1,0 +1,6 @@
+nombre: { es: "Un agregado por transacción", en: "One aggregate per transaction" }
+tipo: regla
+definicion:
+  es: "Lo que tiene que cuadrar siempre va en el mismo agregado; lo demás se avisa con eventos."
+  en: "What must always match goes in the same aggregate; the rest is told through events."
+relacionados: [agregado, coherencia-final, evento-del-negocio]
