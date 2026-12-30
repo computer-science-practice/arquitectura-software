@@ -10,8 +10,8 @@ pasos:
   en: Count the arrows that reach it and the ones that leave it
 - es: 'Dividir las salientes entre el total: I'
   en: 'Divide the outgoing by the total: I'
-- es: 'Dividir los tipos abstractos entre todos los tipos: A'
-  en: 'Divide the abstract types by all the types: A'
+- es: 'Con la I calculada, dividir los tipos abstractos entre todos los tipos: A'
+  en: 'With I worked out, divide the abstract types by all the types: A'
 - es: 'Sumar A e I, restar 1 y quitar el signo: D'
   en: 'Add A and I, subtract 1 and drop the sign: D'
 - es: Si D está cerca de 1, mirar si A e I son casi 0

@@ -34,8 +34,8 @@ elementos:
     es: Una historia se quedó sin dueño.
     en: A story was left without an owner.
 - texto:
-    es: Hay un componente al que no llega ninguna historia
-    en: There is a component no story reaches
+    es: Se repartieron todas las historias, y nadie vio que a un componente no le llegaba ninguna
+    en: All the stories were shared out, and nobody saw that one component got none
   grupo: res
   porque:
     es: Sobra, y nadie lo miró.

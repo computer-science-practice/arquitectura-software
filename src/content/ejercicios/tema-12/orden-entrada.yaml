@@ -12,8 +12,8 @@ pasos:
   en: It is seen that the 5% of invoices from the new service do not add up
 - es: La entrada vuelve a mandarlo todo al monolito
   en: The entrance sends everything to the monolith again
-- es: Se corrigen las facturas mal hechas
-  en: The wrong invoices are corrected
+- es: Se corrigen las facturas mal hechas, antes de que se cobren esa noche
+  en: The wrong invoices are corrected, before they are charged that night
 - es: Se arregla el servicio y se añade una prueba
   en: The service is fixed and a test is added
 - es: Se le vuelve a mandar el 5 %

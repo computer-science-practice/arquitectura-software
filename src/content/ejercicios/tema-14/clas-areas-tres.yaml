@@ -29,8 +29,8 @@ elementos:
     es: Es lo que permite la hora.
     en: It is what makes the hour possible.
 - texto:
-    es: El chat con los clientes
-    en: Customer chat
+    es: El programa para chatear con los clientes
+    en: The program for chatting with customers
   grupo: gen
   porque:
     es: Se compra hecho.

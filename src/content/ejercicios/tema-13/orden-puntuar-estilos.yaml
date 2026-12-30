@@ -13,8 +13,8 @@ pasos:
   en: Remove those that do not ensure no stopping
 - es: Calcular el coste de cada una de las que quedan
   en: Work out the cost of each remaining one
-- es: Quitar las que no puede llevar el equipo
-  en: Remove those the team cannot run
+- es: Con el coste delante, quitar las que el equipo no puede pagar ni llevar
+  en: With the cost in view, remove those the team cannot pay for or run
 - es: De las que cuestan parecido, quedarse con la más sencilla
   en: Among those of similar cost, keep the simplest
 - es: Apuntar qué haría cambiar de idea

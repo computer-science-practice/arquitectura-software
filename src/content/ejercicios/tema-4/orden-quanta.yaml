@@ -9,10 +9,10 @@ enunciado:
 pasos:
 - es: Comprobar que necesitan características distintas
   en: Check that they need different characteristics
-- es: Hacer que Informes deje de leer las tablas de Ventas
-  en: Make Reports stop reading Sales' tables
-- es: Darle su propia base de datos, alimentada con mensajes
-  en: Give it its own database, fed with messages
+- es: Ventas empieza a mandar un mensaje por cada venta
+  en: Sales starts sending a message for each sale
+- es: Informes guarda esos mensajes en su propia base de datos y deja de leer las tablas de Ventas
+  en: Reports stores those messages in its own database and stops reading Sales' tables
 - es: Publicar Informes por separado
   en: Release Reports on its own
 - es: Apagar Informes una hora y ver que Ventas no lo nota
