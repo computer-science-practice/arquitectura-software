@@ -1,0 +1,166 @@
+---
+title: 'Tema 10. Basados en servicios, SOA y basada en espacio'
+description: 'Tres maneras de repartir un sistema: pocos servicios grandes con una base de datos, SOA y su bus central, y la arquitectura basada en espacio, que trabaja en memoria para aguantar golpes de gente.'
+sidebar:
+  label: '10. Basados en servicios, SOA y basada en espacio'
+  order: 10
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Vencejo crece. Ya son veinte ciudades y tres equipos. Los de la oficina quieren publicar cambios todos los días. Los de la venta, no: en temporada alta prefieren no tocar nada. Mientras todo vaya en un solo programa, unos esperan a los otros.
+
+Por fin hay un motivo para repartir. ¿Hay que hacer cincuenta servicios diminutos? No. Lo primero es probar con **pocos**.
+
+## Pocos servicios y grandes
+
+<Explica concepto="basada-en-servicios">
+
+En la arquitectura **basada en servicios**, el sistema se divide en **pocos servicios grandes**, uno por cada parte del negocio, que se publican por separado. Casi siempre comparten **una base de datos**. Suelen ser entre cuatro y doce.
+
+</Explica>
+
+<Diagrama nombre="tema-10/servicios" />
+
+<Explica concepto="servicio-grande">
+
+Un **servicio grande** hace un trabajo entero del negocio. Venta busca, reserva el asiento, cobra y emite el billete, todo dentro. Por dentro se organiza en capas o en módulos.
+
+</Explica>
+
+Eso tiene una ventaja enorme. Reservar y cobrar ocurren en el mismo programa y la misma base de datos, así que caben en **una transacción**. No hay coherencia final ni nada que deshacer a mano. Y la venta no espera a otros servicios por la red.
+
+El precio es que cada servicio es bastante gordo: para cambiar los cobros se publica y se prueba toda la Venta.
+
+### La base de datos compartida
+
+<Explica concepto="una-base-para-todos">
+
+Con **una base de datos para todos**, cualquier servicio lee lo que necesita sin llamar a otro. A cambio, los une: un cambio en una tabla puede afectar a todos, y forman un solo *quantum*.
+
+</Explica>
+
+<Explica concepto="tablas-por-areas">
+
+Se lleva mejor si las tablas se dividen por áreas, como en el monolito modular: unas pocas **comunes**, que casi no se tocan, y las de cada servicio, que **solo usa él**.
+
+</Explica>
+
+Si una parte necesita independencia de verdad, se le da su propia base de datos. En Vencejo, la web de venta y la oficina podrían acabar siendo dos *quanta*, con dos bases de datos.
+
+| | Basada en servicios |
+|---|---|
+| Sencillez y coste | Buenos: pocas piezas |
+| Publicar por separado | Sí, por áreas |
+| Tolerancia a fallos | Buena: si cae Oficina, se sigue vendiendo |
+| Transacciones | Normales, dentro de cada servicio |
+| Elasticidad | Regular: se amplían servicios enteros, y la base de datos pone el límite |
+
+Es el **primer paso más prudente** al salir de un monolito. Para muchas empresas es también el último.
+
+## SOA: la lección del bus
+
+A principios de los 2000, las grandes empresas tenían decenas de programas que no se entendían: el de nóminas, el del almacén, el del banco. Las máquinas y las licencias eran muy caras. Había que **aprovechar** todo lo ya hecho.
+
+<Explica concepto="soa">
+
+La **arquitectura orientada a servicios** (*SOA*) reúne los programas de una empresa como servicios que se pueden **reutilizar**, y los coordina desde una pieza central.
+
+</Explica>
+
+<Explica concepto="bus-de-servicios">
+
+El **bus de servicios** (*ESB*) es esa pieza central. Recibe cada petición, sabe a qué servicios llamar y en qué orden, traduce entre formatos distintos y junta las respuestas.
+
+</Explica>
+
+<Diagrama nombre="tema-10/soa" />
+
+La idea parecía perfecta: un solo servicio Cliente para toda la empresa, y nadie vuelve a programarlo.
+
+<Explica concepto="reutilizar-ata">
+
+**Reutilizar también ata**. Si diez departamentos comparten el servicio Cliente, tiene que servir para los diez. Se llena de casos, y cada cambio puede romper a nueve.
+
+</Explica>
+
+El otro problema es el centro. Todo pasa por el bus, así que si se para, se para la empresa. Para añadir un paso hay que pedírselo al equipo del bus, que tiene cola. Y vender algo toca una docena de servicios repartidos por capas técnicas: es la división técnica del tema 5, ahora con red.
+
+De SOA quedó una lección, que recogieron los microservicios: **poca lógica en el centro y mejor repetir algo que atar a todos**. La idea de integrar programas que ya existen sigue viva. Lo que se evita es que el centro decida.
+
+## Basada en espacio: vender sin base de datos en medio
+
+Vuelve el 22 de diciembre. Vencejo pone veinte copias de Venta y la web sigue lenta. El atasco se ha movido: las veinte copias preguntan a **la misma base de datos**.
+
+<Explica concepto="atasco-que-se-mueve">
+
+Al ampliar una pieza, el **atasco pasa a la siguiente**: de la web a los servicios, y de los servicios a la base de datos, que es la más difícil de ampliar.
+
+</Explica>
+
+<Explica concepto="basada-en-espacio">
+
+La arquitectura **basada en espacio** quita la base de datos del camino de cada petición. Los datos están **en la memoria** de cada copia, y la base de datos se pone al día **después**.
+
+</Explica>
+
+<Explica concepto="unidad-de-proceso">
+
+Una **unidad de proceso** es una copia que se basta sola: el código y los datos que necesita, en memoria. Cuando llega gente se encienden más, y se apagan cuando se va.
+
+</Explica>
+
+<Diagrama nombre="tema-10/espacio" />
+
+Funciona así:
+
+1. La petición llega a cualquier unidad.
+2. La unidad contesta con los datos de su memoria, sin esperar a la base de datos.
+3. Si algo cambia, avisa a las demás unidades y deja un mensaje en una cola.
+4. Otro programa lee la cola y lo guarda en la base de datos, unos segundos más tarde.
+
+<Explica concepto="guardar-despues">
+
+**Guardar después** quiere decir que la base de datos va por detrás de la memoria. Si se apaga todo antes de vaciar la cola, hace falta que la cola conserve los mensajes.
+
+</Explica>
+
+Lo malo llega cuando dos unidades cambian lo mismo a la vez.
+
+<Explica concepto="choque-de-datos">
+
+Hay un **choque de datos** cuando dos copias cambian el mismo dato antes de enterarse la una de la otra.
+
+</Explica>
+
+La unidad 1 vende el asiento 14. Antes de que llegue el aviso, la unidad 2 lo vende también. Cuantas más copias, más cambios y más tarda el aviso, más choques hay.
+
+<Explica concepto="copia-repartida-o-comun">
+
+Los datos en memoria se tienen de dos maneras:
+
+- **una copia en cada unidad**: rapidísimo, pero hay choques. Para datos que cambian poco, como horarios;
+- **una memoria común** a la que preguntan todas: algo más lento y con una pieza más, pero sin copias que se contradigan. Para datos que tienen que cuadrar, como los asientos.
+
+</Explica>
+
+| | Basada en espacio |
+|---|---|
+| Elasticidad y rendimiento | Lo mejor que hay |
+| Sencillez | Mala: es de lo más complicado de montar |
+| Coste | Alto |
+| Probar | Difícil: hay que simular miles de personas |
+| Datos al momento | No siempre |
+
+Encaja con golpes enormes y breves: entradas de conciertos, subastas, resultados de elecciones. Para una web con gente parecida todo el día, es pagar por nada.
+
+## Lo que hace Vencejo
+
+Elige una arquitectura **basada en servicios**: Venta, Oficina, Clientes y Avisos. Cada equipo publica lo suyo.
+
+¿Y la Navidad? No monta una arquitectura basada en espacio, pero le copia una idea, que ya había empezado a usar en el registro 8. La búsqueda de viajes, que se lleva casi todas las visitas, contesta desde la memoria, con horarios de hace un minuto. Los asientos se siguen reservando en la base de datos, con su transacción. **Tomar una idea de un estilo no obliga a llevarse el estilo entero.**
+
+## Para practicar
+
+En los ejercicios reconocerás los tres estilos, decidirás qué va en cada servicio, buscarás a dónde se mueve un atasco y verás qué datos admiten copias.

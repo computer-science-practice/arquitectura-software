@@ -1,0 +1,7 @@
+nombre: { es: "El atasco se mueve", en: "The bottleneck moves" }
+tipo: definicion
+definicion:
+  es: "Al ampliar una pieza, el límite pasa a la siguiente; al final, a la base de datos."
+  en: "When a piece is enlarged, the limit moves to the next one; in the end, to the database."
+alias: { es: ["Cuello de botella"], en: ["Bottleneck"] }
+relacionados: [elasticidad-del-sistema, basada-en-espacio]

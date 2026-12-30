@@ -1,0 +1,10 @@
+nombre: { es: "Bus de servicios", en: "Service bus" }
+tipo: definicion
+definicion:
+  es: "Pieza central de SOA que llama a los servicios en orden, traduce formatos y junta respuestas."
+  en: "SOA's central piece, which calls the services in order, translates formats and joins answers."
+alias: { es: ["ESB"], en: ["ESB"] }
+relacionados: [soa]
+errores:
+  - es: "Llenarlo de reglas del negocio: todo acaba dependiendo de él."
+    en: "Filling it with business rules: everything ends up depending on it."

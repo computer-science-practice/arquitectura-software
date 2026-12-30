@@ -1,0 +1,6 @@
+nombre: { es: "Unidad de proceso", en: "Processing unit" }
+tipo: definicion
+definicion:
+  es: "Copia que se basta sola, con su código y sus datos en memoria."
+  en: "A copy that manages on its own, with its code and data in memory."
+relacionados: [basada-en-espacio]

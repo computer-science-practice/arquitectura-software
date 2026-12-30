@@ -1,0 +1,6 @@
+nombre: { es: "Reutilizar también ata", en: "Reusing ties you too" }
+tipo: regla
+definicion:
+  es: "Lo que comparten muchos tiene que servir para todos, y cada cambio puede romper a los demás."
+  en: "What many share must work for all of them, and each change may break the others."
+relacionados: [soa, acoplamiento-entrante-y-saliente, compromiso]

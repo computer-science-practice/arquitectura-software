@@ -1,0 +1,6 @@
+nombre: { es: "Una base de datos para todos", en: "One database for all" }
+tipo: definicion
+definicion:
+  es: "Cada servicio lee lo que necesita, pero los une: un cambio en una tabla puede afectar a todos."
+  en: "Each service reads what it needs, but it ties them: a change in a table may affect all of them."
+relacionados: [quantum-de-arquitectura, tablas-por-areas]

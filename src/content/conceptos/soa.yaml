@@ -1,0 +1,6 @@
+nombre: { es: "Arquitectura orientada a servicios (SOA)", en: "Service-oriented architecture (SOA)" }
+tipo: definicion
+definicion:
+  es: "Programas de una empresa convertidos en servicios que se reutilizan y se coordinan desde el centro."
+  en: "A company's programs turned into services that are reused and coordinated from the centre."
+relacionados: [bus-de-servicios, reutilizar-ata]

@@ -1,0 +1,7 @@
+nombre: { es: "Una copia en cada unidad o una memoria común", en: "A copy in each unit or a shared memory" }
+tipo: metodo
+definicion:
+  es: "Copias para lo que cambia poco; memoria común para lo que tiene que cuadrar."
+  en: "Copies for what changes little; shared memory for what must add up."
+alias: { es: ["Caché replicada y caché distribuida"], en: ["Replicated cache and distributed cache"] }
+relacionados: [choque-de-datos, unidad-de-proceso]

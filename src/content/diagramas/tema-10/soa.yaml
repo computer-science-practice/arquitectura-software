@@ -1,0 +1,55 @@
+tipo: arquitectura
+piezas:
+  ped:
+    tipo: pantalla
+    nombre: Pedidos|Orders
+    en:
+    - 0.0
+    - 0.0
+  tie:
+    tipo: pantalla
+    nombre: Tienda|Shop
+    en:
+    - 1.6
+    - 0.0
+  cen:
+    tipo: pantalla
+    nombre: Centralita|Call centre
+    en:
+    - 3.2
+    - 0.0
+  bus:
+    tipo: puerta
+    nombre: Bus de servicios|Service bus
+    en:
+    - 1.6
+    - 1.3
+    nota: coordina y traduce|coordinates and translates
+  cli:
+    nombre: Cliente|Customer
+    en:
+    - 0.0
+    - 2.6
+  alm:
+    nombre: Almacén|Warehouse
+    en:
+    - 1.6
+    - 2.6
+  nom:
+    nombre: Contabilidad|Accounting
+    en:
+    - 3.2
+    - 2.6
+llamadas:
+- de: ped
+  a: bus
+- de: tie
+  a: bus
+- de: cen
+  a: bus
+- de: bus
+  a: cli
+- de: bus
+  a: alm
+- de: bus
+  a: nom

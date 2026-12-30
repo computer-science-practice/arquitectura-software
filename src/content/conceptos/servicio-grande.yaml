@@ -1,0 +1,6 @@
+nombre: { es: "Servicio grande", en: "Large service" }
+tipo: definicion
+definicion:
+  es: "Servicio que hace un trabajo entero del negocio, así que cabe en una transacción."
+  en: "A service that does a whole job of the business, so it fits in one transaction."
+relacionados: [basada-en-servicios, coherencia-final]

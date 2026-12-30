@@ -1,0 +1,6 @@
+nombre: { es: "Arquitectura basada en espacio", en: "Space-based architecture" }
+tipo: definicion
+definicion:
+  es: "Cada copia trabaja con los datos en memoria y la base de datos se pone al día después."
+  en: "Each copy works with data in memory and the database is brought up to date afterwards."
+relacionados: [unidad-de-proceso, guardar-despues, choque-de-datos, elasticidad-del-sistema]

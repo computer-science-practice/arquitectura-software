@@ -1,0 +1,6 @@
+nombre: { es: "Tablas por áreas", en: "Tables by areas" }
+tipo: regla
+definicion:
+  es: "Pocas tablas comunes y las de cada servicio, que solo usa él."
+  en: "Few shared tables and each service's own, which only it uses."
+relacionados: [una-base-para-todos, tablas-de-cada-modulo]

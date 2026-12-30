@@ -1,0 +1,6 @@
+nombre: { es: "Choque de datos", en: "Data collision" }
+tipo: definicion
+definicion:
+  es: "Dos copias cambian el mismo dato antes de enterarse una de la otra."
+  en: "Two copies change the same data before hearing about each other."
+relacionados: [copia-repartida-o-comun, coherencia-final]

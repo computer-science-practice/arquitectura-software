@@ -1,0 +1,6 @@
+nombre: { es: "Arquitectura basada en servicios", en: "Service-based architecture" }
+tipo: definicion
+definicion:
+  es: "Pocos servicios grandes, uno por parte del negocio, que se publican por separado y suelen compartir base de datos."
+  en: "A few large services, one per part of the business, released separately and usually sharing a database."
+relacionados: [servicio-grande, una-base-para-todos, division-por-dominio, precio-de-distribuir]

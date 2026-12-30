@@ -1,0 +1,6 @@
+nombre: { es: "Guardar después", en: "Storing afterwards" }
+tipo: definicion
+definicion:
+  es: "Los cambios se dejan en una cola y llegan a la base de datos más tarde."
+  en: "Changes are left in a queue and reach the database later."
+relacionados: [basada-en-espacio, coherencia-final]

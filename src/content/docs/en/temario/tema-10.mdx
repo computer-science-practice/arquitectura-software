@@ -1,0 +1,166 @@
+---
+title: 'Topic 10. Service-based, SOA and space-based'
+description: 'Three ways of spreading out a system: a few large services with one database, SOA and its central bus, and space-based architecture, which works in memory to cope with sudden crowds.'
+sidebar:
+  label: '10. Service-based, SOA and space-based'
+  order: 10
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Vencejo grows. There are now twenty cities and three teams. The office people want to release changes every day. The sales people do not: in high season they would rather touch nothing. As long as everything is in a single program, some wait for the others.
+
+At last there is a reason to spread out. Do you have to make fifty tiny services? No. The first thing is to try with **few**.
+
+## Few, large services
+
+<Explica concepto="basada-en-servicios">
+
+In **service-based** architecture, the system is divided into a **few large services**, one per part of the business, released separately. They almost always share **one database**. There are usually between four and twelve.
+
+</Explica>
+
+<Diagrama nombre="tema-10/servicios" />
+
+<Explica concepto="servicio-grande">
+
+A **large service** does a whole job of the business. Sales searches, books the seat, charges and issues the ticket, all inside. Inside it is organised in layers or modules.
+
+</Explica>
+
+That has a huge advantage. Booking and charging happen in the same program and the same database, so they fit in **one transaction**. There is no eventual consistency and nothing to undo by hand. And sales does not wait for other services over the network.
+
+The price is that each service is rather big: to change charging, the whole of Sales is released and tested.
+
+### The shared database
+
+<Explica concepto="una-base-para-todos">
+
+With **one database for all**, any service reads what it needs without calling another. In exchange, it ties them: a change in a table may affect all of them, and they form a single *quantum*.
+
+</Explica>
+
+<Explica concepto="tablas-por-areas">
+
+It is easier to live with if tables are divided by areas, as in the modular monolith: a few **shared** ones, which are hardly touched, and each service's own, which **only it uses**.
+
+</Explica>
+
+If a part needs real independence, it is given its own database. At Vencejo, the sales website and the office could end up as two *quanta*, with two databases.
+
+| | Service-based |
+|---|---|
+| Simplicity and cost | Good: few pieces |
+| Releasing separately | Yes, by areas |
+| Fault tolerance | Good: if Office goes down, sales carry on |
+| Transactions | Normal, inside each service |
+| Elasticity | Fair: whole services are enlarged, and the database sets the limit |
+
+It is the **most cautious first step** when leaving a monolith. For many companies it is also the last.
+
+## SOA: the lesson of the bus
+
+In the early 2000s, large companies had dozens of programs that did not understand each other: payroll, warehouse, bank. Machines and licences were very expensive. Everything already made had to be **put to use**.
+
+<Explica concepto="soa">
+
+**Service-oriented architecture** (*SOA*) gathers a company's programs as services that can be **reused**, and coordinates them from a central piece.
+
+</Explica>
+
+<Explica concepto="bus-de-servicios">
+
+The **service bus** (*ESB*) is that central piece. It receives each request, knows which services to call and in which order, translates between different formats and puts the answers together.
+
+</Explica>
+
+<Diagrama nombre="tema-10/soa" />
+
+The idea seemed perfect: a single Customer service for the whole company, and nobody programs it again.
+
+<Explica concepto="reutilizar-ata">
+
+**Reusing ties you too**. If ten departments share the Customer service, it has to work for all ten. It fills up with cases, and each change may break nine.
+
+</Explica>
+
+The other problem is the centre. Everything goes through the bus, so if it stops, the company stops. To add a step you have to ask the bus team, which has a queue. And selling something touches a dozen services spread over technical layers: it is the technical division of topic 5, now with a network.
+
+SOA left a lesson, which microservices took up: **little logic in the centre, and better to repeat something than to tie everyone together**. The idea of integrating existing programs is still alive. What is avoided is having the centre decide.
+
+## Space-based: selling without a database in the way
+
+22 December comes round again. Vencejo sets up twenty copies of Sales and the website is still slow. The bottleneck has moved: all twenty copies ask **the same database**.
+
+<Explica concepto="atasco-que-se-mueve">
+
+When a piece is enlarged, the **bottleneck moves to the next one**: from the website to the services, and from the services to the database, which is the hardest to enlarge.
+
+</Explica>
+
+<Explica concepto="basada-en-espacio">
+
+**Space-based** architecture takes the database out of the path of each request. Data is **in the memory** of each copy, and the database is brought up to date **afterwards**.
+
+</Explica>
+
+<Explica concepto="unidad-de-proceso">
+
+A **processing unit** is a copy that manages on its own: the code and the data it needs, in memory. When people arrive more are switched on, and they are switched off when people leave.
+
+</Explica>
+
+<Diagrama nombre="tema-10/espacio" />
+
+It works like this:
+
+1. The request reaches any unit.
+2. The unit answers with the data in its memory, without waiting for the database.
+3. If something changes, it tells the other units and leaves a message in a queue.
+4. Another program reads the queue and stores it in the database, a few seconds later.
+
+<Explica concepto="guardar-despues">
+
+**Storing afterwards** means that the database is behind the memory. If everything is switched off before the queue is emptied, the queue must keep the messages.
+
+</Explica>
+
+The bad part comes when two units change the same thing at once.
+
+<Explica concepto="choque-de-datos">
+
+There is a **data collision** when two copies change the same data before hearing about each other.
+
+</Explica>
+
+Unit 1 sells seat 14. Before the notice arrives, unit 2 sells it too. The more copies, the more changes and the longer the notice takes, the more collisions there are.
+
+<Explica concepto="copia-repartida-o-comun">
+
+Data in memory is kept in two ways:
+
+- **a copy in each unit**: extremely fast, but there are collisions. For data that changes little, such as timetables;
+- **a shared memory** that all of them ask: somewhat slower and with one more piece, but without copies that contradict each other. For data that must add up, such as seats.
+
+</Explica>
+
+| | Space-based |
+|---|---|
+| Elasticity and performance | The best there is |
+| Simplicity | Bad: it is among the most complicated to set up |
+| Cost | High |
+| Testing | Hard: thousands of people must be simulated |
+| Up-to-date data | Not always |
+
+It fits huge, brief waves: concert tickets, auctions, election results. For a website with a steady crowd all day, it is paying for nothing.
+
+## What Vencejo does
+
+It chooses a **service-based** architecture: Sales, Office, Customers and Notices. Each team releases its own.
+
+And Christmas? It does not set up a space-based architecture, but copies one idea from it, which it had already begun to use in record 8. Trip search, which gets almost all the visits, answers from memory, with timetables from a minute ago. Seats are still booked in the database, with their transaction. **Taking an idea from a style does not force you to take the whole style.**
+
+## Practice
+
+In the exercises you will recognise the three styles, decide what goes in each service, look for where a bottleneck moves to and see which data allows copies.
