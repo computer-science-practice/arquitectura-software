@@ -1,0 +1,6 @@
+nombre: { es: "Registro de complementos", en: "Plug-in registry" }
+tipo: definicion
+definicion:
+  es: "Lista con la que el núcleo sabe qué complementos hay y cómo encontrarlos."
+  en: "List by which the core knows which plug-ins there are and how to find them."
+relacionados: [micronucleo, contrato-de-un-complemento]

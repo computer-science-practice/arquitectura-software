@@ -1,0 +1,9 @@
+nombre: { es: "Contrato de un complemento", en: "Contract of a plug-in" }
+tipo: definicion
+definicion:
+  es: "Interfaz que cumplen todos los complementos y que usa el núcleo."
+  en: "Interface that all plug-ins follow and the core uses."
+relacionados: [micronucleo, registro-de-complementos]
+errores:
+  - es: "Cambiarlo a menudo: obliga a tocar todos los complementos."
+    en: "Changing it often: it forces every plug-in to be touched."

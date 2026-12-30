@@ -1,0 +1,6 @@
+nombre: { es: "Complementos independientes", en: "Independent plug-ins" }
+tipo: regla
+definicion:
+  es: "Un complemento no conoce a los demás ni toca las tablas del núcleo."
+  en: "A plug-in does not know the others or touch the core's tables."
+relacionados: [micronucleo, contrato-de-un-complemento]

@@ -1,0 +1,179 @@
+---
+title: 'Tema 8. Tuberías y micronúcleo'
+description: 'Dos estilos para problemas concretos: la tubería, que pasa los datos de filtro en filtro, y el micronúcleo, que deja añadir complementos a un programa sin tocarlo.'
+sidebar:
+  label: '8. Tuberías y micronúcleo'
+  order: 8
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Cada ciudad de Vencejo tiene sus descuentos. En una, los jubilados pagan la mitad. En otra, los estudiantes, pero solo los domingos. El método que calcula el precio tiene ya doscientas líneas de `if`, y acaba de firmar una séptima ciudad.
+
+Hay otro problema. Cada noche hay que coger las ventas del día, quitar las anuladas, sumarlas por ciudad y enviarlas al banco. Iván lo hizo en un solo método, y cuando falla nadie sabe en qué paso.
+
+Son dos problemas de forma distinta, y cada uno tiene un estilo a medida.
+
+## Tuberías: los datos pasan de mano en mano
+
+Ya la has usado si has encadenado órdenes en la terminal:
+
+```codigo
+cat ventas.txt | grep -v ANULADA | sort | uniq -c
+```
+
+Cada programa hace una cosa pequeña y le pasa el resultado al siguiente.
+
+<Explica concepto="tuberia-y-filtros">
+
+En el estilo de **tubería** (*pipeline*), el trabajo se divide en **filtros** puestos en fila. Cada filtro recibe datos, hace **una sola cosa** y pasa el resultado al siguiente por un **tubo**. Los datos van en un solo sentido.
+
+</Explica>
+
+<Explica concepto="tipos-de-filtro">
+
+| Filtro | Qué hace | En las ventas de la noche |
+|---|---|---|
+| **Productor** | Empieza: saca los datos de algún sitio | Lee las ventas del día |
+| **Transformador** | Cambia lo que le llega | Convierte cada venta en ciudad e importe |
+| **Comprobador** | Mira una condición: deja pasar o desvía | Quita las anuladas |
+| **Consumidor** | Termina: guarda, enseña o envía | Suma por ciudad y manda el total al banco |
+
+</Explica>
+
+<Diagrama nombre="tema-8/tuberia" />
+
+En Java, los *streams* tienen esa misma forma, en pequeño:
+
+```java
+class Noche {
+    Map<String, Double> totales(List<Venta> ventas) {
+        return ventas.stream()                       // productor
+            .filter(v -> !v.anulada())               // comprobador
+            .collect(Collectors.groupingBy(          // consumidor
+                Venta::ciudad, Collectors.summingDouble(Venta::importe)));
+    }
+}
+```
+
+<Explica concepto="filtro-independiente">
+
+Un filtro **no sabe quién va antes ni después**, y no guarda nada entre un dato y el siguiente. Solo tiene que entender la forma de los datos que le llegan. Así se puede cambiar, quitar, repetir o probar por separado.
+
+</Explica>
+
+Algunos pasos no pueden cumplirlo del todo: para ordenar o para sumar hay que ver antes todos los datos. Se acepta, y se procura que sean los últimos.
+
+La forma de los datos que pasan por cada tubo es un acuerdo entre dos filtros. Lo más cómodo es que sea pequeña: si el siguiente solo necesita ciudad e importe, no se le pasa la venta entera.
+
+### Cuándo sirve
+
+| | Tubería |
+|---|---|
+| Sencillez y coste | Muy buenos: suele ser un solo programa |
+| Cambiar o añadir un paso | Fácil |
+| Probar | Fácil, filtro a filtro |
+| Elasticidad y tolerancia a fallos | Malas, si va en un solo programa |
+| Conversar con una persona | No sirve: los datos no vuelven atrás |
+
+Encaja cuando el trabajo es una **fila de pasos fija**: pasar facturas de un formato a otro, preparar datos, tratar imágenes o publicar un programa, como verás en el tema 24. Si una persona tiene que ir y volver entre los pasos, no.
+
+## Micronúcleo: un centro y complementos
+
+Un navegador trae lo básico. Lo demás se añade con extensiones, y el navegador no cambia al instalar una.
+
+<Explica concepto="micronucleo">
+
+En el estilo de **micronúcleo** (*microkernel*) hay un **núcleo** con lo mínimo para funcionar y unos **complementos** (*plug-ins*) que le añaden lo particular.
+
+</Explica>
+
+Los descuentos de Vencejo encajan. El núcleo sabe vender un billete. Cada ciudad es un complemento con sus descuentos.
+
+<Diagrama nombre="tema-8/micronucleo" />
+
+<Explica concepto="contrato-de-un-complemento">
+
+Todos los complementos cumplen el mismo **contrato**: una interfaz que dice qué les pide el núcleo y qué tienen que devolver.
+
+</Explica>
+
+<Explica concepto="registro-de-complementos">
+
+El núcleo sabe qué complementos hay gracias a un **registro**: una lista con su nombre y cómo encontrarlos. Puede ser un mapa en memoria, un archivo de configuración o una tabla.
+
+</Explica>
+
+```java
+interface Descuento {                                   // el contrato
+    double aplicar(double precio, int edad);
+}
+
+class Precios {                                         // el núcleo
+    private final Map<String, Descuento> registro = new HashMap<>();
+
+    void instalar(String ciudad, Descuento d) { registro.put(ciudad, d); }
+
+    double calcular(String ciudad, double precio, int edad) {
+        Descuento d = registro.getOrDefault(ciudad, (p, e) -> p);
+        return d.aplicar(precio, edad);
+    }
+}
+
+class DescuentoSoria implements Descuento {             // un complemento
+    public double aplicar(double precio, int edad) {
+        return edad >= 65 ? precio / 2 : precio;
+    }
+}
+```
+
+Los doscientos `if` desaparecen. Firmar una ciudad es escribir una clase e instalarla. El núcleo no se toca, y las otras ciudades no se enteran. Por dentro, es el patrón [estrategia](https://computer-science-practice.github.io/diseno-software/temario/tema-11/) llevado a la forma de todo el sistema.
+
+<Explica concepto="complementos-independientes">
+
+Un complemento **no conoce a los demás**. Tampoco toca las tablas del núcleo: el núcleo le pasa los datos que necesita y, si tiene datos propios, los guarda aparte.
+
+</Explica>
+
+Si el de Soria llamase al de Teruel, ya no se podría quitar Teruel.
+
+<Explica concepto="cuando-se-instala">
+
+Un complemento se puede añadir:
+
+- **al construir** el programa: es una clase o un paquete más, y hay que publicar otra vez;
+- **en marcha**: se instala o se quita sin parar. Es más cómodo, pero más difícil de hacer.
+
+</Explica>
+
+También puede ser un servicio aparte al que el núcleo llama por la red. Así un fallo suyo no tira el programa, a cambio de todo lo que verás en el tema 9.
+
+Si el complemento lo hace otra empresa con su propia interfaz, se pone un [adaptador](https://computer-science-practice.github.io/diseno-software/temario/tema-9/) entre los dos y el contrato no cambia.
+
+### Cuándo sirve
+
+| | Micronúcleo |
+|---|---|
+| Sencillez y coste | Buenos |
+| Añadir una variante | Muy fácil |
+| Probar | Fácil, complemento a complemento |
+| Elasticidad y tolerancia a fallos | Malas: todo pasa por el núcleo |
+| Cambiar el contrato | Muy caro: hay que tocar todos los complementos |
+
+Encaja cuando casi todo es igual y **cambia una parte según el cliente, el país o el aparato**: programas que se instalan, seguros, impuestos. No encaja si lo que cambia sin parar es el centro.
+
+## Los dos juntos
+
+| | Tubería | Micronúcleo |
+|---|---|---|
+| Forma | Una fila | Un centro y piezas alrededor |
+| Quién manda | Nadie: los datos avanzan | El núcleo llama a cada pieza |
+| División | Técnica: por pasos | Puede ser por dominio |
+| Pregunta que resuelve | ¿Por qué pasos pasan los datos? | ¿Qué cambia de un caso a otro? |
+
+Vencejo usa los dos sin dejar su monolito modular. El módulo Billetes lleva dentro un pequeño micronúcleo para los descuentos. El cierre de la noche es una tubería. Los estilos se pueden **combinar**, cada uno donde ayuda.
+
+## Para practicar
+
+En los ejercicios pondrás nombre a los filtros, ordenarás tuberías, decidirás qué va en el núcleo y qué en un complemento, y reconocerás cuándo ninguno de los dos encaja.

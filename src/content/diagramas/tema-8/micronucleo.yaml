@@ -1,0 +1,54 @@
+tipo: arquitectura
+piezas:
+  nuc:
+    tipo: modulo
+    nombre: Núcleo|Core
+    en:
+    - 1.6
+    - 1.2
+    nota: vende billetes|sells tickets
+  sor:
+    tipo: modulo
+    nombre: Soria|Soria
+    en:
+    - 0.0
+    - 0.0
+    nota: jubilados|pensioners
+  ter:
+    tipo: modulo
+    nombre: Teruel|Teruel
+    en:
+    - 1.6
+    - 0.0
+    nota: estudiantes|students
+  cue:
+    tipo: modulo
+    nombre: Cuenca|Cuenca
+    en:
+    - 3.2
+    - 0.0
+    nota: familias|families
+  reg:
+    tipo: modulo
+    nombre: Registro|Registry
+    en:
+    - 3.2
+    - 1.2
+    nota: qué complementos hay|which plug-ins there are
+areas:
+- nombre: Un solo programa|A single program
+  piezas:
+  - nuc
+  - sor
+  - ter
+  - cue
+  - reg
+llamadas:
+- de: nuc
+  a: sor
+- de: nuc
+  a: ter
+- de: nuc
+  a: cue
+- de: nuc
+  a: reg

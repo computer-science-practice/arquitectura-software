@@ -1,0 +1,10 @@
+nombre: { es: "Arquitectura de micronúcleo", en: "Microkernel architecture" }
+tipo: definicion
+definicion:
+  es: "Un núcleo con lo mínimo y complementos que le añaden lo particular."
+  en: "A core with the minimum and plug-ins that add what is particular."
+ejemplo:
+  es: "Un navegador y sus extensiones."
+  en: "A browser and its extensions."
+alias: { es: ["Microkernel", "arquitectura de complementos"], en: ["Microkernel", "plug-in architecture"] }
+relacionados: [contrato-de-un-complemento, registro-de-complementos, complementos-independientes]

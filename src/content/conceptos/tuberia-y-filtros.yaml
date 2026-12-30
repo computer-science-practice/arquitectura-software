@@ -1,0 +1,7 @@
+nombre: { es: "Arquitectura de tubería", en: "Pipeline architecture" }
+tipo: definicion
+definicion:
+  es: "Filtros en fila: cada uno hace una cosa y pasa el resultado al siguiente, en un solo sentido."
+  en: "Filters in a row: each does one thing and passes the result to the next, in one direction only."
+alias: { es: ["Pipeline", "tuberías y filtros"], en: ["Pipeline", "pipes and filters"] }
+relacionados: [tipos-de-filtro, filtro-independiente, estilo-de-arquitectura]

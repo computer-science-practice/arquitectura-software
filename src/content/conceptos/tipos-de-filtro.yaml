@@ -1,0 +1,6 @@
+nombre: { es: "Tipos de filtro", en: "Kinds of filter" }
+tipo: definicion
+definicion:
+  es: "Productor (empieza), transformador (cambia), comprobador (deja pasar o desvía) y consumidor (termina)."
+  en: "Producer (starts), transformer (changes), tester (lets through or diverts) and consumer (ends)."
+relacionados: [tuberia-y-filtros]

@@ -1,0 +1,6 @@
+nombre: { es: "Cuándo se instala un complemento", en: "When a plug-in is installed" }
+tipo: definicion
+definicion:
+  es: "Al construir el programa, y se publica otra vez, o en marcha, sin parar."
+  en: "When building the program, and it is released again, or while running, without stopping."
+relacionados: [micronucleo, facilidad-de-publicar]

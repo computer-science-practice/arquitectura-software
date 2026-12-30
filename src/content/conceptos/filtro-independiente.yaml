@@ -1,0 +1,9 @@
+nombre: { es: "Filtro independiente", en: "Independent filter" }
+tipo: regla
+definicion:
+  es: "Un filtro no conoce a los demás ni guarda nada entre un dato y otro."
+  en: "A filter does not know the others and keeps nothing between one piece of data and another."
+relacionados: [tuberia-y-filtros]
+errores:
+  - es: "Pasar de mano en mano datos que nadie usa."
+    en: "Passing along data that nobody uses."

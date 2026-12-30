@@ -1,0 +1,37 @@
+tipo: arquitectura
+piezas:
+  lee:
+    tipo: modulo
+    nombre: Leer ventas|Read sales
+    en:
+    - 0.0
+    - 0.0
+    nota: productor|producer
+  qui:
+    tipo: modulo
+    nombre: Quitar anuladas|Drop cancelled
+    en:
+    - 1.6
+    - 0.0
+    nota: comprobador|tester
+  pas:
+    tipo: modulo
+    nombre: Ciudad e importe|City and amount
+    en:
+    - 3.2
+    - 0.0
+    nota: transformador|transformer
+  env:
+    tipo: modulo
+    nombre: Enviar al banco|Send to the bank
+    en:
+    - 4.8
+    - 0.0
+    nota: consumidor|consumer
+llamadas:
+- de: lee
+  a: qui
+- de: qui
+  a: pas
+- de: pas
+  a: env

@@ -1,0 +1,179 @@
+---
+title: 'Topic 8. Pipeline and microkernel'
+description: 'Two styles for specific problems: the pipeline, which passes data from filter to filter, and the microkernel, which lets you add plug-ins to a program without touching it.'
+sidebar:
+  label: '8. Pipeline and microkernel'
+  order: 8
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Each of Vencejo's cities has its discounts. In one, pensioners pay half. In another, students do, but only on Sundays. The method that works out the price already has two hundred lines of `if`, and a seventh city has just signed.
+
+There is another problem. Every night the day's sales have to be taken, the cancelled ones dropped, the rest added up by city and sent to the bank. Iván did it in a single method, and when it fails nobody knows at which step.
+
+They are two problems with different shapes, and each has a style made to measure.
+
+## Pipelines: data goes from hand to hand
+
+You have already used one if you have chained commands in the terminal:
+
+```codigo
+cat sales.txt | grep -v CANCELLED | sort | uniq -c
+```
+
+Each program does one small thing and passes the result to the next.
+
+<Explica concepto="tuberia-y-filtros">
+
+In the **pipeline** style, the work is divided into **filters** placed in a row. Each filter receives data, does **one thing** and passes the result to the next through a **pipe**. Data goes in one direction only.
+
+</Explica>
+
+<Explica concepto="tipos-de-filtro">
+
+| Filter | What it does | In the nightly sales |
+|---|---|---|
+| **Producer** | Starts: takes the data from somewhere | Reads the day's sales |
+| **Transformer** | Changes what it gets | Turns each sale into city and amount |
+| **Tester** | Looks at a condition: lets through or diverts | Drops the cancelled ones |
+| **Consumer** | Ends: stores, shows or sends | Adds up by city and sends the total to the bank |
+
+</Explica>
+
+<Diagrama nombre="tema-8/tuberia" />
+
+In Java, *streams* have that same shape, on a small scale:
+
+```java
+class Night {
+    Map<String, Double> totals(List<Sale> sales) {
+        return sales.stream()                        // producer
+            .filter(s -> !s.cancelled())             // tester
+            .collect(Collectors.groupingBy(          // consumer
+                Sale::city, Collectors.summingDouble(Sale::amount)));
+    }
+}
+```
+
+<Explica concepto="filtro-independiente">
+
+A filter **does not know who comes before or after**, and keeps nothing between one piece of data and the next. It only has to understand the shape of the data it gets. That way it can be changed, removed, repeated or tested separately.
+
+</Explica>
+
+Some steps cannot quite manage it: to sort or to add up, you must first see all the data. This is accepted, and you try to make them the last ones.
+
+The shape of the data going through each pipe is an agreement between two filters. The most convenient is for it to be small: if the next one only needs city and amount, it is not given the whole sale.
+
+### When it is useful
+
+| | Pipeline |
+|---|---|
+| Simplicity and cost | Very good: it is usually a single program |
+| Changing or adding a step | Easy |
+| Testing | Easy, filter by filter |
+| Elasticity and fault tolerance | Bad, if it is a single program |
+| Conversing with a person | No use: data does not go back |
+
+It fits when the work is a **fixed row of steps**: converting invoices from one format to another, preparing data, processing images or releasing a program, as you will see in topic 24. If a person has to go back and forth between steps, it does not.
+
+## Microkernel: a centre and plug-ins
+
+A browser comes with the basics. The rest is added with extensions, and the browser does not change when one is installed.
+
+<Explica concepto="micronucleo">
+
+In the **microkernel** style there is a **core** with the minimum needed to work and some **plug-ins** that add what is particular.
+
+</Explica>
+
+Vencejo's discounts fit. The core knows how to sell a ticket. Each city is a plug-in with its discounts.
+
+<Diagrama nombre="tema-8/micronucleo" />
+
+<Explica concepto="contrato-de-un-complemento">
+
+All plug-ins follow the same **contract**: an interface that says what the core asks of them and what they must return.
+
+</Explica>
+
+<Explica concepto="registro-de-complementos">
+
+The core knows which plug-ins there are thanks to a **registry**: a list with their names and how to find them. It can be a map in memory, a configuration file or a table.
+
+</Explica>
+
+```java
+interface Discount {                                    // the contract
+    double apply(double price, int age);
+}
+
+class Prices {                                          // the core
+    private final Map<String, Discount> registry = new HashMap<>();
+
+    void install(String city, Discount d) { registry.put(city, d); }
+
+    double calculate(String city, double price, int age) {
+        Discount d = registry.getOrDefault(city, (p, a) -> p);
+        return d.apply(price, age);
+    }
+}
+
+class SoriaDiscount implements Discount {               // a plug-in
+    public double apply(double price, int age) {
+        return age >= 65 ? price / 2 : price;
+    }
+}
+```
+
+The two hundred `if`s disappear. Signing a city means writing a class and installing it. The core is not touched, and the other cities do not notice. Inside, it is the [strategy](https://computer-science-practice.github.io/diseno-software/en/temario/tema-11/) pattern taken to the shape of the whole system.
+
+<Explica concepto="complementos-independientes">
+
+A plug-in **does not know the others**. Nor does it touch the core's tables: the core passes it the data it needs and, if it has data of its own, it stores it separately.
+
+</Explica>
+
+If Soria's called Teruel's, Teruel could no longer be removed.
+
+<Explica concepto="cuando-se-instala">
+
+A plug-in can be added:
+
+- **when building** the program: it is one more class or package, and you have to release again;
+- **while running**: it is installed or removed without stopping. It is more convenient, but harder to do.
+
+</Explica>
+
+It can also be a separate service that the core calls over the network. That way its failure does not bring down the program, in exchange for everything you will see in topic 9.
+
+If the plug-in is made by another company with its own interface, an [adapter](https://computer-science-practice.github.io/diseno-software/en/temario/tema-9/) is placed between the two and the contract does not change.
+
+### When it is useful
+
+| | Microkernel |
+|---|---|
+| Simplicity and cost | Good |
+| Adding a variant | Very easy |
+| Testing | Easy, plug-in by plug-in |
+| Elasticity and fault tolerance | Bad: everything goes through the core |
+| Changing the contract | Very expensive: every plug-in must be touched |
+
+It fits when almost everything is the same and **one part changes depending on the customer, the country or the device**: programs that are installed, insurance, taxes. It does not fit if what changes all the time is the centre.
+
+## The two together
+
+| | Pipeline | Microkernel |
+|---|---|---|
+| Shape | A row | A centre and pieces around it |
+| Who is in charge | Nobody: data moves forward | The core calls each piece |
+| Division | Technical: by steps | Can be by domain |
+| Question it answers | Which steps does the data go through? | What changes from one case to another? |
+
+Vencejo uses both without leaving its modular monolith. The Tickets module has a small microkernel inside for discounts. The nightly closing is a pipeline. Styles can be **combined**, each where it helps.
+
+## Practice
+
+In the exercises you will name filters, put pipelines in order, decide what goes in the core and what in a plug-in, and recognise when neither of the two fits.
