@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- tamano-de-prueba
+enunciado:
+  es: Una consulta SQL tiene escrito mal el nombre de una columna. Las pruebas unitarias, con una lista
+    en vez de la base, pasan. ¿Qué prueba lo descubre?
+  en: An SQL query has a column name misspelt. The unit tests, with a list instead of the database, pass.
+    Which test catches it?
+opciones:
+- texto:
+    es: Una que mida la cobertura
+    en: One that measures coverage
+  porque:
+    es: Diría que esa línea no se ejecuta, no que está mal.
+    en: It would say that line is not run, not that it is wrong.
+- texto:
+    es: Una de integración, con la base de verdad
+    en: An integration test, with the real database
+  correcta: true
+  porque:
+    es: Solo la base sabe sus columnas.
+    en: Only the database knows its columns.
+- texto:
+    es: Una con un doble que vigile
+    en: One with a mock
+  porque:
+    es: Tampoco lanza el SQL.
+    en: It does not run the SQL either.
+- texto:
+    es: Más unitarias con la misma lista
+    en: More unit tests with the same list
+  porque:
+    es: La lista no entiende de SQL.
+    en: The list knows no SQL.
+pistas:
+- es: ¿Quién se queja de una columna que no existe?
+  en: Who complains about a column that does not exist?
+explicacion:
+  es: Los dobles esconden los fallos de la pieza que sustituyen.
+  en: Doubles hide the faults of the piece they replace.

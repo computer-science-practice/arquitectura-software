@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- tamano-de-prueba
+- piramide-de-pruebas
+enunciado:
+  es: El redondeo del IVA falla en algunos precios. ¿Cuál es la prueba **más pequeña** que lo descubre?
+  en: VAT rounding fails for some prices. What is the **smallest** test that catches it?
+opciones:
+- texto:
+    es: Una de contrato con el banco
+    en: A contract test with the bank
+  porque:
+    es: No es cosa del acuerdo.
+    en: It has nothing to do with the agreement.
+- texto:
+    es: Una de integración con la base de datos
+    en: An integration test with the database
+  porque:
+    es: La base no redondea.
+    en: The database does no rounding.
+- texto:
+    es: Una unitaria del cálculo, con esos precios
+    en: A unit test of the calculation, with those prices
+  correcta: true
+  porque:
+    es: Todo el fallo está en una cuenta.
+    en: The whole fault is in one sum.
+- texto:
+    es: Una compra entera desde el navegador
+    en: A whole purchase from the browser
+  porque:
+    es: Lo vería, muy tarde y sin decir dónde.
+    en: It would see it, very late and without saying where.
+pistas:
+- es: ¿Hace falta algo más que el número?
+  en: Is anything needed besides the number?
+explicacion:
+  es: Pequeña, rápida y con el fallo señalado.
+  en: Small, fast and pointing at the fault.

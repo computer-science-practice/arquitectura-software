@@ -1,0 +1,25 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- preparar-actuar-comprobar
+- para-que-probar
+enunciado:
+  es: Se escribe la prueba **antes** que el código. Ordena los pasos.
+  en: The test is written **before** the code. Put the steps in order.
+pasos:
+- es: Escribir una prueba pequeña de algo que aún no existe
+  en: Write a small test of something that does not exist yet
+- es: Verla fallar
+  en: Watch it fail
+- es: Escribir lo mínimo para que pase
+  en: Write the minimum to make it pass
+- es: Verla pasar
+  en: Watch it pass
+- es: Ordenar el código sin que deje de pasar
+  en: Tidy up the code while it keeps passing
+pistas:
+- es: Rojo, verde y ordenar.
+  en: Red, green and tidy.
+explicacion:
+  es: Verla fallar demuestra que prueba algo.
+  en: Watching it fail proves that it tests something.

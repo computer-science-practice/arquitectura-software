@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- piramide-de-pruebas
+enunciado:
+  es: ¿De qué pruebas hay **más** en la pirámide?
+  en: Which tests are there **most** of in the pyramid?
+opciones:
+- texto:
+    es: De extremo a extremo
+    en: End to end
+  porque:
+    es: 'Son la punta: muy pocas.'
+    en: 'They are the tip: very few.'
+- texto:
+    es: De contrato
+    en: Contract
+  porque:
+    es: Van en medio.
+    en: They go in the middle.
+- texto:
+    es: Unitarias
+    en: Unit
+  correcta: true
+  porque:
+    es: Son la base.
+    en: They are the base.
+- texto:
+    es: De todas, las mismas
+    en: The same of each
+  porque:
+    es: Entonces no sería una pirámide.
+    en: Then it would not be a pyramid.
+pistas:
+- es: ¿Qué parte de una pirámide es más ancha?
+  en: Which part of a pyramid is widest?
+explicacion:
+  es: 'Rápidas y precisas: muchas. Lentas y frágiles: pocas.'
+  en: 'Fast and precise: many. Slow and fragile: few.'

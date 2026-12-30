@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- prueba-de-fiar
+- cobertura
+enunciado:
+  es: Un equipo tiene 900 pruebas, que no han fallado **nunca** en un año. En ese año hubo 20 fallos en
+    la calle. ¿Qué se sospecha?
+  en: A team has 900 tests that have **never** failed in a year. In that year there were 20 bugs in real
+    use. What do you suspect?
+opciones:
+- texto:
+    es: Que el código es muy bueno
+    en: That the code is very good
+  porque:
+    es: Hubo 20 fallos.
+    en: There were 20 bugs.
+- texto:
+    es: Que no comprueban lo que importa
+    en: That they do not check what matters
+  correcta: true
+  porque:
+    es: Una prueba útil falla de vez en cuando.
+    en: A useful test fails now and then.
+- texto:
+    es: Que los usuarios lo usan mal
+    en: That users misuse it
+  porque:
+    es: Los fallos eran del programa.
+    en: The bugs were in the program.
+- texto:
+    es: Que hacen falta otras 900 iguales
+    en: That another 900 like them are needed
+  porque:
+    es: Tampoco los verían.
+    en: They would not see them either.
+pistas:
+- es: ¿Para qué sirve una alarma que no suena nunca?
+  en: What use is an alarm that never goes off?
+explicacion:
+  es: Se prueba a romper algo a propósito, a ver si se enteran.
+  en: Break something on purpose and see whether they notice.

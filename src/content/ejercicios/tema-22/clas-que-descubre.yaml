@@ -1,0 +1,59 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- tamano-de-prueba
+- doble-de-prueba
+enunciado:
+  es: Las unitarias usan dobles de todo lo de fuera y pasan. ¿Qué fallo **se les puede escapar**?
+  en: Unit tests use doubles for everything outside and pass. Which fault **can slip past them**?
+grupos:
+- id: esc
+  nombre:
+    es: Se les escapa
+    en: It slips past
+- id: lov
+  nombre:
+    es: Lo ven
+    en: They see it
+elementos:
+- texto:
+    es: Con cero viajeros se divide entre cero
+    en: With zero passengers it divides by zero
+  grupo: lov
+  porque:
+    es: Es del centro.
+    en: It is in the centre.
+- texto:
+    es: La base de datos rechaza textos de más de 40 letras
+    en: The database rejects texts over 40 letters
+  grupo: esc
+  porque:
+    es: El doble admite todo.
+    en: The double accepts anything.
+- texto:
+    es: El descuento se aplica dos veces
+    en: The discount is applied twice
+  grupo: lov
+  porque:
+    es: Una cuenta.
+    en: A sum.
+- texto:
+    es: La configuración de la cola está mal escrita
+    en: The queue's configuration is misspelt
+  grupo: esc
+  porque:
+    es: No se usa la cola.
+    en: The queue is not used.
+- texto:
+    es: El otro servicio cambió el nombre de un campo
+    en: The other service renamed a field
+  grupo: esc
+  porque:
+    es: El doble tiene el de antes.
+    en: The double has the old one.
+pistas:
+- es: ¿Está el fallo dentro o en la frontera?
+  en: Is the fault inside or at the border?
+explicacion:
+  es: Para lo que se escapa está el tema siguiente.
+  en: The next topic covers what slips past.

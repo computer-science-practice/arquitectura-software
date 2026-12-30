@@ -1,0 +1,59 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- prueba-de-fiar
+- prueba-inestable
+enunciado:
+  es: ¿Es de fiar?
+  en: Is it trustworthy?
+grupos:
+- id: si
+  nombre:
+    es: Sí
+    en: 'Yes'
+- id: 'no'
+  nombre:
+    es: 'No'
+    en: 'No'
+elementos:
+- texto:
+    es: Espera medio segundo y cruza los dedos
+    en: It waits half a second and hopes for the best
+  grupo: 'no'
+  porque:
+    es: A veces no bastará.
+    en: Sometimes it will not be enough.
+- texto:
+    es: Elige un número al azar cada vez
+    en: It picks a random number each time
+  grupo: 'no'
+  porque:
+    es: Fallará un día, y no se sabrá con cuál.
+    en: It will fail one day, and nobody will know with which.
+- texto:
+    es: Crea sus propios datos
+    en: It creates its own data
+  grupo: si
+  porque:
+    es: No depende de nadie.
+    en: It depends on nobody.
+- texto:
+    es: Usa un reloj parado a las 9:00
+    en: It uses a clock stopped at 9:00
+  grupo: si
+  porque:
+    es: Siempre lo mismo.
+    en: Always the same.
+- texto:
+    es: Lee una página de internet
+    en: It reads a page from the internet
+  grupo: 'no'
+  porque:
+    es: Puede cambiar o no estar.
+    en: It may change or be missing.
+pistas:
+- es: ¿Dará lo mismo dentro de un año, en otro ordenador?
+  en: Will it give the same in a year's time, on another computer?
+explicacion:
+  es: Si no se fían de ella, no la mirarán.
+  en: If people do not trust it, they will not look at it.

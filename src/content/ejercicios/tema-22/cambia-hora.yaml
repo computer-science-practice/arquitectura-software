@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- prueba-inestable
+enunciado:
+  es: Una prueba calcula "faltan 3 días" con la fecha de hoy, y mañana fallará. ¿Cómo se arregla?
+  en: A test works out "3 days left" with today's date, and will fail tomorrow. How is it fixed?
+opciones:
+- texto:
+    es: Lanzándola solo hoy
+    en: Running it only today
+  porque:
+    es: No serviría mañana.
+    en: It would be no use tomorrow.
+- texto:
+    es: Cambiándola cada mañana
+    en: Changing it every morning
+  porque:
+    es: Alguien se olvidará.
+    en: Someone will forget.
+- texto:
+    es: Quitando la comprobación
+    en: Removing the check
+  porque:
+    es: Ya no probaría nada.
+    en: It would test nothing.
+- texto:
+    es: Dándole una fecha fija
+    en: Giving it a fixed date
+  correcta: true
+  porque:
+    es: Siempre será la misma.
+    en: It will always be the same.
+pistas:
+- es: Un reloj parado da siempre la misma hora.
+  en: A stopped clock always tells the same time.
+explicacion:
+  es: El código recibe el reloj; no lo busca.
+  en: The code receives the clock; it does not look for it.

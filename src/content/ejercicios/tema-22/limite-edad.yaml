@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- casos-limite
+enunciado:
+  es: La entrada es gratis para **menores de 12**. ¿Qué dos edades conviene probar?
+  en: Admission is free for **under-12s**. Which two ages are best to test?
+opciones:
+- texto:
+    es: 11 y 12
+    en: 11 and 12
+  correcta: true
+  porque:
+    es: Justo a los dos lados del límite.
+    en: Right on both sides of the boundary.
+- texto:
+    es: 12 y 13
+    en: 12 and 13
+  porque:
+    es: 'Las dos pagan: falta una gratis.'
+    en: 'Both pay: a free one is missing.'
+- texto:
+    es: 5 y 6
+    en: 5 and 6
+  porque:
+    es: Las dos dicen lo mismo.
+    en: Both say the same.
+- texto:
+    es: 30 y 40
+    en: 30 and 40
+  porque:
+    es: También dicen lo mismo.
+    en: They also say the same.
+pistas:
+- es: ¿Dónde cambia el resultado?
+  en: Where does the result change?
+explicacion:
+  es: Los fallos de `<` y `<=` solo se ven ahí.
+  en: Mistakes between `<` and `<=` only show there.

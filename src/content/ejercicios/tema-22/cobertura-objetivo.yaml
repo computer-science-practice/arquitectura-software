@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- cobertura
+- para-que-probar
+enunciado:
+  es: Dirección exige un 95 % de cobertura. Al mes se llega, y los fallos siguen igual. ¿Qué es lo más
+    probable?
+  en: Management demands 95% coverage. A month later it is reached, and bugs are the same. What is most
+    likely?
+opciones:
+- texto:
+    es: El código ya no tenía fallos
+    en: The code no longer had bugs
+  porque:
+    es: Siguen llegando.
+    en: They keep coming.
+- texto:
+    es: La herramienta mide mal
+    en: The tool measures wrongly
+  porque:
+    es: Mide lo que se ejecuta.
+    en: It measures what is run.
+- texto:
+    es: Hay que exigir un 100 %
+    en: 100% must be demanded
+  porque:
+    es: Se haría lo mismo un poco más.
+    en: More of the same would be done.
+- texto:
+    es: Hay pruebas que no comprueban
+    en: Some tests check nothing
+  correcta: true
+  porque:
+    es: La cifra sube igual.
+    en: The figure goes up all the same.
+pistas:
+- es: Cuando una medida se convierte en objetivo…
+  en: When a measure becomes a target…
+explicacion:
+  es: La cobertura sirve para encontrar huecos, no para poner notas.
+  en: Coverage is for finding gaps, not for giving marks.

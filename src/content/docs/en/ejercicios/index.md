@@ -41,3 +41,7 @@ At the end of each topic there are a few to justify a decision in writing, which
 19. [Storing the events](tema-19/) · [exam](tema-19/examen/)
 20. [Queries across services and CQRS](tema-20/) · [exam](tema-20/examen/)
 21. [The entry gateway and security](tema-21/) · [exam](tema-21/examen/)
+
+## Testing
+
+22. [Testing strategy and unit tests](tema-22/) · [exam](tema-22/examen/)

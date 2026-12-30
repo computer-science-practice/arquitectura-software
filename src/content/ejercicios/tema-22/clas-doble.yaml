@@ -1,0 +1,55 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- tipos-de-doble
+enunciado:
+  es: ¿Qué doble es?
+  en: Which double is it?
+grupos:
+- id: con
+  nombre:
+    es: El que contesta
+    en: Stub
+- id: men
+  nombre:
+    es: El de mentira
+    en: Fake
+- id: vig
+  nombre:
+    es: El que vigila
+    en: Mock
+elementos:
+- texto:
+    es: Siempre devuelve "lluvia"
+    en: It always returns "rain"
+  grupo: con
+  porque:
+    es: Contesta lo que se le dice.
+    en: It answers what it is told.
+- texto:
+    es: Comprueba que se ha llamado una vez a `imprime`
+    en: Checking that `print` was called once
+  grupo: vig
+  porque:
+    es: Vigila la llamada.
+    en: It watches the call.
+- texto:
+    es: El banco de prueba que dice "sin saldo"
+    en: The test bank that says "no funds"
+  grupo: con
+  porque:
+    es: Una respuesta fija.
+    en: A fixed answer.
+- texto:
+    es: Una lista en memoria en vez de la base de datos
+    en: A list in memory instead of the database
+  grupo: men
+  porque:
+    es: Funciona, pero simple.
+    en: It works, but simply.
+pistas:
+- es: ¿Contesta, funciona o vigila?
+  en: Does it answer, work or watch?
+explicacion:
+  es: Un solo doble puede hacer dos papeles.
+  en: A single double can play two roles.

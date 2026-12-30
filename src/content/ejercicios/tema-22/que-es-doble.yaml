@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- doble-de-prueba
+enunciado:
+  es: ¿Qué es un **doble** en una prueba?
+  en: What is a **double** in a test?
+opciones:
+- texto:
+    es: Una prueba que se lanza dos veces
+    en: A test that is run twice
+  porque:
+    es: No es repetir.
+    en: It is not repeating.
+- texto:
+    es: Una copia de seguridad del código
+    en: A backup of the code
+  porque:
+    es: No tiene que ver.
+    en: That is unrelated.
+- texto:
+    es: Un sustituto de una pieza
+    en: A stand-in for a piece
+  correcta: true
+  porque:
+    es: Como en el cine.
+    en: As in films.
+- texto:
+    es: Un número con decimales
+    en: A number with decimals
+  porque:
+    es: Eso es un tipo de Java.
+    en: That is a Java type.
+pistas:
+- es: Sustituye al actor en las escenas de riesgo.
+  en: They replace the actor in dangerous scenes.
+explicacion:
+  es: Así no hace falta ni la base de datos ni el banco.
+  en: That way neither the database nor the bank is needed.

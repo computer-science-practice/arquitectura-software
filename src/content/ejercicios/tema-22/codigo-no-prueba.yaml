@@ -1,0 +1,48 @@
+tipo: test
+dificultad: alta
+conceptos:
+- cobertura
+- mutaciones
+enunciado:
+  es: Esta prueba pasa. ¿Qué cambio en `total` **no** descubriría?
+  en: This test passes. Which change in `total` would it **not** catch?
+figura:
+  java:
+    es: "class Carro {\n    int total(int precio, int unidades) {\n        return precio * unidades;\n\
+      \    }\n}\n\nclass CarroTest {\n    @Test\n    void calculaElTotal() {\n        int total = new\
+      \ Carro().total(2, 2);\n        assertEquals(4, total);\n    }\n}"
+    en: "class Cart {\n    int total(int price, int units) {\n        return price * units;\n    }\n}\n\
+      \nclass CartTest {\n    @Test\n    void worksOutTheTotal() {\n        int total = new Cart().total(2,\
+      \ 2);\n        assertEquals(4, total);\n    }\n}"
+opciones:
+- texto:
+    es: Sumar en vez de multiplicar
+    en: Adding instead of multiplying
+  correcta: true
+  porque:
+    es: 2 + 2 también es 4.
+    en: 2 + 2 is also 4.
+- texto:
+    es: Restar en vez de multiplicar
+    en: Subtracting instead of multiplying
+  porque:
+    es: Daría 0.
+    en: It would give 0.
+- texto:
+    es: Devolver solo el precio
+    en: Returning only the price
+  porque:
+    es: Daría 2.
+    en: It would give 2.
+- texto:
+    es: Devolver siempre 0
+    en: Always returning 0
+  porque:
+    es: Se vería.
+    en: That would show.
+pistas:
+- es: Prueba cada cambio con 2 y 2.
+  en: Try each change with 2 and 2.
+explicacion:
+  es: Con 3 y 5 no habría casualidad. Los datos de una prueba también se eligen.
+  en: With 3 and 5 there would be no coincidence. Test data has to be chosen too.

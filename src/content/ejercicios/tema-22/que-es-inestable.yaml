@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- prueba-inestable
+enunciado:
+  es: Una prueba falla los lunes, pasa los martes, y nadie ha tocado nada. ¿Cómo se llama?
+  en: A test fails on Mondays, passes on Tuesdays, and nobody has touched anything. What is it called?
+opciones:
+- texto:
+    es: Obsoleta
+    en: Obsolete
+  porque:
+    es: Puede ser nueva.
+    en: It may be brand new.
+- texto:
+    es: Unitaria
+    en: Unit
+  porque:
+    es: Eso habla de su tamaño.
+    en: That is about its size.
+- texto:
+    es: De contrato
+    en: Contract
+  porque:
+    es: Tampoco.
+    en: Nor that.
+- texto:
+    es: Inestable
+    en: Flaky
+  correcta: true
+  porque:
+    es: No siempre da lo mismo.
+    en: It does not always give the same.
+pistas:
+- es: No te puedes fiar de ella.
+  en: You cannot trust it.
+explicacion:
+  es: Quizá pregunta qué día es.
+  en: Perhaps it asks what day it is.

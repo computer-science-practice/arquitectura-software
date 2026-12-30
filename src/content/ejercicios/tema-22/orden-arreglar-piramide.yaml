@@ -1,0 +1,25 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- piramide-del-reves
+- piramide-de-pruebas
+enunciado:
+  es: Un equipo tiene la pirámide del revés. Ordena cómo la arregla, sin quedarse sin red.
+  en: A team has an upside-down pyramid. Put in order how it fixes it, without losing its net.
+pasos:
+- es: Ver qué comprueba cada prueba lenta
+  en: See what each slow test checks
+- es: Escribir unitarias para esas mismas reglas
+  en: Write unit tests for those same rules
+- es: Comprobar que fallan si se estropea la regla
+  en: Check that they fail if the rule is broken
+- es: Quitar las lentas que ya sobran
+  en: Remove the slow ones no longer needed
+- es: Dejar unas pocas de los caminos principales
+  en: Leave a few for the main paths
+pistas:
+- es: Primero poner, después quitar.
+  en: First add, then remove.
+explicacion:
+  es: Quitar antes de poner es trabajar sin red.
+  en: Removing before adding means working without a net.

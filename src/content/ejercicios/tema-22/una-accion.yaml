@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- preparar-actuar-comprobar
+- prueba-de-fiar
+enunciado:
+  es: Una prueba crea un usuario, le cambia el nombre, comprueba, le cambia el correo, comprueba, lo borra
+    y comprueba. Falla la segunda comprobación. ¿Qué **no** se sabe?
+  en: A test creates a user, changes the name, checks, changes the email, checks, deletes it and checks.
+    The second check fails. What is **not** known?
+opciones:
+- texto:
+    es: Cuál es la comprobación que falla
+    en: Which check fails
+  porque:
+    es: Es la segunda.
+    en: It is the second.
+- texto:
+    es: Si borrar funciona
+    en: Whether deleting works
+  correcta: true
+  porque:
+    es: La prueba se paró antes.
+    en: The test stopped before that.
+- texto:
+    es: Si cambiar el nombre funciona
+    en: Whether changing the name works
+  porque:
+    es: Pasó la primera comprobación.
+    en: The first check passed.
+- texto:
+    es: Si el usuario se creó
+    en: Whether the user was created
+  porque:
+    es: Se le cambió el nombre.
+    en: The name was changed.
+pistas:
+- es: ¿Qué no llegó a ejecutarse?
+  en: What never got to run?
+explicacion:
+  es: Con tres pruebas, se sabrían las tres cosas.
+  en: With three tests, all three would be known.

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- probar-que-hace
+enunciado:
+  es: Alguien junta dos métodos privados en uno. El programa hace lo mismo, y se rompen 34 pruebas. ¿Qué
+    tienen de malo?
+  en: Someone merges two private methods into one. The program does the same, and 34 tests break. What
+    is wrong with them?
+opciones:
+- texto:
+    es: 'Son pocas: con más no habría pasado'
+    en: 'They are too few: with more it would not have happened'
+  porque:
+    es: Se habrían roto más.
+    en: More would have broken.
+- texto:
+    es: Que son demasiado rápidas
+    en: They are too fast
+  porque:
+    es: Eso es bueno.
+    en: That is good.
+- texto:
+    es: 'Nada: han descubierto un fallo'
+    en: 'Nothing: they have found a bug'
+  porque:
+    es: No hay ningún fallo.
+    en: There is no bug.
+- texto:
+    es: Comprueban cómo está hecho, y no qué hace
+    en: They check how it is made, not what it does
+  correcta: true
+  porque:
+    es: El resultado no ha cambiado.
+    en: The result has not changed.
+pistas:
+- es: ¿Ha cambiado algo para quien lo usa?
+  en: Has anything changed for the user?
+explicacion:
+  es: Una buena prueba deja ordenar el código.
+  en: A good test lets you tidy up the code.

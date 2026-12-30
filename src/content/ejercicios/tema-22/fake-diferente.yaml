@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tipos-de-doble
+enunciado:
+  es: Una lista hace de base de datos en las pruebas. Admite dos clientes con el **mismo correo**; la
+    base de verdad, no. Las pruebas del alta pasan y en la calle da error. ¿Cuál es el mejor arreglo?
+  en: A list plays the database in the tests. It accepts two customers with the **same email**; the real
+    database does not. The sign-up tests pass and in real use it errors. What is the best fix?
+opciones:
+- texto:
+    es: Lanzar las mismas pruebas del repositorio contra la lista y contra la base
+    en: Run the same repository tests against the list and the database
+  correcta: true
+  porque:
+    es: Si se portan distinto, se sabrá.
+    en: If they behave differently, it will show.
+- texto:
+    es: Quitar la norma de la base de datos, para que las dos sean iguales
+    en: Remove the rule from the database, so both are the same
+  porque:
+    es: Se perdería una protección buena.
+    en: A good protection would be lost.
+- texto:
+    es: Añadir más clientes a la lista de mentira antes de cada prueba
+    en: Add more customers to the fake list before each test
+  porque:
+    es: Seguiría admitiendo repetidos.
+    en: It would still accept duplicates.
+- texto:
+    es: Usar un doble que siempre diga que sí
+    en: Use a double that always says yes
+  porque:
+    es: Aún se aleja más.
+    en: That is even further away.
+pistas:
+- es: ¿Cómo se sabe que el doble se parece al de verdad?
+  en: How do you know the double resembles the real thing?
+explicacion:
+  es: Las del repositorio son de integración; el resto usa la lista, que ya es de fiar.
+  en: The repository ones are integration tests; the rest use the list, now trustworthy.

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- piramide-de-pruebas
+- probar-segun-el-riesgo
+enunciado:
+  es: 'Un servicio casi no tiene reglas: guarda fichas y las busca con doce consultas SQL. ¿Qué reparto
+    le va mejor?'
+  en: 'A service has hardly any rules: it stores records and searches them with twelve SQL queries. Which
+    split suits it best?'
+opciones:
+- texto:
+    es: Solo unitarias, con dobles de la base
+    en: Only unit tests, with doubles of the database
+  porque:
+    es: No probarían las consultas.
+    en: They would not test the queries.
+- texto:
+    es: Más de integración que unitarias
+    en: More integration tests than unit ones
+  correcta: true
+  porque:
+    es: Su riesgo está en las consultas.
+    en: Its risk lies in the queries.
+- texto:
+    es: 'Ninguna: no hay reglas'
+    en: 'None: there are no rules'
+  porque:
+    es: Las consultas también fallan.
+    en: Queries fail too.
+- texto:
+    es: Solo de extremo a extremo
+    en: Only end to end
+  porque:
+    es: Lentas para doce consultas.
+    en: Slow for twelve queries.
+pistas:
+- es: ¿Dónde se puede equivocar este servicio?
+  en: Where can this service go wrong?
+explicacion:
+  es: La pirámide es una guía, no una ley.
+  en: The pyramid is a guide, not a law.

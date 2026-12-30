@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- para-que-probar
+enunciado:
+  es: ¿Para qué sirve sobre todo una buena colección de pruebas?
+  en: What is a good set of tests mainly for?
+opciones:
+- texto:
+    es: Para demostrar que no hay ningún error
+    en: Proving that there are no bugs
+  porque:
+    es: Eso no lo puede asegurar ninguna.
+    en: No set can ensure that.
+- texto:
+    es: Para cambiar el código sin miedo
+    en: Changing the code without fear
+  correcta: true
+  porque:
+    es: Avisan si algo deja de funcionar.
+    en: They warn if something stops working.
+- texto:
+    es: Para no tener que hablar con los usuarios
+    en: Not having to talk to users
+  porque:
+    es: Sigue haciendo falta.
+    en: That is still needed.
+- texto:
+    es: Para que el programa vaya más rápido
+    en: Making the program faster
+  porque:
+    es: No cambia su velocidad.
+    en: It does not change its speed.
+pistas:
+- es: Piensa en el día que toques algo que ya funciona.
+  en: Think of the day you touch something that already works.
+explicacion:
+  es: Una red de seguridad, no un certificado.
+  en: A safety net, not a certificate.

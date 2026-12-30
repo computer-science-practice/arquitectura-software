@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- probar-que-hace
+- doble-de-prueba
+enunciado:
+  es: Para probar `Factura`, alguien pone dobles de `Linea`, `Dinero` e `Impuesto`, tres clases pequeñas
+    del mismo centro. La prueba pasa y la suma está mal. ¿Qué se hace?
+  en: To test `Invoice`, someone uses doubles of `Line`, `Money` and `Tax`, three small classes of the
+    same centre. The test passes and the total is wrong. What is done?
+opciones:
+- texto:
+    es: Pedir a los dobles que sumen mejor
+    en: Ask the doubles to add better
+  porque:
+    es: Repetirían el código que se prueba.
+    en: They would repeat the code under test.
+- texto:
+    es: Poner también un doble de `Factura`
+    en: Also use a double of `Invoice`
+  porque:
+    es: No quedaría nada que probar.
+    en: Nothing would be left to test.
+- texto:
+    es: Probarlo solo con el navegador
+    en: Test it only through the browser
+  porque:
+    es: Lento, y no dirá dónde falla.
+    en: Slow, and it will not say where it fails.
+- texto:
+    es: Usar las tres de verdad
+    en: Use the real three
+  correcta: true
+  porque:
+    es: No hay nada lento ni de fuera.
+    en: Nothing there is slow or outside.
+pistas:
+- es: ¿Para qué se inventaron los dobles?
+  en: What were doubles invented for?
+explicacion:
+  es: Los dobles, en la frontera; el centro, de verdad.
+  en: Doubles, at the border; the centre, for real.

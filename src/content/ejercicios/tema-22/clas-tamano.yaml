@@ -1,0 +1,59 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- tamano-de-prueba
+enunciado:
+  es: ¿Qué tipo de prueba es?
+  en: What kind of test is it?
+grupos:
+- id: uni
+  nombre:
+    es: Unitaria
+    en: Unit
+- id: int
+  nombre:
+    es: De integración
+    en: Integration
+- id: con
+  nombre:
+    es: De contrato
+    en: Contract
+- id: ext
+  nombre:
+    es: De extremo a extremo
+    en: End to end
+elementos:
+- texto:
+    es: Guarda un cliente en una base de datos de verdad y lo lee
+    en: Storing a customer in a real database and reading it
+  grupo: int
+  porque:
+    es: Una pieza de verdad.
+    en: A real piece.
+- texto:
+    es: Comprueba que Tienda y Banco hablan igual, sin juntarlos
+    en: Checking that Shop and Bank speak the same way, without joining them
+  grupo: con
+  porque:
+    es: El acuerdo entre dos.
+    en: The agreement between two.
+- texto:
+    es: Abre un navegador, compra y mira el correo
+    en: Opening a browser, buying and checking the email
+  grupo: ext
+  porque:
+    es: Todo el sistema.
+    en: The whole system.
+- texto:
+    es: Suma tres precios en memoria
+    en: Adding up three prices in memory
+  grupo: uni
+  porque:
+    es: Un trozo de código.
+    en: A piece of code.
+pistas:
+- es: ¿Qué hay que poner en marcha?
+  en: What has to be started up?
+explicacion:
+  es: 'De menos a más: también en tiempo.'
+  en: 'From less to more: in time as well.'

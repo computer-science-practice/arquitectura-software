@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- probar-que-hace
+- tipos-de-doble
+enunciado:
+  es: Una prueba comprueba que primero se llama a `calcula`, después a `redondea` y después a `formatea`.
+    ¿Cómo la escribirías mejor?
+  en: A test checks that `calculate` is called first, then `round` and then `format`. How would you write
+    it better?
+opciones:
+- texto:
+    es: Comprobando que sale "12,35 €" para esos datos
+    en: Checking that "€12,35" comes out for that data
+  correcta: true
+  porque:
+    es: Lo que le importa a quien lo usa.
+    en: What matters to the user.
+- texto:
+    es: Comprobando también cuánto tarda cada llamada
+    en: Also checking how long each call takes
+  porque:
+    es: Más atada aún a cómo está hecho.
+    en: Even more tied to how it is made.
+- texto:
+    es: Con un doble de cada uno de los tres métodos
+    en: With a double of each of the three methods
+  porque:
+    es: No quedaría nada de verdad.
+    en: Nothing real would be left.
+- texto:
+    es: 'Quitándola: no se puede probar'
+    en: 'Removing it: it cannot be tested'
+  porque:
+    es: Sí se puede, por el resultado.
+    en: It can, through the result.
+pistas:
+- es: ¿Qué ve quien llama desde fuera?
+  en: What does the outside caller see?
+explicacion:
+  es: Solo se vigila la llamada cuando **esa llamada** es el resultado, como mandar un aviso.
+  en: You watch a call only when **that call** is the result, such as sending a notice.

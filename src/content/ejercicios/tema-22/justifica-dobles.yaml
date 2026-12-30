@@ -1,0 +1,81 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- tipos-de-doble
+- probar-que-hace
+- doble-de-prueba
+enunciado:
+  es: 'Revisas las pruebas de `PedirPrestamo`, que calcula la cuota, consulta un registro de morosos externo,
+    guarda la solicitud y manda un correo. La prueba usa dobles de **todo**, también de la clase que calcula
+    la cuota, y comprueba que se llama a cada uno en orden. Pasa siempre, y el mes pasado las cuotas salieron
+    mal. Propón cómo la cambiarías: qué dejas de verdad, qué doble usas para cada cosa de fuera, qué compruebas
+    y qué quedaría aún sin probar.'
+  en: 'You review the tests of `RequestLoan`, which works out the instalment, checks an external bad debt
+    register, stores the application and sends an email. The test uses doubles for **everything**, including
+    the class working out the instalment, and checks that each is called in order. It always passes, and
+    last month the instalments were wrong. Propose how you would change it: what you keep real, which
+    double you use for each outside thing, what you check and what would still be untested.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 120
+  max: 220
+criterios:
+- es: Usa de verdad el cálculo de la cuota
+  en: It uses the real instalment calculation
+- es: Elige un doble para cada pieza de fuera, y dice cuál
+  en: It chooses a double for each outside piece, and says which
+- es: Comprueba el resultado, no el orden de las llamadas
+  en: It checks the result, not the order of the calls
+- es: Prueba también el caso en que se rechaza
+  en: It also tests the case where it is rejected
+- es: Reconoce qué queda sin probar y con qué se probaría
+  en: It admits what remains untested and how it would be tested
+ejemplo:
+  es: 'La prueba no vio el fallo porque la cuota también era un doble. Solo comprobaba que se llamaban
+    unas cosas a otras.
+
+
+    Dejaría de verdad la clase que calcula la cuota. Es rápida, no sale fuera y es justo lo que más riesgo
+    tiene. Le haría además sus propias pruebas, con importes y plazos en los límites.
+
+
+    Para el registro de morosos usaría un doble que contesta: unas veces "limpio" y otras "moroso". Para
+    guardar, uno de mentira, con una lista, y después leería la solicitud. Para el correo, uno que vigila,
+    porque ahí el resultado es que se mande.
+
+
+    Comprobaría lo que importa. Con un cliente limpio, la solicitud queda guardada con una cuota concreta,
+    calculada a mano, y sale un correo. Con un moroso, se rechaza y no se guarda como aprobada. Quitaría
+    la comprobación del orden, que se rompe al ordenar el código.
+
+
+    Seguiría sin saber si la consulta a la base funciona, y para eso haría una de integración. Tampoco
+    sabría si el registro contesta como creo: eso pide una de contrato.'
+  en: 'The test did not see the fault because the instalment was a double too. It only checked that things
+    called one another.
+
+
+    I would keep the class that works out the instalment real. It is fast, does not go outside and is
+    precisely where the risk is highest. I would also give it its own tests, with amounts and terms at
+    the boundaries.
+
+
+    For the bad debt register I would use a stub: sometimes "clean" and sometimes "bad debtor". For storing,
+    a fake, with a list, and then I would read the application back. For the email, a mock, because there
+    the result is that it gets sent.
+
+
+    I would check what matters. With a clean customer, the application is stored with a specific instalment,
+    worked out by hand, and an email goes out. With a bad debtor, it is rejected and not stored as approved.
+    I would remove the order check, which breaks when tidying up the code.
+
+
+    I would still not know whether the database query works, and for that I would write an integration
+    test. Nor would I know whether the register answers as I think: that calls for a contract test.'
+pistas:
+- es: ¿Qué queda de verdad si todo son dobles?
+  en: What is left that is real if everything is a double?
+explicacion:
+  es: Si todo es de mentira, la prueba se prueba a sí misma.
+  en: If everything is fake, the test is testing itself.

@@ -1,0 +1,56 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- piramide-de-pruebas
+- probar-segun-el-riesgo
+enunciado:
+  es: ¿Dónde pondrías más esfuerzo?
+  en: Where would you put more effort?
+grupos:
+- id: uni
+  nombre:
+    es: Unitarias
+    en: Unit
+- id: int
+  nombre:
+    es: De integración
+    en: Integration
+- id: con
+  nombre:
+    es: De contrato
+    en: Contract
+elementos:
+- texto:
+    es: Un juego de cartas con puntuaciones complicadas
+    en: A card game with complicated scoring
+  grupo: uni
+  porque:
+    es: Reglas puras.
+    en: Pure rules.
+- texto:
+    es: Un servicio que usan nueve equipos
+    en: A service used by nine teams
+  grupo: con
+  porque:
+    es: El riesgo es romper a otros.
+    en: The risk is breaking others.
+- texto:
+    es: Un programa que pasa archivos de un formato raro a una base de datos
+    en: A program moving files in an odd format into a database
+  grupo: int
+  porque:
+    es: El riesgo está en las piezas.
+    en: The risk is in the pieces.
+- texto:
+    es: Un motor de impuestos con 80 reglas
+    en: A tax engine with 80 rules
+  grupo: uni
+  porque:
+    es: Muchos casos en memoria.
+    en: Many cases in memory.
+pistas:
+- es: ¿Dónde se va a romper?
+  en: Where will it break?
+explicacion:
+  es: La forma de la pirámide depende de dónde esté el riesgo.
+  en: The pyramid's shape depends on where the risk is.

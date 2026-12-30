@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- prueba-de-fiar
+enunciado:
+  es: La prueba B solo pasa si antes se ha lanzado la A. ¿Qué norma se salta?
+  en: Test B only passes if A has been run before. Which rule does it break?
+opciones:
+- texto:
+    es: Ser rápida
+    en: Being fast
+  porque:
+    es: Puede serlo.
+    en: It may be.
+- texto:
+    es: Comprobar algo
+    en: Checking something
+  porque:
+    es: Quizá lo haga.
+    en: It may do so.
+- texto:
+    es: No depender de las demás
+    en: Not depending on the others
+  correcta: true
+  porque:
+    es: Tiene que poder lanzarse sola.
+    en: It must be able to run on its own.
+- texto:
+    es: Tener un buen nombre
+    en: Having a good name
+  porque:
+    es: No es cosa del nombre.
+    en: It is not about the name.
+pistas:
+- es: Lánzala sola.
+  en: Run it alone.
+explicacion:
+  es: Cada prueba prepara sus propios datos.
+  en: Each test arranges its own data.

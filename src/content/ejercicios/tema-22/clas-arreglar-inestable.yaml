@@ -1,0 +1,59 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- prueba-inestable
+enunciado:
+  es: Une cada causa con su arreglo.
+  en: Match each cause with its fix.
+grupos:
+- id: rel
+  nombre:
+    es: Darle un reloj parado
+    en: Give it a stopped clock
+- id: dob
+  nombre:
+    es: Poner un doble
+    en: Use a double
+- id: dat
+  nombre:
+    es: Crear sus propios datos
+    en: Create its own data
+- id: esp
+  nombre:
+    es: Esperar a la señal, no a un tiempo
+    en: Wait for the signal, not for a time
+elementos:
+- texto:
+    es: Falla el último día del mes
+    en: It fails on the last day of the month
+  grupo: rel
+  porque:
+    es: Mira la fecha.
+    en: It looks at the date.
+- texto:
+    es: Falla cuando el servicio del tiempo está caído
+    en: It fails when the weather service is down
+  grupo: dob
+  porque:
+    es: Llama por la red.
+    en: It calls over the network.
+- texto:
+    es: Falla en ordenadores lentos
+    en: It fails on slow computers
+  grupo: esp
+  porque:
+    es: Medio segundo no les basta.
+    en: Half a second is not enough for them.
+- texto:
+    es: Falla si se lanza la primera
+    en: It fails if it is run first
+  grupo: dat
+  porque:
+    es: Usa lo que dejó otra.
+    en: It uses what another left behind.
+pistas:
+- es: ¿Qué cambia entre las veces que pasa y las que falla?
+  en: What changes between passing and failing?
+explicacion:
+  es: Primero se busca qué cambia; después se fija.
+  en: First find what changes; then pin it down.

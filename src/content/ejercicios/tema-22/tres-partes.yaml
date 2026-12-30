@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- preparar-actuar-comprobar
+enunciado:
+  es: En una prueba, `assertEquals(12, total);` es la parte de…
+  en: In a test, `assertEquals(12, total);` is the part where you…
+opciones:
+- texto:
+    es: limpiar
+    en: clean up
+  porque:
+    es: No borra nada.
+    en: It deletes nothing.
+- texto:
+    es: actuar
+    en: act
+  porque:
+    es: Eso llama a lo que se prueba.
+    en: That calls what is being tested.
+- texto:
+    es: comprobar
+    en: assert
+  correcta: true
+  porque:
+    es: Mira si el resultado es el esperado.
+    en: It checks the result is as expected.
+- texto:
+    es: preparar
+    en: arrange
+  porque:
+    es: Eso crea los datos.
+    en: That creates the data.
+pistas:
+- es: Lleva el resultado esperado.
+  en: It holds the expected result.
+explicacion:
+  es: Sin esta parte, la prueba pasaría siempre.
+  en: Without this part, the test would always pass.

@@ -1,0 +1,48 @@
+tipo: test
+dificultad: media
+conceptos:
+- prueba-inestable
+- doble-de-prueba
+enunciado:
+  es: ¿Por qué esta clase se puede probar a cualquier hora del día?
+  en: Why can this class be tested at any time of day?
+figura:
+  java:
+    es: "class Saludo {\n    private final Clock reloj;\n\n    Saludo(Clock reloj) {\n        this.reloj\
+      \ = reloj;\n    }\n\n    String texto() {\n        return LocalTime.now(reloj).getHour() < 12 ?\
+      \ \"Buenos días\" : \"Buenas tardes\";\n    }\n}"
+    en: "class Greeting {\n    private final Clock clock;\n\n    Greeting(Clock clock) {\n        this.clock\
+      \ = clock;\n    }\n\n    String text() {\n        return LocalTime.now(clock).getHour() < 12 ? \"\
+      Good morning\" : \"Good afternoon\";\n    }\n}"
+opciones:
+- texto:
+    es: Porque siempre devuelve "Buenos días"
+    en: Because it always returns "Good morning"
+  porque:
+    es: Depende de la hora que lea.
+    en: It depends on the time it reads.
+- texto:
+    es: Porque la prueba le da el reloj que quiere
+    en: Because the test gives it whichever clock it wants
+  correcta: true
+  porque:
+    es: Uno parado a las 9:00, otro a las 15:00.
+    en: One stopped at 9:00, another at 15:00.
+- texto:
+    es: Porque las pruebas se lanzan de noche
+    en: Because tests are run at night
+  porque:
+    es: Con un reloj fijo da igual cuándo.
+    en: With a fixed clock it does not matter when.
+- texto:
+    es: Porque no usa la hora para nada
+    en: Because it does not use the time at all
+  porque:
+    es: La usa.
+    en: It does.
+pistas:
+- es: ¿De dónde sale la hora?
+  en: Where does the time come from?
+explicacion:
+  es: 'Lo mismo se hace con el azar: se recibe desde fuera.'
+  en: 'The same is done with chance: it is received from outside.'

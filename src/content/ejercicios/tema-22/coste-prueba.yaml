@@ -1,0 +1,20 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- piramide-de-pruebas
+enunciado:
+  es: Una regla se comprueba en una prueba de navegador, que tarda 90 segundos. En una unitaria tardaría
+    0,01. El equipo lanza las pruebas 40 veces al día. ¿Cuántos **minutos** al día se ahorran, más o menos?
+  en: A rule is checked in a browser test, taking 90 seconds. In a unit test it would take 0,01. The team
+    runs the tests 40 times a day. Roughly how many **minutes** a day are saved?
+respuestas:
+  es:
+  - '60'
+  en:
+  - '60'
+pistas:
+- es: 90 segundos, 40 veces.
+  en: 90 seconds, 40 times.
+explicacion:
+  es: 40 · 90 = 3600 segundos, 60 minutos. Con una sola prueba.
+  en: 40 · 90 = 3600 seconds, 60 minutes. With just one test.

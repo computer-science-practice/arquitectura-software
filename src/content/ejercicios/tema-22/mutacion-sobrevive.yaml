@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- mutaciones
+- casos-limite
+enunciado:
+  es: Una herramienta cambia `edad >= 18` por `edad > 18`, y todas las pruebas siguen pasando. ¿Qué falta?
+  en: A tool changes `age >= 18` to `age > 18`, and every test still passes. What is missing?
+opciones:
+- texto:
+    es: Una prueba con 30 años
+    en: A test with 30
+  porque:
+    es: Da lo mismo en los dos casos.
+    en: It gives the same in both cases.
+- texto:
+    es: 'Nada: el cambio no importa'
+    en: 'Nothing: the change does not matter'
+  porque:
+    es: Deja fuera a quien cumple 18.
+    en: It leaves out anyone who is 18.
+- texto:
+    es: Una prueba con 18 años justos
+    en: A test with exactly 18
+  correcta: true
+  porque:
+    es: Solo ahí se nota la diferencia.
+    en: Only there does the difference show.
+- texto:
+    es: Una prueba de extremo a extremo
+    en: An end-to-end test
+  porque:
+    es: Con 30 años tampoco lo vería.
+    en: With age 30 it would not see it either.
+pistas:
+- es: ¿Para qué valor dan distinto?
+  en: For which value do they differ?
+explicacion:
+  es: Una mutación que sobrevive señala el hueco.
+  en: A surviving mutation points to the gap.

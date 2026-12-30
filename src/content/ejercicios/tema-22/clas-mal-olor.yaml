@@ -1,0 +1,62 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- probar-que-hace
+- prueba-de-fiar
+- cobertura
+- prueba-inestable
+enunciado:
+  es: ¿Qué le pasa a esta prueba?
+  en: What is wrong with this test?
+grupos:
+- id: nad
+  nombre:
+    es: No comprueba nada
+    en: It checks nothing
+- id: com
+  nombre:
+    es: Mira cómo, y no qué
+    en: It looks at how, not what
+- id: ine
+  nombre:
+    es: Puede ser inestable
+    en: It may be flaky
+- id: muc
+  nombre:
+    es: Hace demasiadas cosas
+    en: It does too many things
+elementos:
+- texto:
+    es: Compara con la hora actual
+    en: It compares with the current time
+  grupo: ine
+  porque:
+    es: Cambia sola.
+    en: It changes by itself.
+- texto:
+    es: Da de alta, compra, anula y comprueba nueve cosas
+    en: It signs up, buys, cancels and checks nine things
+  grupo: muc
+  porque:
+    es: Si falla, no se sabe por qué.
+    en: If it fails, you cannot tell why.
+- texto:
+    es: Termina con `System.out.println(resultado)`
+    en: It ends with `System.out.println(result)`
+  grupo: nad
+  porque:
+    es: Nadie leerá la pantalla.
+    en: Nobody will read the screen.
+- texto:
+    es: Exige que un método privado se llame dos veces
+    en: It demands that a private method be called twice
+  grupo: com
+  porque:
+    es: El usuario no lo ve.
+    en: The user does not see it.
+pistas:
+- es: Imagina que se pone en rojo esta noche.
+  en: Imagine it turns red tonight.
+explicacion:
+  es: Cuatro maneras de tener pruebas y no tener confianza.
+  en: Four ways of having tests and no confidence.

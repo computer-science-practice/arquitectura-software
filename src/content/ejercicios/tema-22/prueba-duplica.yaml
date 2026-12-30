@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- preparar-actuar-comprobar
+- probar-que-hace
+enunciado:
+  es: 'Una prueba calcula lo esperado con **la misma fórmula** que el programa: `esperado = precio * 1.12`.
+    La fórmula debería usar 1,21. ¿Qué pasa?'
+  en: 'A test works out what to expect with **the same formula** as the program: `expected = price * 1.12`.
+    The formula should use 1,21. What happens?'
+opciones:
+- texto:
+    es: No compila
+    en: It does not compile
+  porque:
+    es: Es código correcto.
+    en: It is valid code.
+- texto:
+    es: Falla solo con precios altos
+    en: It fails only with high prices
+  porque:
+    es: Da igual el precio.
+    en: The price does not matter.
+- texto:
+    es: Falla, porque 1,12 no es 1,21
+    en: It fails, because 1,12 is not 1,21
+  porque:
+    es: Compara dos cosas iguales.
+    en: It compares two equal things.
+- texto:
+    es: Pasa sin avisar
+    en: It passes without warning
+  correcta: true
+  porque:
+    es: 'El mismo error está en los dos lados. Lo esperado se escribe a mano: 121 para 100.'
+    en: 'The same mistake is on both sides. The expected value is written by hand: 121 for 100.'
+pistas:
+- es: ¿Con qué compara la prueba?
+  en: What does the test compare with?
+explicacion:
+  es: Una prueba que copia la cuenta copia también el fallo.
+  en: A test that copies the sum copies the bug too.

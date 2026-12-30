@@ -1,0 +1,20 @@
+tipo: ordenar
+dificultad: baja
+conceptos:
+- tamano-de-prueba
+enunciado:
+  es: Ordena de la más rápida a la más lenta.
+  en: Put in order from fastest to slowest.
+pasos:
+- es: Comprobar el cálculo de una multa
+  en: Checking how a fine is worked out
+- es: Guardar una multa en una base de datos
+  en: Storing a fine in a database
+- es: Pagar una multa desde el navegador, con todo en marcha
+  en: Paying a fine from the browser, with everything running
+pistas:
+- es: ¿Qué hay que arrancar?
+  en: What has to be started up?
+explicacion:
+  es: Milisegundos, segundos y minutos.
+  en: Milliseconds, seconds and minutes.

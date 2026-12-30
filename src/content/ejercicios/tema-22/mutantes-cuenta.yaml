@@ -1,0 +1,21 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- mutaciones
+enunciado:
+  es: Se prueban 80 mutaciones, y las pruebas descubren 60. De las otras 20, 4 no cambian el resultado
+    del programa para ningún dato. De las que **sí se podían descubrir**, ¿qué porcentaje falta, redondeado
+    a un entero?
+  en: 80 mutations are tried, and the tests catch 60. Of the other 20, 4 do not change the program's result
+    for any data. Of those that **could be caught**, what percentage is missing, rounded to a whole number?
+respuestas:
+  es:
+  - '21'
+  en:
+  - '21'
+pistas:
+- es: Se podían descubrir 76.
+  en: 76 could be caught.
+explicacion:
+  es: 'Faltan 16 de 76: 21 %. Las 4 que no cambian nada no señalan ningún hueco.'
+  en: '16 of 76 are missing: 21%. The 4 that change nothing point to no gap.'

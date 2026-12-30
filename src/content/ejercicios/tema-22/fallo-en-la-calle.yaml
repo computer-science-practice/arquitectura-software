@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- probar-segun-el-riesgo
+- para-que-probar
+enunciado:
+  es: Un usuario encuentra un fallo. ¿Qué se hace **primero**?
+  en: A user finds a bug. What is done **first**?
+opciones:
+- texto:
+    es: Arreglarlo sin más y olvidarlo
+    en: Just fix it and forget it
+  porque:
+    es: Podría volver.
+    en: It might come back.
+- texto:
+    es: Borrar las pruebas que no lo vieron
+    en: Delete the tests that missed it
+  porque:
+    es: Siguen protegiendo otras cosas.
+    en: They still protect other things.
+- texto:
+    es: Subir la cobertura al 100 %
+    en: Raise coverage to 100%
+  porque:
+    es: No señala este fallo.
+    en: It does not point at this bug.
+- texto:
+    es: Escribir una prueba que falle por ese motivo
+    en: Write a test that fails for that reason
+  correcta: true
+  porque:
+    es: Demuestra el fallo, y después que está arreglado.
+    en: It proves the bug, and later that it is fixed.
+pistas:
+- es: Que no vuelva a pasar sin que nadie se entere.
+  en: So it cannot return unnoticed.
+explicacion:
+  es: Primero en rojo, después en verde.
+  en: First red, then green.

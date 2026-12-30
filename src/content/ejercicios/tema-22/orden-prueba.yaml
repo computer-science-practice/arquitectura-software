@@ -1,0 +1,20 @@
+tipo: ordenar
+dificultad: baja
+conceptos:
+- preparar-actuar-comprobar
+enunciado:
+  es: Ordena una prueba de "sacar dinero".
+  en: Put a "withdraw money" test in order.
+pasos:
+- es: Crear una cuenta con 50 €
+  en: Create an account with €50
+- es: Sacar 20 €
+  en: Withdraw €20
+- es: Comprobar que quedan 30 €
+  en: Check that €30 is left
+pistas:
+- es: Preparar, actuar, comprobar.
+  en: Arrange, act, assert.
+explicacion:
+  es: 'Una sola acción en medio: si falla, se sabe cuál.'
+  en: 'A single action in the middle: if it fails, you know which.'

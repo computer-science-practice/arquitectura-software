@@ -1,0 +1,74 @@
+tipo: test
+dificultad: baja
+conceptos:
+- piramide-del-reves
+- piramide-de-pruebas
+enunciado:
+  es: ¿Qué enseña esta figura?
+  en: What does this figure show?
+figura:
+  diagrama:
+    tipo: arquitectura
+    piezas:
+      e1:
+        tipo: modulo
+        nombre: Extremo a extremo|End to end
+        en:
+        - 0.0
+        - 0.0
+      e2:
+        tipo: modulo
+        nombre: Extremo a extremo|End to end
+        en:
+        - 1.3
+        - 0.0
+      e3:
+        tipo: modulo
+        nombre: Extremo a extremo|End to end
+        en:
+        - 2.6
+        - 0.0
+      i:
+        tipo: modulo
+        nombre: Integración|Integration
+        en:
+        - 1.3
+        - 1.0
+      u:
+        tipo: modulo
+        nombre: Unitaria|Unit
+        en:
+        - 1.3
+        - 2.0
+opciones:
+- texto:
+    es: Que faltan pruebas de extremo a extremo
+    en: That end-to-end tests are missing
+  porque:
+    es: Es lo que sobra.
+    en: There are too many.
+- texto:
+    es: La pirámide recomendada
+    en: The recommended pyramid
+  porque:
+    es: Las unitarias deberían ser las más.
+    en: Unit tests should be the most.
+- texto:
+    es: Una pirámide del revés
+    en: An upside-down pyramid
+  correcta: true
+  porque:
+    es: Muchas lentas y casi ninguna rápida.
+    en: Many slow ones and hardly any fast.
+- texto:
+    es: Un reparto igual
+    en: An even split
+  porque:
+    es: No hay las mismas de cada una.
+    en: There are not the same of each.
+pistas:
+- es: ¿Qué fila es la más ancha?
+  en: Which row is widest?
+explicacion:
+  es: Tardará mucho y dirá poco.
+  en: It will take long and say little.

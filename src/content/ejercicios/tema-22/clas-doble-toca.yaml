@@ -1,0 +1,55 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- tipos-de-doble
+enunciado:
+  es: ¿Qué doble conviene?
+  en: Which double is best?
+grupos:
+- id: con
+  nombre:
+    es: El que contesta
+    en: Stub
+- id: men
+  nombre:
+    es: El de mentira
+    en: Fake
+- id: vig
+  nombre:
+    es: El que vigila
+    en: Mock
+elementos:
+- texto:
+    es: Ver qué pasa con un tipo de cambio de 1,10
+    en: Seeing what happens with an exchange rate of 1,10
+  grupo: con
+  porque:
+    es: Un dato fijo.
+    en: A fixed value.
+- texto:
+    es: Ver qué se hace cuando el mapa contesta "sin ruta"
+    en: Seeing what is done when the map answers "no route"
+  grupo: con
+  porque:
+    es: Basta con esa respuesta.
+    en: That answer is enough.
+- texto:
+    es: Guardar tres notas y después buscarlas
+    en: Storing three notes and then searching for them
+  grupo: men
+  porque:
+    es: Tiene que acordarse.
+    en: It has to remember.
+- texto:
+    es: Comprobar que se manda **un solo** SMS
+    en: Checking that **just one** text message is sent
+  grupo: vig
+  porque:
+    es: Hay que contar llamadas.
+    en: Calls have to be counted.
+pistas:
+- es: ¿Hace falta una respuesta, memoria o contar?
+  en: Do you need an answer, memory or counting?
+explicacion:
+  es: Se elige el más simple que sirva.
+  en: Choose the simplest that works.

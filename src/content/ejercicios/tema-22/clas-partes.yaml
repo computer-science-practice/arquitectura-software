@@ -1,0 +1,55 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- preparar-actuar-comprobar
+enunciado:
+  es: ¿Qué parte de la prueba es?
+  en: Which part of the test is it?
+grupos:
+- id: pre
+  nombre:
+    es: Preparar
+    en: Arrange
+- id: act
+  nombre:
+    es: Actuar
+    en: Act
+- id: com
+  nombre:
+    es: Comprobar
+    en: Assert
+elementos:
+- texto:
+    es: '`carro.vacia();`'
+    en: '`cart.clear();`'
+  grupo: act
+  porque:
+    es: Lo que se prueba.
+    en: What is being tested.
+- texto:
+    es: '`assertTrue(carro.estaVacio());`'
+    en: '`assertTrue(cart.isEmpty());`'
+  grupo: com
+  porque:
+    es: Mira el resultado.
+    en: It looks at the result.
+- texto:
+    es: '`var carro = new Carro();`'
+    en: '`var cart = new Cart();`'
+  grupo: pre
+  porque:
+    es: Crea los datos.
+    en: It creates the data.
+- texto:
+    es: '`carro.anade(pan);` antes de vaciar'
+    en: '`cart.add(bread);` before clearing'
+  grupo: pre
+  porque:
+    es: Deja todo listo.
+    en: It gets everything ready.
+pistas:
+- es: Antes, durante o después.
+  en: Before, during or after.
+explicacion:
+  es: Una prueba corta se lee como una frase.
+  en: A short test reads like a sentence.

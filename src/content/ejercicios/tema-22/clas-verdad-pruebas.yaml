@@ -1,0 +1,54 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- cobertura
+- casos-limite
+- doble-de-prueba
+- para-que-probar
+enunciado:
+  es: ¿Es cierto?
+  en: Is it true?
+grupos:
+- id: cie
+  nombre:
+    es: Cierto
+    en: 'True'
+- id: fal
+  nombre:
+    es: Falso
+    en: 'False'
+elementos:
+- texto:
+    es: Con dobles se puede probar sin conexión
+    en: With doubles you can test without a connection
+  grupo: cie
+  porque:
+    es: Sustituyen a lo de fuera.
+    en: They replace what is outside.
+- texto:
+    es: Con un 100 % de cobertura no hay errores
+    en: With 100% coverage there are no bugs
+  grupo: fal
+  porque:
+    es: Puede que nadie compruebe nada.
+    en: Perhaps nobody checks anything.
+- texto:
+    es: Una prueba lenta se lanza menos veces
+    en: A slow test is run less often
+  grupo: cie
+  porque:
+    es: Nadie espera una hora.
+    en: Nobody waits an hour.
+- texto:
+    es: Cuantos más números normales se prueban, mejor
+    en: The more ordinary numbers tested, the better
+  grupo: fal
+  porque:
+    es: Mejor los límites.
+    en: Boundaries are better.
+pistas:
+- es: Más no siempre es mejor.
+  en: More is not always better.
+explicacion:
+  es: Importa lo que descubren, no cuántas son.
+  en: What matters is what they catch, not how many there are.

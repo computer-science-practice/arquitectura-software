@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- cobertura
+enunciado:
+  es: La cobertura es del 80 %. ¿Qué quiere decir?
+  en: Coverage is 80%. What does it mean?
+opciones:
+- texto:
+    es: Que se ha ejecutado ese trozo del código
+    en: That much of the code was run
+  correcta: true
+  porque:
+    es: Ejecutado, no comprobado.
+    en: Run, not checked.
+- texto:
+    es: Que falta un 20 % del programa por escribir
+    en: 20% of the program is yet to be written
+  porque:
+    es: Habla de lo que ya está.
+    en: It is about what exists.
+- texto:
+    es: Que el 80 % no tiene errores
+    en: 80% has no bugs
+  porque:
+    es: No dice eso.
+    en: It does not say that.
+- texto:
+    es: Que pasan 8 de cada 10 pruebas
+    en: 8 out of 10 tests pass
+  porque:
+    es: Eso es otra cosa.
+    en: That is something else.
+pistas:
+- es: ¿Qué líneas se han usado?
+  en: Which lines were used?
+explicacion:
+  es: Lo que no se ejecuta seguro que no está probado.
+  en: What is never run is certainly not tested.

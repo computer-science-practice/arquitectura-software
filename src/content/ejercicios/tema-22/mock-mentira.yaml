@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tipos-de-doble
+- doble-de-prueba
+enunciado:
+  es: El doble del banco devuelve `"OK"`. El banco de verdad devuelve `"ACEPTADO"`. Las pruebas pasan
+    y en la calle no se cobra nada. ¿Qué enseña esto?
+  en: The bank's double returns `"OK"`. The real bank returns `"ACCEPTED"`. Tests pass and in real life
+    nothing is charged. What does this show?
+opciones:
+- texto:
+    es: Que no hay que usar dobles nunca
+    en: That doubles should never be used
+  porque:
+    es: Sirven, con otra prueba al lado.
+    en: They are useful, with another test alongside.
+- texto:
+    es: Que el banco está mal programado
+    en: That the bank is badly programmed
+  porque:
+    es: Hace lo que promete.
+    en: It does what it promises.
+- texto:
+    es: Que la cobertura era baja
+    en: That coverage was low
+  porque:
+    es: Podía ser del 100 %.
+    en: It could have been 100%.
+- texto:
+    es: Que el doble dice lo que tú crees
+    en: That the double says what you believe
+  correcta: true
+  porque:
+    es: Hace falta otra prueba que compruebe el acuerdo.
+    en: Another test is needed to check the agreement.
+pistas:
+- es: ¿Quién escribió la respuesta del doble?
+  en: Who wrote the double's answer?
+explicacion:
+  es: Eso es lo que hacen las pruebas de contrato.
+  en: That is what contract tests do.

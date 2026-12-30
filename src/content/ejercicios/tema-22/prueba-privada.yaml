@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- probar-que-hace
+enunciado:
+  es: Un método privado tiene mucha lógica, y alguien quiere probarlo directamente saltándose el `private`.
+    ¿Qué suele indicar?
+  en: A private method has a lot of logic, and someone wants to test it directly, bypassing `private`.
+    What does it usually suggest?
+opciones:
+- texto:
+    es: Que ahí hay otra clase queriendo salir
+    en: That another class is trying to get out
+  correcta: true
+  porque:
+    es: Aparte, se prueba por su entrada pública.
+    en: On its own, it is tested through its public entry.
+- texto:
+    es: Que hay que probarlo con el navegador
+    en: That it must be tested through the browser
+  porque:
+    es: Lejísimos de donde está el fallo.
+    en: Miles from where the fault is.
+- texto:
+    es: Que ese método no necesita ninguna prueba
+    en: That the method needs no test
+  porque:
+    es: Tiene mucha lógica.
+    en: It has a lot of logic.
+- texto:
+    es: Que Java no debería tener métodos privados
+    en: That Java should not have private methods
+  porque:
+    es: Protegen lo que puede cambiar.
+    en: They protect what may change.
+pistas:
+- es: ¿Hace esa clase una sola cosa?
+  en: Does that class do just one thing?
+explicacion:
+  es: Lo que cuesta probar enseña cómo está repartido el código.
+  en: What is hard to test shows how the code is laid out.

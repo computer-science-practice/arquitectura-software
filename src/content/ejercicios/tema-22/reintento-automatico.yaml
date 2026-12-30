@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- prueba-inestable
+enunciado:
+  es: Un equipo configura "si una prueba falla, se repite hasta tres veces". Una prueba inestable falla
+    porque **el programa** tiene un fallo que ocurre una de cada diez veces. ¿Qué se ha conseguido?
+  en: A team sets up "if a test fails, it is repeated up to three times". A flaky test fails because **the
+    program** has a bug that happens one time in ten. What has been achieved?
+opciones:
+- texto:
+    es: Esconder un fallo real
+    en: Hiding a real bug
+  correcta: true
+  porque:
+    es: La prueba tenía razón, y les pasará a los usuarios.
+    en: The test was right, and it will happen to users.
+- texto:
+    es: Que la prueba sea más rápida
+    en: Making the test faster
+  porque:
+    es: Puede tardar el triple.
+    en: It may take three times as long.
+- texto:
+    es: Arreglar el programa
+    en: Fixing the program
+  porque:
+    es: Nadie lo ha tocado.
+    en: Nobody has touched it.
+- texto:
+    es: Arreglar la prueba
+    en: Fixing the test
+  porque:
+    es: Sigue igual.
+    en: It is the same.
+pistas:
+- es: ¿De quién era la culpa?
+  en: Whose fault was it?
+explicacion:
+  es: Antes de llamar inestable a una prueba, hay que mirar si dice la verdad.
+  en: Before calling a test flaky, check whether it is telling the truth.

@@ -40,7 +40,7 @@ Explicación completa de cada tema de la asignatura.
 
 ## Probar
 
-22. Estrategia de pruebas y pruebas unitarias
+22. [Estrategia de pruebas y pruebas unitarias](tema-22/)
 23. Pruebas de integración, de contrato y de extremo a extremo
 
 ## Llevarlo a producción

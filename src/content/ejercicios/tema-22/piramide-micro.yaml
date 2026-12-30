@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- piramide-del-reves
+- tamano-de-prueba
+enunciado:
+  es: Doce equipos publican cada uno su servicio, y todos esperan a **una** colección de 400 pruebas de
+    extremo a extremo, que tarda 3 horas. ¿Qué se ha perdido?
+  en: Twelve teams each release their own service, and all wait for **one** set of 400 end-to-end tests,
+    which takes 3 hours. What has been lost?
+opciones:
+- texto:
+    es: La posibilidad de usar varias bases de datos
+    en: The ability to use several databases
+  porque:
+    es: No cambia.
+    en: That does not change.
+- texto:
+    es: Las pruebas unitarias de cada servicio
+    en: Each service's unit tests
+  porque:
+    es: Pueden seguir ahí.
+    en: They may still be there.
+- texto:
+    es: 'Nada: 3 horas es poco'
+    en: 'Nothing: 3 hours is little'
+  porque:
+    es: Con doce equipos hacen cola.
+    en: With twelve teams they queue up.
+- texto:
+    es: Poder publicar cada uno por su cuenta
+    en: Being able to release independently
+  correcta: true
+  porque:
+    es: Todos dependen de la misma cola.
+    en: They all depend on the same queue.
+pistas:
+- es: ¿Para qué se dividió en servicios?
+  en: Why was it split into services?
+explicacion:
+  es: Se cambian casi todas por pruebas de contrato entre cada dos.
+  en: Almost all are replaced by contract tests between each pair.

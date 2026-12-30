@@ -1,0 +1,25 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- para-que-probar
+- probar-segun-el-riesgo
+enunciado:
+  es: Un cliente avisa de un fallo. Ordena lo que haces.
+  en: A customer reports a bug. Put in order what you do.
+pasos:
+- es: Repetir el fallo a mano
+  en: Reproduce the bug by hand
+- es: Escribir una prueba que lo reproduzca, y verla fallar
+  en: Write a test that reproduces it, and watch it fail
+- es: Cambiar el código
+  en: Change the code
+- es: Ver pasar esa prueba y todas las demás
+  en: Watch that test and all the others pass
+- es: Publicar
+  en: Release
+pistas:
+- es: Si no la ves fallar, no sabes si prueba algo.
+  en: If you do not see it fail, you do not know whether it tests anything.
+explicacion:
+  es: La prueba se queda para siempre.
+  en: The test stays for good.

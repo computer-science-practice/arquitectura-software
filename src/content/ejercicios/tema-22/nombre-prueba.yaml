@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- prueba-de-fiar
+- preparar-actuar-comprobar
+enunciado:
+  es: Una prueba falla de noche. ¿Qué nombre ayuda más a quien la ve por la mañana?
+  en: A test fails overnight. Which name helps most whoever sees it in the morning?
+opciones:
+- texto:
+    es: '`unSocioDeBajaNoPuedeReservar`'
+    en: '`aFormerMemberCannotBook`'
+  correcta: true
+  porque:
+    es: Dice qué debería pasar.
+    en: It says what should happen.
+- texto:
+    es: '`funcionaBien`'
+    en: '`worksFine`'
+  porque:
+    es: ¿El qué?
+    en: What does?
+- texto:
+    es: '`prueba47`'
+    en: '`test47`'
+  porque:
+    es: No dice nada.
+    en: It says nothing.
+- texto:
+    es: '`pruebaDelServicioDeReservas`'
+    en: '`testOfTheBookingService`'
+  porque:
+    es: ¿Qué de las reservas?
+    en: What about bookings?
+pistas:
+- es: ¿Con cuál sabes lo que se ha roto sin abrir el código?
+  en: With which do you know what broke without opening the code?
+explicacion:
+  es: El nombre es la primera línea del aviso.
+  en: The name is the first line of the alert.

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tamano-de-prueba
+enunciado:
+  es: ¿Qué prueba tarda **milisegundos**?
+  en: Which test takes **milliseconds**?
+opciones:
+- texto:
+    es: La unitaria
+    en: The unit test
+  correcta: true
+  porque:
+    es: Todo ocurre en memoria.
+    en: Everything happens in memory.
+- texto:
+    es: La de contrato
+    en: The contract test
+  porque:
+    es: También tarda algo más.
+    en: It takes a bit longer too.
+- texto:
+    es: La de extremo a extremo
+    en: The end-to-end test
+  porque:
+    es: Pone en marcha todo el sistema.
+    en: It starts up the whole system.
+- texto:
+    es: La de integración
+    en: The integration test
+  porque:
+    es: 'Usa una pieza de verdad: segundos.'
+    en: 'It uses a real piece: seconds.'
+pistas:
+- es: La que menos arranca.
+  en: The one that starts up the least.
+explicacion:
+  es: Por eso se pueden tener cientos.
+  en: That is why you can have hundreds.

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- prueba-inestable
+enunciado:
+  es: Hay 5 pruebas inestables, y cada una pasa el 80 % de las veces, sin relación entre ellas. ¿Más o
+    menos cuántas veces pasan **todas**?
+  en: There are 5 flaky tests, each passing 80% of the time, independently. Roughly how often do they
+    **all** pass?
+opciones:
+- texto:
+    es: Una de cada tres
+    en: One in three
+  correcta: true
+  porque:
+    es: 0,8 multiplicado cinco veces da 0,33.
+    en: 0,8 multiplied five times gives 0,33.
+- texto:
+    es: Nunca
+    en: Never
+  porque:
+    es: A veces sí.
+    en: Sometimes they do.
+- texto:
+    es: Nueve de cada diez
+    en: Nine in ten
+  porque:
+    es: Juntas empeoran, no mejoran.
+    en: Together they get worse, not better.
+- texto:
+    es: Cuatro de cada cinco
+    en: Four in five
+  porque:
+    es: Eso es una sola.
+    en: That is just one.
+pistas:
+- es: Tienen que pasar las cinco a la vez.
+  en: All five have to pass at once.
+explicacion:
+  es: El equipo verá rojo casi siempre, y dejará de mirar.
+  en: The team will see red nearly always, and stop looking.

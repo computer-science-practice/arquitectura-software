@@ -1,0 +1,23 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- para-que-probar
+- probar-segun-el-riesgo
+enunciado:
+  es: Hay que cambiar un código antiguo, sin pruebas y que nadie entiende. Ordena el trabajo.
+  en: You have to change old code, with no tests, that nobody understands. Put the work in order.
+pasos:
+- es: Ver qué devuelve hoy con datos reales
+  en: See what it returns today with real data
+- es: Escribir pruebas que fijen eso, esté bien o mal
+  en: Write tests that pin that down, right or wrong
+- es: Ordenar el código sin que cambien
+  en: Tidy up the code without them changing
+- es: Hacer el cambio que se pedía, con su prueba nueva
+  en: Make the requested change, with its new test
+pistas:
+- es: Primero una red, aunque sea fea.
+  en: First a net, even an ugly one.
+explicacion:
+  es: Esas primeras pruebas no dicen qué debería hacer, sino qué hace.
+  en: Those first tests do not say what it should do, but what it does.

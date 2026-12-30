@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- cobertura
+- preparar-actuar-comprobar
+enunciado:
+  es: Una prueba llama a un método y **no comprueba nada**. El método calcula mal. ¿Qué pasa?
+  en: A test calls a method and **checks nothing**. The method calculates wrongly. What happens?
+opciones:
+- texto:
+    es: La prueba pasa
+    en: The test passes
+  correcta: true
+  porque:
+    es: Nadie mira el resultado.
+    en: Nobody looks at the result.
+- texto:
+    es: El método se arregla
+    en: The method is fixed
+  porque:
+    es: Nadie lo cambia.
+    en: Nobody changes it.
+- texto:
+    es: No se puede ejecutar
+    en: It cannot be run
+  porque:
+    es: Se ejecuta sin quejarse.
+    en: It runs without complaint.
+- texto:
+    es: La prueba falla
+    en: The test fails
+  porque:
+    es: Solo si hubiera una excepción.
+    en: Only if there were an exception.
+pistas:
+- es: ¿Quién dice que está mal?
+  en: Who says it is wrong?
+explicacion:
+  es: Y además suma cobertura.
+  en: And it adds coverage too.

@@ -1,0 +1,20 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- casos-limite
+enunciado:
+  es: Una nota es "suspenso" de 0 a 4, "aprobado" de 5 a 8 y "excelente" de 9 a 10. Solo hay notas enteras.
+    Probando cada límite por los dos lados, más los dos extremos, ¿cuántos valores salen?
+  en: A mark is "fail" from 0 to 4, "pass" from 5 to 8 and "excellent" from 9 to 10. Only whole marks
+    exist. Testing each boundary on both sides, plus the two extremes, how many values are there?
+respuestas:
+  es:
+  - '6'
+  en:
+  - '6'
+pistas:
+- es: 4 y 5; 8 y 9…
+  en: 4 and 5; 8 and 9…
+explicacion:
+  es: 0, 4, 5, 8, 9 y 10. El -1 y el 11 serían para ver cómo se rechazan.
+  en: 0, 4, 5, 8, 9 and 10. -1 and 11 would be to see how they are rejected.

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- doble-de-prueba
+- prueba-inestable
+enunciado:
+  es: Un método hace `new BancoReal()` por dentro. Al probarlo, cobra de verdad. ¿Qué hay que cambiar
+    **en el código**?
+  en: A method does `new RealBank()` inside. On testing it, it really charges. What must change **in the
+    code**?
+opciones:
+- texto:
+    es: Que reciba el banco desde fuera, por un puerto
+    en: Have it receive the bank from outside, through a port
+  correcta: true
+  porque:
+    es: La prueba le da un doble.
+    en: The test gives it a double.
+- texto:
+    es: Que cobre solo un céntimo cuando se prueba
+    en: Have it charge just one cent when tested
+  porque:
+    es: Seguiría llamando al banco.
+    en: It would still call the bank.
+- texto:
+    es: Un `if (esPrueba)` que se salte el cobro
+    en: An `if (isTest)` that skips the charge
+  porque:
+    es: El código de la calle no debería saber de pruebas.
+    en: Real code should not know about tests.
+- texto:
+    es: Que las pruebas se lancen una vez al mes
+    en: Running the tests once a month
+  porque:
+    es: Cobraría una vez al mes.
+    en: It would charge once a month.
+pistas:
+- es: ¿Quién elige con qué banco habla?
+  en: Who chooses which bank it talks to?
+explicacion:
+  es: Lo difícil de probar suele estar mal repartido.
+  en: What is hard to test is often badly laid out.

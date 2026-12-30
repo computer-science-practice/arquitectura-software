@@ -1,0 +1,20 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- piramide-de-pruebas
+enunciado:
+  es: Hay 60 pruebas de extremo a extremo, de 40 segundos, que se lanzan una detrás de otra. Se cambian
+    57 por 300 unitarias de 10 milisegundos. ¿Cuántos **segundos** tarda ahora todo?
+  en: There are 60 end-to-end tests of 40 seconds, run one after another. 57 are replaced by 300 unit
+    tests of 10 milliseconds. How many **seconds** does it all take now?
+respuestas:
+  es:
+  - '123'
+  en:
+  - '123'
+pistas:
+- es: Quedan 3 lentas.
+  en: 3 slow ones are left.
+explicacion:
+  es: '3 · 40 + 300 · 0,01 = 123. Antes, 2400: cuarenta minutos.'
+  en: '3 · 40 + 300 · 0,01 = 123. Before, 2400: forty minutes.'

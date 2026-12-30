@@ -1,0 +1,24 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- casos-limite
+enunciado:
+  es: El envío es gratis **desde 50 €**. Una prueba con 60 y otra con 20 pasan. ¿Qué valor descubre el
+    fallo?
+  en: Delivery is free **from €50**. A test with 60 and another with 20 pass. Which value reveals the
+    bug?
+figura:
+  java:
+    es: "class Envio {\n    boolean gratis(int euros) {\n        return euros > 50;\n    }\n}"
+    en: "class Delivery {\n    boolean free(int euros) {\n        return euros > 50;\n    }\n}"
+respuestas:
+  es:
+  - '50'
+  en:
+  - '50'
+pistas:
+- es: Justo donde cambia el resultado.
+  en: Right where the result changes.
+explicacion:
+  es: Con 50 debería ser gratis, y `>` dice que no.
+  en: At 50 it should be free, and `>` says no.

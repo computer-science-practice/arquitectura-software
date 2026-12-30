@@ -1,0 +1,21 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- probar-segun-el-riesgo
+- complejidad-ciclomatica
+enunciado:
+  es: Un método tiene tres `if` seguidos, sin relación entre ellos y sin nada más. ¿Cuántas combinaciones
+    distintas de sí y no hay?
+  en: A method has three `if`s in a row, unrelated to each other and with nothing else. How many different
+    combinations of yes and no are there?
+respuestas:
+  es:
+  - '8'
+  en:
+  - '8'
+pistas:
+- es: Dos para cada `if`.
+  en: Two for each `if`.
+explicacion:
+  es: '2 · 2 · 2 = 8. Separando cada decisión en su método, bastan 2 por cada una: 6 pruebas cortas.'
+  en: '2 · 2 · 2 = 8. Splitting each decision into its own method, 2 for each is enough: 6 short tests.'

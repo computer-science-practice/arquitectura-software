@@ -1,0 +1,46 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- casos-limite
+enunciado:
+  es: Un ascensor admite **hasta 8 personas**. Alguien ha probado con 2, 3 y 5. Di qué valores probarías
+    tú y por qué.
+  en: A lift carries **up to 8 people**. Someone has tested with 2, 3 and 5. Say which values you would
+    test and why.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 40
+  max: 90
+criterios:
+- es: Propone 8 y 9
+  en: It proposes 8 and 9
+- es: Explica que ahí cambia el resultado
+  en: It explains that the result changes there
+- es: Dice por qué 2, 3 y 5 aportan poco, o propone otro extremo
+  en: It says why 2, 3 and 5 add little, or proposes another extreme
+ejemplo:
+  es: 'Probaría con 8 y con 9. Con 8 tiene que subir, y con 9 tiene que avisar. Ahí es donde cambia el
+    resultado, y donde se esconden los errores: es fácil escribir "menor que 8" cuando se quería "menor
+    o igual".
+
+
+    El 2, el 3 y el 5 dicen los tres lo mismo. Si uno va bien, los otros también.
+
+
+    Añadiría el 0, por si el ascensor sube vacío cuando alguien lo llama.'
+  en: 'I would test with 8 and with 9. With 8 it must go up, and with 9 it must give a warning. That is
+    where the result changes, and where mistakes hide: it is easy to write "less than 8" when "less than
+    or equal" was meant.
+
+
+    2, 3 and 5 all say the same. If one works, so do the others.
+
+
+    I would add 0, in case the lift goes up empty when someone calls it.'
+pistas:
+- es: ¿Dónde cambia la respuesta?
+  en: Where does the answer change?
+explicacion:
+  es: Pocos valores, bien elegidos.
+  en: Few values, well chosen.

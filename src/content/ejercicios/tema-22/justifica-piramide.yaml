@@ -1,0 +1,71 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- piramide-del-reves
+- piramide-de-pruebas
+- prueba-inestable
+enunciado:
+  es: Una web de recetas tiene 120 pruebas de navegador que tardan dos horas. Fallan un par cada día sin
+    motivo, y el equipo las repite hasta que pasan. Explica qué problemas trae esto, qué harías y qué
+    no harías.
+  en: A recipe website has 120 browser tests taking two hours. A couple fail each day for no reason, and
+    the team repeats them until they pass. Explain what problems this brings, what you would do and what
+    you would not do.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 70
+  max: 150
+criterios:
+- es: 'Explica el daño: tarde, sin señalar el fallo, y nadie se fía'
+  en: 'It explains the harm: late, not pointing at the fault, and nobody trusts them'
+- es: Propone unitarias para las reglas
+  en: It proposes unit tests for the rules
+- es: Se queda con unas pocas de navegador
+  en: It keeps a few browser tests
+- es: 'Dice qué no haría: borrarlas de golpe o repetirlas sin mirar'
+  en: 'It says what it would not do: delete them all at once or repeat them without looking'
+ejemplo:
+  es: 'El aviso llega dos horas tarde y no dice qué se ha roto. Lo peor es que el equipo ha aprendido
+    a no hacer caso. El día que fallen de verdad, también las repetirán.
+
+
+    Miraría qué comprueba cada una. Casi todas serán reglas: cantidades por persona, alérgenos, búsquedas.
+    Eso se prueba con unitarias, en segundos. Para las consultas a la base usaría unas cuantas de integración.
+
+
+    Dejaría cinco o seis de navegador, para los caminos que más duelen: entrar, buscar y publicar una
+    receta.
+
+
+    Las que fallan sin motivo las arreglaría una a una, buscando la causa: esperas, fechas o datos de
+    otra prueba.
+
+
+    No borraría las 120 el primer día, porque nos quedaríamos sin red. Y no pondría repeticiones automáticas,
+    que solo esconden el problema.'
+  en: 'The warning arrives two hours late and does not say what broke. Worst of all, the team has learnt
+    to ignore it. The day they fail for real, they will repeat them too.
+
+
+    I would look at what each one checks. Almost all will be rules: amounts per person, allergens, searches.
+    Those are tested with unit tests, in seconds. For the database queries I would use a few integration
+    tests.
+
+
+    I would keep five or six browser tests, for the paths that hurt most: logging in, searching and publishing
+    a recipe.
+
+
+    The ones failing for no reason I would fix one by one, looking for the cause: waits, dates or another
+    test''s data.
+
+
+    I would not delete all 120 on the first day, because we would have no net. And I would not add automatic
+    repeats, which only hide the problem.'
+pistas:
+- es: ¿Qué ha aprendido a hacer el equipo cuando ve rojo?
+  en: What has the team learnt to do when it sees red?
+explicacion:
+  es: Una alarma que suena por nada acaba apagada.
+  en: An alarm that goes off for nothing ends up switched off.

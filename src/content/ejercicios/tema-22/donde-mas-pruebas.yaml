@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- probar-segun-el-riesgo
+enunciado:
+  es: Hay tiempo para probar bien **una** cosa. ¿Cuál eliges?
+  en: There is time to test **one** thing well. Which do you choose?
+opciones:
+- texto:
+    es: El cálculo de la nómina
+    en: The payroll calculation
+  correcta: true
+  porque:
+    es: Dinero, muchos casos y cambios.
+    en: Money, many cases and changes.
+- texto:
+    es: El texto de "quiénes somos"
+    en: The "about us" text
+  porque:
+    es: Un fallo casi no cuesta.
+    en: A fault costs almost nothing.
+- texto:
+    es: Un método que devuelve el nombre
+    en: A method that returns the name
+  porque:
+    es: Casi no puede fallar.
+    en: It can hardly fail.
+- texto:
+    es: La pantalla de ajustes que nadie abre
+    en: The settings screen nobody opens
+  porque:
+    es: Poco uso y poco daño.
+    en: Little use and little harm.
+pistas:
+- es: ¿Cuánto cuesta el fallo, y cómo de fácil es?
+  en: How much does the fault cost, and how likely is it?
+explicacion:
+  es: Se reparte el esfuerzo según el riesgo.
+  en: Effort is shared out by risk.

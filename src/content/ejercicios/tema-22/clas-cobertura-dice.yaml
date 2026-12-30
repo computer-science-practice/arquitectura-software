@@ -1,0 +1,52 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- cobertura
+- mutaciones
+enunciado:
+  es: ¿Quién lo descubre?
+  en: What reveals it?
+grupos:
+- id: cob
+  nombre:
+    es: La cobertura
+    en: Coverage
+- id: mut
+  nombre:
+    es: Las mutaciones
+    en: Mutation testing
+elementos:
+- texto:
+    es: Falta el caso justo del límite
+    en: The exact boundary case is missing
+  grupo: mut
+  porque:
+    es: Cambiar `>=` por `>` no se nota.
+    en: Changing `>=` to `>` goes unnoticed.
+- texto:
+    es: El `else` nunca se ha usado
+    en: The `else` has never been used
+  grupo: cob
+  porque:
+    es: No se ha pasado por ahí.
+    en: It was never reached.
+- texto:
+    es: Una prueba ejecuta el cálculo y no mira el resultado
+    en: A test runs the calculation and does not look at the result
+  grupo: mut
+  porque:
+    es: Se cambia, y nadie se queja.
+    en: It is changed, and nobody complains.
+- texto:
+    es: Hay una clase entera que ninguna prueba toca
+    en: There is a whole class no test touches
+  grupo: cob
+  porque:
+    es: No se ejecuta.
+    en: It is never run.
+pistas:
+- es: ¿No se ejecuta, o no se comprueba?
+  en: Is it not run, or not checked?
+explicacion:
+  es: La cobertura es rápida; las mutaciones, más lentas y más sinceras.
+  en: Coverage is quick; mutation testing, slower and more honest.

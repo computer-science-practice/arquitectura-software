@@ -1,0 +1,54 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- mutaciones
+- cobertura
+- tipos-de-doble
+- piramide-de-pruebas
+enunciado:
+  es: ¿Es cierto?
+  en: Is it true?
+grupos:
+- id: cie
+  nombre:
+    es: Cierto
+    en: 'True'
+- id: fal
+  nombre:
+    es: Falso
+    en: 'False'
+elementos:
+- texto:
+    es: Una mutación que sobrevive es siempre un fallo del programa
+    en: A surviving mutation is always a bug in the program
+  grupo: fal
+  porque:
+    es: Es un hueco en las pruebas.
+    en: It is a gap in the tests.
+- texto:
+    es: Se puede tener un 100 % de cobertura y ninguna comprobación
+    en: You can have 100% coverage and no checks at all
+  grupo: cie
+  porque:
+    es: Solo cuenta lo ejecutado.
+    en: Only what is run counts.
+- texto:
+    es: La pirámide prohíbe las pruebas de extremo a extremo
+    en: The pyramid forbids end-to-end tests
+  grupo: fal
+  porque:
+    es: Pide pocas.
+    en: It asks for few.
+- texto:
+    es: Un doble de mentira también puede tener errores
+    en: A fake can have bugs too
+  grupo: cie
+  porque:
+    es: Es código.
+    en: It is code.
+pistas:
+- es: Lee despacio "siempre", "ninguna" y "prohíbe".
+  en: Read "always", "no" and "forbids" slowly.
+explicacion:
+  es: Ninguna medida sustituye a pensar qué puede fallar.
+  en: No measure replaces thinking about what can fail.

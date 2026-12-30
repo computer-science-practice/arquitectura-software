@@ -1,0 +1,59 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- tamano-de-prueba
+enunciado:
+  es: Una tienda. ¿Qué prueba descubre antes cada fallo?
+  en: A shop. Which test would catch each fault soonest?
+grupos:
+- id: uni
+  nombre:
+    es: Unitaria
+    en: Unit
+- id: int
+  nombre:
+    es: De integración
+    en: Integration
+- id: con
+  nombre:
+    es: De contrato
+    en: Contract
+- id: ext
+  nombre:
+    es: De extremo a extremo
+    en: End to end
+elementos:
+- texto:
+    es: El 3 por 2 cobra tres
+    en: '"3 for 2" charges for three'
+  grupo: uni
+  porque:
+    es: Es una cuenta.
+    en: It is a sum.
+- texto:
+    es: Envíos llama `cp` a lo que Pedidos llama `codigoPostal`
+    en: Shipping calls `pc` what Orders calls `postcode`
+  grupo: con
+  porque:
+    es: No se entienden.
+    en: They do not understand each other.
+- texto:
+    es: La tabla de pedidos no admite nombres largos
+    en: The orders table does not accept long names
+  grupo: int
+  porque:
+    es: Lo sabe la base.
+    en: The database knows.
+- texto:
+    es: El botón de pagar queda tapado por un anuncio
+    en: The pay button is covered by an advert
+  grupo: ext
+  porque:
+    es: Solo se ve con todo puesto.
+    en: It only shows with everything in place.
+pistas:
+- es: ¿Una cuenta, una pieza, un acuerdo o todo?
+  en: A sum, a piece, an agreement or everything?
+explicacion:
+  es: Se elige la más pequeña que lo vea.
+  en: Choose the smallest one that sees it.
