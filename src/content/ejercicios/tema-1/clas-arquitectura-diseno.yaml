@@ -1,0 +1,65 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- arquitectura-o-diseno
+enunciado:
+  es: Lleva cada decisión a su sitio.
+  en: Put each decision in its place.
+grupos:
+- id: arq
+  nombre:
+    es: Más bien arquitectura
+    en: Rather architecture
+- id: dis
+  nombre:
+    es: Más bien diseño
+    en: Rather design
+elementos:
+- texto:
+    es: Partir un método largo en dos
+    en: Splitting a long method in two
+  grupo: dis
+  porque:
+    es: Solo afecta a una clase.
+    en: It only affects one class.
+- texto:
+    es: Que las partes se llamen o se dejen mensajes
+    en: Whether the parts call each other or leave messages
+  grupo: arq
+  porque:
+    es: Cambia cómo está hecho cada extremo.
+    en: It changes how each end is built.
+- texto:
+    es: El nombre de una variable
+    en: The name of a variable
+  grupo: dis
+  porque:
+    es: Es local y fácil de cambiar.
+    en: It is local and easy to change.
+- texto:
+    es: El color del botón de comprar
+    en: The colour of the buy button
+  grupo: dis
+  porque:
+    es: Se cambia en un minuto.
+    en: It can be changed in a minute.
+- texto:
+    es: Usar una base de datos para todo o una por servicio
+    en: Using one database for everything or one per service
+  grupo: arq
+  porque:
+    es: Afecta a todo el sistema.
+    en: It affects the whole system.
+- texto:
+    es: Hacer un solo programa o varios que hablan entre sí
+    en: Building a single program or several that talk to each other
+  grupo: arq
+  porque:
+    es: Cambiarlo después cuesta meses.
+    en: Changing it later takes months.
+pistas:
+- es: Imagina que hay que cambiarla dentro de un año.
+  en: Imagine you had to change it a year from now.
+explicacion:
+  es: Lo caro de cambiar y que afecta a todo es arquitectura.
+  en: What is expensive to change and affects everything is architecture.

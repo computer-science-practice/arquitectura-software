@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- compromiso
+- motivos-del-negocio
+enunciado:
+  es: Una empresa nueva tiene dinero para seis meses. O demuestra en ese tiempo que alguien quiere su
+    producto, o cierra. Le proponen veinte servicios separados "por si crece". ¿Qué falla en la propuesta?
+  en: A new company has money for six months. Either it proves in that time that someone wants its product,
+    or it closes. It is offered twenty separate services "in case it grows". What is wrong with the proposal?
+opciones:
+- texto:
+    es: Los servicios separados no ayudan a crecer a una empresa
+    en: Separate services do not help a company to grow
+  porque:
+    es: Sí ayudan; el problema es cuándo.
+    en: They do help; the problem is when.
+- texto:
+    es: Una empresa nueva no necesita arquitectura
+    en: A new company does not need architecture
+  porque:
+    es: Toda empresa toma decisiones que cuesta cambiar.
+    en: Every company makes decisions that are hard to change.
+- texto:
+    es: Veinte son pocos para crecer de verdad
+    en: Twenty are too few to really grow
+  porque:
+    es: Más piezas empeorarían el plazo.
+    en: More pieces would make the deadline worse.
+- texto:
+    es: Paga ahora por un problema que quizá nunca tenga
+    en: It pays now for a problem it may never have
+  correcta: true
+  porque:
+    es: El motivo que manda es el plazo, no el crecimiento.
+    en: The driver in charge is the deadline, not growth.
+pistas:
+- es: '¿Qué le mata antes: ir despacio o crecer mucho?'
+  en: 'What kills it first: being slow or growing a lot?'
+explicacion:
+  es: La opción sencilla se acaba a tiempo, y ya se cambiará si hace falta.
+  en: The simple option is finished on time, and it can be changed if needed.

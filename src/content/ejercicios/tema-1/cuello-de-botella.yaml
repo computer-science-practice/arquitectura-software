@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- funciones-del-arquitecto
+enunciado:
+  es: La arquitecta se ha quedado con el módulo del que dependen los demás y pasa media semana en reuniones.
+    ¿Qué es lo peor que puede pasar?
+  en: The architect has taken on the module everyone depends on and spends half the week in meetings.
+    What is the worst that can happen?
+opciones:
+- texto:
+    es: Que el módulo salga demasiado bueno
+    en: That the module turns out too good
+  porque:
+    es: No es un problema.
+    en: That is not a problem.
+- texto:
+    es: Que deje de programar
+    en: That she stops programming
+  porque:
+    es: Justo ha hecho lo contrario.
+    en: She has done just the opposite.
+- texto:
+    es: Que conozca mal el negocio
+    en: That she does not know the business well
+  porque:
+    es: En las reuniones aprende del negocio.
+    en: In the meetings she learns about the business.
+- texto:
+    es: Que el resto del equipo tenga que pararse
+    en: That the rest of the team has to stop
+  correcta: true
+  porque:
+    es: Todos esperan una pieza que avanza a medias.
+    en: Everyone waits for a piece that is progressing slowly.
+pistas:
+- es: ¿Quién necesita esa pieza?
+  en: Who needs that piece?
+explicacion:
+  es: Le conviene más una parte pequeña, los fallos o probar una idea.
+  en: A small part, bugs or trying out an idea suit her better.

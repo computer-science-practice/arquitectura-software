@@ -1,0 +1,63 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- funciones-del-arquitecto
+- amplitud-tecnica
+enunciado:
+  es: ¿Qué función del arquitecto o qué conocimiento hace falta en cada caso?
+  en: Which of the architect's jobs or kinds of knowledge does each case call for?
+grupos:
+- id: amp
+  nombre:
+    es: Amplitud técnica
+    en: Technical breadth
+- id: neg
+  nombre:
+    es: Conocer el negocio
+    en: Knowing the business
+- id: vig
+  nombre:
+    es: Vigilar lo decidido
+    en: Checking what was decided
+elementos:
+- texto:
+    es: Proponer tres formas de guardar mapas y compararlas
+    en: Proposing three ways of storing maps and comparing them
+  grupo: amp
+  porque:
+    es: Hay que conocer varias.
+    en: You need to know several.
+- texto:
+    es: Saber que en agosto se vende la mitad del año
+    en: Knowing that half the year's sales happen in August
+  grupo: neg
+  porque:
+    es: Sin eso no se ve el pico.
+    en: Without it the peak is not seen.
+- texto:
+    es: Descubrir que un módulo lee la tabla de otro
+    en: Discovering that a module reads another module's table
+  grupo: vig
+  porque:
+    es: Es comprobar una regla.
+    en: It is checking a rule.
+- texto:
+    es: Entender que un billete anulado se puede revender
+    en: Understanding that a cancelled ticket can be sold again
+  grupo: neg
+  porque:
+    es: Es cómo funciona la empresa.
+    en: It is how the company works.
+- texto:
+    es: Darse cuenta de que ya hay una herramienta hecha para eso
+    en: Realising that there is already a tool for that
+  grupo: amp
+  porque:
+    es: Hay que saber que existe.
+    en: You have to know it exists.
+pistas:
+- es: ¿Mira a la empresa, a las tecnologías o a lo ya decidido?
+  en: Is it about the company, the technologies or what is already decided?
+explicacion:
+  es: Las tres hacen falta para decidir bien y que dure.
+  en: All three are needed to decide well and make it last.

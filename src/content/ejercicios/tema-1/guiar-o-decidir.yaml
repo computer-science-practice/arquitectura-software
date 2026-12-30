@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- funciones-del-arquitecto
+enunciado:
+  es: ¿Qué frase **guía** al equipo sin decidir por él?
+  en: Which sentence **guides** the team without deciding for it?
+opciones:
+- texto:
+    es: El botón de comprar irá a la derecha
+    en: The buy button will go on the right
+  porque:
+    es: Es diseño de la pantalla.
+    en: It is screen design.
+- texto:
+    es: La web se hará con una biblioteca de componentes
+    en: The website will be built with a component library
+  correcta: true
+  porque:
+    es: Marca el camino y deja elegir cuál.
+    en: It points the way and leaves the choice open.
+- texto:
+    es: El fichero de estilos se llamará principal.css
+    en: The style file will be called main.css
+  porque:
+    es: Es un detalle que no toca al arquitecto.
+    en: It is a detail that is not the architect's business.
+- texto:
+    es: La web usará la versión 4.2 de esa biblioteca
+    en: The website will use version 4.2 of that library
+  porque:
+    es: Ya no queda nada que elegir.
+    en: There is nothing left to choose.
+pistas:
+- es: Una guía deja algo por decidir.
+  en: A guideline leaves something to decide.
+explicacion:
+  es: Guiar es poner los límites; dentro de ellos decide el equipo.
+  en: Guiding is setting the limits; within them the team decides.

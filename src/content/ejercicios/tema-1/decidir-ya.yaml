@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- ultimo-momento-razonable
+enunciado:
+  es: ¿Qué decisión de Vencejo **no** puede esperar, si el equipo empieza a programar billetes y pagos
+    el lunes?
+  en: Which Vencejo decision **cannot** wait, if the team starts programming tickets and payments on Monday?
+opciones:
+- texto:
+    es: Con qué empresa enviar los SMS
+    en: Which company to send text messages with
+  porque:
+    es: Se puede elegir al llegar a los avisos.
+    en: It can be chosen when notices are built.
+- texto:
+    es: Si billetes y pagos comparten base de datos
+    en: Whether tickets and payments share a database
+  correcta: true
+  porque:
+    es: Cambia lo que se escribe desde el primer día.
+    en: It changes what is written from day one.
+- texto:
+    es: En qué país abrir primero
+    en: Which country to open in first
+  porque:
+    es: No afecta a lo que se programa el lunes.
+    en: It does not affect what is programmed on Monday.
+- texto:
+    es: Cuántos servidores usar en Navidad
+    en: How many servers to use at Christmas
+  porque:
+    es: Se sabrá mejor cuando haya visitas reales.
+    en: It will be clearer once there are real visits.
+pistas:
+- es: ¿Con cuál se quedaría parado el equipo?
+  en: Which one would leave the team stuck?
+explicacion:
+  es: Esperar cuesta cuando alguien necesita la respuesta.
+  en: Waiting has a cost when someone needs the answer.

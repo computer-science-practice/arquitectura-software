@@ -1,0 +1,25 @@
+tipo: ordenar
+dificultad: baja
+conceptos:
+- el-porque
+- funciones-del-arquitecto
+enunciado:
+  es: Pon en orden la vida de una decisión de arquitectura.
+  en: Put the life of an architecture decision in order.
+pasos:
+- es: Entender qué necesita el negocio
+  en: Understand what the business needs
+- es: Comparar qué se gana y qué se pierde con cada opción
+  en: Compare what is gained and lost with each option
+- es: Elegir una y apuntar el porqué
+  en: Choose one and write down why
+- es: Comprobar que se cumple al construir
+  en: Check that it is followed during construction
+- es: Revisar, pasado un tiempo, si sigue valiendo
+  en: Review, after some time, whether it is still valid
+pistas:
+- es: No se puede elegir sin comparar, ni vigilar lo que no se ha elegido.
+  en: You cannot choose without comparing, nor check what has not been chosen.
+explicacion:
+  es: Del negocio a la decisión, y de la decisión a su revisión.
+  en: From the business to the decision, and from the decision to its review.

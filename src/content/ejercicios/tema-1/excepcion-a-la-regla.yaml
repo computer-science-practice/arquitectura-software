@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- decision-o-principio
+- funciones-del-arquitecto
+enunciado:
+  es: 'Regla: "Solo billetes escribe en su tabla". Para un informe urgente, alguien del equipo de precios
+    necesita **corregir** una columna de esa tabla. ¿Qué debe hacer?'
+  en: 'Rule: "Only tickets writes to its table". For an urgent report, someone in the pricing team needs
+    to **correct** a column in that table. What should they do?'
+opciones:
+- texto:
+    es: 'Escribirlo: las reglas son orientativas'
+    en: 'Write it: rules are only indicative'
+  porque:
+    es: Eso es un principio, no una decisión.
+    en: That is a principle, not a decision.
+- texto:
+    es: Pedir una excepción o que lo haga billetes
+    en: Request an exception or have tickets do it
+  correcta: true
+  porque:
+    es: Una decisión se cumple o se pide permiso para saltarla.
+    en: A decision is followed, or permission is requested to skip it.
+- texto:
+    es: Borrar la regla, porque estorba
+    en: Delete the rule, because it gets in the way
+  porque:
+    es: Se quita si su porqué ha dejado de valer, no por una prisa.
+    en: It is removed if its why no longer holds, not because of a rush.
+- texto:
+    es: Escribirlo ahora y avisar a billetes cuando haya tiempo
+    en: Write it now and tell tickets when there is time
+  porque:
+    es: La regla ya se habría roto sin que nadie lo valorara.
+    en: The rule would already be broken without anyone assessing it.
+pistas:
+- es: ¿Regla o guía?
+  en: Rule or guideline?
+explicacion:
+  es: Una excepción valorada no rompe la arquitectura; un atajo escondido, sí.
+  en: An assessed exception does not break the architecture; a hidden shortcut does.

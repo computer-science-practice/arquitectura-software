@@ -1,0 +1,72 @@
+---
+title: Arquitectura de Software
+description: Material de refuerzo para aprender arquitectura de software (características, estilos, microservicios, pruebas y publicación), para el Grado en Ingeniería Informática.
+tableOfContents: false
+---
+
+¿Un solo programa o veinte servicios pequeños? ¿Se llaman entre ellos o se dejan mensajes? ¿Qué pasa si uno se cae a mitad de una compra?
+Esta asignatura trata de las **decisiones grandes** de un sistema: las que cuesta cambiar después. No hay recetas que valgan para todo. Casi
+siempre se gana algo a cambio de perder otra cosa, y lo importante es saber qué.
+
+El hilo es **Vencejo, una empresa inventada de autobuses** que vende billetes entre ciudades. Empieza con un programa sencillo y, según
+crece, se encuentra con los problemas que resuelve cada tema: los picos de Navidad, dos personas que quieren el mismo asiento o publicar una versión nueva en plena operación salida.
+
+Se da por sabido programar en Java y los patrones de diseño más comunes, y vienen bien las redes. Si te falta soltura, repásalos en
+[Diseño de Software](https://computer-science-practice.github.io/diseno-software/) y
+[Redes de Computadores](https://computer-science-practice.github.io/redes-computadores/).
+
+Según la universidad, esta materia tiene otros nombres, como "Arquitecturas de Software" o "Ingeniería del Software de Componentes y Sistemas
+Distribuidos". El contenido también puede variar: compáralo con la guía docente de tu asignatura.
+
+## Qué vas a encontrar
+
+- **Temario**: la explicación completa de cada tema, con diagramas y casos.
+- **Conceptos**: una ficha por idea, estilo o patrón. Los términos enlazados del texto abren
+  una ventanita con la definición, sin salir de la página.
+- **Resumen**: cada tema en una página, para repasar.
+
+Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
+
+## Los temas
+
+### Pensar la arquitectura
+
+1. [Qué es la arquitectura y qué decide un arquitecto](temario/tema-1/) · [resumen](resumen/tema-1/) · [ejercicios](ejercicios/tema-1/) · [examen](ejercicios/tema-1/examen/)
+2. Módulos, acoplamiento y cohesión
+3. Qué características necesita un sistema
+4. Medir y vigilar las características
+5. Dividir un sistema en componentes
+6. Decidir, documentar y valorar riesgos
+
+### Estilos
+
+7. Monolitos: en capas y modular
+8. Tuberías y micronúcleo
+9. Sistemas distribuidos: qué se complica
+10. Basados en servicios, SOA y basada en espacio
+11. Arquitectura dirigida por eventos
+12. Microservicios
+13. Elegir un estilo
+
+### Diseñar microservicios
+
+14. Dividir por áreas del negocio
+15. Arquitectura hexagonal y lógica de negocio
+16. Llamadas directas: REST, gRPC y qué hacer si algo falla
+17. Mensajes y colas
+18. Transacciones repartidas: sagas
+19. Guardar los eventos
+20. Consultas entre servicios y CQRS
+21. La puerta de entrada y la seguridad
+
+### Probar
+
+22. Estrategia de pruebas y pruebas unitarias
+23. Pruebas de integración, de contrato y de extremo a extremo
+
+### Llevarlo a producción
+
+24. DevOps, integración y entrega continuas
+25. Contenedores y orquestación
+26. Publicar sin parar el servicio y observar qué pasa
+

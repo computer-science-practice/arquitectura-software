@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- funciones-del-arquitecto
+enunciado:
+  es: Un arquitecto ordena qué biblioteca usar, los nombres de las clases y el orden de los parámetros.
+    El equipo pregunta por qué y no hay razón. ¿Qué está haciendo mal?
+  en: An architect dictates which library to use, the class names and the order of the parameters. The
+    team asks why and there is no reason. What is going wrong?
+opciones:
+- texto:
+    es: Decide detalles que no son de arquitectura
+    en: He decides details that are not architectural
+  correcta: true
+  porque:
+    es: 'Son locales y baratos: los decide mejor quien programa.'
+    en: 'They are local and cheap: whoever programs decides them better.'
+- texto:
+    es: Vigila poco lo que hace el equipo
+    en: He does not check the team enough
+  porque:
+    es: Más bien se mete en todo.
+    en: If anything, he meddles in everything.
+- texto:
+    es: Tiene demasiada amplitud técnica
+    en: He has too much technical breadth
+  porque:
+    es: La amplitud ayuda; el problema es otro.
+    en: Breadth helps; the problem is something else.
+- texto:
+    es: Espera demasiado para decidir
+    en: He waits too long to decide
+  porque:
+    es: Decide, y mucho.
+    en: He decides, and a lot.
+pistas:
+- es: ¿Cuánto costaría cambiar cada una de esas cosas?
+  en: How much would each of those things cost to change?
+explicacion:
+  es: Guiar es marcar límites; lo de dentro es del equipo.
+  en: Guiding is setting limits; what is inside belongs to the team.

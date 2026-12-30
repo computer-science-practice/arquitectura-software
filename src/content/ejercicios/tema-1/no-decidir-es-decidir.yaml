@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- arquitectura-de-software
+- arquitectura-o-diseno
+enunciado:
+  es: '"En nuestro proyecto no hay arquitectura: cada cual programó su parte y ya funciona." ¿Qué es lo
+    más acertado?'
+  en: '"There is no architecture in our project: everyone programmed their part and it works." What is
+    most accurate?'
+opciones:
+- texto:
+    es: 'Es cierto: un programa que ya funciona no la necesita'
+    en: 'True: a program that already works does not need one'
+  porque:
+    es: Funcionar hoy no dice cuánto costará cambiarlo.
+    en: Working today does not say how much it will cost to change.
+- texto:
+    es: 'Es cierto: sin arquitecto no hay arquitectura'
+    en: 'True: without an architect there is no architecture'
+  porque:
+    es: La forma existe aunque nadie la piense.
+    en: The shape exists even if nobody thinks about it.
+- texto:
+    es: La hay, pero nadie la ha elegido
+    en: There is one, but nobody chose it
+  correcta: true
+  porque:
+    es: El sistema tiene una forma y costará cambiarla.
+    en: The system has a shape and it will be hard to change.
+- texto:
+    es: La hay, y es de microservicios
+    en: There is one, and it is microservices
+  porque:
+    es: No se sabe; de la frase no se deduce.
+    en: We do not know; the sentence does not say so.
+pistas:
+- es: ¿Tiene partes que se comunican de alguna forma?
+  en: Does it have parts that communicate in some way?
+explicacion:
+  es: Todo sistema tiene estructura y decisiones difíciles de cambiar; mejor si se han pensado.
+  en: Every system has a structure and decisions that are hard to change; better if they were thought
+    through.

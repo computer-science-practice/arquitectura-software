@@ -1,0 +1,50 @@
+---
+title: Summary
+description: Software Architecture summaries for revision.
+sidebar:
+  order: 0
+tableOfContents: false
+---
+
+A condensed version of each topic, for revision.
+
+## Thinking about architecture
+
+1. [What architecture is and what an architect decides](tema-1/)
+2. Modules, coupling and cohesion
+3. Which characteristics a system needs
+4. Measuring and guarding the characteristics
+5. Dividing a system into components
+6. Deciding, documenting and assessing risks
+
+## Styles
+
+7. Monoliths: layered and modular
+8. Pipeline and microkernel
+9. Distributed systems: what gets harder
+10. Service-based, SOA and space-based
+11. Event-driven architecture
+12. Microservices
+13. Choosing a style
+
+## Designing microservices
+
+14. Dividing by areas of the business
+15. Hexagonal architecture and business logic
+16. Direct calls: REST, gRPC and what to do when something fails
+17. Messages and queues
+18. Distributed transactions: sagas
+19. Storing the events
+20. Queries across services and CQRS
+21. The entry gateway and security
+
+## Testing
+
+22. Testing strategy and unit tests
+23. Integration, contract and end-to-end tests
+
+## Taking it to production
+
+24. DevOps, continuous integration and delivery
+25. Containers and orchestration
+26. Releasing without stopping the service and observing what happens

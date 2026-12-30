@@ -1,0 +1,35 @@
+tipo: test
+dificultad: media
+conceptos:
+- amplitud-tecnica
+enunciado:
+  es: 'Un equipo solo ha usado una base de datos en su vida y la propone para todo: textos, mapas y mensajes.
+    ¿Qué le falta?'
+  en: 'A team has only ever used one database and proposes it for everything: texts, maps and messages.
+    What is it missing?'
+opciones:
+- texto:
+    es: Una regla que la prohíba
+    en: A rule forbidding it
+  porque:
+    es: Quizá sea buena para una parte.
+    en: It may be good for one part.
+- texto:
+    es: Saber todavía más de esa base de datos
+    en: Knowing even more about that database
+  porque:
+    es: De esa ya sabe mucho.
+    en: It already knows a lot about that one.
+- texto:
+    es: Conocer otras opciones y compararlas
+    en: Knowing other options and comparing them
+  correcta: true
+  porque:
+    es: No puede elegir lo que no sabe que existe.
+    en: It cannot choose what it does not know exists.
+pistas:
+- es: Con un solo martillo…
+  en: With only a hammer…
+explicacion:
+  es: Con más opciones conocidas, cada problema encuentra la suya.
+  en: With more known options, each problem finds its own.

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- motivos-del-negocio
+enunciado:
+  es: 'Una central de emergencias dice: "Si el sistema se para cinco minutos, puede morir alguien". Para
+    eso está dispuesta a gastar lo que haga falta. ¿Qué sacrifica?'
+  en: 'An emergency centre says: "If the system stops for five minutes, someone may die". It is willing
+    to spend whatever it takes. What does it sacrifice?'
+opciones:
+- texto:
+    es: No caerse, por el coste
+    en: Not going down, to save cost
+  porque:
+    es: Es al revés.
+    en: It is the other way round.
+- texto:
+    es: 'Nada: puede tenerlo todo'
+    en: 'Nothing: it can have everything'
+  porque:
+    es: Siempre se pierde algo; aquí, dinero.
+    en: Something is always lost; here, money.
+- texto:
+    es: La seguridad, por la rapidez
+    en: Security, for speed
+  porque:
+    es: No se dice nada de eso.
+    en: Nothing is said about that.
+- texto:
+    es: El coste, por no caerse
+    en: Cost, in order not to go down
+  correcta: true
+  porque:
+    es: 'Lo dice ella misma: el dinero va después.'
+    en: 'It says so itself: money comes second.'
+pistas:
+- es: Lee qué está dispuesta a pagar.
+  en: Read what it is willing to pay.
+explicacion:
+  es: El mismo sistema para seis pueblos con taquilla no compensaría.
+  en: The same system for six villages with a ticket office would not be worth it.

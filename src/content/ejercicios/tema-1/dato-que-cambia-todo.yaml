@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- compromiso
+- ultimo-momento-razonable
+enunciado:
+  es: Nora eligió un solo programa para Vencejo. ¿Qué noticia obliga **más** a revisar esa decisión?
+  en: Nora chose a single program for Vencejo. Which piece of news **most** forces a review of that decision?
+opciones:
+- texto:
+    es: La web cambia de colores
+    en: The website changes colours
+  porque:
+    es: Es diseño.
+    en: That is design.
+- texto:
+    es: Sale una versión nueva y mejor de la base de datos
+    en: A new and better version of the database comes out
+  porque:
+    es: No cambia ninguna de sus razones.
+    en: It does not change any of the reasons.
+- texto:
+    es: Una revista elogia los microservicios
+    en: A magazine praises microservices
+  porque:
+    es: La moda no era una razón.
+    en: Fashion was not a reason.
+- texto:
+    es: Pasan de cuatro a sesenta programadores
+    en: They go from four to sixty programmers
+  correcta: true
+  porque:
+    es: Se eligió porque cuatro personas lo entendían entero.
+    en: It was chosen because four people understood all of it.
+pistas:
+- es: Vuelve a los porqués de la decisión.
+  en: Go back to the whys of the decision.
+explicacion:
+  es: Una decisión se revisa cuando cambia una de sus razones.
+  en: A decision is reviewed when one of its reasons changes.

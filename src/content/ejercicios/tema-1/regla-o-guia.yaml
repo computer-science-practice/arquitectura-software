@@ -1,0 +1,33 @@
+tipo: test
+dificultad: baja
+conceptos:
+- decision-o-principio
+enunciado:
+  es: '"Ninguna pantalla puede leer directamente la base de datos." ¿Qué es esta frase?'
+  en: '"No screen may read the database directly." What is this sentence?'
+opciones:
+- texto:
+    es: Una decisión
+    en: A decision
+  correcta: true
+  porque:
+    es: 'Es una regla: hay que cumplirla.'
+    en: 'It is a rule: it must be followed.'
+- texto:
+    es: Un principio de diseño
+    en: A design principle
+  porque:
+    es: Un principio dejaría elegir en cada caso.
+    en: A principle would leave room to choose in each case.
+- texto:
+    es: Una característica
+    en: A characteristic
+  porque:
+    es: 'Una característica dice cómo tiene que ser el sistema: rápido, seguro…'
+    en: 'A characteristic says what the system must be like: fast, secure…'
+pistas:
+- es: ¿Deja elegir a quien programa?
+  en: Does it let the programmer choose?
+explicacion:
+  es: '"Ninguna puede" no admite elegir: es una regla.'
+  en: '"None may" leaves no choice: it is a rule.'

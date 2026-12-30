@@ -1,0 +1,65 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- motivos-del-negocio
+enunciado:
+  es: ¿Lo dice el negocio o es una característica del sistema?
+  en: Is it something the business says or a characteristic of the system?
+grupos:
+- id: neg
+  nombre:
+    es: Motivo del negocio
+    en: Business driver
+- id: car
+  nombre:
+    es: Característica del sistema
+    en: System characteristic
+elementos:
+- texto:
+    es: Se recupera de un fallo en menos de un minuto
+    en: It recovers from a failure in under a minute
+  grupo: car
+  porque:
+    es: Es algo que el sistema cumple.
+    en: It is something the system achieves.
+- texto:
+    es: Solo hay dinero para dos servidores
+    en: There is only money for two servers
+  grupo: neg
+  porque:
+    es: El presupuesto lo pone la empresa.
+    en: The company sets the budget.
+- texto:
+    es: Aguanta muchos usuarios a la vez
+    en: It copes with many users at once
+  grupo: car
+  porque:
+    es: Describe cómo es el sistema.
+    en: It describes what the system is like.
+- texto:
+    es: Hay que vender antes de Semana Santa
+    en: We have to be selling before Easter
+  grupo: neg
+  porque:
+    es: Es un plazo de la empresa.
+    en: It is a company deadline.
+- texto:
+    es: Es fácil de cambiar
+    en: It is easy to change
+  grupo: car
+  porque:
+    es: Es una cualidad del sistema.
+    en: It is a quality of the system.
+- texto:
+    es: El año que viene abriremos en otro país
+    en: Next year we will open in another country
+  grupo: neg
+  porque:
+    es: Es un plan de la empresa.
+    en: It is a company plan.
+pistas:
+- es: ¿Habla de la empresa o del programa?
+  en: Is it about the company or about the program?
+explicacion:
+  es: El arquitecto traduce lo primero en lo segundo.
+  en: The architect translates the former into the latter.

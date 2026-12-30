@@ -1,0 +1,27 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- el-porque
+- arquitectura-que-evoluciona
+enunciado:
+  es: Vencejo se ha hecho grande. Ordena cómo se revisa la decisión "un solo programa".
+  en: Vencejo has grown. Put in order how the "single program" decision is reviewed.
+pasos:
+- es: Buscar por qué se tomó
+  en: Find out why it was made
+- es: Ver cuáles de esas razones ya no se cumplen
+  en: See which of those reasons no longer hold
+- es: Preguntar qué necesita ahora el negocio
+  en: Ask what the business needs now
+- es: Comparar lo que se gana y se pierde si se cambia
+  en: Compare what is gained and lost by changing it
+- es: Cambiar una parte y ver qué tal va
+  en: Change one part and see how it goes
+- es: Apuntar la decisión nueva con su porqué, y seguir por partes
+  en: Write down the new decision with its why, and carry on part by part
+pistas:
+- es: Primero el pasado, luego el presente y por último el cambio, poco a poco.
+  en: First the past, then the present and finally the change, little by little.
+explicacion:
+  es: Si las razones siguieran valiendo, no habría nada que cambiar.
+  en: If the reasons still held, there would be nothing to change.

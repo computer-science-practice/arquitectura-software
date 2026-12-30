@@ -1,0 +1,34 @@
+tipo: test
+dificultad: baja
+conceptos:
+- funciones-del-arquitecto
+enunciado:
+  es: Dentro de un módulo hay que elegir cómo recorrer una lista de viajes. ¿Quién lo decide mejor?
+  en: Inside a module, someone has to choose how to go through a list of trips. Who is best placed to
+    decide?
+opciones:
+- texto:
+    es: Quien programa ese módulo
+    en: Whoever programs that module
+  correcta: true
+  porque:
+    es: Es un detalle local que conoce mejor que nadie.
+    en: It is a local detail they know better than anyone.
+- texto:
+    es: La dirección de la empresa
+    en: The company's management
+  porque:
+    es: No es una decisión del negocio.
+    en: It is not a business decision.
+- texto:
+    es: El arquitecto
+    en: The architect
+  porque:
+    es: Decidir detalles así quita trabajo al equipo y no aporta.
+    en: Deciding details like this takes work away from the team and adds nothing.
+pistas:
+- es: ¿Afecta a alguien fuera del módulo?
+  en: Does it affect anyone outside the module?
+explicacion:
+  es: 'Es diseño: local, barato y fácil de cambiar.'
+  en: 'It is design: local, cheap and easy to change.'

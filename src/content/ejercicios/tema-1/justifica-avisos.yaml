@@ -1,0 +1,58 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- compromiso
+- el-porque
+enunciado:
+  es: Un gimnasio avisa de las clases anuladas por correo. Este año quiere añadir la aplicación del móvil,
+    y el que viene, una pantalla en la entrada y los relojes de los socios. Cada vez hay que tocar el
+    módulo de clases. ¿Seguirías llamando a cada uno o dejarías mensajes en una cola? Defiéndelo como
+    si se lo contaras al equipo.
+  en: A gym announces cancelled classes by email. This year it wants to add the mobile app, and next year
+    a screen at the entrance and the members' watches. The classes module has to be touched every time.
+    Would you keep calling each one or leave messages in a queue? Defend it as if you were telling the
+    team.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 70
+  max: 140
+criterios:
+- es: Elige una opción y la une al dato que decide (se añaden formas de avisar a menudo)
+  en: It chooses an option and links it to the deciding fact (ways of notifying are added often)
+- es: Explica qué mejora con esa opción
+  en: It explains what improves with that option
+- es: Explica qué se pierde y no lo esconde
+  en: It explains what is lost and does not hide it
+- es: Dice en qué caso habría elegido la otra
+  en: It says in which case the other would have been chosen
+ejemplo:
+  es: 'Dejaría mensajes en una cola. El dato que decide es que cada año aparecen formas nuevas de avisar.
+    Si el módulo de clases llama a cada una, hay que cambiarlo siempre que se añada otra. Con la cola,
+    clases solo dice "se ha anulado la de las siete" y no sabe quién escucha; la pantalla y los relojes
+    recogerán los mensajes sin tocarlo.
+
+
+    Perdemos sencillez: la cola es una pieza más que hay que vigilar, y para saber si un socio ha recibido
+    el aviso habrá que ir a mirarlo.
+
+
+    Si fuéramos a quedarnos solo con el correo y la aplicación, seguiría con las llamadas directas.'
+  en: 'I would leave messages in a queue. The deciding fact is that new ways of notifying appear every
+    year. If the classes module calls each one, it has to be changed whenever another is added. With the
+    queue, classes only says "the seven o''clock one is cancelled" and does not know who is listening;
+    the screen and the watches will pick up the messages without touching it.
+
+
+    We lose simplicity: the queue is one more piece to look after, and to know whether a member has received
+    the notice we will have to go and look.
+
+
+    If we were going to stay with just email and the app, I would keep the direct calls.'
+pistas:
+- es: ¿Qué se repite cada año? ¿Qué opción quita ese trabajo?
+  en: What happens every year? Which option removes that work?
+explicacion:
+  es: Defender las llamadas también es posible si explicas por qué cuatro formas de avisar siguen siendo
+    pocas.
+  en: Defending the calls is also possible if you explain why four ways of notifying are still few.

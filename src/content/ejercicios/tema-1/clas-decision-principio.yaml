@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- decision-o-principio
+enunciado:
+  es: ¿Decisión o principio?
+  en: Decision or principle?
+grupos:
+- id: dec
+  nombre:
+    es: Decisión (regla)
+    en: Decision (rule)
+- id: pri
+  nombre:
+    es: Principio (guía)
+    en: Principle (guideline)
+elementos:
+- texto:
+    es: Solo el módulo de billetes escribe en la tabla de billetes
+    en: Only the tickets module writes to the tickets table
+  grupo: dec
+  porque:
+    es: '"Solo" es una regla.'
+    en: '"Only" makes it a rule.'
+- texto:
+    es: Las pantallas no leen la base de datos
+    en: The screens do not read the database
+  grupo: dec
+  porque:
+    es: Es una prohibición.
+    en: It is a prohibition.
+- texto:
+    es: Si se puede, se usa una herramienta conocida por el equipo
+    en: If possible, a tool the team knows is used
+  grupo: pri
+  porque:
+    es: '"Si se puede" deja elegir.'
+    en: '"If possible" leaves room to choose.'
+- texto:
+    es: Mejor piezas pequeñas que grandes
+    en: Better small pieces than big ones
+  grupo: pri
+  porque:
+    es: Orienta, no obliga.
+    en: It guides, it does not oblige.
+- texto:
+    es: Todo acceso desde fuera va cifrado
+    en: All access from outside is encrypted
+  grupo: dec
+  porque:
+    es: No admite elegir.
+    en: It leaves no choice.
+pistas:
+- es: Busca palabras como "solo", "todo", "mejor" o "si se puede".
+  en: Look for words such as "only", "all", "better" or "if possible".
+explicacion:
+  es: Las reglas se cumplen; las guías orientan.
+  en: Rules are followed; guidelines point the way.

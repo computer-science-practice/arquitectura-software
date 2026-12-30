@@ -1,0 +1,50 @@
+---
+title: Temario
+description: Temario de Arquitectura de Software, tema a tema.
+sidebar:
+  order: 0
+tableOfContents: false
+---
+
+Explicación completa de cada tema de la asignatura.
+
+## Pensar la arquitectura
+
+1. [Qué es la arquitectura y qué decide un arquitecto](tema-1/)
+2. Módulos, acoplamiento y cohesión
+3. Qué características necesita un sistema
+4. Medir y vigilar las características
+5. Dividir un sistema en componentes
+6. Decidir, documentar y valorar riesgos
+
+## Estilos
+
+7. Monolitos: en capas y modular
+8. Tuberías y micronúcleo
+9. Sistemas distribuidos: qué se complica
+10. Basados en servicios, SOA y basada en espacio
+11. Arquitectura dirigida por eventos
+12. Microservicios
+13. Elegir un estilo
+
+## Diseñar microservicios
+
+14. Dividir por áreas del negocio
+15. Arquitectura hexagonal y lógica de negocio
+16. Llamadas directas: REST, gRPC y qué hacer si algo falla
+17. Mensajes y colas
+18. Transacciones repartidas: sagas
+19. Guardar los eventos
+20. Consultas entre servicios y CQRS
+21. La puerta de entrada y la seguridad
+
+## Probar
+
+22. Estrategia de pruebas y pruebas unitarias
+23. Pruebas de integración, de contrato y de extremo a extremo
+
+## Llevarlo a producción
+
+24. DevOps, integración y entrega continuas
+25. Contenedores y orquestación
+26. Publicar sin parar el servicio y observar qué pasa

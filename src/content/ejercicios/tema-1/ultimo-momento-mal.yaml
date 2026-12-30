@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ultimo-momento-razonable
+- compromiso
+enunciado:
+  es: Un equipo lleva dos meses sin decidir cómo se comunican sus módulos, "por si aparece algo mejor".
+    Tres personas han escrito cada una su forma, y ahora hay que rehacer dos. ¿Qué ha pasado?
+  en: A team has spent two months without deciding how its modules communicate, "in case something better
+    appears". Three people have each written their own way, and now two must be redone. What happened?
+opciones:
+- texto:
+    es: Era una decisión de diseño
+    en: It was a design decision
+  porque:
+    es: 'Afecta a todos los módulos: es de arquitectura.'
+    en: 'It affects every module: it is architectural.'
+- texto:
+    es: 'Ha sido lo correcto: ahora saben más'
+    en: 'It was the right thing: now they know more'
+  porque:
+    es: Saben más, pero pagando dos trabajos tirados.
+    en: They know more, but at the cost of two wasted jobs.
+- texto:
+    es: El último momento razonable ya había pasado
+    en: The last responsible moment had already gone by
+  correcta: true
+  porque:
+    es: Esperar empezó a costar cuando cada cual se puso a escribir.
+    en: Waiting started to cost when each of them began writing.
+- texto:
+    es: Decidieron demasiado pronto
+    en: They decided too early
+  porque:
+    es: No decidieron nada.
+    en: They decided nothing.
+pistas:
+- es: ¿Cuándo empezó a hacer daño no decidir?
+  en: When did not deciding start to hurt?
+explicacion:
+  es: Esperar vale mientras aporte información y no cueste más que equivocarse.
+  en: Waiting is worth it while it brings information and does not cost more than being wrong.

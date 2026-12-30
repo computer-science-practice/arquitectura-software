@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- arquitectura-o-diseno
+- compromiso
+enunciado:
+  es: '"Guardar los precios en céntimos y no en euros." En el sistema A, el precio está oculto en una
+    clase. En el B, lo leen doce módulos y dos empresas de fuera. ¿Qué es cada decisión?'
+  en: '"Store prices in cents instead of euros." In system A, the price is hidden in one class. In B,
+    twelve modules and two outside companies read it. What is each decision?'
+opciones:
+- texto:
+    es: Arquitectura en A y diseño en B
+    en: Architecture in A and design in B
+  porque:
+    es: Está al revés.
+    en: It is the other way round.
+- texto:
+    es: 'Arquitectura en los dos: es dinero'
+    en: 'Architecture in both: it is money'
+  porque:
+    es: El tema no decide; decide el coste de cambiar.
+    en: The subject does not decide; the cost of change does.
+- texto:
+    es: Diseño en A; en B se acerca a la arquitectura
+    en: Design in A; in B it gets close to architecture
+  correcta: true
+  porque:
+    es: Lo que cambia es a cuántos afecta y cuánto cuesta.
+    en: What changes is how many it affects and how much it costs.
+- texto:
+    es: 'Diseño en los dos: es la misma frase'
+    en: 'Design in both: it is the same sentence'
+  porque:
+    es: La frase es igual; las consecuencias, no.
+    en: The sentence is the same; the consequences are not.
+pistas:
+- es: Hazte las tres preguntas en cada sistema.
+  en: Ask the three questions for each system.
+explicacion:
+  es: La misma decisión pesa distinto según cuántas partes dependan de ella.
+  en: The same decision weighs differently depending on how many parts depend on it.

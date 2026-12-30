@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- ultimo-momento-razonable
+enunciado:
+  es: Un equipo no sabe si usar un buscador propio o uno alquilado. Lo necesitarán en abril; estamos en
+    enero y en febrero tendrán datos reales de uso. Montar cualquiera de los dos lleva dos semanas. ¿Cuándo
+    decidir?
+  en: A team does not know whether to use its own search engine or a rented one. They will need it in
+    April; it is January and in February they will have real usage data. Setting up either takes two weeks.
+    When should they decide?
+opciones:
+- texto:
+    es: Hoy mismo, para que nadie tenga dudas en febrero
+    en: Today, so that nobody has doubts in February
+  porque:
+    es: Decidiría sin los datos que llegan en febrero.
+    en: They would decide without the data arriving in February.
+- texto:
+    es: En marzo, con datos y con tiempo
+    en: In March, with data and with time
+  correcta: true
+  porque:
+    es: Espera lo que aporta información y no retrasa a nadie.
+    en: It waits while waiting brings information, and delays nobody.
+- texto:
+    es: El último día de abril
+    en: On the last day of April
+  porque:
+    es: No daría tiempo a montarlo.
+    en: There would be no time to set it up.
+- texto:
+    es: 'Nunca: que cada cual use el suyo'
+    en: 'Never: let everyone use their own'
+  porque:
+    es: Hace falta uno para abril.
+    en: One is needed for April.
+pistas:
+- es: ¿Cuándo llega la información? ¿Cuándo empieza a hacer daño esperar?
+  en: When does the information arrive? When does waiting start to hurt?
+explicacion:
+  es: El último momento razonable queda entre las dos cosas.
+  en: The last responsible moment lies between the two.

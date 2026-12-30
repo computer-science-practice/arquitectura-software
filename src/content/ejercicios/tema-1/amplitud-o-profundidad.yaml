@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- amplitud-tecnica
+- funciones-del-arquitecto
+enunciado:
+  es: Una programadora experta en un lenguaje pasa a ser arquitecta y tiene tres horas a la semana para
+    estudiar. ¿Qué le conviene **más** ahora?
+  en: A programmer who is an expert in one language becomes an architect and has three hours a week to
+    study. What suits her **best** now?
+opciones:
+- texto:
+    es: Conocer por encima cinco tecnologías que no había visto
+    en: Getting an overview of five technologies she had not seen
+  correcta: true
+  porque:
+    es: Podrá comparar más opciones.
+    en: She will be able to compare more options.
+- texto:
+    es: Especializarse en una segunda base de datos
+    en: Specialising in a second database
+  porque:
+    es: Es una sola opción más.
+    en: It is only one more option.
+- texto:
+    es: 'No estudiar: ahora solo decide'
+    en: 'Not studying: now she only decides'
+  porque:
+    es: Sin estar al día, elegirá entre opciones viejas.
+    en: Without keeping up, she will choose among old options.
+- texto:
+    es: Aprenderse los rincones de su lenguaje
+    en: Learning every corner of her language
+  porque:
+    es: Aumenta una profundidad que ya tiene.
+    en: It adds to a depth she already has.
+pistas:
+- es: ¿Qué necesita para elegir bien?
+  en: What does she need in order to choose well?
+explicacion:
+  es: El arquitecto cambia algo de profundidad por amplitud.
+  en: The architect trades some depth for breadth.

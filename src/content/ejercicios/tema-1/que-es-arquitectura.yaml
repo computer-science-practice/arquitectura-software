@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- arquitectura-de-software
+enunciado:
+  es: ¿Qué decisiones forman la arquitectura de un sistema?
+  en: Which decisions make up a system's architecture?
+opciones:
+- texto:
+    es: Las que ve el usuario en la pantalla
+    en: The ones the user sees on the screen
+  porque:
+    es: Un color se ve mucho y se cambia en un minuto.
+    en: A colour is very visible and can be changed in a minute.
+- texto:
+    es: Todas las que se toman durante el proyecto
+    en: All the ones made during the project
+  porque:
+    es: 'La mayoría son de diseño: pequeñas y locales.'
+    en: 'Most of them are design: small and local.'
+- texto:
+    es: Las que después cuesta cambiar
+    en: The ones that are expensive to change later
+  correcta: true
+  porque:
+    es: 'Así es: por eso merecen más cuidado.'
+    en: 'Yes: that is why they deserve more care.'
+- texto:
+    es: Las que elige el cliente al firmar
+    en: The ones the customer chooses when signing
+  porque:
+    es: El cliente dice qué necesita; no decide la forma del sistema.
+    en: The customer says what is needed, not the shape of the system.
+pistas:
+- es: Piensa en qué pasaría si te equivocaras y quisieras corregirlo dentro de un año.
+  en: Think about what would happen if you got it wrong and wanted to fix it a year from now.
+explicacion:
+  es: 'Arquitectura es lo importante y difícil de cambiar: estructura, características, decisiones y principios.'
+  en: 'Architecture is what is important and hard to change: structure, characteristics, decisions and
+    principles.'

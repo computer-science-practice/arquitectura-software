@@ -1,0 +1,62 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- compromiso
+enunciado:
+  es: ¿Qué pierde sobre todo cada decisión?
+  en: What does each decision mainly lose?
+grupos:
+- id: din
+  nombre:
+    es: Dinero
+    en: Money
+- id: rap
+  nombre:
+    es: Rapidez de respuesta
+    en: Speed of response
+- id: sen
+  nombre:
+    es: Sencillez
+    en: Simplicity
+elementos:
+- texto:
+    es: Contratar guardias de noche para que siempre haya alguien
+    en: Hiring night shifts so that someone is always there
+  grupo: din
+  porque:
+    es: Son más sueldos.
+    en: It means more salaries.
+- texto:
+    es: Partir un programa de cuatro personas en doce servicios
+    en: Splitting a four-person program into twelve services
+  grupo: sen
+  porque:
+    es: Hay muchas más piezas que entender.
+    en: There are many more pieces to understand.
+- texto:
+    es: Pedir otra confirmación al banco antes de contestar
+    en: Asking the bank for another confirmation before answering
+  grupo: rap
+  porque:
+    es: El usuario espera más.
+    en: The user waits longer.
+- texto:
+    es: Comprobar cada petición contra una lista de cien mil bloqueados
+    en: Checking each request against a list of a hundred thousand blocked users
+  grupo: rap
+  porque:
+    es: Cada respuesta tarda más.
+    en: Each answer takes longer.
+- texto:
+    es: Tener un segundo centro de datos por si se quema el primero
+    en: Having a second data centre in case the first burns down
+  grupo: din
+  porque:
+    es: Se paga todo dos veces.
+    en: Everything is paid for twice.
+pistas:
+- es: '¿Quién lo nota: la cuenta del banco, el usuario que espera o quien programa?'
+  en: 'Who notices it: the bank account, the waiting user or the programmer?'
+explicacion:
+  es: Nombrar lo que se pierde es la mitad de la decisión.
+  en: Naming what is lost is half of the decision.

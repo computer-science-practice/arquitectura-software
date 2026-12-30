@@ -1,0 +1,65 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- arquitectura-o-diseno
+enunciado:
+  es: Un periódico rehace su web. ¿Quién debería decidir cada cosa?
+  en: A newspaper is rebuilding its website. Who should decide each thing?
+grupos:
+- id: arq
+  nombre:
+    es: El arquitecto
+    en: The architect
+- id: equ
+  nombre:
+    es: Quien lo programa
+    en: Whoever programs it
+elementos:
+- texto:
+    es: El nombre de una carpeta de imágenes
+    en: The name of an image folder
+  grupo: equ
+  porque:
+    es: Se cambia en un momento.
+    en: It is changed in a moment.
+- texto:
+    es: Qué parte puede escribir los datos de los suscriptores
+    en: Which part may write the subscribers' data
+  grupo: arq
+  porque:
+    es: Es una regla para todo el sistema.
+    en: It is a rule for the whole system.
+- texto:
+    es: Que la portada siga funcionando si fallan los comentarios
+    en: The front page still working if comments fail
+  grupo: arq
+  porque:
+    es: Es una característica de todo el sistema.
+    en: It is a characteristic of the whole system.
+- texto:
+    es: Si una función devuelve una lista o la recorre
+    en: Whether a function returns a list or goes through it
+  grupo: equ
+  porque:
+    es: Solo afecta a una clase.
+    en: It only affects one class.
+- texto:
+    es: Si los artículos y los comentarios se publican por separado
+    en: Whether articles and comments are released separately
+  grupo: arq
+  porque:
+    es: Marca la estructura.
+    en: It sets the structure.
+- texto:
+    es: Cómo se ordenan dentro de una lista
+    en: How they are sorted inside a list
+  grupo: equ
+  porque:
+    es: Es un detalle de una parte.
+    en: It is a detail of one part.
+pistas:
+- es: Lo grande, al arquitecto; lo local, a quien programa.
+  en: Big things to the architect; local ones to whoever programs.
+explicacion:
+  es: 'Cuesta de cambiar, partes afectadas y qué se pierde: esa es la vara de medir.'
+  en: 'Cost of change, parts affected and what is lost: that is the yardstick.'

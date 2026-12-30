@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- decision-o-principio
+enunciado:
+  es: ¿Cuál de estas frases es un **principio**?
+  en: Which of these sentences is a **principle**?
+opciones:
+- texto:
+    es: Las contraseñas no se guardan nunca sin cifrar
+    en: Passwords are never stored unencrypted
+  porque:
+    es: '"Nunca" es una regla.'
+    en: '"Never" makes it a rule.'
+- texto:
+    es: Solo el módulo de pagos habla con el banco
+    en: Only the payments module talks to the bank
+  porque:
+    es: 'Es una regla: nadie más puede.'
+    en: 'It is a rule: nobody else may.'
+- texto:
+    es: Se prefieren los mensajes a las llamadas
+    en: Messages are preferred to calls
+  correcta: true
+  porque:
+    es: Orienta y deja elegir según el caso.
+    en: It guides and lets you choose depending on the case.
+- texto:
+    es: Toda petición pasa por la puerta de entrada
+    en: Every request goes through the entry gateway
+  porque:
+    es: '"Toda" no admite excepciones por cuenta propia.'
+    en: '"Every" leaves no room for choosing exceptions yourself.'
+pistas:
+- es: Un principio admite elegir.
+  en: A principle leaves room to choose.
+explicacion:
+  es: '"Se prefieren" es una guía. Las otras tres mandan.'
+  en: '"Are preferred" is a guideline. The other three are orders.'

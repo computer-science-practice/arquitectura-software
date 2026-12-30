@@ -1,0 +1,70 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- motivos-del-negocio
+- compromiso
+enunciado:
+  es: Cada empresa tiene un motivo que manda sobre los demás. ¿Qué debe buscar su arquitectura?
+  en: Each company has a driver that rules over the rest. What should its architecture look for?
+grupos:
+- id: sen
+  nombre:
+    es: Ser sencilla y barata
+    en: Being simple and cheap
+- id: cre
+  nombre:
+    es: Crecer y encoger rápido
+    en: Growing and shrinking fast
+- id: 'no'
+  nombre:
+    es: No caerse
+    en: Not going down
+elementos:
+- texto:
+    es: Avisa a los hospitales cuando falta oxígeno
+    en: Warns hospitals when oxygen is running low
+  grupo: 'no'
+  porque:
+    es: No puede faltar nunca.
+    en: It can never be missing.
+- texto:
+    es: Controla las señales de una línea de tren
+    en: Controls the signals of a railway line
+  grupo: 'no'
+  porque:
+    es: Un fallo es un peligro.
+    en: A failure is a danger.
+- texto:
+    es: Un trabajo de tres semanas para probar si una idea gusta
+    en: A three-week job to see whether people like an idea
+  grupo: sen
+  porque:
+    es: Quizá se tire a la basura.
+    en: It may be thrown away.
+- texto:
+    es: Una tienda que hace la mitad de sus ventas en un solo día del año
+    en: A shop that makes half its sales on a single day of the year
+  grupo: cre
+  porque:
+    es: Ese día necesita mucho más.
+    en: That day it needs much more.
+- texto:
+    es: 'Vende entradas de conciertos: un millón de visitas en diez minutos y luego nada'
+    en: 'Sells concert tickets: a million visits in ten minutes and then nothing'
+  grupo: cre
+  porque:
+    es: La demanda sube y baja de golpe.
+    en: Demand goes up and down suddenly.
+- texto:
+    es: Una asociación de vecinos con doscientos socios y sin presupuesto
+    en: A residents' association with two hundred members and no budget
+  grupo: sen
+  porque:
+    es: Lo que falta es dinero.
+    en: What is lacking is money.
+pistas:
+- es: Busca el dato que no se puede negociar.
+  en: Look for the fact that is not negotiable.
+explicacion:
+  es: El mismo negocio en general, "vender", puede pedir arquitecturas muy distintas.
+  en: The same general business, "selling", may ask for very different architectures.

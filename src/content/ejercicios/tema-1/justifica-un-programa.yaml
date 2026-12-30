@@ -1,0 +1,48 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- compromiso
+- motivos-del-negocio
+enunciado:
+  es: Una academia de música con tres empleados y ochenta alumnos quiere una web para apuntarse a clases.
+    Tiene poco dinero y la necesita en dos meses. ¿Un solo programa o varios servicios separados? Elige,
+    di qué ganas, qué pierdes y cuándo lo revisarías.
+  en: A music school with three employees and eighty students wants a website for signing up for classes.
+    It has little money and needs it in two months. A single program or several separate services? Choose,
+    and say what you gain, what you lose and when you would review it.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 50
+  max: 110
+criterios:
+- es: Elige una opción con claridad
+  en: It clearly chooses one option
+- es: 'La razón sale de los datos del caso: dinero, plazo o tamaño'
+  en: 'The reason comes from the facts of the case: money, deadline or size'
+- es: Dice al menos una cosa que se pierde
+  en: It names at least one thing that is lost
+- es: Dice qué tendría que cambiar para revisarla
+  en: It says what would have to change to review it
+ejemplo:
+  es: 'Haría un solo programa. La academia es pequeña, hay poco dinero y solo quedan dos meses: con una
+    sola pieza se acaba antes y cuesta menos mantenerla. Con ochenta alumnos no hace falta repartir el
+    trabajo entre servicios.
+
+
+    A cambio, si una parte falla puede parar toda la web, y si creciera mucho habría que ampliar todo
+    a la vez. Lo revisaría si abriesen varias sedes o si el número de alumnos se multiplicara.'
+  en: 'I would build a single program. The school is small, there is little money and only two months
+    are left: a single piece is finished sooner and costs less to maintain. With eighty students there
+    is no need to share the work among services.
+
+
+    In exchange, if one part fails it may stop the whole website, and if it grew a lot everything would
+    have to be enlarged at once. I would review it if they opened several branches or if the number of
+    students multiplied.'
+pistas:
+- es: 'Empieza por los datos que mandan: tamaño, dinero y plazo.'
+  en: 'Start with the facts in charge: size, money and deadline.'
+explicacion:
+  es: Si has elegido varios servicios, revisa si el caso da alguna razón para pagarlos.
+  en: If you chose several services, check whether the case gives any reason to pay for them.

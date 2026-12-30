@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- compromiso
+enunciado:
+  es: En arquitectura, ¿qué es un compromiso (*trade-off*)?
+  en: In architecture, what is a trade-off?
+opciones:
+- texto:
+    es: Lo que se pierde a cambio de lo que se gana
+    en: What is lost in exchange for what is gained
+  correcta: true
+  porque:
+    es: Toda decisión tiene los dos lados.
+    en: Every decision has both sides.
+- texto:
+    es: Lo que el equipo promete al cliente
+    en: What the team promises the customer
+  porque:
+    es: Eso es un plazo o un contrato.
+    en: That is a deadline or a contract.
+- texto:
+    es: Un acuerdo entre dos arquitectos
+    en: An agreement between two architects
+  porque:
+    es: No va de ponerse de acuerdo, sino de ganar y perder.
+    en: It is not about agreeing, but about gaining and losing.
+- texto:
+    es: Una regla que no se puede incumplir
+    en: A rule that cannot be broken
+  porque:
+    es: Eso es una decisión.
+    en: That is a decision.
+pistas:
+- es: Piensa en una balanza.
+  en: Think of a pair of scales.
+explicacion:
+  es: Más de una cosa casi siempre es menos de otra.
+  en: More of one thing is almost always less of another.

@@ -1,0 +1,33 @@
+tipo: test
+dificultad: baja
+conceptos:
+- el-porque
+enunciado:
+  es: ¿Por qué hay que dejar apuntado el porqué de una decisión?
+  en: Why should the reason for a decision be written down?
+opciones:
+- texto:
+    es: Porque no se puede averiguar mirando el sistema
+    en: Because it cannot be found out by looking at the system
+  correcta: true
+  porque:
+    es: El cómo se ve; el porqué, no.
+    en: The how can be seen; the why cannot.
+- texto:
+    es: Porque así el programa tiene menos fallos y va más rápido
+    en: Because that makes the program faster and less buggy
+  porque:
+    es: Un apunte no cambia el programa.
+    en: A note does not change the program.
+- texto:
+    es: Porque la decisión ya no se podrá cambiar
+    en: Because the decision can no longer be changed
+  porque:
+    es: 'Al revés: se apunta para saber cuándo cambiarla.'
+    en: 'The opposite: it is written down to know when to change it.'
+pistas:
+- es: ¿Qué puede ver alguien que llega al equipo tres años después?
+  en: What can someone who joins the team three years later see?
+explicacion:
+  es: Sin el porqué nadie sabe si la decisión sigue valiendo.
+  en: Without the why, nobody knows whether the decision is still valid.

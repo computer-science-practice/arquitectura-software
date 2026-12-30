@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- arquitectura-o-diseno
+enunciado:
+  es: ¿Cuál de estas decisiones de Vencejo es **más** de arquitectura?
+  en: Which of these Vencejo decisions is the **most** architectural?
+opciones:
+- texto:
+    es: Escribir los avisos en un tono cercano
+    en: Writing the notices in a friendly tone
+  porque:
+    es: 'Es texto: se cambia en un rato.'
+    en: 'It is text: it is changed in no time.'
+- texto:
+    es: Ordenar los viajes por hora o por precio
+    en: Sorting trips by time or by price
+  porque:
+    es: Se cambia en una pantalla.
+    en: It is changed on one screen.
+- texto:
+    es: Guardar el precio en céntimos dentro de una clase
+    en: Storing the price in cents inside a class
+  porque:
+    es: Queda oculto en la clase.
+    en: It stays hidden inside the class.
+- texto:
+    es: Que los pagos tengan su propia base de datos
+    en: Payments having their own database
+  correcta: true
+  porque:
+    es: Deshacerlo obliga a mover datos y a cambiar varios módulos.
+    en: Undoing it means moving data and changing several modules.
+pistas:
+- es: 'Hazte las tres preguntas: cuánto cuesta cambiarla, a cuánto afecta y qué se pierde.'
+  en: 'Ask yourself the three questions: how much it costs to change, how much it affects and what is
+    lost.'
+explicacion:
+  es: Dónde viven los datos es de lo que más cuesta cambiar.
+  en: Where data lives is among the hardest things to change.

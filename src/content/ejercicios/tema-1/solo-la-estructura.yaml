@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- arquitectura-de-software
+enunciado:
+  es: '"Nuestra arquitectura es de microservicios." ¿Qué parte de la arquitectura describe esa frase?'
+  en: '"Our architecture is microservices." Which part of the architecture does that sentence describe?'
+opciones:
+- texto:
+    es: La estructura y las decisiones
+    en: The structure and the decisions
+  porque:
+    es: No da ninguna regla.
+    en: It gives no rule.
+- texto:
+    es: La arquitectura entera
+    en: The whole architecture
+  porque:
+    es: Faltan las características, las decisiones y los principios.
+    en: The characteristics, the decisions and the principles are missing.
+- texto:
+    es: La estructura y las características
+    en: The structure and the characteristics
+  porque:
+    es: No dice qué tiene que cumplir el sistema.
+    en: It does not say what the system must achieve.
+- texto:
+    es: Solo la estructura
+    en: Only the structure
+  correcta: true
+  porque:
+    es: Dice en qué partes se divide, no para qué ni con qué reglas.
+    en: It says which parts it is divided into, not what for or with which rules.
+pistas:
+- es: ¿Sabes con esa frase para qué se hizo así?
+  en: Does that sentence tell you why it was built that way?
+explicacion:
+  es: El dibujo de las cajas es solo una de las cuatro partes.
+  en: The drawing of the boxes is only one of the four parts.

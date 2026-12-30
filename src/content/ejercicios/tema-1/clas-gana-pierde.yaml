@@ -1,0 +1,60 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- compromiso
+enunciado:
+  es: Vencejo piensa avisar de los retrasos dejando mensajes en una cola en vez de llamar a cada módulo.
+    ¿Qué gana y qué pierde?
+  en: Vencejo is thinking of announcing delays by leaving messages in a queue instead of calling each
+    module. What does it gain and what does it lose?
+grupos:
+- id: gana
+  nombre:
+    es: Gana
+    en: Gains
+- id: pierde
+  nombre:
+    es: Pierde
+    en: Loses
+elementos:
+- texto:
+    es: Viajes no tiene que esperar a nadie
+    en: Trips does not have to wait for anyone
+  grupo: gana
+  porque:
+    es: Deja el mensaje y sigue.
+    en: It leaves the message and carries on.
+- texto:
+    es: Viajes no necesita saber quién escucha
+    en: Trips does not need to know who is listening
+  grupo: gana
+  porque:
+    es: Solo conoce la cola.
+    en: It only knows the queue.
+- texto:
+    es: Hay una pieza más que vigilar
+    en: There is one more piece to look after
+  grupo: pierde
+  porque:
+    es: La cola también puede fallar.
+    en: The queue can fail too.
+- texto:
+    es: Cuesta más saber quién ha recibido el aviso
+    en: It is harder to know who received the notice
+  grupo: pierde
+  porque:
+    es: Hay que ir a mirarlo.
+    en: You have to go and look.
+- texto:
+    es: Añadir otra forma de avisar es fácil
+    en: Adding another way of notifying is easy
+  grupo: gana
+  porque:
+    es: Basta con que la nueva recoja los mensajes.
+    en: The new one just has to pick up the messages.
+pistas:
+- es: ¿Le facilita la vida o se la complica?
+  en: Does it make life easier or harder?
+explicacion:
+  es: Con pocos avisos quizá no compense; con muchos y cambiantes, sí.
+  en: With few notices it may not be worth it; with many changing ones, it is.

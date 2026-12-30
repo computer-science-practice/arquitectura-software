@@ -1,0 +1,25 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- motivos-del-negocio
+- decision-o-principio
+enunciado:
+  es: Una empresa de reparto pasa de una frase del negocio a una regla de arquitectura. Ordena los pasos.
+  en: A delivery company goes from a business sentence to an architecture rule. Put the steps in order.
+pasos:
+- es: '"Si se cae la web, seguimos repartiendo lo de hoy"'
+  en: '"If the website goes down, we still deliver today''s parcels"'
+- es: El reparto tiene que funcionar aunque la web falle
+  en: Deliveries must work even if the website fails
+- es: Se compara tener un solo programa o dos separados
+  en: A single program is compared with two separate ones
+- es: Se eligen dos separados y se apunta el porqué
+  en: Two separate ones are chosen and the why is written down
+- es: '"La web no puede llamar a la base de datos de reparto"'
+  en: '"The website may not call the deliveries database"'
+pistas:
+- es: Negocio, característica, comparar, elegir, regla.
+  en: Business, characteristic, compare, choose, rule.
+explicacion:
+  es: Así, cada regla se puede seguir hacia atrás hasta su razón.
+  en: That way, each rule can be traced back to its reason.

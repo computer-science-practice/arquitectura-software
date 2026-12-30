@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- arquitectura-de-software
+enunciado:
+  es: Dos hospitales tienen sistemas con el mismo dibujo de cajas. Uno está hecho para no caerse nunca
+    y el otro para costar poco. ¿Tienen la misma arquitectura?
+  en: Two hospitals have systems with the same drawing of boxes. One is built never to go down and the
+    other to be cheap. Do they have the same architecture?
+opciones:
+- texto:
+    es: 'No: cada hospital tiene sus propios usuarios'
+    en: 'No: each hospital has its own users'
+  porque:
+    es: Eso no cambia la arquitectura.
+    en: That does not change the architecture.
+- texto:
+    es: 'No: las características que buscan son distintas'
+    en: 'No: the characteristics they aim for are different'
+  correcta: true
+  porque:
+    es: Las características son parte de la arquitectura.
+    en: Characteristics are part of the architecture.
+- texto:
+    es: 'Sí: los dos son hospitales'
+    en: 'Yes: both are hospitals'
+  porque:
+    es: El negocio parecido no basta.
+    en: A similar business is not enough.
+- texto:
+    es: 'Sí: tienen la misma estructura'
+    en: 'Yes: they have the same structure'
+  porque:
+    es: La estructura es solo una parte.
+    en: Structure is only one part.
+pistas:
+- es: El dibujo no lo dice todo.
+  en: The drawing does not tell everything.
+explicacion:
+  es: Con el mismo dibujo cambian las características, las reglas y lo que se puede sacrificar.
+  en: With the same drawing, the characteristics, the rules and what can be sacrificed all change.

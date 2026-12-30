@@ -1,0 +1,35 @@
+tipo: test
+dificultad: media
+conceptos:
+- compromiso
+enunciado:
+  es: Una empresa avisa de sus ofertas por correo y por SMS. Va a seguir así durante años, y quiere saber
+    al momento si un aviso falla. ¿Qué le conviene más?
+  en: A company announces its offers by email and text message. It will stay that way for years, and it
+    wants to know at once if a notice fails. What suits it better?
+opciones:
+- texto:
+    es: Tener una cola para cada módulo
+    en: Having one queue for each module
+  porque:
+    es: Aún más piezas, sin necesidad.
+    en: Even more pieces, with no need.
+- texto:
+    es: Dejar los avisos en una cola para que los recojan
+    en: Leaving the notices in a queue to be picked up
+  porque:
+    es: Paga una pieza más por una facilidad que no va a usar.
+    en: It pays for an extra piece in exchange for something it will not use.
+- texto:
+    es: Llamar directamente a los dos módulos
+    en: Calling the two modules directly
+  correcta: true
+  porque:
+    es: Son solo dos y el fallo se ve enseguida.
+    en: There are only two and the failure is seen straight away.
+pistas:
+- es: Lo que se gana con la cola, ¿lo necesita?
+  en: Does it need what the queue brings?
+explicacion:
+  es: La cola brilla cuando se añaden interesados a menudo. Aquí no pasa.
+  en: The queue shines when interested parts are added often. That does not happen here.

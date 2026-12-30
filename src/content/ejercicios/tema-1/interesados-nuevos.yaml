@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- compromiso
+enunciado:
+  es: Una tienda publica sus pedidos y cada mes hay un departamento nuevo que quiere enterarse. Hoy, cada
+    vez, hay que tocar el módulo de pedidos. ¿Qué opción quita ese trabajo?
+  en: A shop publishes its orders and every month a new department wants to know about them. Today the
+    orders module has to be touched each time. Which option removes that work?
+opciones:
+- texto:
+    es: Que pedidos llame a todos en paralelo
+    en: Orders calling everyone in parallel
+  porque:
+    es: Es más rápido, pero sigue teniendo la lista dentro.
+    en: It is faster, but it still has the list inside.
+- texto:
+    es: Contratar a más gente para pedidos
+    en: Hiring more people for orders
+  porque:
+    es: No cambia lo que hay que tocar.
+    en: It does not change what has to be touched.
+- texto:
+    es: Que pedidos envíe además un correo a cada departamento
+    en: Orders also sending an email to each department
+  porque:
+    es: Añade trabajo en vez de quitarlo.
+    en: It adds work instead of removing it.
+- texto:
+    es: Que pedidos deje mensajes y cada cual los recoja
+    en: Orders leaving messages and each department picking them up
+  correcta: true
+  porque:
+    es: Pedidos deja de saber quién escucha.
+    en: Orders no longer knows who is listening.
+pistas:
+- es: ¿Quién tiene la lista de interesados?
+  en: Who holds the list of interested parts?
+explicacion:
+  es: A cambio, hay una cola que vigilar.
+  en: In exchange, there is a queue to look after.

@@ -1,0 +1,73 @@
+---
+title: Software Architecture
+description: Study material for learning software architecture (characteristics, styles, microservices, testing and release), for Computer Science degree students.
+tableOfContents: false
+---
+
+A single program or twenty small services? Do they call each other or leave messages? What happens if one goes down in the middle of a purchase?
+This subject is about the **big decisions** in a system: the ones that are expensive to change later. No recipe works for everything. You almost
+always gain something in exchange for losing something else, and what matters is knowing what.
+
+The common thread is **Vencejo, an invented coach company** that sells tickets between cities. It starts with a simple program and, as it
+grows, it runs into the problems each topic solves: the Christmas peaks, two people who want the same seat or releasing a new version in the middle of the holiday rush.
+
+You are expected to know how to program in Java and the most common design patterns, and networks come in handy. If you are not comfortable
+with them, review them in
+[Software Design](https://computer-science-practice.github.io/diseno-software/en/) and
+[Computer Networks](https://computer-science-practice.github.io/redes-computadores/en/).
+
+Depending on the university, this subject has other names, such as "Arquitecturas de Software" or "Ingeniería del Software de Componentes y
+Sistemas Distribuidos" in Spanish. The content may also vary: compare it with the syllabus of your own course.
+
+## What you will find
+
+- **Lessons**: the full explanation of each topic, with diagrams and cases.
+- **Concepts**: one card per idea, style or pattern. Linked terms in the text open a small window
+  with the definition, without leaving the page.
+- **Summary**: each topic on one page, for revision.
+
+Each topic builds on the previous ones, so it is best to follow the order.
+
+## The topics
+
+### Thinking about architecture
+
+1. [What architecture is and what an architect decides](temario/tema-1/) · [summary](resumen/tema-1/) · [exercises](ejercicios/tema-1/) · [exam](ejercicios/tema-1/examen/)
+2. Modules, coupling and cohesion
+3. Which characteristics a system needs
+4. Measuring and guarding the characteristics
+5. Dividing a system into components
+6. Deciding, documenting and assessing risks
+
+### Styles
+
+7. Monoliths: layered and modular
+8. Pipeline and microkernel
+9. Distributed systems: what gets harder
+10. Service-based, SOA and space-based
+11. Event-driven architecture
+12. Microservices
+13. Choosing a style
+
+### Designing microservices
+
+14. Dividing by areas of the business
+15. Hexagonal architecture and business logic
+16. Direct calls: REST, gRPC and what to do when something fails
+17. Messages and queues
+18. Distributed transactions: sagas
+19. Storing the events
+20. Queries across services and CQRS
+21. The entry gateway and security
+
+### Testing
+
+22. Testing strategy and unit tests
+23. Integration, contract and end-to-end tests
+
+### Taking it to production
+
+24. DevOps, continuous integration and delivery
+25. Containers and orchestration
+26. Releasing without stopping the service and observing what happens
+

@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- funciones-del-arquitecto
+enunciado:
+  es: ¿El arquitecto guía o decide por el equipo?
+  en: Is the architect guiding or deciding for the team?
+grupos:
+- id: gui
+  nombre:
+    es: Guía
+    en: Guides
+- id: ord
+  nombre:
+    es: Decide por el equipo
+    en: Decides for the team
+elementos:
+- texto:
+    es: '"Que la web no dependa de dónde se guardan los datos"'
+    en: '"The website must not depend on where data is stored"'
+  grupo: gui
+  porque:
+    es: Dice qué se busca, no cómo.
+    en: It says what is wanted, not how.
+- texto:
+    es: '"Usad una base de datos que aguante búsquedas de texto"'
+    en: '"Use a database that can handle text searches"'
+  grupo: gui
+  porque:
+    es: Pone la condición y deja elegir.
+    en: It sets the condition and leaves the choice open.
+- texto:
+    es: '"Cada módulo, con sus propias pruebas"'
+    en: '"Each module with its own tests"'
+  grupo: gui
+  porque:
+    es: Marca un límite; el equipo elige cuáles.
+    en: It sets a limit; the team chooses which.
+- texto:
+    es: '"Usad exactamente esta biblioteca, versión 7.1"'
+    en: '"Use exactly this library, version 7.1"'
+  grupo: ord
+  porque:
+    es: No queda nada que elegir.
+    en: There is nothing left to choose.
+- texto:
+    es: '"La clase se llamará GestorDePedidos"'
+    en: '"The class will be called OrderManager"'
+  grupo: ord
+  porque:
+    es: Es un detalle del equipo.
+    en: It is a team detail.
+pistas:
+- es: ¿Queda algo por elegir?
+  en: Is anything left to choose?
+explicacion:
+  es: Decidir por el equipo solo se justifica con una razón de arquitectura.
+  en: Deciding for the team is only justified by an architectural reason.

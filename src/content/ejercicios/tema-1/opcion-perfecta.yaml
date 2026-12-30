@@ -1,0 +1,33 @@
+tipo: test
+dificultad: baja
+conceptos:
+- compromiso
+enunciado:
+  es: 'Una compañera presenta una solución y dice: "No tiene ninguna pega". ¿Qué es lo más probable?'
+  en: 'A colleague presents a solution and says: "It has no drawbacks". What is most likely?'
+opciones:
+- texto:
+    es: Que sea la mejor solución posible para este sistema
+    en: That it is the best possible solution for this system
+  porque:
+    es: No hay soluciones que ganen en todo.
+    en: No solution wins at everything.
+- texto:
+    es: Que no sea una decisión importante
+    en: That it is not an important decision
+  porque:
+    es: No se puede saber por eso; hay que mirar cuánto cuesta cambiarla.
+    en: That does not tell you; you have to see how much it costs to change.
+- texto:
+    es: Que todavía no haya encontrado la pega
+    en: That the drawback has not been found yet
+  correcta: true
+  porque:
+    es: Todas las decisiones de arquitectura tienen un precio.
+    en: Every architecture decision has a price.
+pistas:
+- es: ¿Existe alguna decisión en la que solo se gane?
+  en: Is there any decision where you only gain?
+explicacion:
+  es: Conviene buscar qué se pierde antes de elegir.
+  en: It is worth looking for what is lost before choosing.

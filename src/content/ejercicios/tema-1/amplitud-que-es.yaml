@@ -1,0 +1,35 @@
+tipo: test
+dificultad: baja
+conceptos:
+- amplitud-tecnica
+enunciado:
+  es: Marina no es experta en ninguna base de datos, pero conoce ocho y sabe para qué sirve cada una.
+    ¿Qué tiene?
+  en: Marina is not an expert in any database, but knows eight of them and what each one is for. What
+    does she have?
+opciones:
+- texto:
+    es: Un último momento razonable
+    en: A last responsible moment
+  porque:
+    es: Eso habla de cuándo decidir.
+    en: That is about when to decide.
+- texto:
+    es: Profundidad técnica
+    en: Technical depth
+  porque:
+    es: Sería saber mucho de una.
+    en: That would be knowing a lot about one.
+- texto:
+    es: Amplitud técnica
+    en: Technical breadth
+  correcta: true
+  porque:
+    es: Sabe un poco de muchas cosas, y puede comparar.
+    en: She knows a little about many things, and can compare.
+pistas:
+- es: ¿Sabe mucho de una o algo de muchas?
+  en: Does she know a lot about one or something about many?
+explicacion:
+  es: Es lo que más ayuda a elegir.
+  en: It is what helps most when choosing.

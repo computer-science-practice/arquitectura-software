@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- arquitectura-que-evoluciona
+- ultimo-momento-razonable
+enunciado:
+  es: ¿Qué equipo hace una arquitectura **que evoluciona**?
+  en: Which team is building an **evolving** architecture?
+opciones:
+- texto:
+    es: Hace ya los servicios de los cinco próximos años
+    en: It already builds the services for the next five years
+  porque:
+    es: Intenta adivinar el futuro.
+    en: It tries to guess the future.
+- texto:
+    es: Hace un solo programa, con los módulos bien separados
+    en: It builds a single program, with well-separated modules
+  correcta: true
+  porque:
+    es: Vale para hoy y se puede partir mañana.
+    en: It works for today and can be split tomorrow.
+- texto:
+    es: No empieza hasta saber todos los requisitos
+    en: It does not start until it knows every requirement
+  porque:
+    es: Los requisitos cambiarán igual.
+    en: The requirements will change anyway.
+- texto:
+    es: Hace lo primero que funcione, todo mezclado
+    en: It builds the first thing that works, all mixed up
+  porque:
+    es: No queda preparado para cambiar por partes.
+    en: It is not left ready to change part by part.
+pistas:
+- es: Ni adivinar ni dejarlo todo pegado.
+  en: Neither guessing nor leaving everything stuck together.
+explicacion:
+  es: Lo necesario para ahora, en partes que se puedan cambiar por separado.
+  en: What is needed for now, in parts that can be changed separately.

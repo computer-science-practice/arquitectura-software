@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- ultimo-momento-razonable
+enunciado:
+  es: Un equipo empieza mañana a programar el alquiler de bicis de una ciudad. ¿Decidir ya o esperar?
+  en: A team starts programming a city's bike rental tomorrow. Decide now or wait?
+grupos:
+- id: ya
+  nombre:
+    es: Decidir ya
+    en: Decide now
+- id: esp
+  nombre:
+    es: Puede esperar
+    en: It can wait
+elementos:
+- texto:
+    es: Quién puede escribir los datos de un alquiler
+    en: Who may write a rental's data
+  grupo: ya
+  porque:
+    es: Todo el equipo lo necesita para empezar.
+    en: The whole team needs it to start.
+- texto:
+    es: Si alquileres y bicis van en el mismo programa
+    en: Whether rentals and bikes go in the same program
+  grupo: ya
+  porque:
+    es: Cambia lo que se escribe mañana.
+    en: It changes what is written tomorrow.
+- texto:
+    es: Cuántos servidores harán falta en verano
+    en: How many servers will be needed in summer
+  grupo: esp
+  porque:
+    es: Habrá datos de uso antes.
+    en: There will be usage data before then.
+- texto:
+    es: Si el año que viene se alquilan también patinetes
+    en: Whether scooters will also be rented next year
+  grupo: esp
+  porque:
+    es: Aún no se sabe, y no frena a nadie.
+    en: It is not known yet, and it stops nobody.
+- texto:
+    es: Qué empresa hará los mapas, que llegan en otoño
+    en: Which company will provide the maps, which come in autumn
+  grupo: esp
+  porque:
+    es: Nadie la necesita todavía.
+    en: Nobody needs it yet.
+pistas:
+- es: ¿Se quedaría alguien parado mañana sin esa respuesta?
+  en: Would anyone be stuck tomorrow without that answer?
+explicacion:
+  es: Se decide cuando esperar empieza a costar.
+  en: You decide when waiting starts to cost.

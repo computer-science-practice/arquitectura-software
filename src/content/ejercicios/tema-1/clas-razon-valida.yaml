@@ -1,0 +1,66 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- el-porque
+- motivos-del-negocio
+enunciado:
+  es: Un equipo explica por qué ha partido su sistema en dos. ¿Qué razones sostienen la decisión?
+  en: A team explains why it split its system in two. Which reasons support the decision?
+grupos:
+- id: buena
+  nombre:
+    es: La sostiene
+    en: Supports it
+- id: floja
+  nombre:
+    es: No la sostiene
+    en: Does not support it
+elementos:
+- texto:
+    es: Una parte cambia cada día y la otra, una vez al año
+    en: One part changes every day and the other once a year
+  grupo: buena
+  porque:
+    es: Separadas, un cambio no arrastra a la otra.
+    en: When separate, a change does not drag the other along.
+- texto:
+    es: En el otro trabajo del jefe se hacía así
+    en: It was done that way at the boss's previous job
+  grupo: floja
+  porque:
+    es: Era otro caso.
+    en: It was another case.
+- texto:
+    es: La parte de búsquedas recibe cien veces más visitas que la otra
+    en: The search part gets a hundred times more visits than the other
+  grupo: buena
+  porque:
+    es: Conviene ampliarla sola.
+    en: It is worth enlarging on its own.
+- texto:
+    es: Es lo que se lleva ahora
+    en: It is what is fashionable now
+  grupo: floja
+  porque:
+    es: No sale de una necesidad.
+    en: It does not come from a need.
+- texto:
+    es: La ley obliga a tener los datos médicos aparte
+    en: The law requires medical data to be kept separate
+  grupo: buena
+  porque:
+    es: Es un motivo que no se puede saltar.
+    en: It is a driver that cannot be skipped.
+- texto:
+    es: Así el dibujo queda más ordenado
+    en: That way the drawing looks tidier
+  grupo: floja
+  porque:
+    es: Un dibujo bonito no compensa el coste.
+    en: A nice drawing does not make up for the cost.
+pistas:
+- es: ¿Sale de algo que el sistema necesita?
+  en: Does it come from something the system needs?
+explicacion:
+  es: Una buena razón se puede comprobar, y también se puede saber cuándo caduca.
+  en: A good reason can be checked, and you can also tell when it expires.

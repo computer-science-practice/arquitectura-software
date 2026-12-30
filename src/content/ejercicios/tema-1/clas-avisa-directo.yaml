@@ -1,0 +1,102 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- compromiso
+enunciado:
+  es: Compara dos formas de que ventas avise al almacén. ¿De cuál es cada ventaja?
+  en: Compare two ways for sales to notify the warehouse. Which one does each advantage belong to?
+figura:
+  diagrama:
+    tipo: arquitectura
+    piezas:
+      ventas:
+        tipo: modulo
+        nombre: Ventas|Sales
+        en:
+        - 0.0
+        - 0.0
+      alm:
+        tipo: modulo
+        nombre: Almacén|Warehouse
+        en:
+        - 2.0
+        - 0.0
+      ventas2:
+        tipo: modulo
+        nombre: Ventas|Sales
+        en:
+        - 0.0
+        - 1.6
+      cola:
+        tipo: cola
+        nombre: Pedidos|Orders
+        en:
+        - 1.0
+        - 1.6
+      alm2:
+        tipo: modulo
+        nombre: Almacén|Warehouse
+        en:
+        - 2.0
+        - 1.6
+    llamadas:
+    - de: ventas
+      a: alm
+      texto: avisa|notifies
+    - de: ventas2
+      a: cola
+      tipo: mensaje
+    - de: cola
+      a: alm2
+      tipo: mensaje
+grupos:
+- id: dir
+  nombre:
+    es: Llamada directa
+    en: Direct call
+- id: men
+  nombre:
+    es: Con mensajes
+    en: With messages
+elementos:
+- texto:
+    es: Ventas puede seguir aunque el almacén esté parado
+    en: Sales can carry on even if the warehouse is down
+  grupo: men
+  porque:
+    es: El mensaje espera en la cola.
+    en: The message waits in the queue.
+- texto:
+    es: Hay menos piezas que mantener
+    en: There are fewer pieces to maintain
+  grupo: dir
+  porque:
+    es: No hay cola.
+    en: There is no queue.
+- texto:
+    es: Ventas sabe al momento si el aviso ha llegado
+    en: Sales knows at once whether the notice arrived
+  grupo: dir
+  porque:
+    es: Recibe la respuesta.
+    en: It receives the answer.
+- texto:
+    es: Es más fácil seguir el camino de un aviso
+    en: It is easier to follow a notice's path
+  grupo: dir
+  porque:
+    es: Va de uno a otro sin intermediarios.
+    en: It goes from one to the other with nothing in between.
+- texto:
+    es: Se puede añadir facturación sin tocar ventas
+    en: Invoicing can be added without touching sales
+  grupo: men
+  porque:
+    es: Basta con que recoja los mensajes.
+    en: It just has to pick up the messages.
+pistas:
+- es: ¿Qué pasa si el almacén no contesta en cada caso?
+  en: What happens in each case if the warehouse does not answer?
+explicacion:
+  es: Ninguna gana en todo.
+  en: Neither wins at everything.

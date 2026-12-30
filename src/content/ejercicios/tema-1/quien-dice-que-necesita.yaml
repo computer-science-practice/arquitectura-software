@@ -1,0 +1,33 @@
+tipo: test
+dificultad: baja
+conceptos:
+- motivos-del-negocio
+enunciado:
+  es: ¿De dónde sale una buena arquitectura?
+  en: Where does a good architecture come from?
+opciones:
+- texto:
+    es: De lo que el arquitecto ya sabe hacer bien
+    en: From what the architect already does well
+  porque:
+    es: Así todos los problemas parecerían iguales.
+    en: That way every problem would look the same.
+- texto:
+    es: De la tecnología más nueva
+    en: From the newest technology
+  porque:
+    es: Se elige la tecnología que sirve, no al revés.
+    en: You choose the technology that fits, not the other way round.
+- texto:
+    es: De lo que necesita la empresa
+    en: From what the company needs
+  correcta: true
+  porque:
+    es: Los motivos del negocio se traducen a características.
+    en: Business drivers are translated into characteristics.
+pistas:
+- es: Empieza por el problema, no por la herramienta.
+  en: Start with the problem, not with the tool.
+explicacion:
+  es: Dinero, plazo, leyes y crecimiento empujan la arquitectura.
+  en: Money, deadline, laws and growth push the architecture.

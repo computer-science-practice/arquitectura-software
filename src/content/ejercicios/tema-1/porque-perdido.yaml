@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- el-porque
+enunciado:
+  es: 'En un sistema hay una regla: "Los informes se generan de noche". Nadie recuerda la razón. ¿Qué
+    problema trae eso?'
+  en: 'In a system there is a rule: "Reports are generated at night". Nobody remembers the reason. What
+    problem does that cause?'
+opciones:
+- texto:
+    es: La regla deja de cumplirse sola
+    en: The rule stops being followed by itself
+  porque:
+    es: El sistema la sigue cumpliendo.
+    en: The system keeps following it.
+- texto:
+    es: Los informes salen con errores
+    en: The reports contain errors
+  porque:
+    es: La razón olvidada no cambia los datos.
+    en: The forgotten reason does not change the data.
+- texto:
+    es: Hay que borrar los informes antiguos
+    en: The old reports have to be deleted
+  porque:
+    es: No tiene relación.
+    en: It is unrelated.
+- texto:
+    es: No se sabe si ya se puede quitar
+    en: Nobody knows whether it can be removed now
+  correcta: true
+  porque:
+    es: Quizá era por un servidor que ya no existe.
+    en: Perhaps it was because of a server that no longer exists.
+pistas:
+- es: ¿Qué harías si te pidieran generarlos de día?
+  en: What would you do if you were asked to generate them during the day?
+explicacion:
+  es: Sin el porqué, o se arrastra una regla inútil o se quita una necesaria.
+  en: Without the why, you either drag along a useless rule or remove a necessary one.

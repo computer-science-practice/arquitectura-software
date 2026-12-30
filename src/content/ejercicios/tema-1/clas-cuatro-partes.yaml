@@ -1,0 +1,74 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- arquitectura-de-software
+- decision-o-principio
+enunciado:
+  es: Son frases del documento de arquitectura de una biblioteca. ¿De qué parte habla cada una?
+  en: These are sentences from a library's architecture document. Which part does each one belong to?
+grupos:
+- id: est
+  nombre:
+    es: Estructura
+    en: Structure
+- id: car
+  nombre:
+    es: Característica
+    en: Characteristic
+- id: dec
+  nombre:
+    es: Decisión
+    en: Decision
+- id: pri
+  nombre:
+    es: Principio
+    en: Principle
+elementos:
+- texto:
+    es: Ningún módulo lee la tabla de otro
+    en: No module reads another module's table
+  grupo: dec
+  porque:
+    es: Es una prohibición.
+    en: It is a prohibition.
+- texto:
+    es: 'Hay tres partes: catálogo, préstamos y socios'
+    en: 'There are three parts: catalogue, loans and members'
+  grupo: est
+  porque:
+    es: Dice en qué se divide.
+    en: It says what it is divided into.
+- texto:
+    es: Se prefiere copiar un dato a preguntarlo cada vez
+    en: Copying a piece of data is preferred to asking for it every time
+  grupo: pri
+  porque:
+    es: '"Se prefiere" orienta.'
+    en: '"Is preferred" guides.'
+- texto:
+    es: La búsqueda contesta en menos de un segundo
+    en: The search answers in under a second
+  grupo: car
+  porque:
+    es: Dice cómo tiene que ser.
+    en: It says what it must be like.
+- texto:
+    es: Solo préstamos cambia el estado de un libro
+    en: Only loans changes the state of a book
+  grupo: dec
+  porque:
+    es: Es una regla.
+    en: It is a rule.
+- texto:
+    es: Sigue funcionando aunque falle un servidor
+    en: It keeps working even if a server fails
+  grupo: car
+  porque:
+    es: Es una cualidad que se exige.
+    en: It is a required quality.
+pistas:
+- es: Partes, cualidades, reglas y consejos.
+  en: Parts, qualities, rules and advice.
+explicacion:
+  es: Las cuatro juntas son la arquitectura.
+  en: All four together are the architecture.

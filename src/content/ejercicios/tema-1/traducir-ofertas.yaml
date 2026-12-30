@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- motivos-del-negocio
+enunciado:
+  es: '"Cada semana inventamos un descuento distinto y hay que tenerlo el lunes." ¿Qué necesita sobre
+    todo el sistema?'
+  en: '"Every week we invent a different discount and it has to be ready on Monday." What does the system
+    need above all?'
+opciones:
+- texto:
+    es: Aguantar diez veces más usuarios
+    en: To cope with ten times more users
+  porque:
+    es: No habla de cuánta gente entra.
+    en: It says nothing about how many people come in.
+- texto:
+    es: Ser fácil de cambiar
+    en: To be easy to change
+  correcta: true
+  porque:
+    es: Cambia cada semana y con plazo corto.
+    en: It changes every week and on a short deadline.
+- texto:
+    es: No perder nunca un dato
+    en: Never to lose any data
+  porque:
+    es: Importa siempre, pero la frase no va de eso.
+    en: It always matters, but the sentence is not about that.
+- texto:
+    es: Funcionar sin conexión
+    en: To work offline
+  porque:
+    es: Nadie lo ha pedido.
+    en: Nobody has asked for it.
+pistas:
+- es: ¿Qué se repite cada semana?
+  en: What is repeated every week?
+explicacion:
+  es: Un motivo del negocio se traduce a una característica.
+  en: A business driver is translated into a characteristic.

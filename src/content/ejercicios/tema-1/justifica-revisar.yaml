@@ -1,0 +1,71 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- el-porque
+- arquitectura-que-evoluciona
+- motivos-del-negocio
+enunciado:
+  es: Hace cinco años, un equipo de tres personas hizo un solo programa para una clínica veterinaria "porque
+    somos pocos y hay prisa". Hoy son veinticinco personas en cuatro equipos, la clínica tiene treinta
+    sedes y publicar cualquier cambio exige que los cuatro equipos se pongan de acuerdo. La dirección
+    pregunta si aquello fue un error y qué hacer ahora. Contéstale.
+  en: Five years ago, a team of three built a single program for a veterinary clinic "because there are
+    few of us and we are in a hurry". Today there are twenty-five people in four teams, the clinic has
+    thirty branches and releasing any change requires the four teams to agree. Management asks whether
+    it was a mistake and what to do now. Answer them.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 100
+  max: 180
+criterios:
+- es: Explica que la decisión fue buena con las razones de entonces
+  en: It explains that the decision was good given the reasons at the time
+- es: Señala qué razones han dejado de cumplirse
+  en: It points out which reasons no longer hold
+- es: Propone cambiar por partes y no todo de golpe
+  en: It proposes changing part by part, not all at once
+- es: Dice qué se pierde al separar
+  en: It says what is lost by separating
+- es: 'Está escrito para la dirección: sin palabras técnicas de más'
+  en: 'It is written for management: without unnecessary technical words'
+ejemplo:
+  es: 'No fue un error. Hace cinco años eran tres personas y había prisa: un solo programa se acababa
+    antes y todos lo entendían. Era lo que convenía.
+
+
+    Lo que ha cambiado son esas dos razones. Ya no son pocos, y el problema no es acabar rápido, sino
+    que cuatro equipos tienen que esperarse para publicar cualquier cosa.
+
+
+    Propongo separar el programa poco a poco. Empezaría por una parte que cambie mucho y que dependa poco
+    de las demás, por ejemplo las citas. Si va bien, seguimos con otra; si no, habremos perdido poco.
+    No lo reharía todo de golpe: serían muchos meses sin mejoras para las clínicas.
+
+
+    Tiene un precio. Habrá más piezas que mantener y vigilar, y alguna cosa que hoy es inmediata necesitará
+    que dos partes se pongan de acuerdo. Dejaremos apuntadas las razones, para poder revisarlas dentro
+    de unos años, como hacemos hoy.'
+  en: 'It was not a mistake. Five years ago there were three people and they were in a hurry: a single
+    program was finished sooner and everyone understood it. It was the right thing to do.
+
+
+    What has changed is those two reasons. There are no longer few people, and the problem is not finishing
+    quickly, but that four teams have to wait for each other to release anything.
+
+
+    I suggest separating the program little by little. I would start with a part that changes a lot and
+    depends little on the others, such as appointments. If it goes well, we continue with another; if
+    not, we will have lost little. I would not redo everything at once: it would mean many months without
+    improvements for the clinics.
+
+
+    It has a price. There will be more pieces to maintain and look after, and some things that are immediate
+    today will need two parts to agree. We will write down the reasons, so that we can review them in
+    a few years, as we are doing today.'
+pistas:
+- es: ¿Cuáles eran las dos razones? ¿Se siguen cumpliendo?
+  en: What were the two reasons? Do they still hold?
+explicacion:
+  es: Una decisión se juzga con lo que se sabía al tomarla, y se cambia cuando sus razones caducan.
+  en: A decision is judged by what was known when it was made, and it is changed when its reasons expire.

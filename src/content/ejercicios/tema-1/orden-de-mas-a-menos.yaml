@@ -1,0 +1,23 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- arquitectura-o-diseno
+enunciado:
+  es: Ordena estas decisiones de una tienda en línea, de la **más** de arquitectura a la **más** de diseño.
+  en: Put these decisions of an online shop in order, from the **most** architectural to the **most**
+    design-like.
+pasos:
+- es: Vender desde un solo programa o desde varios servicios
+  en: Selling from a single program or from several services
+- es: Si los pedidos avisan al almacén con llamadas o con mensajes
+  en: Whether orders notify the warehouse with calls or with messages
+- es: En qué dos clases se parte la del carrito
+  en: Which two classes the basket class is split into
+- es: Cómo se llama una variable del carrito
+  en: What a basket variable is called
+pistas:
+- es: ¿A todo el sistema, a dos módulos, a una clase o a una línea?
+  en: The whole system, two modules, one class or one line?
+explicacion:
+  es: Cuantas menos partes toca, más de diseño es.
+  en: The fewer parts it touches, the more it is design.

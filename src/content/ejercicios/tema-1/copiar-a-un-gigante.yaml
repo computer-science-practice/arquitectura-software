@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- compromiso
+- motivos-del-negocio
+enunciado:
+  es: 'Una librería de barrio copia la arquitectura de una plataforma de vídeo mundial: cientos de servicios.
+    ¿Cuál es el mejor argumento en contra?'
+  en: 'A neighbourhood bookshop copies the architecture of a worldwide video platform: hundreds of services.
+    What is the best argument against it?'
+opciones:
+- texto:
+    es: Esa arquitectura es mala
+    en: That architecture is bad
+  porque:
+    es: 'No es mala: es para otro caso.'
+    en: 'It is not bad: it is for another case.'
+- texto:
+    es: Copiar arquitecturas es ilegal
+    en: Copying architectures is illegal
+  porque:
+    es: No va de eso.
+    en: That is not the point.
+- texto:
+    es: Paga lo que cuesta sin tener el problema que resuelve
+    en: It pays the cost without having the problem it solves
+  correcta: true
+  porque:
+    es: Aquella plataforma lo compensa con millones de usuarios.
+    en: That platform makes up for it with millions of users.
+- texto:
+    es: La plataforma vende vídeo y la librería vende libros de papel
+    en: The platform sells video and the bookshop sells paper books
+  porque:
+    es: El producto no decide; los motivos, sí.
+    en: The product does not decide; the drivers do.
+pistas:
+- es: ¿Qué gana la plataforma con tantos servicios? ¿Y la librería?
+  en: What does the platform gain from so many services? And the bookshop?
+explicacion:
+  es: Los mismos compromisos salen a cuenta en un sitio y no en otro.
+  en: The same trade-offs pay off in one place and not in another.

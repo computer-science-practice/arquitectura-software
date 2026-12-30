@@ -1,0 +1,17 @@
+---
+title: Ejercicios
+description: Ejercicios interactivos de Arquitectura de Software.
+sidebar:
+  order: 0
+tableOfContents: false
+---
+
+Ejercicios interactivos, cada uno ligado a los conceptos que practica. Casi todos parten de un caso corto o de un diagrama: qué característica
+manda, qué estilo encaja, qué pasa si algo falla. En algunos repartes elementos en grupos o pones pasos en orden. El enunciado da siempre el dato
+que decide: si dudas entre dos opciones, vuelve a leerlo.
+
+Al final de cada tema hay unos pocos para justificar una decisión por escrito, que es lo que más se pide en los exámenes de esta asignatura.
+
+## Pensar la arquitectura
+
+1. [Qué es la arquitectura y qué decide un arquitecto](tema-1/) · [examen](tema-1/examen/)

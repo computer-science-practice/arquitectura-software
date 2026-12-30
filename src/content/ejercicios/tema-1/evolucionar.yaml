@@ -1,0 +1,33 @@
+tipo: test
+dificultad: baja
+conceptos:
+- arquitectura-que-evoluciona
+enunciado:
+  es: ¿Qué hace una arquitectura que evoluciona?
+  en: What does an evolving architecture do?
+opciones:
+- texto:
+    es: Se prepara para cambiar por partes
+    en: It gets ready to change part by part
+  correcta: true
+  porque:
+    es: Acepta que el negocio cambiará.
+    en: It accepts that the business will change.
+- texto:
+    es: No toma ninguna decisión
+    en: It makes no decisions
+  porque:
+    es: Decide lo que hace falta para ahora.
+    en: It decides what is needed for now.
+- texto:
+    es: Adivina hoy lo que hará falta dentro de cinco años
+    en: It guesses today what will be needed in five years
+  porque:
+    es: Es justo lo que evita.
+    en: That is exactly what it avoids.
+pistas:
+- es: No se trata de adivinar.
+  en: It is not about guessing.
+explicacion:
+  es: Se decide lo de ahora y se deja fácil de cambiar lo demás.
+  en: You decide for now and leave the rest easy to change.

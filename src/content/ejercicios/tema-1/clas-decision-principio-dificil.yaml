@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- decision-o-principio
+enunciado:
+  es: Todas hablan de los mismos módulos. ¿Regla o guía?
+  en: They all talk about the same modules. Rule or guideline?
+grupos:
+- id: dec
+  nombre:
+    es: Decisión (regla)
+    en: Decision (rule)
+- id: pri
+  nombre:
+    es: Principio (guía)
+    en: Principle (guideline)
+elementos:
+- texto:
+    es: Cuanto menos sepa un módulo de otro, mejor
+    en: The less a module knows about another, the better
+  grupo: pri
+  porque:
+    es: No dice cuánto es suficiente.
+    en: It does not say how much is enough.
+- texto:
+    es: Los pagos se comunican por mensajes; quien necesite otra cosa, que lo solicite
+    en: Payments communicate through messages; anyone needing something else must request it
+  grupo: dec
+  porque:
+    es: Saltársela exige pedir permiso.
+    en: Skipping it requires permission.
+- texto:
+    es: Precios lee los viajes solo a través de viajes
+    en: Pricing reads trips only through the trips module
+  grupo: dec
+  porque:
+    es: '"Solo" cierra las demás vías.'
+    en: '"Only" closes every other way.'
+- texto:
+    es: Entre módulos, piensa primero en mensajes
+    en: Between modules, think of messages first
+  grupo: pri
+  porque:
+    es: Propone por dónde empezar.
+    en: It suggests where to start.
+- texto:
+    es: A partir de marzo, ningún módulo nuevo comparte tablas
+    en: From March, no new module shares tables
+  grupo: dec
+  porque:
+    es: Vale para todos los nuevos.
+    en: It applies to every new one.
+pistas:
+- es: ¿Puede quien programa elegir otra cosa sin preguntar a nadie?
+  en: Can the programmer choose something else without asking anyone?
+explicacion:
+  es: Lo que manda no es el tema, sino si deja elegir.
+  en: What counts is not the subject, but whether it leaves a choice.

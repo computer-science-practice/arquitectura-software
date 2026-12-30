@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- compromiso
+- el-porque
+enunciado:
+  es: Una opción es barata y lenta; otra, rápida y cara. El cliente necesita respuestas en un segundo;
+    la barata tarda cuatro, y hay dinero para la cara. ¿Qué frase apuntas?
+  en: One option is cheap and slow; another, fast and expensive. The customer needs answers in one second;
+    the cheap one takes four, and there is money for the expensive one. Which sentence do you write down?
+opciones:
+- texto:
+    es: '"La barata, porque ahorramos dinero y el cliente se acostumbrará"'
+    en: '"The cheap one, because we save money and the customer will get used to it"'
+  porque:
+    es: No cumple lo que necesita el cliente.
+    en: It does not meet what the customer needs.
+- texto:
+    es: '"La cara, porque es la mejor"'
+    en: '"The expensive one, because it is the best"'
+  porque:
+    es: No dice para qué ni qué se pierde.
+    en: It does not say what for or what is lost.
+- texto:
+    es: '"La cara: la otra tarda cuatro segundos. Perdemos dinero"'
+    en: '"The expensive one: the other takes four seconds. We lose money"'
+  correcta: true
+  porque:
+    es: Lleva la elección, la razón y lo que se pierde.
+    en: It has the choice, the reason and what is lost.
+- texto:
+    es: '"La cara"'
+    en: '"The expensive one"'
+  porque:
+    es: Falta el porqué.
+    en: The why is missing.
+pistas:
+- es: Elección, porqué y precio.
+  en: Choice, why and price.
+explicacion:
+  es: 'Dentro de dos años se sabrá cuándo revisarla: si basta con cuatro segundos.'
+  en: 'In two years it will be clear when to review it: if four seconds become enough.'

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- arquitectura-o-diseno
+enunciado:
+  es: Un equipo quiere cambiar la clase `Fecha`. ¿Qué dato acerca más esta decisión a la arquitectura?
+  en: A team wants to change the `Date` class. Which fact brings this decision closest to architecture?
+opciones:
+- texto:
+    es: La escribió la persona con más experiencia
+    en: It was written by the most experienced person
+  porque:
+    es: No cambia lo que cuesta tocarla.
+    en: That does not change what it costs to touch it.
+- texto:
+    es: La usan todos los módulos del sistema
+    en: Every module in the system uses it
+  correcta: true
+  porque:
+    es: Cambiarla afecta a todo.
+    en: Changing it affects everything.
+- texto:
+    es: Tiene doscientas líneas
+    en: It is two hundred lines long
+  porque:
+    es: El tamaño no dice a quién afecta.
+    en: Size does not say who is affected.
+- texto:
+    es: Está escrita en Java
+    en: It is written in Java
+  porque:
+    es: El lenguaje no la hace más importante.
+    en: The language does not make it more important.
+pistas:
+- es: ¿A cuántas partes afecta?
+  en: How many parts does it affect?
+explicacion:
+  es: Cuantas más partes dependen de algo, más cuesta cambiarlo.
+  en: The more parts depend on something, the more it costs to change.

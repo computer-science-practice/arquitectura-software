@@ -1,0 +1,17 @@
+---
+title: Exercises
+description: Interactive exercises for Software Architecture.
+sidebar:
+  order: 0
+tableOfContents: false
+---
+
+Interactive exercises, each linked to the concepts it practises. Almost all of them start from a short case or a diagram: which characteristic
+is in charge, which style fits, what happens if something fails. In some you sort items into groups or put steps in order. The question always gives
+the fact that decides: if you hesitate between two options, read it again.
+
+At the end of each topic there are a few to justify a decision in writing, which is what exams in this subject ask for most often.
+
+## Thinking about architecture
+
+1. [What architecture is and what an architect decides](tema-1/) · [exam](tema-1/examen/)

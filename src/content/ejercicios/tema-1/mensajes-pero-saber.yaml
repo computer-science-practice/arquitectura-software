@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- compromiso
+enunciado:
+  es: Un laboratorio envía resultados urgentes a cada médico. La ley exige saber **en el acto** si el
+    envío ha llegado, para llamar por teléfono si no. Alguien propone dejar los resultados en una cola
+    "porque es más flexible". ¿Qué decide?
+  en: A laboratory sends urgent results to each doctor. The law requires knowing **on the spot** whether
+    the delivery arrived, in order to phone if it did not. Someone proposes leaving the results in a queue
+    "because it is more flexible". What decides?
+opciones:
+- texto:
+    es: 'Da igual: las dos entregan el resultado'
+    en: 'It does not matter: both deliver the result'
+  porque:
+    es: Se diferencian justo en saber si ha llegado.
+    en: They differ precisely in knowing whether it arrived.
+- texto:
+    es: 'La cola: la flexibilidad siempre acaba conviniendo'
+    en: 'The queue: flexibility always pays off in the end'
+  porque:
+    es: Nada conviene siempre.
+    en: Nothing is always good.
+- texto:
+    es: Hay que usar las dos a la vez, por si acaso
+    en: Both must be used at once, just in case
+  porque:
+    es: Se pagarían las pegas de ambas.
+    en: You would pay the drawbacks of both.
+- texto:
+    es: 'La llamada directa: hace falta saberlo ya'
+    en: 'The direct call: it must be known now'
+  correcta: true
+  porque:
+    es: La ley manda, y con la cola hay que ir a mirarlo.
+    en: The law is in charge, and with the queue you have to go and look.
+pistas:
+- es: ¿Qué dato del caso no se puede negociar?
+  en: Which fact in the case is not negotiable?
+explicacion:
+  es: Una ventaja que no se necesita no compensa perder algo obligatorio.
+  en: An advantage you do not need does not make up for losing something mandatory.

@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- funciones-del-arquitecto
+enunciado:
+  es: ¿Le toca al arquitecto?
+  en: Is it the architect's job?
+grupos:
+- id: si
+  nombre:
+    es: Sí
+    en: 'Yes'
+- id: 'no'
+  nombre:
+    es: Mejor al equipo
+    en: Better left to the team
+elementos:
+- texto:
+    es: Explicar por qué se ha elegido una sola base de datos
+    en: Explaining why a single database was chosen
+  grupo: si
+  porque:
+    es: El porqué es cosa suya.
+    en: The why is the architect's business.
+- texto:
+    es: Decidir si un bucle se escribe con for o con while
+    en: Deciding whether a loop is written with for or while
+  grupo: 'no'
+  porque:
+    es: No afecta a nadie más.
+    en: It affects nobody else.
+- texto:
+    es: Elegir el nombre de una clase privada
+    en: Choosing the name of a private class
+  grupo: 'no'
+  porque:
+    es: Es un detalle interno.
+    en: It is an internal detail.
+- texto:
+    es: Comprobar que ningún módulo se salta las reglas
+    en: Checking that no module breaks the rules
+  grupo: si
+  porque:
+    es: Vigila que se cumplan.
+    en: The architect checks they are followed.
+- texto:
+    es: Revisar si una decisión de hace dos años sigue valiendo
+    en: Reviewing whether a decision made two years ago is still valid
+  grupo: si
+  porque:
+    es: Las decisiones caducan.
+    en: Decisions expire.
+pistas:
+- es: Decidir lo grande, explicarlo, vigilarlo y revisarlo.
+  en: Deciding the big things, explaining them, checking them and reviewing them.
+explicacion:
+  es: Lo local lo decide quien programa.
+  en: Local matters are decided by whoever programs them.

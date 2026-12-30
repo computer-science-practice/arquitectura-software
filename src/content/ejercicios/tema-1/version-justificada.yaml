@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- funciones-del-arquitecto
+- el-porque
+enunciado:
+  es: Una arquitecta obliga a usar una biblioteca concreta para las pantallas. ¿Qué razón lo **justifica**?
+  en: An architect makes everyone use a specific library for the screens. Which reason **justifies** it?
+opciones:
+- texto:
+    es: Es la que ha usado en su último proyecto
+    en: It is the one she used in her last project
+  porque:
+    es: Es comodidad, no arquitectura.
+    en: That is convenience, not architecture.
+- texto:
+    es: Es la única tan rápida como exige el contrato
+    en: It is the only one as fast as the contract requires
+  correcta: true
+  porque:
+    es: Protege una característica del sistema.
+    en: It protects a characteristic of the system.
+- texto:
+    es: El equipo tardaba demasiado en ponerse de acuerdo
+    en: The team was taking too long to agree
+  porque:
+    es: Se puede ayudar a decidir sin imponer.
+    en: You can help them decide without imposing.
+- texto:
+    es: Así todo el código de las pantallas se parece
+    en: That way all the screen code looks alike
+  porque:
+    es: 'Bastaría con guiar: "la misma en todas".'
+    en: 'Guiding would be enough: "the same one everywhere".'
+pistas:
+- es: ¿Qué razón es de todo el sistema y no de gustos?
+  en: Which reason concerns the whole system rather than taste?
+explicacion:
+  es: Imponer un detalle vale cuando de él depende algo que el sistema tiene que cumplir.
+  en: Imposing a detail is fine when something the system must achieve depends on it.

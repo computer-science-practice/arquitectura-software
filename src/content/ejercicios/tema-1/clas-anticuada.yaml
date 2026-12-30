@@ -1,0 +1,52 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- el-porque
+- arquitectura-que-evoluciona
+enunciado:
+  es: Cada decisión tiene apuntado su porqué. Hoy, ¿sigue valiendo o hay que revisarla?
+  en: Each decision has its why written down. Is it still valid today or does it need reviewing?
+grupos:
+- id: vale
+  nombre:
+    es: Sigue valiendo
+    en: Still valid
+- id: rev
+  nombre:
+    es: Hay que revisarla
+    en: Needs reviewing
+elementos:
+- texto:
+    es: '"Informes de noche, porque el ordenador es lento." Se cambió el año pasado.'
+    en: '"Reports at night, because the computer is slow." It was replaced last year.'
+  grupo: rev
+  porque:
+    es: El motivo ha desaparecido.
+    en: The reason has disappeared.
+- texto:
+    es: '"Un solo servidor, porque hay cien clientes." Hoy hay cien mil.'
+    en: '"A single server, because there are a hundred customers." Today there are a hundred thousand.'
+  grupo: rev
+  porque:
+    es: La razón ya no se cumple.
+    en: The reason no longer holds.
+- texto:
+    es: '"Una sola base de datos, porque somos cuatro." Siguen siendo cuatro.'
+    en: '"A single database, because there are four of us." There are still four.'
+  grupo: vale
+  porque:
+    es: Nada ha cambiado.
+    en: Nothing has changed.
+- texto:
+    es: '"Los pagos van aparte por la ley." La ley no ha cambiado.'
+    en: '"Payments are kept separate because of the law." The law has not changed.'
+  grupo: vale
+  porque:
+    es: La razón sigue ahí.
+    en: The reason is still there.
+pistas:
+- es: Mira si el porqué se sigue cumpliendo.
+  en: Check whether the why still holds.
+explicacion:
+  es: Con el porqué apuntado, revisar es fácil.
+  en: With the why written down, reviewing is easy.

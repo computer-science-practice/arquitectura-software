@@ -1,0 +1,55 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- amplitud-tecnica
+enunciado:
+  es: Lo que sabes se reparte en tres grupos. Lleva cada frase al suyo.
+  en: What you know falls into three groups. Put each sentence in its own.
+grupos:
+- id: se
+  nombre:
+    es: Lo sé hacer
+    en: I know how to do it
+- id: nose
+  nombre:
+    es: Sé que no sé hacerlo
+    en: I know that I cannot do it
+- id: ni
+  nombre:
+    es: Ni sabía que existía
+    en: I did not even know it existed
+elementos:
+- texto:
+    es: '"¿Hay bases de datos hechas para guardar mapas?"'
+    en: '"Are there databases made for storing maps?"'
+  grupo: ni
+  porque:
+    es: No la habría propuesto nunca.
+    en: It would never have been proposed.
+- texto:
+    es: '"Sé para qué sirve una cola, pero nunca he montado una"'
+    en: '"I know what a queue is for, but I have never set one up"'
+  grupo: nose
+  porque:
+    es: La conoce, y puede proponerla.
+    en: It is known, so it can be proposed.
+- texto:
+    es: '"He leído sobre ese lenguaje; no lo he usado"'
+    en: '"I have read about that language; I have not used it"'
+  grupo: nose
+  porque:
+    es: Sabe que existe y para qué.
+    en: It is known to exist and what it is for.
+- texto:
+    es: '"Uso esta base de datos todos los días"'
+    en: '"I use this database every day"'
+  grupo: se
+  porque:
+    es: Tiene profundidad en ella.
+    en: There is depth in it.
+pistas:
+- es: ¿Podría proponerlo en una reunión? ¿Y montarlo?
+  en: Could this person propose it in a meeting? And build it?
+explicacion:
+  es: La amplitud consiste en pasar cosas del tercer grupo al segundo.
+  en: Breadth consists of moving things from the third group to the second.

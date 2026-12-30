@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- funciones-del-arquitecto
+- decision-o-principio
+enunciado:
+  es: Hace un año se decidió que "las pantallas no leen la base de datos". Hoy, seis de cuarenta la leen.
+    Nadie lo sabía. ¿Qué función del arquitecto ha fallado?
+  en: A year ago it was decided that "screens do not read the database". Today six out of forty do. Nobody
+    knew. Which of the architect's jobs has failed?
+opciones:
+- texto:
+    es: Comprobar que las decisiones se cumplen
+    en: Checking that decisions are followed
+  correcta: true
+  porque:
+    es: La regla existía; faltó vigilarla.
+    en: The rule existed; checking it was missing.
+- texto:
+    es: Mantenerse al día en tecnología
+    en: Keeping up with technology
+  porque:
+    es: No tiene que ver con la regla.
+    en: It has nothing to do with the rule.
+- texto:
+    es: Conocer el negocio
+    en: Knowing the business
+  porque:
+    es: No es lo que ha fallado aquí.
+    en: That is not what failed here.
+- texto:
+    es: Tomar la decisión
+    en: Making the decision
+  porque:
+    es: Se tomó hace un año.
+    en: It was made a year ago.
+pistas:
+- es: La regla estaba clara. ¿Y después?
+  en: The rule was clear. And afterwards?
+explicacion:
+  es: Una regla que nadie comprueba se va rompiendo poco a poco.
+  en: A rule nobody checks breaks little by little.

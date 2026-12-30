@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- compromiso
+enunciado:
+  es: ¿Qué solución se busca en arquitectura?
+  en: Which solution do we look for in architecture?
+opciones:
+- texto:
+    es: La menos mala para este caso
+    en: The least bad one for this case
+  correcta: true
+  porque:
+    es: Depende de lo que necesite cada sistema.
+    en: It depends on what each system needs.
+- texto:
+    es: La más moderna
+    en: The most modern one
+  porque:
+    es: Que sea nueva no dice si resuelve tu problema.
+    en: Being new does not say whether it solves your problem.
+- texto:
+    es: La que tiene más piezas independientes
+    en: The one with the most independent pieces
+  porque:
+    es: Cada pieza de más da trabajo.
+    en: Each extra piece means more work.
+- texto:
+    es: La que mejor funciona en las empresas grandes
+    en: The one that works best in big companies
+  porque:
+    es: Sus problemas no son los tuyos.
+    en: Their problems are not yours.
+pistas:
+- es: '"Depende."'
+  en: '"It depends."'
+explicacion:
+  es: Sin saber el caso no se puede decir cuál es mejor.
+  en: Without knowing the case, you cannot say which is better.
