@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- cambio-compatible
+enunciado:
+  es: Inventario añade el campo `color`. Es un cambio compatible, pero un programa que lo usa se cae con
+    "campo desconocido". ¿Quién tiene que cambiar, para que no vuelva a pasar?
+  en: Inventory adds the `colour` field. It is a compatible change, but a program using it crashes with
+    "unknown field". Who has to change, so it does not happen again?
+opciones:
+- texto:
+    es: 'Inventario: tendría que publicar una versión nueva cada vez'
+    en: 'Inventory: it should release a new version every time'
+  porque:
+    es: Habría decenas de versiones.
+    en: There would be dozens of versions.
+- texto:
+    es: 'Inventario: no debería añadir campos nunca'
+    en: 'Inventory: it should never add fields'
+  porque:
+    es: No podría avanzar.
+    en: It could not move forward.
+- texto:
+    es: Los dos, publicando siempre el mismo día
+    en: Both, always releasing the same day
+  porque:
+    es: Dejarían de ser independientes.
+    en: They would stop being independent.
+- texto:
+    es: 'El que lee: no debe hacer caso de lo que no conoce'
+    en: 'The reader: it must ignore what it does not know'
+  correcta: true
+  porque:
+    es: Si no, ningún cambio sería seguro.
+    en: Otherwise no change would be safe.
+pistas:
+- es: El trato es de los dos lados.
+  en: The deal has two sides.
+explicacion:
+  es: Quien publica no quita; quien lee no se asusta.
+  en: Publishers do not remove; readers do not panic.

@@ -35,3 +35,4 @@ Al final de cada tema hay unos pocos para justificar una decisión por escrito, 
 
 14. [Dividir por áreas del negocio](tema-14/) · [examen](tema-14/examen/)
 15. [Arquitectura hexagonal y lógica de negocio](tema-15/) · [examen](tema-15/examen/)
+16. [Llamadas directas: REST, gRPC y qué hacer si algo falla](tema-16/) · [examen](tema-16/examen/)

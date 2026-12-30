@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- reintentar-bien
+- tormenta-de-reintentos
+enunciado:
+  es: Un servicio se corta un momento y 5000 programas reciben un error a la vez. Todos reintentan **justo**
+    a los 2 segundos y lo vuelven a tirar. ¿Qué falta?
+  en: A service cuts out for a moment and 5000 programs get an error at once. They all retry after **exactly**
+    2 seconds and bring it down again. What is missing?
+opciones:
+- texto:
+    es: Quitar el tiempo límite
+    en: Removing the timeout
+  porque:
+    es: No reparte nada.
+    en: It spreads nothing.
+- texto:
+    es: Un poco de azar en la espera
+    en: Some randomness in the wait
+  correcta: true
+  porque:
+    es: Las llamadas se repartirían.
+    en: The calls would spread out.
+- texto:
+    es: Esperar justo 3 segundos
+    en: Waiting exactly 3 seconds
+  porque:
+    es: Llegarían juntas igualmente.
+    en: They would still arrive together.
+- texto:
+    es: Más reintentos
+    en: More retries
+  porque:
+    es: Serían más llamadas.
+    en: That would mean more calls.
+pistas:
+- es: ¿Qué tienen en común las 5000 esperas?
+  en: What do the 5000 waits have in common?
+explicacion:
+  es: Entre 1 y 3 segundos, cada uno el suyo.
+  en: Between 1 and 3 seconds, each their own.

@@ -1,0 +1,24 @@
+tipo: ordenar
+dificultad: baja
+conceptos:
+- caida-en-cadena
+enunciado:
+  es: Ordena esta caída en cadena.
+  en: Put this cascading failure in order.
+pasos:
+- es: El servicio de mapas empieza a tardar 20 segundos
+  en: The maps service starts taking 20 seconds
+- es: Envíos se llena de peticiones que esperan un mapa
+  en: Shipping fills up with requests waiting for a map
+- es: Envíos deja de contestar a Tienda
+  en: Shipping stops answering Shop
+- es: Tienda se llena de peticiones que esperan a Envíos
+  en: Shop fills up with requests waiting for Shipping
+- es: No se puede ni ver el catálogo
+  en: Not even the catalogue can be seen
+pistas:
+- es: El primero solo va lento.
+  en: The first is only slow.
+explicacion:
+  es: Un tiempo límite corto en Envíos lo habría parado.
+  en: A short timeout in Shipping would have stopped it.

@@ -1,0 +1,69 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- codigo-de-respuesta
+enunciado:
+  es: ¿De quién es el problema?
+  en: Whose problem is it?
+grupos:
+- id: nad
+  nombre:
+    es: 'De nadie: va bien'
+    en: 'Nobody''s: it is fine'
+- id: pet
+  nombre:
+    es: De la petición
+    en: The request's
+- id: ser
+  nombre:
+    es: Del servicio
+    en: The service's
+elementos:
+- texto:
+    es: '500'
+    en: '500'
+  grupo: ser
+  porque:
+    es: Fallo interno.
+    en: Internal failure.
+- texto:
+    es: '201'
+    en: '201'
+  grupo: nad
+  porque:
+    es: Creado.
+    en: Created.
+- texto:
+    es: '503'
+    en: '503'
+  grupo: ser
+  porque:
+    es: No disponible.
+    en: Unavailable.
+- texto:
+    es: '200'
+    en: '200'
+  grupo: nad
+  porque:
+    es: Bien.
+    en: Fine.
+- texto:
+    es: '404'
+    en: '404'
+  grupo: pet
+  porque:
+    es: No existe.
+    en: Does not exist.
+- texto:
+    es: '400'
+    en: '400'
+  grupo: pet
+  porque:
+    es: Petición mal hecha.
+    en: Bad request.
+pistas:
+- es: Mira el primer número.
+  en: Look at the first digit.
+explicacion:
+  es: 2 bien, 4 tú, 5 yo.
+  en: 2 fine, 4 you, 5 me.

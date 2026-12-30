@@ -1,0 +1,31 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- cortacircuitos
+- compartimentos
+- tiempo-limite
+- plan-de-reserva
+enunciado:
+  es: Una llamada protegida con todo. El servicio está lento, el cortacircuitos aún está cerrado y hay
+    sitio libre. Ordena lo que pasa.
+  en: A call protected by everything. The service is slow, the circuit breaker is still closed and there
+    is a free slot. Put what happens in order.
+pasos:
+- es: 'El cortacircuitos mira si está abierto: no lo está'
+  en: 'The circuit breaker checks whether it is open: it is not'
+- es: Se ocupa un sitio del compartimento
+  en: A slot in the compartment is taken
+- es: Sale la llamada
+  en: The call goes out
+- es: Vence el tiempo límite
+  en: The timeout expires
+- es: Se suelta el sitio y el cortacircuitos apunta un fallo
+  en: The slot is released and the circuit breaker notes a failure
+- es: Se enseña el plan de reserva
+  en: The backup plan is shown
+pistas:
+- es: Antes de llamar se pregunta; después se apunta.
+  en: Before calling you ask; afterwards you note.
+explicacion:
+  es: Con unos cuantos fallos más, el primer paso ya contestará que no.
+  en: After a few more failures, the first step will already say no.

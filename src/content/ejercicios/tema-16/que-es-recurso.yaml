@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- recurso
+enunciado:
+  es: ¿Cuál es la mejor dirección REST para la receta 45?
+  en: Which is the best REST address for recipe 45?
+opciones:
+- texto:
+    es: '`/verReceta?accion=leer`'
+    en: '`/viewRecipe?action=read`'
+  porque:
+    es: El verbo va en HTTP, no en la dirección.
+    en: The verb goes in HTTP, not in the address.
+- texto:
+    es: '`/recetas/45`'
+    en: '`/recipes/45`'
+  correcta: true
+  porque:
+    es: Un nombre del negocio y cuál es.
+    en: A business name and which one.
+- texto:
+    es: '`/45`'
+    en: '`/45`'
+  porque:
+    es: No se sabe qué es.
+    en: You cannot tell what it is.
+- texto:
+    es: '`/tabla_rec/fila/45`'
+    en: '`/rec_table/row/45`'
+  porque:
+    es: Enseña la base de datos.
+    en: It shows the database.
+pistas:
+- es: Un nombre, no una acción.
+  en: A noun, not an action.
+explicacion:
+  es: Con `GET` se lee y con `DELETE` se borra, en la misma dirección.
+  en: With `GET` you read it and with `DELETE` you delete it, at the same address.

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- operacion-repetible
+- reintentar-bien
+enunciado:
+  es: Pagos apunta los números de operación **en memoria**, y tiene tres copias. A veces cobra dos veces
+    la misma operación. ¿Por qué?
+  en: Payments notes operation numbers **in memory**, and has three copies. Sometimes it charges the same
+    operation twice. Why?
+opciones:
+- texto:
+    es: El reintento llega a otra copia, que no conoce el número
+    en: The retry reaches another copy, which does not know the number
+  correcta: true
+  porque:
+    es: Hay que guardarlos en un sitio común.
+    en: They must be kept in a shared place.
+- texto:
+    es: Falta un cortacircuitos
+    en: A circuit breaker is missing
+  porque:
+    es: No recordaría los números.
+    en: It would not remember the numbers.
+- texto:
+    es: El número de operación es demasiado corto y se repite
+    en: The operation number is too short and gets repeated
+  porque:
+    es: Es el mismo a propósito.
+    en: It is the same on purpose.
+- texto:
+    es: El tiempo límite es demasiado largo
+    en: The timeout is too long
+  porque:
+    es: No es cuestión de esperar.
+    en: It is not a matter of waiting.
+pistas:
+- es: ¿A cuál de las tres llega el segundo intento?
+  en: Which of the three does the second attempt reach?
+explicacion:
+  es: Lo mejor es guardar el número en la misma transacción que el cobro.
+  en: Best is to store the number in the same transaction as the charge.

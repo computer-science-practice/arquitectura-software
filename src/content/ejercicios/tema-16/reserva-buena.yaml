@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- plan-de-reserva
+enunciado:
+  es: El servicio de recomendaciones no contesta. ¿Cuál es un buen plan de reserva?
+  en: The recommendations service does not answer. What is a good backup plan?
+opciones:
+- texto:
+    es: Esperar hasta que vuelva
+    en: Waiting until it comes back
+  porque:
+    es: Nadie se quedaría.
+    en: Nobody would stay.
+- texto:
+    es: Dejar la página en blanco
+    en: Leaving the page blank
+  porque:
+    es: Falla todo por una parte.
+    en: Everything fails because of one part.
+- texto:
+    es: Enseñar los más vendidos
+    en: Showing the best sellers
+  correcta: true
+  porque:
+    es: Es útil y es verdad.
+    en: It is useful and true.
+- texto:
+    es: Inventar recomendaciones con el nombre de otra persona
+    en: Making up recommendations in someone else's name
+  porque:
+    es: Es mentir.
+    en: That is lying.
+pistas:
+- es: Algo útil que no sea mentira.
+  en: Something useful that is not a lie.
+explicacion:
+  es: La persona casi ni lo nota.
+  en: People hardly notice.

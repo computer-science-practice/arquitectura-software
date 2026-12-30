@@ -31,7 +31,7 @@ A condensed version of each topic, for revision.
 
 14. [Dividing by areas of the business](tema-14/)
 15. [Hexagonal architecture and business logic](tema-15/)
-16. Direct calls: REST, gRPC and what to do when something fails
+16. [Direct calls: REST, gRPC and what to do when something fails](tema-16/)
 17. Messages and queues
 18. Distributed transactions: sagas
 19. Storing the events

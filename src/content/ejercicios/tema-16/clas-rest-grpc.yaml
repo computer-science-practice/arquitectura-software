@@ -1,0 +1,59 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- rest-o-grpc
+- grpc
+enunciado:
+  es: ¿REST o gRPC?
+  en: REST or gRPC?
+grupos:
+- id: res
+  nombre:
+    es: REST
+    en: REST
+- id: grp
+  nombre:
+    es: gRPC
+    en: gRPC
+elementos:
+- texto:
+    es: El contrato es un archivo `.proto`
+    en: The contract is a `.proto` file
+  grupo: grp
+  porque:
+    es: De él sale el código.
+    en: The code comes from it.
+- texto:
+    es: '`PUT /socios/12`'
+    en: '`PUT /members/12`'
+  grupo: res
+  porque:
+    es: Recurso y verbo.
+    en: Resource and verb.
+- texto:
+    es: Se puede probar escribiendo una dirección en el navegador
+    en: It can be tried by typing an address in the browser
+  grupo: res
+  porque:
+    es: Un `GET` normal.
+    en: An ordinary `GET`.
+- texto:
+    es: Se llama a `Rutas.Calcular(...)` como a un método
+    en: '`Routes.Calculate(...)` is called like a method'
+  grupo: grp
+  porque:
+    es: Código generado.
+    en: Generated code.
+- texto:
+    es: Los datos viajan en binario
+    en: Data travels in binary
+  grupo: grp
+  porque:
+    es: Más pequeños y menos legibles.
+    en: Smaller and less readable.
+pistas:
+- es: Recursos y verbos, o métodos y números.
+  en: Resources and verbs, or methods and numbers.
+explicacion:
+  es: Los dos van por la red y los dos fallan.
+  en: Both go over the network and both fail.

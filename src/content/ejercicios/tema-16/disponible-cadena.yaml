@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- caida-en-cadena
+- disponibilidad-de-varias-piezas
+enunciado:
+  es: Una petición necesita a dos servicios, y cada uno está disponible el 90 % del tiempo, sin relación
+    entre ellos. Con un buen plan de reserva, uno de los dos deja de ser imprescindible. ¿De qué porcentaje
+    a cuál pasa la petición?
+  en: A request needs two services, each available 90% of the time, independently. With a good backup
+    plan, one of the two stops being essential. From what percentage to what does the request go?
+opciones:
+- texto:
+    es: Del 90 % al 100 %
+    en: From 90% to 100%
+  porque:
+    es: El otro sigue pudiendo fallar.
+    en: The other can still fail.
+- texto:
+    es: Del 81 % al 81 %
+    en: From 81% to 81%
+  porque:
+    es: Ya no hace falta uno de ellos.
+    en: One of them is no longer needed.
+- texto:
+    es: Del 81 % al 90 %
+    en: From 81% to 90%
+  correcta: true
+  porque:
+    es: 'Antes hacían falta los dos: 0,9 · 0,9.'
+    en: 'Both were needed before: 0,9 · 0,9.'
+- texto:
+    es: Del 80 % al 99 %
+    en: From 80% to 99%
+  porque:
+    es: No son dos copias de lo mismo.
+    en: They are not two copies of the same thing.
+pistas:
+- es: Los que hacen falta a la vez se multiplican.
+  en: Those needed at once are multiplied.
+explicacion:
+  es: Un plan de reserva quita una pieza de la multiplicación.
+  en: A backup plan removes one piece from the multiplication.

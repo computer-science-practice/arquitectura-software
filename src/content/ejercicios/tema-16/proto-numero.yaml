@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- grpc
+- cambio-compatible
+enunciado:
+  es: En un `.proto`, el campo 3 era `telefono` y se borró hace un año. Ahora se quiere añadir `edad`.
+    ¿Qué número le das?
+  en: In a `.proto`, field 3 was `phone` and was deleted a year ago. Now `age` is to be added. Which number
+    do you give it?
+opciones:
+- texto:
+    es: Cualquiera, cambiando luego los demás para que vayan seguidos
+    en: Any, then renumbering the rest so they run on
+  porque:
+    es: Se romperían todos.
+    en: They would all break.
+- texto:
+    es: 'Ninguno: los números son opcionales'
+    en: 'None: numbers are optional'
+  porque:
+    es: Identifican cada campo.
+    en: They identify each field.
+- texto:
+    es: Uno que no se haya usado nunca
+    en: One that has never been used
+  correcta: true
+  porque:
+    es: Un programa viejo leería la edad como teléfono.
+    en: An old program would read the age as a phone number.
+- texto:
+    es: El 3, que ha quedado libre
+    en: 3, which is now free
+  porque:
+    es: Aún puede haber quien lo lea.
+    en: Someone may still be reading it.
+pistas:
+- es: ¿Quién sigue teniendo el contrato de hace un año?
+  en: Who still has last year's contract?
+explicacion:
+  es: Se puede marcar como reservado, para que nadie lo use por error.
+  en: It can be marked as reserved, so nobody uses it by mistake.

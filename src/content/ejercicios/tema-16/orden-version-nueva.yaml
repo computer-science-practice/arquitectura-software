@@ -1,0 +1,24 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- version-de-la-api
+enunciado:
+  es: Hay que hacer un cambio que rompe. Ordena los pasos.
+  en: A breaking change has to be made. Put the steps in order.
+pasos:
+- es: Publicar la versión 2 y dejar la 1 en marcha
+  en: Release version 2 and leave 1 running
+- es: Avisar a quienes usan la 1, con una fecha
+  en: Tell those using 1, with a date
+- es: Medir quién sigue llamando a la 1
+  en: Measure who still calls 1
+- es: Ayudar a los que quedan a cambiarse
+  en: Help the remaining ones to switch
+- es: Apagar la 1 cuando ya nadie la llame
+  en: Switch 1 off when nobody calls it
+pistas:
+- es: Primero conviven.
+  en: First they live together.
+explicacion:
+  es: Sin medir, apagarla es una apuesta.
+  en: Without measuring, switching it off is a gamble.

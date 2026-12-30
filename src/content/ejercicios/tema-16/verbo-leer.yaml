@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- recurso
+- verbos-que-se-repiten
+enunciado:
+  es: ¿Qué verbo HTTP se usa para **leer** un recurso?
+  en: Which HTTP verb is used to **read** a resource?
+opciones:
+- texto:
+    es: '`PUT`'
+    en: '`PUT`'
+  porque:
+    es: Deja el recurso como se dice.
+    en: It leaves the resource as stated.
+- texto:
+    es: '`POST`'
+    en: '`POST`'
+  porque:
+    es: Crea o pide una operación.
+    en: It creates or requests an operation.
+- texto:
+    es: '`DELETE`'
+    en: '`DELETE`'
+  porque:
+    es: Borra.
+    en: It deletes.
+- texto:
+    es: '`GET`'
+    en: '`GET`'
+  correcta: true
+  porque:
+    es: No cambia nada.
+    en: It changes nothing.
+pistas:
+- es: El más usado en la web.
+  en: The most used on the web.
+explicacion:
+  es: Un `GET` nunca debería cambiar nada.
+  en: A `GET` should never change anything.

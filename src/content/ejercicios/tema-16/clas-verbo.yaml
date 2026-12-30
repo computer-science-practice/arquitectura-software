@@ -1,0 +1,59 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- recurso
+enunciado:
+  es: ¿Qué verbo va con cada cosa?
+  en: Which verb goes with each thing?
+grupos:
+- id: get
+  nombre:
+    es: GET
+    en: GET
+- id: pos
+  nombre:
+    es: POST
+    en: POST
+- id: put
+  nombre:
+    es: PUT
+    en: PUT
+- id: del
+  nombre:
+    es: DELETE
+    en: DELETE
+elementos:
+- texto:
+    es: Borrar un comentario
+    en: Deleting a comment
+  grupo: del
+  porque:
+    es: Borrar.
+    en: Deleting.
+- texto:
+    es: Crear una reserva nueva
+    en: Creating a new booking
+  grupo: pos
+  porque:
+    es: Crear.
+    en: Creating.
+- texto:
+    es: Ver la lista de playas
+    en: Seeing the list of beaches
+  grupo: get
+  porque:
+    es: Leer.
+    en: Reading.
+- texto:
+    es: Dejar el teléfono del socio 8 en este número
+    en: Leaving member 8's phone as this number
+  grupo: put
+  porque:
+    es: Dejarlo como se dice.
+    en: Leaving it as stated.
+pistas:
+- es: Leer, crear, dejar o borrar.
+  en: Read, create, leave or delete.
+explicacion:
+  es: El verbo dice qué; la dirección, sobre qué.
+  en: The verb says what; the address, on what.

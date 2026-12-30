@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- codigo-de-respuesta
+enunciado:
+  es: Un servicio contesta siempre **200**, y cuando falla escribe dentro "error interno". ¿Qué se estropea?
+  en: A service always answers **200**, and when it fails it writes "internal error" inside. What does
+    it spoil?
+opciones:
+- texto:
+    es: Quien llama no se entera del fallo
+    en: The caller misses the failure
+  correcta: true
+  porque:
+    es: Ni reintenta ni abre el cortacircuitos.
+    en: It neither retries nor opens the circuit breaker.
+- texto:
+    es: La respuesta tarda bastante más
+    en: The answer takes much longer
+  porque:
+    es: No cambia el tiempo.
+    en: The time does not change.
+- texto:
+    es: Nada, si el texto se entiende
+    en: Nothing, if the text is clear
+  porque:
+    es: Los programas miran el código.
+    en: Programs look at the code.
+- texto:
+    es: El servicio no se puede publicar
+    en: The service cannot be released
+  porque:
+    es: Se publica, pero mal.
+    en: It is released, but wrongly.
+pistas:
+- es: ¿Qué mira un programa primero?
+  en: What does a program look at first?
+explicacion:
+  es: El código es para las máquinas y el texto, para las personas.
+  en: The code is for machines and the text, for people.

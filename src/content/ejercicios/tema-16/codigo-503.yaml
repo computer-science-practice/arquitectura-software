@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- codigo-de-respuesta
+enunciado:
+  es: ¿Qué código invita a probar otra vez dentro de un rato?
+  en: Which code invites you to try again in a while?
+opciones:
+- texto:
+    es: '404: no existe'
+    en: '404: not found'
+  porque:
+    es: Seguirá sin existir.
+    en: It will still not exist.
+- texto:
+    es: '400: la petición está mal escrita'
+    en: '400: the request is badly written'
+  porque:
+    es: Seguirá mal.
+    en: It will still be wrong.
+- texto:
+    es: '503: el servicio no está disponible'
+    en: '503: service unavailable'
+  correcta: true
+  porque:
+    es: Es un fallo suyo y quizá pasajero.
+    en: It is its own failure and perhaps temporary.
+- texto:
+    es: '201: se ha creado'
+    en: '201: created'
+  porque:
+    es: Ya está hecho.
+    en: It is already done.
+pistas:
+- es: ¿Cuál es culpa del servicio?
+  en: Which one is the service's fault?
+explicacion:
+  es: Los que empiezan por 5 pueden arreglarse solos.
+  en: Those starting with 5 may fix themselves.

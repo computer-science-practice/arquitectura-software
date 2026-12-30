@@ -1,0 +1,60 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- contrato-de-la-api
+- codigo-de-respuesta
+- caida-en-cadena
+enunciado:
+  es: Billetes llama a Pagos y algo va mal. ¿Quién tiene que cambiar?
+  en: Tickets calls Payments and something goes wrong. Who has to change?
+grupos:
+- id: lla
+  nombre:
+    es: Billetes, que llama
+    en: Tickets, the caller
+- id: ser
+  nombre:
+    es: Pagos, el servicio
+    en: Payments, the service
+elementos:
+- texto:
+    es: Pagos contesta 500 cuando la tarjeta está caducada
+    en: Payments answers 500 when the card has expired
+  grupo: ser
+  porque:
+    es: 'Es un 4: no es un fallo suyo.'
+    en: 'It is a 4: not its failure.'
+- texto:
+    es: Billetes se cae porque Pagos tarda
+    en: Tickets goes down because Payments is slow
+  grupo: lla
+  porque:
+    es: Le falta defenderse.
+    en: It lacks defences.
+- texto:
+    es: Pagos cambia el nombre de un campo sin avisar
+    en: Payments renames a field without notice
+  grupo: ser
+  porque:
+    es: Rompe el contrato.
+    en: It breaks the contract.
+- texto:
+    es: Billetes reintenta diez veces un 400
+    en: Tickets retries a 400 ten times
+  grupo: lla
+  porque:
+    es: Repetir no lo arregla.
+    en: Repeating does not fix it.
+- texto:
+    es: Billetes crea un número de operación nuevo en cada intento
+    en: Tickets creates a new operation number for each attempt
+  grupo: lla
+  porque:
+    es: Así no se reconoce la repetición.
+    en: That way the repeat is not recognised.
+pistas:
+- es: ¿Quién ha roto su parte del trato?
+  en: Who has broken their side of the deal?
+explicacion:
+  es: Un buen contrato permite saber de quién es cada fallo.
+  en: A good contract lets you tell whose failure it is.

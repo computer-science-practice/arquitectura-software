@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- caida-en-cadena
+- tiempo-limite
+enunciado:
+  es: ¿Por qué un servicio **lento** suele hacer más daño que uno **apagado**?
+  en: Why does a **slow** service usually do more harm than one that is **off**?
+opciones:
+- texto:
+    es: Porque el lento retiene a quien llama
+    en: Because the slow one holds up its caller
+  correcta: true
+  porque:
+    es: El apagado da error enseguida; con el lento, las esperas se acumulan.
+    en: The one that is off errors at once; with the slow one, waits pile up.
+- texto:
+    es: Porque el apagado sigue contestando
+    en: Because the one that is off keeps answering
+  porque:
+    es: 'No contesta: da error.'
+    en: 'It does not answer: it errors.'
+- texto:
+    es: 'No es verdad: siempre es peor el apagado'
+    en: 'It is not true: being off is always worse'
+  porque:
+    es: El error rápido se puede tratar.
+    en: A quick error can be handled.
+- texto:
+    es: Porque el lento gasta más electricidad
+    en: Because the slow one uses more electricity
+  porque:
+    es: No es eso.
+    en: That is not it.
+pistas:
+- es: ¿Cuánto tarda en saberse que algo va mal?
+  en: How long before you know something is wrong?
+explicacion:
+  es: El tiempo límite convierte a un lento en un apagado.
+  en: The timeout turns a slow one into one that is off.

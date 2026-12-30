@@ -1,0 +1,65 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- tiempo-limite
+- cortacircuitos
+- compartimentos
+- plan-de-reserva
+enunciado:
+  es: Una web de vuelos ya tiene tiempos límite. ¿Qué defensa **añadirías** en cada caso?
+  en: A flights website already has timeouts. Which defence would you **add** in each case?
+grupos:
+- id: cor
+  nombre:
+    es: Cortacircuitos
+    en: Circuit breaker
+- id: com
+  nombre:
+    es: Compartimentos
+    en: Compartments
+- id: pla
+  nombre:
+    es: Plan de reserva
+    en: Backup plan
+elementos:
+- texto:
+    es: Las llamadas a hoteles ocupan todos los sitios, y no se pueden vender vuelos
+    en: Calls to hotels take up every slot, and flights cannot be sold
+  grupo: com
+  porque:
+    es: Hay que limitar lo que ocupan.
+    en: What they take up must be limited.
+- texto:
+    es: El mapa no llega y la página entera sale en blanco
+    en: The map does not arrive and the whole page is blank
+  grupo: pla
+  porque:
+    es: Falta decidir qué enseñar.
+    en: What to show is undecided.
+- texto:
+    es: Un proveedor no se recupera porque se le sigue llamando sin parar
+    en: A supplier cannot recover because it keeps being called non-stop
+  grupo: cor
+  porque:
+    es: Necesita un respiro.
+    en: It needs a break.
+- texto:
+    es: La puntuación del hotel no llega, y sale "0 estrellas"
+    en: The hotel's rating does not arrive, and it shows "0 stars"
+  grupo: pla
+  porque:
+    es: El valor por defecto engaña.
+    en: The default value misleads.
+- texto:
+    es: Un proveedor lleva una hora caído, y cada persona espera 2 segundos para saberlo
+    en: A supplier has been down for an hour, and each person waits 2 seconds to find out
+  grupo: cor
+  porque:
+    es: 'Ya se sabe: que conteste al momento.'
+    en: 'It is already known: answer at once.'
+pistas:
+- es: Limitar, dejar de llamar o decidir qué se enseña.
+  en: Limit, stop calling or decide what is shown.
+explicacion:
+  es: Un valor por defecto mal elegido es peor que un hueco.
+  en: A badly chosen default is worse than a gap.

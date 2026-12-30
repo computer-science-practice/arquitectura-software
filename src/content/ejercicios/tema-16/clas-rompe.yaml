@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- cambio-compatible
+enunciado:
+  es: ¿Rompe a quien ya usa el contrato?
+  en: Does it break those already using the contract?
+grupos:
+- id: 'no'
+  nombre:
+    es: No rompe
+    en: Does not break
+- id: si
+  nombre:
+    es: Rompe
+    en: Breaks
+elementos:
+- texto:
+    es: Quitar un campo
+    en: Removing a field
+  grupo: si
+  porque:
+    es: Les falta.
+    en: They miss it.
+- texto:
+    es: Cambiar `precio` por `importe`
+    en: Changing `price` to `amount`
+  grupo: si
+  porque:
+    es: Buscan `precio`.
+    en: They look for `price`.
+- texto:
+    es: Añadir una dirección nueva
+    en: Adding a new address
+  grupo: 'no'
+  porque:
+    es: Nadie la usaba.
+    en: Nobody was using it.
+- texto:
+    es: Exigir un dato nuevo en la petición
+    en: Demanding new data in the request
+  grupo: si
+  porque:
+    es: No lo mandan.
+    en: They do not send it.
+- texto:
+    es: Añadir un campo a la respuesta
+    en: Adding a field to the answer
+  grupo: 'no'
+  porque:
+    es: No le hacen caso.
+    en: They ignore it.
+pistas:
+- es: ¿Seguiría funcionando un programa de ayer?
+  en: Would yesterday's program still work?
+explicacion:
+  es: Añadir, sí. Quitar, renombrar o exigir, no.
+  en: Adding, yes. Removing, renaming or demanding, no.

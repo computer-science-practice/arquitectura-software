@@ -1,0 +1,49 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- verbos-que-se-repiten
+- recurso
+enunciado:
+  es: Un compañero ha hecho `GET /entradas/7/comprar`. Funciona. Explica por qué es mala idea y qué pondrías
+    en su lugar.
+  en: A colleague has made `GET /tickets/7/buy`. It works. Explain why it is a bad idea and what you would
+    use instead.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 40
+  max: 90
+criterios:
+- es: Dice que un `GET` no debe cambiar nada
+  en: It says a `GET` must not change anything
+- es: Pone un ejemplo de lo que puede pasar
+  en: It gives an example of what may happen
+- es: Propone un `POST` con una dirección de nombre
+  en: It proposes a `POST` with a noun address
+ejemplo:
+  es: 'Un `GET` sirve para leer. Los navegadores, los buscadores y otros programas lo repiten sin miedo,
+    porque dan por hecho que no cambia nada.
+
+
+    Si alguien recarga la página, o un programa visita el enlace para enseñar una vista previa, se compraría
+    otra entrada sin querer.
+
+
+    Yo pondría `POST /entradas/7/compras`. El verbo avisa de que se crea algo, y la dirección dice qué.
+    Además, mandaría un número de operación, para poder repetirlo si se corta la red.'
+  en: 'A `GET` is for reading. Browsers, search engines and other programs repeat it without fear, because
+    they assume it changes nothing.
+
+
+    If somebody reloads the page, or a program visits the link to show a preview, another ticket would
+    be bought by accident.
+
+
+    I would use `POST /tickets/7/purchases`. The verb warns that something is created, and the address
+    says what. I would also send an operation number, to be able to repeat it if the network drops.'
+pistas:
+- es: ¿Quién más puede visitar ese enlace?
+  en: Who else might visit that link?
+explicacion:
+  es: Los verbos son un acuerdo con programas que no conoces.
+  en: Verbs are an agreement with programs you do not know.

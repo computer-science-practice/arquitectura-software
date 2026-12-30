@@ -1,0 +1,62 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- tiempo-limite
+- cortacircuitos
+- compartimentos
+- plan-de-reserva
+enunciado:
+  es: ¿Qué defensa es?
+  en: Which defence is it?
+grupos:
+- id: tie
+  nombre:
+    es: Tiempo límite
+    en: Timeout
+- id: cor
+  nombre:
+    es: Cortacircuitos
+    en: Circuit breaker
+- id: com
+  nombre:
+    es: Compartimentos
+    en: Compartments
+- id: pla
+  nombre:
+    es: Plan de reserva
+    en: Backup plan
+elementos:
+- texto:
+    es: '"Han fallado muchas: dejo de llamar un rato"'
+    en: '"Many have failed: I stop calling for a while"'
+  grupo: cor
+  porque:
+    es: Se abre.
+    en: It opens.
+- texto:
+    es: '"Espero dos segundos y lo dejo"'
+    en: '"I wait two seconds and give up"'
+  grupo: tie
+  porque:
+    es: Un máximo de espera.
+    en: A maximum wait.
+- texto:
+    es: '"Para esto, como mucho veinte a la vez"'
+    en: '"For this, at most twenty at once"'
+  grupo: com
+  porque:
+    es: Una parte limitada.
+    en: A limited share.
+- texto:
+    es: '"No contesta: enseño el dato de ayer"'
+    en: '"No answer: I show yesterday''s data"'
+  grupo: pla
+  porque:
+    es: Qué hacer sin respuesta.
+    en: What to do without an answer.
+pistas:
+- es: Esperar, dejar de llamar, limitar o sustituir.
+  en: Wait, stop calling, limit or replace.
+explicacion:
+  es: Se usan juntas.
+  en: They are used together.

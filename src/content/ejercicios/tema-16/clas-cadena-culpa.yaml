@@ -1,0 +1,57 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- caida-en-cadena
+- tormenta-de-reintentos
+- cortacircuitos
+enunciado:
+  es: ¿Qué falta en cada caso?
+  en: What is missing in each case?
+grupos:
+- id: tie
+  nombre:
+    es: Tiempo límite
+    en: Timeout
+- id: cor
+  nombre:
+    es: Cortacircuitos
+    en: Circuit breaker
+- id: rei
+  nombre:
+    es: Reintentar en un solo sitio
+    en: Retrying in a single place
+elementos:
+- texto:
+    es: Durante una hora se llama mil veces por minuto a un servicio que da error siempre
+    en: For an hour, a service that always errors is called a thousand times a minute
+  grupo: cor
+  porque:
+    es: Hay que dejarlo en paz un rato.
+    en: It must be left alone for a while.
+- texto:
+    es: Una petición se convierte en 81 al llegar abajo
+    en: One request becomes 81 on reaching the bottom
+  grupo: rei
+  porque:
+    es: Todos reintentan.
+    en: Everyone retries.
+- texto:
+    es: Hay peticiones esperando desde ayer
+    en: There are requests waiting since yesterday
+  grupo: tie
+  porque:
+    es: Nadie las suelta.
+    en: Nobody lets them go.
+- texto:
+    es: Cada persona espera los 2 segundos completos aunque ya se sabe que está caído
+    en: Each person waits the full 2 seconds although it is known to be down
+  grupo: cor
+  porque:
+    es: Podría contestar al momento.
+    en: It could answer at once.
+pistas:
+- es: Esperar sin fin, multiplicar o insistir.
+  en: Waiting endlessly, multiplying or insisting.
+explicacion:
+  es: El tiempo límite protege una llamada; el cortacircuitos, las siguientes.
+  en: The timeout protects one call; the circuit breaker, the next ones.

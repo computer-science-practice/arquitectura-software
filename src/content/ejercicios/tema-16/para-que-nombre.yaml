@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- encontrar-el-servicio
+enunciado:
+  es: Las copias de un servicio aparecen y desaparecen con otras direcciones. ¿Cómo se lo llama?
+  en: A service's copies appear and disappear with different addresses. How is it called?
+opciones:
+- texto:
+    es: Escribiendo todas las direcciones en el código
+    en: By writing all the addresses in the code
+  porque:
+    es: Cambian solas.
+    en: They change by themselves.
+- texto:
+    es: Por su nombre, y otro reparte entre las vivas
+    en: By its name, with something else sharing among the live ones
+  correcta: true
+  porque:
+    es: Es el descubrimiento de servicios.
+    en: That is service discovery.
+- texto:
+    es: Llamando siempre a la primera copia que hubo
+    en: By always calling the first copy there was
+  porque:
+    es: Puede estar apagada.
+    en: It may be off.
+- texto:
+    es: Preguntando a los usuarios
+    en: By asking the users
+  porque:
+    es: No lo saben.
+    en: They do not know.
+pistas:
+- es: Como buscar a alguien en la agenda.
+  en: Like looking someone up in your contacts.
+explicacion:
+  es: El nombre no cambia; las direcciones, sí.
+  en: The name does not change; the addresses do.

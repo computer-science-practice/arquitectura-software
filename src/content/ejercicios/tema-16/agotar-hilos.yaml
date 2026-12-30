@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- compartimentos
+- caida-en-cadena
+enunciado:
+  es: Un servicio atiende 100 peticiones a la vez. Nueve de cada diez son lecturas rápidas; las otras
+    llaman a un proveedor que hoy tarda 40 segundos. Ahora no contesta a nadie. ¿Qué defensa salva las
+    lecturas?
+  en: A service handles 100 requests at once. Nine out of ten are fast reads; the rest call a supplier
+    that takes 40 seconds today. Now it answers nobody. Which defence saves the reads?
+opciones:
+- texto:
+    es: Contestar 404 a las lecturas
+    en: Answering 404 to the reads
+  porque:
+    es: Existen, y se pueden atender.
+    en: They exist, and can be served.
+- texto:
+    es: Reintentar las llamadas al proveedor
+    en: Retrying the calls to the supplier
+  porque:
+    es: Ocuparía aún más sitio.
+    en: It would take up even more room.
+- texto:
+    es: Una versión nueva del contrato
+    en: A new version of the contract
+  porque:
+    es: No es un problema de datos.
+    en: It is not a data problem.
+- texto:
+    es: Dar al proveedor 15 sitios como mucho
+    en: Giving the supplier 15 slots at most
+  correcta: true
+  porque:
+    es: 'Son compartimentos: quedan 85 para lo demás.'
+    en: 'Those are compartments: 85 are left for the rest.'
+pistas:
+- es: ¿Quién ocupa los cien sitios?
+  en: Who is taking up the hundred slots?
+explicacion:
+  es: Con un tiempo límite, además, esos 15 se soltarían antes.
+  en: With a timeout, those 15 would also be released sooner.

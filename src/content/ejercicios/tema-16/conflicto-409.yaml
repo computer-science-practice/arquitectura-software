@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- codigo-de-respuesta
+enunciado:
+  es: Alguien pide reservar una mesa que ya está ocupada. La petición está bien escrita y el servicio
+    funciona. ¿Qué código encaja mejor?
+  en: Someone asks to book a table that is already taken. The request is well written and the service
+    works. Which code fits best?
+opciones:
+- texto:
+    es: '404: no existe'
+    en: '404: not found'
+  porque:
+    es: La mesa existe.
+    en: The table exists.
+- texto:
+    es: '200: todo bien'
+    en: '200: all well'
+  porque:
+    es: No se ha reservado.
+    en: It has not been booked.
+- texto:
+    es: '409: hay un choque'
+    en: '409: there is a conflict'
+  correcta: true
+  porque:
+    es: No es un fallo del servicio.
+    en: It is not a service failure.
+- texto:
+    es: '500: fallo interno'
+    en: '500: internal failure'
+  porque:
+    es: Nada ha fallado.
+    en: Nothing has failed.
+pistas:
+- es: La mesa existe y nadie ha fallado.
+  en: The table exists and nobody has failed.
+explicacion:
+  es: Con un 500, quien llama volvería a intentarlo para nada.
+  en: With a 500, the caller would try again for nothing.

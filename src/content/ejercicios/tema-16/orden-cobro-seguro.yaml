@@ -1,0 +1,28 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- reintentar-bien
+- verbos-que-se-repiten
+- operacion-repetible
+enunciado:
+  es: Se pide un cobro y la respuesta se pierde. Ordena lo que pasa si está bien hecho.
+  en: A charge is requested and the answer is lost. Put in order what happens if it is done well.
+pasos:
+- es: La tienda crea el número de operación 77
+  en: The shop creates operation number 77
+- es: Pide el cobro con el 77
+  en: It requests the charge with 77
+- es: El banco cobra y apunta el 77
+  en: The bank charges and notes 77
+- es: La respuesta se pierde y vence el tiempo límite
+  en: The answer is lost and the timeout expires
+- es: La tienda lo pide otra vez con el 77
+  en: The shop requests it again with 77
+- es: El banco ve el 77 y contesta lo mismo, sin cobrar
+  en: The bank sees 77 and gives the same answer, without charging
+pistas:
+- es: El número se crea antes de pedir nada.
+  en: The number is created before requesting anything.
+explicacion:
+  es: Si la tienda creara un número nuevo en cada intento, cobraría dos veces.
+  en: If the shop created a new number for each attempt, it would charge twice.

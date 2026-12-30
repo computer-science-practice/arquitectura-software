@@ -1,0 +1,75 @@
+tipo: test
+dificultad: baja
+conceptos:
+- cortacircuitos
+enunciado:
+  es: Pasa el rato de espera de un cortacircuitos abierto. ¿En qué estado se pone, el que tiene "?"?
+  en: The waiting time of an open circuit breaker passes. Which state does it go to, the one marked "?"?
+figura:
+  diagrama:
+    tipo: arquitectura
+    piezas:
+      c:
+        tipo: modulo
+        nombre: Cerrado|Closed
+        en:
+        - 0.0
+        - 0.0
+      a:
+        tipo: modulo
+        nombre: Abierto|Open
+        en:
+        - 2.0
+        - 0.0
+      p:
+        tipo: modulo
+        nombre: ?|?
+        en:
+        - 2.0
+        - 1.4
+        resalta: true
+    llamadas:
+    - de: c
+      a: a
+      texto: fallan muchas|many fail
+    - de: a
+      a: p
+      texto: pasa un rato|a while passes
+    - de: p
+      a: c
+      texto: van bien|they work
+      por:
+      - - 0.0
+        - 1.4
+opciones:
+- texto:
+    es: Apagado para siempre
+    en: Off forever
+  porque:
+    es: Se recupera solo.
+    en: It recovers by itself.
+- texto:
+    es: 'Probando: deja pasar unas pocas'
+    en: 'Half-open: it lets a few through'
+  correcta: true
+  porque:
+    es: Según cómo vayan, se cierra o se abre.
+    en: Depending on how they go, it closes or opens.
+- texto:
+    es: Lleno
+    en: Full
+  porque:
+    es: No guarda nada.
+    en: It keeps nothing.
+- texto:
+    es: Cerrado del todo, para todas
+    en: Fully closed, for all
+  porque:
+    es: Antes prueba con pocas.
+    en: It tries a few first.
+pistas:
+- es: Antes de fiarse, hace una prueba.
+  en: Before trusting, it runs a trial.
+explicacion:
+  es: Si dejara pasar todas de golpe, podría volver a tirarlo.
+  en: If it let them all through at once, it might bring it down again.

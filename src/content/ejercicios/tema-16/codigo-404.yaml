@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- codigo-de-respuesta
+enunciado:
+  es: Un servicio contesta **404**. ¿Qué dice?
+  en: A service answers **404**. What does it say?
+opciones:
+- texto:
+    es: Que todo ha ido bien
+    en: All went well
+  porque:
+    es: Eso sería un 2, como 200.
+    en: That would be a 2, such as 200.
+- texto:
+    es: Que lo que pides no existe
+    en: What you ask for does not exist
+  correcta: true
+  porque:
+    es: El problema está en la petición.
+    en: The problem is in the request.
+- texto:
+    es: Que tardará 404 milisegundos
+    en: It will take 404 milliseconds
+  porque:
+    es: No es un tiempo.
+    en: It is not a time.
+- texto:
+    es: Que el servicio está roto
+    en: The service is broken
+  porque:
+    es: Eso sería un 5, como 500.
+    en: That would be a 5, such as 500.
+pistas:
+- es: Empieza por 4.
+  en: It starts with 4.
+explicacion:
+  es: Repetir la misma petición dará lo mismo.
+  en: Repeating the same request will give the same.

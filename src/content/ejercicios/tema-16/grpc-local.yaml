@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- grpc
+- latencia-de-la-red
+enunciado:
+  es: Con el código generado de gRPC, un programador escribe `rutas.calcular(id)` dentro de un bucle de
+    500 vueltas. Cada llamada tarda 4 ms. ¿Qué ha olvidado?
+  en: With the code gRPC generates, a programmer writes `routes.calculate(id)` inside a loop of 500 turns.
+    Each call takes 4 ms. What was forgotten?
+opciones:
+- texto:
+    es: 'Que parece un método, pero cruza la red: son 2 segundos'
+    en: 'That it looks like a method but crosses the network: it is 2 seconds'
+  correcta: true
+  porque:
+    es: Mejor una llamada con los 500 identificadores.
+    en: Better one call with the 500 identifiers.
+- texto:
+    es: Que gRPC solo permite una llamada por programa y minuto
+    en: That gRPC only allows one call per program per minute
+  porque:
+    es: No hay tal límite.
+    en: There is no such limit.
+- texto:
+    es: 'Nada: el código generado se ejecuta en el mismo programa'
+    en: 'Nothing: the generated code runs in the same program'
+  porque:
+    es: Solo la parte que envía.
+    en: Only the sending part.
+- texto:
+    es: Que el bucle debería estar escrito en el archivo `.proto`
+    en: That the loop should be written in the `.proto` file
+  porque:
+    es: Ahí solo va el contrato.
+    en: Only the contract goes there.
+pistas:
+- es: Multiplica.
+  en: Multiply.
+explicacion:
+  es: Que sea cómodo de escribir no lo hace barato.
+  en: Being easy to write does not make it cheap.

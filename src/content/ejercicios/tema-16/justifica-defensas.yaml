@@ -1,0 +1,68 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- tiempo-limite
+- cortacircuitos
+- plan-de-reserva
+- compartimentos
+enunciado:
+  es: En una web de recetas, cada receta enseña también el precio de los ingredientes, que se pide a un
+    supermercado. Esta mañana el supermercado tardaba 25 segundos, y no se podía ver ninguna receta. Propón
+    al menos dos defensas, explica qué hace cada una y qué vería la gente.
+  en: On a recipe website, each recipe also shows the price of the ingredients, requested from a supermarket.
+    This morning the supermarket took 25 seconds, and no recipe could be seen. Propose at least two defences,
+    explain what each does and what people would see.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 70
+  max: 140
+criterios:
+- es: Propone un tiempo límite corto
+  en: It proposes a short timeout
+- es: Propone otra defensa y explica qué hace
+  en: It proposes another defence and explains what it does
+- es: Dice qué vería la gente sin el precio
+  en: It says what people would see without the price
+- es: Relaciona las defensas con lo que pasó
+  en: It links the defences with what happened
+ejemplo:
+  es: 'Lo que falló es que las recetas esperaban a algo que no es imprescindible. Los precios tardaban,
+    las esperas se acumularon y la web se quedó sin sitio.
+
+
+    Primero, un tiempo límite de un segundo. Si el supermercado no contesta, se sigue sin él.
+
+
+    Segundo, un cortacircuitos. Cuando fallen muchas, dejará de llamar durante un minuto. Así nadie espera
+    ni ese segundo, y el supermercado se puede recuperar.
+
+
+    Y un plan de reserva: enseñar el precio de ayer, con la fecha, o esconder el hueco si no lo tenemos.
+
+
+    La gente vería la receta como siempre. Como mucho, leería "precio de ayer". Nunca pondría un cero,
+    porque parecería que los ingredientes son gratis.'
+  en: 'What failed is that recipes were waiting for something that is not essential. Prices were slow,
+    waits piled up and the website ran out of room.
+
+
+    First, a one-second timeout. If the supermarket does not answer, we go on without it.
+
+
+    Second, a circuit breaker. When many fail, it will stop calling for a minute. That way nobody waits
+    even that second, and the supermarket can recover.
+
+
+    And a backup plan: showing yesterday''s price, with the date, or hiding the slot if we do not have
+    it.
+
+
+    People would see the recipe as usual. At most, they would read "yesterday''s price". I would never
+    put a zero, because it would look as if the ingredients were free.'
+pistas:
+- es: ¿Es imprescindible el precio para ver una receta?
+  en: Is the price essential for seeing a recipe?
+explicacion:
+  es: Lo que no es imprescindible no debería poder pararlo todo.
+  en: What is not essential should not be able to stop everything.

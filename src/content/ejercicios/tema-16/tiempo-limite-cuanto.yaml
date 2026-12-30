@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- tiempo-limite
+- caida-en-cadena
+enunciado:
+  es: Un servicio contesta en 200 ms el 99 % de las veces. Quien lo llama espera hasta 60 segundos. ¿Qué
+    límite es más razonable?
+  en: A service answers within 200 ms 99% of the time. Its caller waits up to 60 seconds. Which limit
+    is more reasonable?
+opciones:
+- texto:
+    es: 60 segundos, para no perder ninguna respuesta
+    en: 60 seconds, so as not to lose any answer
+  porque:
+    es: Las esperas se acumulan y tiran a quien llama.
+    en: Waits pile up and bring the caller down.
+- texto:
+    es: 200 ms justos
+    en: Exactly 200 ms
+  porque:
+    es: Cortaría 1 de cada 100 buenas.
+    en: It would cut off 1 in 100 good ones.
+- texto:
+    es: Sin límite
+    en: No limit
+  porque:
+    es: Es lo peor.
+    en: That is the worst.
+- texto:
+    es: 1 segundo
+    en: 1 second
+  correcta: true
+  porque:
+    es: Deja margen y suelta pronto lo que va mal.
+    en: It leaves a margin and soon lets go of what is going wrong.
+pistas:
+- es: Algo más que lo normal y mucho menos que la eternidad.
+  en: Somewhat more than normal and far less than forever.
+explicacion:
+  es: El límite se pone midiendo lo que tarda de verdad.
+  en: The limit is set by measuring how long it really takes.

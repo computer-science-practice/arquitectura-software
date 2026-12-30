@@ -1,0 +1,64 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- reintentar-bien
+- verbos-que-se-repiten
+- codigo-de-respuesta
+enunciado:
+  es: ¿Se reintenta?
+  en: Do you retry?
+grupos:
+- id: igu
+  nombre:
+    es: Sí, igual
+    en: Yes, as is
+- id: ley
+  nombre:
+    es: 'No: hay que leer o corregir antes'
+    en: 'No: read or correct first'
+- id: nun
+  nombre:
+    es: 'No: puede hacerse dos veces'
+    en: 'No: it may be done twice'
+elementos:
+- texto:
+    es: '`POST /transferencias` con número de operación, sin respuesta'
+    en: '`POST /transfers` with an operation number, no answer'
+  grupo: igu
+  porque:
+    es: El servicio lo reconocerá.
+    en: The service will recognise it.
+- texto:
+    es: '`PUT /perfil/4` con respuesta 409, por versión antigua'
+    en: '`PUT /profile/4` answering 409, old version'
+  grupo: ley
+  porque:
+    es: Hay que volver a leer.
+    en: It must be read again.
+- texto:
+    es: '`POST /transferencias` sin número de operación, sin respuesta'
+    en: '`POST /transfers` without an operation number, no answer'
+  grupo: nun
+  porque:
+    es: Quizá ya se hizo.
+    en: It may already be done.
+- texto:
+    es: '`POST /citas` con respuesta 400'
+    en: '`POST /appointments` answering 400'
+  grupo: ley
+  porque:
+    es: Los datos están mal.
+    en: The data is wrong.
+- texto:
+    es: '`PUT /perfil/4` con respuesta 503'
+    en: '`PUT /profile/4` answering 503'
+  grupo: igu
+  porque:
+    es: Pasajero y repetible.
+    en: Temporary and repeatable.
+pistas:
+- es: ¿Pasajero? ¿Repetible?
+  en: Temporary? Repeatable?
+explicacion:
+  es: El mismo verbo puede dar tres respuestas distintas.
+  en: The same verb can give three different answers.

@@ -1,0 +1,24 @@
+tipo: ordenar
+dificultad: baja
+conceptos:
+- cortacircuitos
+enunciado:
+  es: Ordena la historia de un cortacircuitos.
+  en: Put the story of a circuit breaker in order.
+pasos:
+- es: Está cerrado y las llamadas pasan
+  en: It is closed and calls go through
+- es: Muchas llamadas empiezan a fallar
+  en: Many calls start to fail
+- es: Se abre y corta
+  en: It opens and cuts
+- es: Pasa un rato y prueba con unas pocas
+  en: A while passes and it tries a few
+- es: Van bien y se cierra
+  en: They work and it closes
+pistas:
+- es: Empieza y acaba igual.
+  en: It starts and ends the same.
+explicacion:
+  es: Todo eso, sin que nadie toque nada.
+  en: All that without anyone touching anything.

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- verbos-que-se-repiten
+- recurso
+enunciado:
+  es: Una web tiene `GET /mensajes/9/borrar`. Un buscador que visita todos los enlaces deja a la gente
+    sin mensajes. ¿Qué está mal?
+  en: A website has `GET /messages/9/delete`. A search engine that visits every link leaves people without
+    messages. What is wrong?
+opciones:
+- texto:
+    es: Un `GET` cambia datos; debería ser `DELETE /mensajes/9`
+    en: A `GET` changes data; it should be `DELETE /messages/9`
+  correcta: true
+  porque:
+    es: Los programas dan por hecho que `GET` no hace daño.
+    en: Programs assume a `GET` does no harm.
+- texto:
+    es: El buscador no debería visitar enlaces
+    en: The search engine should not visit links
+  porque:
+    es: Es su trabajo.
+    en: That is its job.
+- texto:
+    es: Hay que pedir confirmación en la propia dirección, con `?seguro=si`
+    en: Confirmation must be asked for in the address itself, with `?sure=yes`
+  porque:
+    es: El buscador también lo visitaría.
+    en: The search engine would visit that too.
+- texto:
+    es: Falta un `s` al final de la dirección
+    en: The address is missing an `s` at the end
+  porque:
+    es: No es la ortografía.
+    en: It is not the spelling.
+pistas:
+- es: ¿Qué promete un `GET`?
+  en: What does a `GET` promise?
+explicacion:
+  es: Cumplir los verbos protege de programas que no conoces.
+  en: Honouring the verbs protects you from programs you do not know.

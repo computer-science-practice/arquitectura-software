@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- cortacircuitos
+enunciado:
+  es: Un cortacircuitos está **abierto**. ¿Qué pasa con las llamadas?
+  en: A circuit breaker is **open**. What happens to the calls?
+opciones:
+- texto:
+    es: Se hacen dos veces
+    en: They are made twice
+  porque:
+    es: No reintenta.
+    en: It does not retry.
+- texto:
+    es: Pasan todas
+    en: They all go through
+  porque:
+    es: Eso es cerrado.
+    en: That is closed.
+- texto:
+    es: Dan error al momento
+    en: They error at once
+  correcta: true
+  porque:
+    es: Abierto corta.
+    en: Open cuts.
+- texto:
+    es: Esperan en una cola
+    en: They wait in a queue
+  porque:
+    es: No las guarda.
+    en: It does not keep them.
+pistas:
+- es: Como el interruptor de casa cuando salta.
+  en: Like the breaker at home when it trips.
+explicacion:
+  es: Cerrado deja pasar; abierto corta.
+  en: Closed lets through; open cuts.

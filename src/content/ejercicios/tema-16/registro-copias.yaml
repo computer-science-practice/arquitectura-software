@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- encontrar-el-servicio
+enunciado:
+  es: Un registro de servicios guarda la dirección de cada copia. Una copia se queda sin luz y no avisa.
+    ¿Cómo sabe el registro que ya no está?
+  en: A service registry keeps each copy's address. One copy loses power without warning. How does the
+    registry know it is gone?
+opciones:
+- texto:
+    es: Deja de recibir su señal de "sigo aquí"
+    en: It stops getting its "still here" signal
+  correcta: true
+  porque:
+    es: Si no llega a tiempo, se quita de la lista.
+    en: If it does not arrive in time, it is taken off the list.
+- texto:
+    es: La copia se borra ella misma antes de apagarse
+    en: The copy removes itself before going off
+  porque:
+    es: Sin luz, no puede.
+    en: Without power, it cannot.
+- texto:
+    es: No lo sabe nunca, y hay que reiniciar el registro
+    en: It never knows, and the registry must be restarted
+  porque:
+    es: Para eso están las señales.
+    en: That is what the signals are for.
+- texto:
+    es: Los usuarios llaman por teléfono para decirlo
+    en: Users phone to say so
+  porque:
+    es: Tardaría demasiado.
+    en: It would take too long.
+pistas:
+- es: ¿Qué deja de hacer quien se ha ido?
+  en: What does someone who has left stop doing?
+explicacion:
+  es: 'Durante unos segundos aún se la puede llamar: por eso hace falta el tiempo límite.'
+  en: 'For a few seconds it may still be called: that is why the timeout is needed.'

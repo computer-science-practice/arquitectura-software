@@ -1,0 +1,20 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- reintentar-bien
+enunciado:
+  es: Un programa espera 1 segundo antes del primer reintento y el doble cada vez. Hace 4 reintentos.
+    ¿Cuántos segundos ha esperado en total?
+  en: A program waits 1 second before the first retry and twice as long each time. It makes 4 retries.
+    How many seconds has it waited in total?
+respuestas:
+  es:
+  - '15'
+  en:
+  - '15'
+pistas:
+- es: 1, 2, 4…
+  en: 1, 2, 4…
+explicacion:
+  es: 1 + 2 + 4 + 8 = 15. Cada vez da más tiempo al otro para recuperarse.
+  en: 1 + 2 + 4 + 8 = 15. Each time it gives the other more time to recover.

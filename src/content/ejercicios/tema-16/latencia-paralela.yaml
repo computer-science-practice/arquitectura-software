@@ -1,0 +1,21 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- plan-de-reserva
+- tiempo-limite
+enunciado:
+  es: Una pantalla pide a la vez a tres servicios. Tardan 100, 150 y (hoy) 5000 ms. El límite de cada
+    llamada es 800 ms y el tercero tiene plan de reserva inmediato. ¿Cuántos ms tarda la pantalla?
+  en: A screen requests three services at once. They take 100, 150 and (today) 5000 ms. The limit of each
+    call is 800 ms and the third has an immediate backup plan. How many ms does the screen take?
+respuestas:
+  es:
+  - '800'
+  en:
+  - '800'
+pistas:
+- es: A la vez manda la que más tarda, hasta el límite.
+  en: At once, the slowest rules, up to the limit.
+explicacion:
+  es: Espera al tercero hasta los 800 ms y pone el dato de reserva.
+  en: It waits for the third until 800 ms and uses the backup data.

@@ -1,0 +1,59 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- cambio-compatible
+- version-de-la-api
+enunciado:
+  es: ¿Se publica en la misma versión o hace falta una nueva?
+  en: Is it released in the same version or is a new one needed?
+grupos:
+- id: mis
+  nombre:
+    es: La misma
+    en: The same
+- id: nue
+  nombre:
+    es: Una nueva
+    en: A new one
+elementos:
+- texto:
+    es: Se añade `GET /museos/3/horario`
+    en: '`GET /museums/3/hours` is added'
+  grupo: mis
+  porque:
+    es: Es una dirección más.
+    en: It is one more address.
+- texto:
+    es: Va el doble de rápido
+    en: It is twice as fast
+  grupo: mis
+  porque:
+    es: El contrato no cambia.
+    en: The contract does not change.
+- texto:
+    es: '`nombre` se parte en `nombre` y `apellidos`'
+    en: '`name` is split into `first` and `last`'
+  grupo: nue
+  porque:
+    es: Lo de antes cambia de significado.
+    en: What was there changes meaning.
+- texto:
+    es: Un dato que era obligatorio pasa a ser opcional
+    en: Data that was mandatory becomes optional
+  grupo: mis
+  porque:
+    es: Quien lo manda sigue bien.
+    en: Those who send it are still fine.
+- texto:
+    es: '`correo` pasa a ser obligatorio al darse de alta'
+    en: '`email` becomes mandatory on signing up'
+  grupo: nue
+  porque:
+    es: Quien no lo manda fallará.
+    en: Those not sending it will fail.
+pistas:
+- es: Piensa en un programa que no se toca en un año.
+  en: Think of a program nobody touches for a year.
+explicacion:
+  es: Pedir menos es compatible; pedir más, no.
+  en: Asking for less is compatible; asking for more is not.

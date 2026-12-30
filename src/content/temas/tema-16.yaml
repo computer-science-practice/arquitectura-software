@@ -1,0 +1,17 @@
+# Tema 16. Llamadas directas: REST, gRPC y qué hacer si algo falla.
+
+# Cuántos ejercicios de cada nivel se sortean en la página de práctica.
+practica:
+  baja: 3
+  media: 4
+  alta: 3
+
+# Examen: preguntas de cada nivel del tema y de repaso de temas anteriores.
+examen:
+  baja: 2
+  media: 4
+  alta: 2
+  anteriores: 2
+
+# De los de justificar por escrito, que no entran en los exámenes.
+escribir: { baja: 1, media: 1, alta: 1 }

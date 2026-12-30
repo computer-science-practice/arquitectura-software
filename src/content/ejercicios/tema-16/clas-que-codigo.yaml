@@ -1,0 +1,59 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- codigo-de-respuesta
+enunciado:
+  es: Un servicio de alquiler de bicis. ¿Qué código da?
+  en: A bike rental service. Which code does it give?
+grupos:
+- id: c201
+  nombre:
+    es: '201'
+    en: '201'
+- id: c400
+  nombre:
+    es: '400'
+    en: '400'
+- id: c404
+  nombre:
+    es: '404'
+    en: '404'
+- id: c503
+  nombre:
+    es: '503'
+    en: '503'
+elementos:
+- texto:
+    es: La fecha llega como "mañana por la tarde"
+    en: The date arrives as "tomorrow afternoon"
+  grupo: c400
+  porque:
+    es: No se entiende.
+    en: It cannot be understood.
+- texto:
+    es: El servicio se está reiniciando
+    en: The service is restarting
+  grupo: c503
+  porque:
+    es: Vuelve en un momento.
+    en: It will be back in a moment.
+- texto:
+    es: Se pide la bici 9999, que no existe
+    en: Bike 9999, which does not exist, is requested
+  grupo: c404
+  porque:
+    es: No existe.
+    en: It does not exist.
+- texto:
+    es: Se crea el alquiler
+    en: The rental is created
+  grupo: c201
+  porque:
+    es: Creado.
+    en: Created.
+pistas:
+- es: Creado, mal escrito, no existe o espera un poco.
+  en: Created, badly written, does not exist or wait a bit.
+explicacion:
+  es: Con el código bueno, quien llama sabe qué hacer.
+  en: With the right code, the caller knows what to do.

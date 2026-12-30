@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- codigo-de-respuesta
+- reintentar-bien
+- version-del-agregado
+enunciado:
+  es: Un servicio contesta 409 porque **otra persona cambió la ficha antes** (número de versión). ¿Qué
+    hace quien llama?
+  en: A service answers 409 because **someone else changed the record first** (version number). What does
+    the caller do?
+opciones:
+- texto:
+    es: Abrir el cortacircuitos
+    en: Open the circuit breaker
+  porque:
+    es: El servicio va bien.
+    en: The service is fine.
+- texto:
+    es: Leer la ficha otra vez y decidir con lo nuevo
+    en: Read the record again and decide with the new data
+  correcta: true
+  porque:
+    es: Repetir igual daría otro 409.
+    en: Repeating as is would give another 409.
+- texto:
+    es: Repetir la misma petición tres veces, cada vez más tarde
+    en: Repeat the same request three times, later each time
+  porque:
+    es: La versión seguirá siendo vieja.
+    en: The version will still be old.
+- texto:
+    es: Mandarla sin número de versión
+    en: Send it without a version number
+  porque:
+    es: Pisaría el cambio del otro.
+    en: It would overwrite the other's change.
+pistas:
+- es: ¿Qué ha cambiado desde que leyó?
+  en: What has changed since it read?
+explicacion:
+  es: '"Repetir igual" y "volver a empezar" son cosas distintas.'
+  en: '"Repeating as is" and "starting again" are different things.'

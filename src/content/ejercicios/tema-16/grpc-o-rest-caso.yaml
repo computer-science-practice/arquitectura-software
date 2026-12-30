@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- rest-o-grpc
+enunciado:
+  es: Dos servicios de la misma casa se llaman 9000 veces por segundo con mensajes pequeños. Nadie más
+    los usa y los dos equipos conocen gRPC. ¿Qué eliges?
+  en: Two in-house services call each other 9000 times a second with small messages. Nobody else uses
+    them and both teams know gRPC. What do you choose?
+opciones:
+- texto:
+    es: Un archivo compartido cada noche
+    en: A shared file every night
+  porque:
+    es: No sirve para 9000 por segundo.
+    en: It will not do for 9000 a second.
+- texto:
+    es: gRPC
+    en: gRPC
+  correcta: true
+  porque:
+    es: Muchas llamadas, datos pequeños y todo en casa.
+    en: Many calls, small data and all in-house.
+- texto:
+    es: REST con XML
+    en: REST with XML
+  porque:
+    es: Más texto en cada llamada.
+    en: More text in each call.
+- texto:
+    es: REST, porque gRPC no usa la red
+    en: REST, because gRPC does not use the network
+  porque:
+    es: La usa como todos.
+    en: It uses it like everyone.
+pistas:
+- es: ¿Quién lo va a leer y cuántas veces?
+  en: Who will read it and how many times?
+explicacion:
+  es: 'Con 9 llamadas por minuto, daría igual: ganaría lo que ya se usa.'
+  en: 'With 9 calls a minute it would not matter: whatever is already used would win.'

@@ -1,0 +1,28 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- tiempo-limite
+- plan-de-reserva
+- cortacircuitos
+enunciado:
+  es: Un servicio no tiene ninguna defensa. Ordena por dónde empezarías, de lo que primero hace falta
+    a lo que se apoya en lo anterior.
+  en: A service has no defences. Put in order where you would start, from what is needed first to what
+    relies on it.
+pasos:
+- es: Medir cuánto tarda la llamada normalmente
+  en: Measure how long the call normally takes
+- es: Poner un tiempo límite según esa medida
+  en: Set a timeout based on that measure
+- es: Decidir qué se enseña cuando vence
+  en: Decide what is shown when it expires
+- es: Contar los fallos y poner un cortacircuitos
+  en: Count the failures and add a circuit breaker
+- es: Probarlo apagando el otro servicio a propósito
+  en: Test it by switching off the other service on purpose
+pistas:
+- es: Sin tiempo límite, el cortacircuitos no se entera de los lentos.
+  en: Without a timeout, the circuit breaker does not notice the slow ones.
+explicacion:
+  es: Una defensa que no se ha probado no se sabe si funciona.
+  en: A defence that has not been tested may not work.

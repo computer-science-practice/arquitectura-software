@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- plan-de-reserva
+enunciado:
+  es: ¿Es un buen plan de reserva?
+  en: Is it a good backup plan?
+grupos:
+- id: si
+  nombre:
+    es: Bueno
+    en: Good
+- id: 'no'
+  nombre:
+    es: Malo
+    en: Bad
+elementos:
+- texto:
+    es: Guardar la petición y hacerla después, avisando
+    en: Storing the request and doing it later, telling the person
+  grupo: si
+  porque:
+    es: Es verdad y se cumple.
+    en: It is true and gets done.
+- texto:
+    es: Enseñar el tiempo de hace una hora, diciendo la hora
+    en: Showing the weather from an hour ago, stating the time
+  grupo: si
+  porque:
+    es: Es útil y no engaña.
+    en: It is useful and honest.
+- texto:
+    es: Dar por pagado un pedido si el banco no contesta
+    en: Taking an order as paid if the bank does not answer
+  grupo: 'no'
+  porque:
+    es: Inventa un cobro.
+    en: It makes up a charge.
+- texto:
+    es: Decir "no tienes alergias" si el historial no contesta
+    en: Saying "you have no allergies" if the records do not answer
+  grupo: 'no'
+  porque:
+    es: Es peligroso.
+    en: It is dangerous.
+- texto:
+    es: Esconder el hueco de los anuncios
+    en: Hiding the advert slot
+  grupo: si
+  porque:
+    es: Nadie los echa de menos.
+    en: Nobody misses them.
+pistas:
+- es: ¿Sigue siendo verdad lo que se enseña?
+  en: Is what is shown still true?
+explicacion:
+  es: Mejor decir "no lo sé" que inventar.
+  en: Better to say "I don't know" than to make it up.

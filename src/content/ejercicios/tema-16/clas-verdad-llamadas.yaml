@@ -1,0 +1,60 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- grpc
+- cortacircuitos
+- verbos-que-se-repiten
+enunciado:
+  es: ¿Es cierto?
+  en: Is it true?
+grupos:
+- id: cie
+  nombre:
+    es: Cierto
+    en: 'True'
+- id: fal
+  nombre:
+    es: Falso
+    en: 'False'
+elementos:
+- texto:
+    es: Con gRPC ya no hace falta tiempo límite
+    en: With gRPC no timeout is needed any more
+  grupo: fal
+  porque:
+    es: Sigue siendo la red.
+    en: It is still the network.
+- texto:
+    es: Más reintentos hacen siempre más fiable el sistema
+    en: More retries always make the system more reliable
+  grupo: fal
+  porque:
+    es: Pueden hundirlo.
+    en: They can sink it.
+- texto:
+    es: Dos versiones de un contrato pueden estar en marcha a la vez
+    en: Two versions of a contract can run at once
+  grupo: cie
+  porque:
+    es: Hasta que nadie use la vieja.
+    en: Until nobody uses the old one.
+- texto:
+    es: Un cortacircuitos arregla el servicio que falla
+    en: A circuit breaker fixes the failing service
+  grupo: fal
+  porque:
+    es: Solo le da un respiro.
+    en: It only gives it a break.
+- texto:
+    es: Borrar dos veces el mismo recurso lo deja igual que borrarlo una
+    en: Deleting the same resource twice leaves it as deleting it once
+  grupo: cie
+  porque:
+    es: Aunque la segunda conteste 404.
+    en: Even if the second answers 404.
+pistas:
+- es: Desconfía de "ya no hace falta" y de "siempre".
+  en: Be wary of "no longer needed" and "always".
+explicacion:
+  es: Que la respuesta cambie no quiere decir que cambie el resultado.
+  en: A different answer does not mean a different result.

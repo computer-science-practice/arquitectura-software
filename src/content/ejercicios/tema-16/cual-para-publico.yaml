@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- rest-o-grpc
+enunciado:
+  es: Una estación meteorológica abre sus datos a cualquiera, también a páginas web. ¿Qué elige?
+  en: A weather station opens its data to anyone, web pages included. What does it choose?
+opciones:
+- texto:
+    es: Leer su base de datos
+    en: Reading its database
+  porque:
+    es: Ataría a todos a sus tablas.
+    en: It would tie everyone to its tables.
+- texto:
+    es: gRPC
+    en: gRPC
+  porque:
+    es: Es menos cómodo desde un navegador.
+    en: It is less convenient from a browser.
+- texto:
+    es: REST
+    en: REST
+  correcta: true
+  porque:
+    es: Lo entiende cualquiera.
+    en: Anyone understands it.
+- texto:
+    es: Un archivo por correo
+    en: A file by email
+  porque:
+    es: No sirve para una web.
+    en: It does not work for a website.
+pistas:
+- es: Piensa en lo que ya sabe hacer un navegador.
+  en: Think of what a browser can already do.
+explicacion:
+  es: gRPC va mejor entre servicios de la casa.
+  en: gRPC does better between in-house services.

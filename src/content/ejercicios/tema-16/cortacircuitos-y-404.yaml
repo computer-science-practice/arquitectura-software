@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- cortacircuitos
+- codigo-de-respuesta
+enunciado:
+  es: Un cortacircuitos cuenta como fallo cualquier respuesta que no empiece por 2. Un robot pide miles
+    de productos que no existen, y la tienda entera deja de enseñar productos. ¿Qué se corrige?
+  en: A circuit breaker counts as a failure any answer that does not start with 2. A robot requests thousands
+    of products that do not exist, and the whole shop stops showing products. What is corrected?
+opciones:
+- texto:
+    es: Que el cortacircuitos se abra más tarde, con el doble de fallos
+    en: Opening the circuit breaker later, at twice the failures
+  porque:
+    es: El robot llegaría igual.
+    en: The robot would still get there.
+- texto:
+    es: Que el servicio conteste 200 a lo que no existe
+    en: Having the service answer 200 for what does not exist
+  porque:
+    es: Sería mentir.
+    en: That would be lying.
+- texto:
+    es: Quitarlo
+    en: Removing it
+  porque:
+    es: Se pierde la defensa.
+    en: The defence is lost.
+- texto:
+    es: Que solo cuenten los 5 y los que no contestan a tiempo
+    en: Counting only the 5s and those not answering in time
+  correcta: true
+  porque:
+    es: Un 404 dice que el servicio funciona.
+    en: A 404 says the service works.
+pistas:
+- es: ¿Está mal el servicio cuando contesta 404?
+  en: Is the service in trouble when it answers 404?
+explicacion:
+  es: El cortacircuitos mide la salud del servicio, no la de las peticiones.
+  en: The circuit breaker measures the service's health, not the requests'.

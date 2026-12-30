@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- caida-en-cadena
+- llamada-que-espera
+- eventos-donde-hacen-falta
+enunciado:
+  es: Al terminar un curso se llama a Diplomas, que tarda 8 segundos en hacer el PDF y falla a menudo.
+    Ya tiene tiempo límite, reintentos y cortacircuitos, y la gente sigue sin diploma. ¿Cuál es el cambio
+    de fondo?
+  en: On finishing a course, Diplomas is called; it takes 8 seconds to make the PDF and often fails. It
+    already has a timeout, retries and a circuit breaker, and people still have no diploma. What is the
+    underlying change?
+opciones:
+- texto:
+    es: Poner más reintentos
+    en: Adding more retries
+  porque:
+    es: Más carga para quien ya va mal.
+    en: More load for one already in trouble.
+- texto:
+    es: Dejar un mensaje y no esperar
+    en: Leaving a message and not waiting
+  correcta: true
+  porque:
+    es: Nadie necesita el PDF en ese segundo.
+    en: Nobody needs the PDF that very second.
+- texto:
+    es: Pasar de REST a gRPC
+    en: Moving from REST to gRPC
+  porque:
+    es: El PDF tardaría lo mismo.
+    en: The PDF would take just as long.
+- texto:
+    es: Subir el tiempo límite a 60 segundos
+    en: Raising the timeout to 60 seconds
+  porque:
+    es: La gente esperaría un minuto.
+    en: People would wait a minute.
+pistas:
+- es: ¿Hace falta la respuesta para seguir?
+  en: Is the answer needed to go on?
+explicacion:
+  es: La mejor defensa de una llamada es no hacerla.
+  en: The best defence for a call is not making it.

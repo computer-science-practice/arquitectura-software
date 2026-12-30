@@ -1,0 +1,20 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- compartimentos
+enunciado:
+  es: Un servicio atiende 120 peticiones a la vez. Reserva 30 sitios para Banco, 20 para Correo y el resto,
+    para lecturas. Banco y Correo se quedan colgados. ¿Cuántas lecturas puede atender a la vez?
+  en: A service handles 120 requests at once. It sets aside 30 slots for Bank, 20 for Email and the rest
+    for reads. Bank and Email hang. How many reads can it handle at once?
+respuestas:
+  es:
+  - '70'
+  en:
+  - '70'
+pistas:
+- es: Resta los dos compartimentos inundados.
+  en: Subtract the two flooded compartments.
+explicacion:
+  es: 120 - 30 - 20 = 70. Sin compartimentos serían 0.
+  en: 120 - 30 - 20 = 70. Without compartments it would be 0.

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- cortacircuitos
+- plan-de-reserva
+enunciado:
+  es: El cortacircuitos de Precios está abierto. La tienda contesta al momento "error 500" en todas las
+    páginas. ¿Ha servido?
+  en: The Prices circuit breaker is open. The shop answers "error 500" at once on every page. Has it worked?
+opciones:
+- texto:
+    es: 'No: un cortacircuitos abierto debería dejar pasar'
+    en: 'No: an open circuit breaker should let calls through'
+  porque:
+    es: Abierto corta.
+    en: Open cuts.
+- texto:
+    es: 'No: habría que quitarlo para que la gente vuelva a esperar'
+    en: 'No: it should be removed so people wait again'
+  porque:
+    es: Volvería la caída en cadena.
+    en: The cascading failure would return.
+- texto:
+    es: 'Sí, del todo: las personas no esperan'
+    en: 'Yes, fully: people do not wait'
+  porque:
+    es: Tampoco compran.
+    en: They do not buy either.
+- texto:
+    es: 'A medias: falta un plan de reserva'
+    en: 'Halfway: a backup plan is missing'
+  correcta: true
+  porque:
+    es: Podría enseñar los precios de hace un rato.
+    en: It could show the prices from a while ago.
+pistas:
+- es: ¿Quién está protegido y quién no?
+  en: Who is protected and who is not?
+explicacion:
+  es: Fallar rápido es bueno para las máquinas; a las personas hay que darles algo.
+  en: Failing fast is good for machines; people need to be given something.

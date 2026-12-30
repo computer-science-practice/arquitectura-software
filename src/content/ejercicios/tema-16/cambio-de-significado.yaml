@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- cambio-compatible
+enunciado:
+  es: '`duracion` estaba en minutos y pasa a estar en segundos. El nombre y el tipo no cambian. ¿Es compatible?'
+  en: '`duration` was in minutes and becomes seconds. The name and type do not change. Is it compatible?'
+opciones:
+- texto:
+    es: No, porque los segundos no caben en un entero
+    en: No, because seconds do not fit in an integer
+  porque:
+    es: Caben.
+    en: They do.
+- texto:
+    es: Sí, si se avisa por correo
+    en: Yes, if people are told by email
+  porque:
+    es: Los programas no leen el correo.
+    en: Programs do not read email.
+- texto:
+    es: 'Sí: sigue siendo un número con el mismo nombre'
+    en: 'Yes: it is still a number with the same name'
+  porque:
+    es: 'Es el peor cambio: no da error.'
+    en: 'It is the worst change: it gives no error.'
+- texto:
+    es: 'No: los demás leerán 60 veces más'
+    en: 'No: the others will read 60 times more'
+  correcta: true
+  porque:
+    es: Cambia el significado, y nadie avisa.
+    en: The meaning changes, and nobody warns.
+pistas:
+- es: Un programa de ayer lee "90". ¿Qué entiende?
+  en: Yesterday's program reads "90". What does it understand?
+explicacion:
+  es: Mejor un campo nuevo, `duracionSegundos`, y dejar el otro.
+  en: Better a new field, `durationSeconds`, leaving the other.

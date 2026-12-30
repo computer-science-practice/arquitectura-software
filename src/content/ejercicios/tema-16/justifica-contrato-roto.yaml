@@ -1,0 +1,82 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- cambio-compatible
+- version-de-la-api
+- contrato-de-la-api
+enunciado:
+  es: 'Tu servicio de direcciones lo usan 14 programas de otros equipos. Hoy contesta `{ "direccion":
+    "Calle Mayor 3, 28001 Madrid" }`. El negocio necesita la calle, el código postal y la ciudad por separado.
+    Un compañero propone cambiar el campo `direccion` por un objeto con las tres partes "y avisar por
+    correo". Propón un plan: qué cambias primero, si hace falta una versión nueva, cómo sabes que puedes
+    quitar lo viejo y qué se paga mientras tanto.'
+  en: 'Your addresses service is used by 14 programs from other teams. Today it answers `{ "address":
+    "Calle Mayor 3, 28001 Madrid" }`. The business needs the street, the postcode and the city separately.
+    A colleague proposes changing the `address` field to an object with the three parts "and sending an
+    email". Propose a plan: what you change first, whether a new version is needed, how you know you can
+    remove the old and what is paid meanwhile.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 120
+  max: 220
+criterios:
+- es: Explica por qué la propuesta rompe a los 14
+  en: It explains why the proposal breaks the 14
+- es: 'Empieza por un cambio compatible: añadir campos'
+  en: 'It starts with a compatible change: adding fields'
+- es: Dice cuándo haría falta una versión nueva, o por qué no
+  en: It says when a new version would be needed, or why not
+- es: Mide quién usa lo viejo antes de quitarlo
+  en: It measures who uses the old before removing it
+- es: Reconoce el coste de mantener las dos formas
+  en: It admits the cost of keeping both forms
+ejemplo:
+  es: 'La propuesta rompe a los 14 a la vez. Esperan un texto y recibirían un objeto. Un correo no arregla
+    sus programas, y no todos pueden cambiarlos el mismo día.
+
+
+    Empezaría por añadir, sin quitar nada: `calle`, `codigoPostal` y `ciudad`, junto a `direccion`, que
+    sigue igual. Es compatible, siempre que cada programa no haga caso de lo que no conoce. Antes lo probaría
+    con los 14 en el entorno de pruebas.
+
+
+    No haría una versión nueva todavía. Lo nuevo cabe al lado de lo viejo, y dos versiones serían más
+    trabajo. Solo la haría si algún día quitamos `direccion`.
+
+
+    Después avisaría a los equipos, con una fecha a seis meses, y marcaría `direccion` como antigua en
+    el contrato. Para saber quién la usa no basta con mirar las respuestas, porque van todos los campos.
+    Pediría que cada programa se identifique al llamar y preguntaría a cada equipo cuándo ha dejado de
+    leerla. Con la lista a cero, la quitaría en una versión 2, y apagaría la 1 cuando no reciba llamadas.
+
+
+    Mientras tanto se paga un poco: hay que rellenar los dos formatos y probar que dicen lo mismo. Es
+    mucho menos que 14 programas rotos.'
+  en: 'The proposal breaks all 14 at once. They expect a text and would get an object. An email does not
+    fix their programs, and they cannot all change them the same day.
+
+
+    I would start by adding, without removing anything: `street`, `postcode` and `city`, next to `address`,
+    which stays the same. It is compatible, as long as each program ignores what it does not know. I would
+    try it with the 14 in the test environment first.
+
+
+    I would not make a new version yet. The new fits next to the old, and two versions would be more work.
+    I would only make one if we remove `address` some day.
+
+
+    Then I would tell the teams, with a date six months away, and mark `address` as old in the contract.
+    To know who uses it, looking at the answers is not enough, because every field goes out. I would ask
+    each program to identify itself when calling and ask each team when it has stopped reading it. With
+    the list at zero, I would remove it in a version 2, and switch off 1 when it gets no calls.
+
+
+    Meanwhile a little is paid: both formats must be filled in and tested to say the same. It is far less
+    than 14 broken programs.'
+pistas:
+- es: ¿Se puede añadir sin quitar?
+  en: Can you add without removing?
+explicacion:
+  es: Primero ampliar, después mudarse y al final recortar.
+  en: First expand, then move, and trim at the end.

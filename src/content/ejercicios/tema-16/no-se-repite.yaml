@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- verbos-que-se-repiten
+enunciado:
+  es: ¿Qué verbo **no** se puede repetir sin prepararlo antes?
+  en: Which verb can **not** be repeated without preparation?
+opciones:
+- texto:
+    es: '`POST`'
+    en: '`POST`'
+  correcta: true
+  porque:
+    es: Dos veces pueden ser dos pedidos.
+    en: Twice may be two orders.
+- texto:
+    es: '`DELETE`'
+    en: '`DELETE`'
+  porque:
+    es: Sigue borrado.
+    en: It stays deleted.
+- texto:
+    es: '`PUT`'
+    en: '`PUT`'
+  porque:
+    es: Queda igual.
+    en: It ends up the same.
+- texto:
+    es: '`GET`'
+    en: '`GET`'
+  porque:
+    es: Leer dos veces no cambia nada.
+    en: Reading twice changes nothing.
+pistas:
+- es: ¿Cuál crea cosas nuevas?
+  en: Which one creates new things?
+explicacion:
+  es: Con un número de operación se puede arreglar.
+  en: An operation number can fix it.

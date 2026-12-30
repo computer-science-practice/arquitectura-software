@@ -1,0 +1,26 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- reintentar-bien
+enunciado:
+  es: ¿Cuántas veces se llega a llamar a `servicio.pedir()` si contesta siempre 503?
+  en: How many times is `service.request()` called if it always answers 503?
+figura:
+  java:
+    es: "class Cliente {\n    int llamar(Servicio servicio) {\n        int codigo = servicio.pedir();\n\
+      \        int intentos = 1;\n        while (codigo >= 500 && intentos < 3) {\n            codigo\
+      \ = servicio.pedir();\n            intentos++;\n        }\n        return codigo;\n    }\n}"
+    en: "class Client {\n    int call(Service service) {\n        int code = service.request();\n    \
+      \    int attempts = 1;\n        while (code >= 500 && attempts < 3) {\n            code = service.request();\n\
+      \            attempts++;\n        }\n        return code;\n    }\n}"
+respuestas:
+  es:
+  - '3'
+  en:
+  - '3'
+pistas:
+- es: Una antes del bucle y las de dentro.
+  en: One before the loop and those inside.
+explicacion:
+  es: Una y dos más. Con un 404 sería solo una. Le falta esperar entre intentos.
+  en: One plus two more. With a 404 it would be just one. It lacks a wait between attempts.

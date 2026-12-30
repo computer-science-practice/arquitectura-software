@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- verbos-que-se-repiten
+- operacion-repetible
+enunciado:
+  es: Al crear un pedido, la aplicación elige ella misma un identificador único. ¿Qué diseño permite reintentar
+    sin crear dos?
+  en: When creating an order, the app itself chooses a unique identifier. Which design allows retrying
+    without creating two?
+opciones:
+- texto:
+    es: '`POST /pedidos` y que el servicio invente el identificador'
+    en: '`POST /orders`, with the service inventing the identifier'
+  porque:
+    es: Cada intento crea otro.
+    en: Each attempt creates another.
+- texto:
+    es: '`PUT /pedidos/{identificador}` con el pedido dentro'
+    en: '`PUT /orders/{identifier}` with the order inside'
+  correcta: true
+  porque:
+    es: Repetirlo deja el mismo pedido.
+    en: Repeating it leaves the same order.
+- texto:
+    es: '`GET /pedidos/crear`'
+    en: '`GET /orders/create`'
+  porque:
+    es: Un `GET` no debe cambiar nada.
+    en: A `GET` must not change anything.
+- texto:
+    es: '`DELETE` y después `POST`'
+    en: '`DELETE` and then `POST`'
+  porque:
+    es: Entre los dos puede fallar algo.
+    en: Something may fail in between.
+pistas:
+- es: ¿Qué verbo dice "deja esto así"?
+  en: Which verb says "leave this so"?
+explicacion:
+  es: Con `POST` también se puede, si el servicio apunta un número de operación.
+  en: It can be done with `POST` too, if the service notes an operation number.

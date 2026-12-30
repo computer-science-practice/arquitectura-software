@@ -1,0 +1,59 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- cambio-compatible
+- grpc
+enunciado:
+  es: ¿Es compatible?
+  en: Is it compatible?
+grupos:
+- id: si
+  nombre:
+    es: Compatible
+    en: Compatible
+- id: 'no'
+  nombre:
+    es: Rompe
+    en: Breaks
+elementos:
+- texto:
+    es: Un campo nuevo en la petición, opcional y con valor por defecto
+    en: A new field in the request, optional and with a default
+  grupo: si
+  porque:
+    es: Quien no lo manda sigue igual.
+    en: Those not sending it are unaffected.
+- texto:
+    es: La lista llega ahora de 20 en 20, y antes entera
+    en: The list now comes 20 at a time, and used to come whole
+  grupo: 'no'
+  porque:
+    es: Se quedan con las primeras 20.
+    en: They are left with the first 20.
+- texto:
+    es: Cambiar el nombre de un campo en un `.proto`, con el mismo número
+    en: Renaming a field in a `.proto`, keeping its number
+  grupo: si
+  porque:
+    es: En binario viaja el número.
+    en: In binary, the number travels.
+- texto:
+    es: Cambiar el nombre de un campo en un JSON
+    en: Renaming a field in a JSON
+  grupo: 'no'
+  porque:
+    es: En JSON viaja el nombre.
+    en: In JSON, the name travels.
+- texto:
+    es: Un estado nuevo, "congelado", y los demás solo saben tratar tres
+    en: A new status, "frozen", when the others only know how to handle three
+  grupo: 'no'
+  porque:
+    es: Reciben un valor que no esperan.
+    en: They get a value they do not expect.
+pistas:
+- es: ¿Qué viaja y qué espera quien lee?
+  en: What travels, and what does the reader expect?
+explicacion:
+  es: Añadir valores posibles también puede romper.
+  en: Adding possible values can break things too.

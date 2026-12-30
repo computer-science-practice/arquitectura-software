@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- grpc
+enunciado:
+  es: ¿De dónde sale el código para llamar a un servicio con **gRPC**?
+  en: Where does the code for calling a service with **gRPC** come from?
+opciones:
+- texto:
+    es: No hace falta contrato
+    en: No contract is needed
+  porque:
+    es: Es lo primero que se escribe.
+    en: It is the first thing written.
+- texto:
+    es: Lo envía el otro servicio en cada llamada
+    en: The other service sends it with every call
+  porque:
+    es: En la llamada solo van datos.
+    en: Only data goes in the call.
+- texto:
+    es: Lo escribe a mano cada equipo
+    en: Each team writes it by hand
+  porque:
+    es: Se genera para los dos lados.
+    en: It is generated for both sides.
+- texto:
+    es: Se genera a partir de un archivo `.proto`
+    en: It is generated from a `.proto` file
+  correcta: true
+  porque:
+    es: El archivo es el contrato.
+    en: The file is the contract.
+pistas:
+- es: El contrato tiene su propio archivo.
+  en: The contract has its own file.
+explicacion:
+  es: Así los dos lados hablan igual.
+  en: That way both sides speak the same.

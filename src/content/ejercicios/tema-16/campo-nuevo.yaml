@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- cambio-compatible
+enunciado:
+  es: Un servicio **añade** un campo a su respuesta. ¿Se rompen los programas que ya lo usan?
+  en: A service **adds** a field to its answer. Do the programs already using it break?
+opciones:
+- texto:
+    es: No, si se saltan lo desconocido
+    en: No, if they skip the unknown
+  correcta: true
+  porque:
+    es: Es un cambio compatible.
+    en: It is a compatible change.
+- texto:
+    es: Solo los días de publicación
+    en: Only on release days
+  porque:
+    es: No tiene que ver.
+    en: It is unrelated.
+- texto:
+    es: Sí, hay que cambiarlos todos
+    en: Yes, all must be changed
+  porque:
+    es: Lo que leían sigue ahí.
+    en: What they read is still there.
+- texto:
+    es: Solo si el campo es un número
+    en: Only if the field is a number
+  porque:
+    es: El tipo da igual.
+    en: The type does not matter.
+pistas:
+- es: ¿Les falta algo que tenían?
+  en: Are they missing something they had?
+explicacion:
+  es: Añadir es seguro; quitar, no.
+  en: Adding is safe; removing is not.

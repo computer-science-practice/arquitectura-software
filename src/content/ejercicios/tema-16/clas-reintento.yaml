@@ -1,0 +1,52 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- reintentar-bien
+- verbos-que-se-repiten
+enunciado:
+  es: Ha fallado. ¿Se reintenta?
+  en: It failed. Do you retry?
+grupos:
+- id: si
+  nombre:
+    es: Sí
+    en: 'Yes'
+- id: 'no'
+  nombre:
+    es: 'No'
+    en: 'No'
+elementos:
+- texto:
+    es: Un `GET` que da 404
+    en: A `GET` that gives 404
+  grupo: 'no'
+  porque:
+    es: Seguirá sin existir.
+    en: It will still not exist.
+- texto:
+    es: Un `GET` que da 503
+    en: A `GET` that gives 503
+  grupo: si
+  porque:
+    es: Se puede repetir y es pasajero.
+    en: It can be repeated and is temporary.
+- texto:
+    es: Un `POST` de compra sin número de operación, que no contesta
+    en: A purchase `POST` without an operation number, which does not answer
+  grupo: 'no'
+  porque:
+    es: Podría comprar dos veces.
+    en: It might buy twice.
+- texto:
+    es: Un `PUT` cortado por la red
+    en: A `PUT` cut off by the network
+  grupo: si
+  porque:
+    es: Repetirlo deja lo mismo.
+    en: Repeating it leaves the same.
+pistas:
+- es: ¿Es pasajero? ¿Se puede repetir?
+  en: Is it temporary? Can it be repeated?
+explicacion:
+  es: Hacen falta las dos respuestas.
+  en: Both answers are needed.
