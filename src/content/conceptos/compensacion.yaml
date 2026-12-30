@@ -1,0 +1,12 @@
+nombre: { es: "Compensación", en: "Compensation" }
+tipo: definicion
+definicion:
+  es: "Otra operación que arregla el efecto de un paso ya hecho; no lo borra."
+  en: "Another operation that repairs the effect of a step already done; it does not erase it."
+ejemplo:
+  es: "Devolver el dinero de un cobro."
+  en: "Refunding a charge."
+relacionados: [saga, compensacion-que-falla]
+errores:
+  - es: "Creer que deja todo como si nada hubiera pasado."
+    en: "Thinking it leaves everything as if nothing had happened."

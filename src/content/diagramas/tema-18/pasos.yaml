@@ -1,0 +1,51 @@
+tipo: arquitectura
+piezas:
+  a:
+    nombre: Billetes|Tickets
+    en:
+    - 0.0
+    - 0.0
+    nota: guarda el asiento|holds the seat
+  b:
+    nombre: Descuentos|Discounts
+    en:
+    - 1.7
+    - 0.0
+    nota: gasta el cupón|uses the coupon
+  c:
+    nombre: Pagos|Payments
+    en:
+    - 3.4
+    - 0.0
+    nota: cobra|charges
+    falla: true
+  b2:
+    nombre: Descuentos|Discounts
+    en:
+    - 1.7
+    - 1.4
+    nota: devuelve el cupón|returns the coupon
+    resalta: true
+  a2:
+    nombre: Billetes|Tickets
+    en:
+    - 0.0
+    - 1.4
+    nota: suelta el asiento|releases the seat
+    resalta: true
+llamadas:
+- de: a
+  a: b
+- de: b
+  a: c
+- de: c
+  a: b2
+  texto: falla|fails
+  por:
+  - - 3.4
+    - 1.4
+- de: b2
+  a: a2
+descripcion: 'Una saga: guardar el asiento, gastar el cupón y cobrar; al fallar el cobro, se devuelve
+  el cupón y se suelta el asiento.|A saga: hold the seat, use the coupon and charge; when the charge fails,
+  the coupon is returned and the seat released.'

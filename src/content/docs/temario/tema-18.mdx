@@ -1,0 +1,162 @@
+---
+title: 'Tema 18. Transacciones repartidas: sagas'
+description: 'Qué hacer cuando un cambio toca varios servicios y no cabe en una transacción: sagas, pasos que se deshacen, en qué orden ponerlos y qué ven los demás mientras tanto.'
+sidebar:
+  label: '18. Transacciones repartidas: sagas'
+  order: 18
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Alguien compra un billete con el cupón VERANO, de un solo uso. Billetes guarda el asiento, Descuentos gasta el cupón y Pagos intenta cobrar. La tarjeta no tiene saldo.
+
+Cuando todo era un programa, la transacción se deshacía y ya está. Ahora hay **tres bases de datos**. El asiento está guardado y el cupón, gastado, por un billete que nadie ha comprado.
+
+## Por qué no vale una transacción
+
+<Explica concepto="transaccion-repartida">
+
+Una **transacción repartida** es un cambio que toca los datos de **varios servicios**. La transacción de una base de datos no llega a las demás.
+
+</Explica>
+
+<Explica concepto="dos-fases">
+
+La **confirmación en dos fases** lo intenta. Un coordinador pregunta a todos: "¿puedes?". Si **todos** dicen que sí, les ordena confirmar; si uno dice que no, deshacer. Mientras deciden, cada uno mantiene sus datos **bloqueados**.
+
+</Explica>
+
+Da lo mismo que una transacción normal, pero cuesta caro. Todos tienen que estar en pie a la vez, el más lento marca el paso y, si el coordinador se cae en mal momento, los demás se quedan bloqueados esperando. Además, muchas colas y servicios externos no saben hacerlo. Entre microservicios casi no se usa.
+
+## La saga
+
+<Explica concepto="saga">
+
+Una **saga** es una serie de transacciones pequeñas, **una en cada servicio**. Si un paso falla, se ejecutan las **compensaciones** de los pasos ya hechos, del último al primero.
+
+</Explica>
+
+<Diagrama nombre="tema-18/pasos" />
+
+<Explica concepto="compensacion">
+
+Una **compensación** arregla el efecto de un paso con **otra operación**. No borra lo que pasó: devolver 18 € no es lo mismo que no haberlos cobrado.
+
+</Explica>
+
+En la cuenta del viajero se ven dos apuntes. Y hay cosas que no se compensan: un correo ya leído no se puede "desenviar". Como mucho, se manda otro pidiendo perdón.
+
+## El orden de los pasos
+
+<Explica concepto="paso-sin-vuelta">
+
+El **paso sin vuelta** es el que decide si la saga sale adelante. Antes de él, todo se tiene que poder **compensar**. Después, todo se tiene que poder **reintentar** hasta que salga.
+
+</Explica>
+
+| Paso | Si algo falla |
+|---|---|
+| Guardar el asiento 15 minutos | Se suelta |
+| Gastar el cupón | Se devuelve |
+| **Cobrar** (sin vuelta) | Si falla, se compensa lo anterior |
+| Dar el billete por vendido | Se reintenta hasta que salga |
+| Mandar el correo | Se reintenta hasta que salga |
+
+<Explica concepto="orden-de-los-pasos">
+
+Primero, **lo que más puede fallar y lo fácil de deshacer**. Al final, **lo que no se puede deshacer**. Así hay menos vueltas atrás, y más baratas.
+
+</Explica>
+
+Mandar el correo antes de cobrar sería un error: si la tarjeta falla, el viajero ya tiene el billete en la mano.
+
+## Quién la lleva
+
+Ya conoces las dos maneras del tema 11.
+
+<Explica concepto="saga-sin-director">
+
+**Saga sin director**: cada servicio hace su paso y publica un evento; el siguiente reacciona. Al fallar, publica otro evento, y cada uno compensa lo suyo.
+
+</Explica>
+
+<Explica concepto="saga-con-director">
+
+**Saga con director**: una pieza manda cada paso, espera la respuesta y, si algo falla, ordena las compensaciones. Todo el proceso se lee en un sitio.
+
+</Explica>
+
+Con dos o tres pasos, sin director basta. Con más, o si hay que saber por dónde va cada compra, con director. Nora pone uno, dentro de Billetes, que es quien vende.
+
+```java
+record SagaCompra(Asientos asientos, Cupones cupones, Pagos pagos) {
+
+    void compra(String compra) {
+        asientos.guarda(compra);
+        cupones.gasta(compra);
+        if (pagos.cobra(compra)) {
+            asientos.vende(compra);
+        } else {
+            cupones.devuelve(compra);
+            asientos.suelta(compra);
+        }
+    }
+}
+```
+
+Se entiende bien, pero solo sirve si nadie se cae. ¿Y si el director se apaga después de gastar el cupón?
+
+<Explica concepto="estado-de-la-saga">
+
+El **estado de la saga** se guarda en la base de datos **antes y después** de cada paso. Al arrancar, el director busca las que se quedaron a medias y sigue por donde iban.
+
+</Explica>
+
+Si se apagó sin saber si un paso se hizo, lo **repite**. Por eso todos los pasos y todas las compensaciones llevan el número de compra, y se pueden repetir sin hacer nada dos veces.
+
+<Explica concepto="compensacion-que-falla">
+
+Una **compensación también puede fallar**. No se compensa la compensación: se reintenta y, si no hay manera, se avisa a **una persona**.
+
+</Explica>
+
+Lo mismo si el cobro no contesta. "No sé si se ha cobrado" no es "no se ha cobrado": se pregunta o se repite con el mismo número, y después se decide.
+
+## Lo que ven los demás
+
+Una transacción normal esconde lo que está a medias. Una saga, no.
+
+<Explica concepto="saga-a-la-vista">
+
+Mientras dura una saga, **los demás ven sus pasos intermedios**: un asiento ocupado que quizá se suelte, un cupón gastado que quizá vuelva.
+
+</Explica>
+
+<Explica concepto="estado-pendiente">
+
+Se arregla con un **estado pendiente** que lo dice claro: el asiento está "guardado", no "vendido". Los demás saben que aún puede cambiar. Lleva una **caducidad**, por si nadie termina.
+
+</Explica>
+
+Los informes suman solo los "vendidos". La web enseña los "guardados" como ocupados. Pasados 15 minutos sin noticias, el asiento se suelta solo.
+
+¿Y si el asiento se suelta justo mientras se cobra? Después del paso sin vuelta ya no se puede fallar. Por eso, **antes** de cobrar, el director alarga la reserva; si ya había caducado, no cobra. Este caso raro hay que haberlo pensado.
+
+## ¿Hace falta una saga?
+
+<Explica concepto="saga-no">
+
+Antes de escribir una saga, pregunta si los pasos **pueden estar en el mismo servicio**. Una transacción es más sencilla y no enseña nada a medias. Si casi todos los cambios necesitan sagas, la frontera está mal puesta.
+
+</Explica>
+
+Por eso los asientos se quedaron dentro de Billetes. No vender dos veces un asiento lo asegura una transacción, y no una saga.
+
+## Lo que hace Vencejo
+
+La compra es una saga con director en Billetes, con su estado guardado. En la primera semana hay 212 tarjetas rechazadas: los 212 asientos y sus cupones vuelven solos. Una compensación falla, porque el cupón se había borrado a mano. Iván recibe el aviso y lo arregla en cinco minutos.
+
+## Para practicar
+
+En los ejercicios ordenarás pasos, elegirás compensaciones, seguirás sagas que fallan a medias y decidirás cuándo sobra una saga.

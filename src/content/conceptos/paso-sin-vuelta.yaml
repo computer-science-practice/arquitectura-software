@@ -1,0 +1,6 @@
+nombre: { es: "Paso sin vuelta", en: "Point of no return" }
+tipo: definicion
+definicion:
+  es: "El que decide si la saga sale adelante: antes, todo se compensa; después, todo se reintenta."
+  en: "The one deciding whether the saga goes ahead: before it, everything is compensated; after it, everything is retried."
+relacionados: [orden-de-los-pasos, saga]

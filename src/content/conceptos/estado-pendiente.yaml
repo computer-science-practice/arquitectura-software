@@ -1,0 +1,9 @@
+nombre: { es: "Estado pendiente", en: "Pending state" }
+tipo: metodo
+definicion:
+  es: "Un estado que dice que aún puede cambiar, con una caducidad por si nadie termina."
+  en: "A state saying that it may still change, with an expiry in case nobody finishes."
+ejemplo:
+  es: "Asiento \"guardado\", no \"vendido\"."
+  en: "Seat \"held\", not \"sold\"."
+relacionados: [saga-a-la-vista]

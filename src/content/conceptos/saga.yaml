@@ -1,0 +1,6 @@
+nombre: { es: "Saga", en: "Saga" }
+tipo: definicion
+definicion:
+  es: "Una transacción en cada servicio; si un paso falla, se compensan los anteriores, del último al primero."
+  en: "One transaction in each service; if a step fails, the previous ones are compensated, from last to first."
+relacionados: [compensacion, paso-sin-vuelta]

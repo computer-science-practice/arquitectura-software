@@ -1,0 +1,6 @@
+nombre: { es: "Orden de los pasos", en: "Order of the steps" }
+tipo: regla
+definicion:
+  es: "Primero lo que más puede fallar y lo fácil de deshacer; al final, lo que no se puede deshacer."
+  en: "First what is most likely to fail and easy to undo; last, what cannot be undone."
+relacionados: [paso-sin-vuelta, compensacion]

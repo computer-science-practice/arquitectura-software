@@ -1,0 +1,6 @@
+nombre: { es: "Transacción repartida", en: "Distributed transaction" }
+tipo: definicion
+definicion:
+  es: "Un cambio que toca los datos de varios servicios; ninguna base de datos lo abarca entero."
+  en: "A change touching the data of several services; no database covers it all."
+relacionados: [saga, dos-fases, datos-de-cada-servicio]

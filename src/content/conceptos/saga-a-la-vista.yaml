@@ -1,0 +1,6 @@
+nombre: { es: "Una saga se ve a medias", en: "A saga is seen half done" }
+tipo: regla
+definicion:
+  es: "Mientras dura, los demás ven los pasos intermedios, cosa que una transacción esconde."
+  en: "While it lasts, others see the intermediate steps, which a transaction hides."
+relacionados: [estado-pendiente, coherencia-final]

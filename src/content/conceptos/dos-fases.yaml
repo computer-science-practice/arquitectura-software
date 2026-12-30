@@ -1,0 +1,7 @@
+nombre: { es: "Confirmación en dos fases", en: "Two-phase commit" }
+tipo: metodo
+definicion:
+  es: "Un coordinador pregunta a todos si pueden y después ordena confirmar o deshacer; mientras tanto, todo está bloqueado."
+  en: "A coordinator asks everyone whether they can and then orders commit or undo; meanwhile everything is locked."
+alias: { es: ["2PC"], en: ["2PC"] }
+relacionados: [transaccion-repartida, saga]

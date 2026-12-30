@@ -1,0 +1,6 @@
+nombre: { es: "Saga con director", en: "Saga with a director" }
+tipo: metodo
+definicion:
+  es: "Una pieza manda cada paso, espera la respuesta y ordena las compensaciones."
+  en: "One piece orders each step, waits for the answer and orders the compensations."
+relacionados: [con-director, estado-de-la-saga]

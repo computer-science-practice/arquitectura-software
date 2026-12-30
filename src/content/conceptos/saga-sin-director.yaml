@@ -1,0 +1,6 @@
+nombre: { es: "Saga sin director", en: "Saga without a director" }
+tipo: metodo
+definicion:
+  es: "Cada servicio hace su paso y publica un evento; el siguiente reacciona, y al fallar cada uno compensa lo suyo."
+  en: "Each service does its step and publishes an event; the next reacts, and on failure each compensates its own."
+relacionados: [sin-director, saga-con-director]

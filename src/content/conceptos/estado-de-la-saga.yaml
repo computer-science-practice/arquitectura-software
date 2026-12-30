@@ -1,0 +1,6 @@
+nombre: { es: "Estado de la saga", en: "Saga state" }
+tipo: metodo
+definicion:
+  es: "Por dónde va, guardado antes y después de cada paso; al arrancar se siguen las que quedaron a medias."
+  en: "How far it has got, stored before and after each step; on starting, those left halfway are resumed."
+relacionados: [saga-con-director, operacion-repetible]

@@ -1,0 +1,6 @@
+nombre: { es: "Compensación que falla", en: "Failing compensation" }
+tipo: regla
+definicion:
+  es: "Se reintenta y, si no hay manera, se avisa a una persona."
+  en: "It is retried and, if there is no way, a person is alerted."
+relacionados: [compensacion, cola-de-apartados]

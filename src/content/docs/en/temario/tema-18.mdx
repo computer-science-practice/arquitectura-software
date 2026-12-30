@@ -1,0 +1,162 @@
+---
+title: 'Topic 18. Distributed transactions: sagas'
+description: 'What to do when a change touches several services and does not fit in one transaction: sagas, steps that are undone, what order to put them in and what others see meanwhile.'
+sidebar:
+  label: '18. Distributed transactions: sagas'
+  order: 18
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Someone buys a ticket with the single-use coupon SUMMER. Tickets holds the seat, Discounts uses up the coupon and Payments tries to charge. The card has no funds.
+
+When everything was one program, the transaction was undone and that was that. Now there are **three databases**. The seat is held and the coupon used up, for a ticket nobody has bought.
+
+## Why a transaction will not do
+
+<Explica concepto="transaccion-repartida">
+
+A **distributed transaction** is a change that touches the data of **several services**. One database's transaction does not reach the others.
+
+</Explica>
+
+<Explica concepto="dos-fases">
+
+**Two-phase commit** tries. A coordinator asks everyone: "can you?". If **all** say yes, it orders them to commit; if one says no, to undo. While they decide, each keeps its data **locked**.
+
+</Explica>
+
+It gives the same as an ordinary transaction, but at a high price. Everyone has to be up at the same time, the slowest sets the pace and, if the coordinator goes down at a bad moment, the others are left locked and waiting. Besides, many queues and external services cannot do it. Between microservices it is hardly used.
+
+## The saga
+
+<Explica concepto="saga">
+
+A **saga** is a series of small transactions, **one in each service**. If a step fails, the **compensations** of the steps already done are run, from last to first.
+
+</Explica>
+
+<Diagrama nombre="tema-18/pasos" />
+
+<Explica concepto="compensacion">
+
+A **compensation** repairs the effect of a step with **another operation**. It does not erase what happened: refunding €18 is not the same as not having charged it.
+
+</Explica>
+
+The passenger's account shows two entries. And some things cannot be compensated: an email already read cannot be "unsent". At most, another one is sent to apologise.
+
+## The order of the steps
+
+<Explica concepto="paso-sin-vuelta">
+
+The **point of no return** is the step that decides whether the saga goes ahead. Before it, everything must be possible to **compensate**. After it, everything must be possible to **retry** until it works.
+
+</Explica>
+
+| Step | If something fails |
+|---|---|
+| Hold the seat for 15 minutes | It is released |
+| Use up the coupon | It is returned |
+| **Charge** (no return) | If it fails, the previous steps are compensated |
+| Mark the ticket as sold | It is retried until it works |
+| Send the email | It is retried until it works |
+
+<Explica concepto="orden-de-los-pasos">
+
+First, **what is most likely to fail and what is easy to undo**. Last, **what cannot be undone**. That way there are fewer steps back, and cheaper ones.
+
+</Explica>
+
+Sending the email before charging would be a mistake: if the card fails, the passenger already has the ticket in hand.
+
+## Who runs it
+
+You already know the two ways from topic 11.
+
+<Explica concepto="saga-sin-director">
+
+**Saga without a director**: each service does its step and publishes an event; the next one reacts. On failure, it publishes another event, and each compensates its own part.
+
+</Explica>
+
+<Explica concepto="saga-con-director">
+
+**Saga with a director**: one piece orders each step, waits for the answer and, if something fails, orders the compensations. The whole process can be read in one place.
+
+</Explica>
+
+With two or three steps, no director is needed. With more, or if you need to know how far each purchase has got, use a director. Nora puts one inside Tickets, which is the one selling.
+
+```java
+record PurchaseSaga(Seats seats, Coupons coupons, Payments payments) {
+
+    void buy(String purchase) {
+        seats.hold(purchase);
+        coupons.use(purchase);
+        if (payments.charge(purchase)) {
+            seats.sell(purchase);
+        } else {
+            coupons.giveBack(purchase);
+            seats.release(purchase);
+        }
+    }
+}
+```
+
+It reads well, but it only works if nobody goes down. What if the director goes off after using up the coupon?
+
+<Explica concepto="estado-de-la-saga">
+
+The **saga state** is stored in the database **before and after** each step. On starting, the director looks for those left halfway and carries on from where they were.
+
+</Explica>
+
+If it went off without knowing whether a step was done, it **repeats** it. That is why every step and every compensation carries the purchase number, and can be repeated without doing anything twice.
+
+<Explica concepto="compensacion-que-falla">
+
+A **compensation can fail too**. You do not compensate the compensation: you retry it and, if there is no way, you alert **a person**.
+
+</Explica>
+
+The same goes if the charge does not answer. "I do not know whether it was charged" is not "it was not charged": you ask, or repeat with the same number, and then decide.
+
+## What others see
+
+An ordinary transaction hides what is half done. A saga does not.
+
+<Explica concepto="saga-a-la-vista">
+
+While a saga lasts, **others see its intermediate steps**: a taken seat that may be released, a used coupon that may come back.
+
+</Explica>
+
+<Explica concepto="estado-pendiente">
+
+The cure is a **pending state** that says so clearly: the seat is "held", not "sold". Others know that it may still change. It has an **expiry**, in case nobody finishes.
+
+</Explica>
+
+Reports add up only those "sold". The website shows the "held" ones as taken. After 15 minutes without news, the seat is released by itself.
+
+And if the seat is released right while charging? After the point of no return, failing is no longer an option. That is why, **before** charging, the director extends the hold; if it had already expired, it does not charge. This rare case has to be thought through.
+
+## Is a saga needed?
+
+<Explica concepto="saga-no">
+
+Before writing a saga, ask whether the steps **can live in the same service**. A transaction is simpler and shows nothing half done. If almost every change needs a saga, the boundary is in the wrong place.
+
+</Explica>
+
+That is why the seats stayed inside Tickets. Not selling a seat twice is ensured by a transaction, not a saga.
+
+## What Vencejo does
+
+The purchase is a saga with a director in Tickets, with its state stored. In the first week there are 212 rejected cards: the 212 seats and their coupons come back by themselves. One compensation fails, because the coupon had been deleted by hand. Iván gets the alert and fixes it in five minutes.
+
+## Practice
+
+In the exercises you will order steps, choose compensations, follow sagas that fail halfway and decide when a saga is not needed.

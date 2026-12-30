@@ -1,0 +1,6 @@
+nombre: { es: "Cuándo no hace falta una saga", en: "When a saga is not needed" }
+tipo: regla
+definicion:
+  es: "Si los pasos caben en un servicio, una transacción es más sencilla; muchas sagas indican una frontera mal puesta."
+  en: "If the steps fit in one service, a transaction is simpler; many sagas point to a badly placed boundary."
+relacionados: [fronteras-de-servicio, motivos-para-juntar]
