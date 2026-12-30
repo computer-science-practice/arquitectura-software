@@ -63,7 +63,7 @@ Each topic builds on the previous ones, so it is best to follow the order.
 ### Testing
 
 22. [Testing strategy and unit tests](temario/tema-22/) · [summary](resumen/tema-22/) · [exercises](ejercicios/tema-22/) · [exam](ejercicios/tema-22/examen/)
-23. Integration, contract and end-to-end tests
+23. [Integration, contract and end-to-end tests](temario/tema-23/) · [summary](resumen/tema-23/) · [exercises](ejercicios/tema-23/) · [exam](ejercicios/tema-23/examen/)
 
 ### Taking it to production
 

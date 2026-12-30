@@ -45,3 +45,4 @@ At the end of each topic there are a few to justify a decision in writing, which
 ## Testing
 
 22. [Testing strategy and unit tests](tema-22/) · [exam](tema-22/examen/)
+23. [Integration, contract and end-to-end tests](tema-23/) · [exam](tema-23/examen/)

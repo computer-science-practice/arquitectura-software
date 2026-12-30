@@ -1,0 +1,24 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- prueba-de-integracion
+- prueba-de-contrato
+- pocas-de-extremo-a-extremo
+enunciado:
+  es: Antes de publicar se lanzan todas las pruebas. Ordena para enterarte cuanto antes de un fallo.
+  en: Before releasing, all tests are run. Put them in order to find out about a failure as soon as possible.
+pasos:
+- es: Unitarias, 5 segundos
+  en: Unit, 5 seconds
+- es: De contrato, 40 segundos
+  en: Contract, 40 seconds
+- es: De integración, 3 minutos
+  en: Integration, 3 minutes
+- es: De extremo a extremo, 12 minutos
+  en: End to end, 12 minutes
+pistas:
+- es: Lo rápido, primero.
+  en: Fast ones first.
+explicacion:
+  es: Si falla una unitaria, no se espera un cuarto de hora para saberlo.
+  en: If a unit test fails, you do not wait a quarter of an hour to know.

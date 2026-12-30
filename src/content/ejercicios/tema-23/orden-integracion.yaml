@@ -1,0 +1,25 @@
+tipo: ordenar
+dificultad: baja
+conceptos:
+- pieza-en-contenedor
+- prueba-de-integracion
+enunciado:
+  es: Ordena una prueba de integración con la base de datos.
+  en: Put an integration test with the database in order.
+pasos:
+- es: Se arranca la base en un contenedor
+  en: The database is started in a container
+- es: Se crean las tablas
+  en: The tables are created
+- es: La prueba guarda sus datos
+  en: The test stores its data
+- es: Llama a la consulta y comprueba el resultado
+  en: It calls the query and checks the result
+- es: Se tira el contenedor
+  en: The container is thrown away
+pistas:
+- es: Sin tablas no se guarda nada.
+  en: Without tables nothing is stored.
+explicacion:
+  es: Todo lo hace la prueba sola.
+  en: The test does it all by itself.

@@ -1,0 +1,20 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- pocas-de-extremo-a-extremo
+enunciado:
+  es: Un equipo publica 5 veces al día, y cada vez espera 40 minutos de pruebas de navegador. Las deja
+    en 6 minutos. ¿Cuántos **minutos** de espera se ahorra al día?
+  en: A team releases 5 times a day, and each time waits 40 minutes for browser tests. It cuts them to
+    6 minutes. How many **minutes** of waiting does it save a day?
+respuestas:
+  es:
+  - '170'
+  en:
+  - '170'
+pistas:
+- es: Lo que se ahorra cada vez, por cinco.
+  en: What is saved each time, times five.
+explicacion:
+  es: (40 − 6) · 5 = 170. Casi tres horas.
+  en: (40 − 6) · 5 = 170. Nearly three hours.

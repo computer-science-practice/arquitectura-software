@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- prueba-de-integracion
+enunciado:
+  es: ¿Qué comprueba una **prueba de integración**?
+  en: What does an **integration test** check?
+opciones:
+- texto:
+    es: Tu código con una pieza de verdad de fuera
+    en: Your code with a real outside piece
+  correcta: true
+  porque:
+    es: Una base de datos, una cola.
+    en: A database, a queue.
+- texto:
+    es: El sistema entero, como una persona
+    en: The whole system, like a person
+  porque:
+    es: Eso es de extremo a extremo.
+    en: That is end to end.
+- texto:
+    es: Una cuenta en memoria, sin nada alrededor
+    en: A sum in memory, with nothing around it
+  porque:
+    es: Eso es una unitaria.
+    en: That is a unit test.
+- texto:
+    es: Que el código es bonito
+    en: That the code is pretty
+  porque:
+    es: Eso no lo prueba nadie.
+    en: No test checks that.
+pistas:
+- es: Una pieza de verdad, no todas.
+  en: One real piece, not all of them.
+explicacion:
+  es: Ve lo que un doble no puede saber.
+  en: It sees what a double cannot know.

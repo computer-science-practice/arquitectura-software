@@ -1,0 +1,27 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- prueba-de-integracion
+- pocas-de-extremo-a-extremo
+enunciado:
+  es: Falla la prueba de extremo a extremo "comprar". Ordena cómo actúas para que no vuelva a hacer falta
+    que falle ella.
+  en: The "buy" end-to-end test fails. Put in order how you act so that it need not be the one to fail
+    again.
+pasos:
+- es: Ver en qué servicio está el fallo
+  en: See which service the fault is in
+- es: Escribir en ese servicio la prueba más pequeña que lo reproduzca
+  en: Write in that service the smallest test that reproduces it
+- es: Verla fallar
+  en: Watch it fail
+- es: Arreglar el código
+  en: Fix the code
+- es: Ver pasar la pequeña y después la grande
+  en: Watch the small one pass and then the big one
+pistas:
+- es: Primero, dónde.
+  en: First, where.
+explicacion:
+  es: La próxima vez se sabrá en segundos y con el sitio señalado.
+  en: Next time you will know in seconds, with the place pointed out.

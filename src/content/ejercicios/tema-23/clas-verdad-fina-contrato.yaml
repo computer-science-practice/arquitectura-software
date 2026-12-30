@@ -1,0 +1,54 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- prueba-de-contrato
+- lo-que-no-dice-el-contrato
+- pieza-en-contenedor
+- esperar-a-la-senal
+enunciado:
+  es: ¿Es cierto?
+  en: Is it true?
+grupos:
+- id: cie
+  nombre:
+    es: Cierto
+    en: 'True'
+- id: fal
+  nombre:
+    es: Falso
+    en: 'False'
+elementos:
+- texto:
+    es: Una espera con máximo puede tardar más que una fija, y ser mejor
+    en: A wait with a maximum can take longer than a fixed one, and be better
+  grupo: cie
+  porque:
+    es: Solo tarda más cuando de verdad hace falta.
+    en: It only takes longer when really needed.
+- texto:
+    es: Un contrato puede decir qué pasa cuando se pide algo que no existe
+    en: A contract can say what happens when something missing is requested
+  grupo: cie
+  porque:
+    es: Un 404 también se acuerda.
+    en: A 404 is agreed too.
+- texto:
+    es: Con contratos entre todos, sobra cualquier prueba de extremo a extremo
+    en: With contracts everywhere, no end-to-end test is needed
+  grupo: fal
+  porque:
+    es: Nadie habría visto si están bien conectados.
+    en: Nobody would have seen whether they are properly connected.
+- texto:
+    es: Una pieza en un contenedor es un doble
+    en: A piece in a container is a double
+  grupo: fal
+  porque:
+    es: Es la pieza de verdad.
+    en: It is the real piece.
+pistas:
+- es: ¿Qué papel tiene cada una?
+  en: What role does each play?
+explicacion:
+  es: Cada prueba deja un hueco que tapa otra.
+  en: Each test leaves a gap that another covers.

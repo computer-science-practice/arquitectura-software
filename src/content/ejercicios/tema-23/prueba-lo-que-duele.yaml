@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- probar-los-fallos
+- plan-de-reserva
+enunciado:
+  es: La web de un cine dice que, si Opiniones no contesta, la película se ve igual. ¿Cómo se comprueba?
+  en: A cinema website claims that, if Reviews does not answer, the film page still shows. How is it checked?
+opciones:
+- texto:
+    es: Leyendo con mucha atención el código
+    en: Reading the code very carefully
+  porque:
+    es: Ayuda, pero no lo demuestra.
+    en: It helps, but does not prove it.
+- texto:
+    es: Con una prueba de contrato
+    en: With a contract test
+  porque:
+    es: Dice que se entienden cuando contesta.
+    en: It says they understand each other when it answers.
+- texto:
+    es: Esperando a que se caiga un día
+    en: Waiting for it to go down some day
+  porque:
+    es: Ese día habrá gente comprando.
+    en: There will be people buying that day.
+- texto:
+    es: Apagando Opiniones y mirando la página
+    en: Switching Reviews off and looking at the page
+  correcta: true
+  porque:
+    es: Se provoca el fallo.
+    en: The failure is provoked.
+pistas:
+- es: ¿Cómo sabes que funciona el extintor?
+  en: How do you know the extinguisher works?
+explicacion:
+  es: Una defensa sin probar es una esperanza.
+  en: An untested defence is a hope.

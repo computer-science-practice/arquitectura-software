@@ -1,0 +1,60 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- se-puede-publicar
+- contrato-de-quien-llama
+- cambio-compatible
+enunciado:
+  es: Los contratos de quienes llaman piden `id` (entero) y `estado` (texto). ¿Pasa la comprobación?
+  en: The callers' contracts ask for `id` (whole number) and `state` (text). Does the check pass?
+grupos:
+- id: si
+  nombre:
+    es: Pasa
+    en: It passes
+- id: 'no'
+  nombre:
+    es: Falla
+    en: It fails
+elementos:
+- texto:
+    es: '`id` pasa a ser un texto'
+    en: '`id` becomes text'
+  grupo: 'no'
+  porque:
+    es: Cambia el tipo.
+    en: The type changes.
+- texto:
+    es: '`estado` empieza a valer también "perdido"'
+    en: '`state` can now also be "lost"'
+  grupo: si
+  porque:
+    es: Sigue siendo un texto, aunque puede sorprender a quien lo lee.
+    en: It is still text, though it may surprise the reader.
+- texto:
+    es: '`estado` falta cuando el pedido es nuevo, y un contrato prueba un pedido nuevo'
+    en: '`state` is missing when the order is new, and one contract tests a new order'
+  grupo: 'no'
+  porque:
+    es: No está el campo.
+    en: The field is not there.
+- texto:
+    es: Se añade `color`
+    en: '`colour` is added'
+  grupo: si
+  porque:
+    es: Nadie lo pide ni le molesta.
+    en: Nobody asks for it or minds it.
+- texto:
+    es: Se quita `peso`, que no está en ningún contrato
+    en: '`weight`, in no contract, is removed'
+  grupo: si
+  porque:
+    es: Nadie dice que lo use.
+    en: Nobody says they use it.
+pistas:
+- es: ¿Qué mira un contrato?
+  en: What does a contract look at?
+explicacion:
+  es: 'El último pasa y aun así puede romper a alguien: el contrato no lo ve todo.'
+  en: 'The last passes and may still break someone: a contract does not see everything.'

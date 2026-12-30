@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- pieza-en-contenedor
+enunciado:
+  es: Una prueba arranca con Docker una base de datos de verdad. ¿Qué pasa con ella al terminar?
+  en: A test starts a real database with Docker. What happens to it at the end?
+opciones:
+- texto:
+    es: Se envía a los clientes
+    en: It is sent to customers
+  porque:
+    es: Solo sirve para probar.
+    en: It is only for testing.
+- texto:
+    es: Se queda con los datos para la próxima vez
+    en: It keeps the data for next time
+  porque:
+    es: Una prueba dependería de otra.
+    en: One test would depend on another.
+- texto:
+    es: Pasa a ser la de la calle
+    en: It becomes the real one
+  porque:
+    es: Nunca se mezclan.
+    en: They are never mixed.
+- texto:
+    es: Se tira
+    en: It is thrown away
+  correcta: true
+  porque:
+    es: La siguiente empieza limpia.
+    en: The next one starts clean.
+pistas:
+- es: De usar y tirar.
+  en: Disposable.
+explicacion:
+  es: Y no hay que instalar nada a mano.
+  en: And nothing has to be installed by hand.

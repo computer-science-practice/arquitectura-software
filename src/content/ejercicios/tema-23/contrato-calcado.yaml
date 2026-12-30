@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- contrato-de-quien-llama
+enunciado:
+  es: Un equipo copia en su contrato la respuesta **entera** de Productos, 45 campos. Usa 4. ¿Qué pasará?
+  en: A team copies Products' **entire** answer, 45 fields, into its contract. It uses 4. What will happen?
+opciones:
+- texto:
+    es: Estará más protegido
+    en: It will be better protected
+  porque:
+    es: Solo le importan 4.
+    en: Only 4 matter to it.
+- texto:
+    es: La prueba irá más rápida
+    en: The test will be faster
+  porque:
+    es: No cambia eso.
+    en: That does not change.
+- texto:
+    es: Productos no podrá tocar nada sin romperlo
+    en: Products will not be able to touch anything without breaking it
+  correcta: true
+  porque:
+    es: Fallará por campos que nadie usa.
+    en: It will fail over fields nobody uses.
+- texto:
+    es: Productos tendrá que devolver 4 campos
+    en: Products will have to return 4 fields
+  porque:
+    es: Puede devolver los que quiera.
+    en: It can return as many as it likes.
+pistas:
+- es: ¿Quién paga cada campo de más?
+  en: Who pays for each extra field?
+explicacion:
+  es: Un contrato pide lo que duele perder.
+  en: A contract asks for what it would hurt to lose.

@@ -1,0 +1,51 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- esperar-a-la-senal
+enunciado:
+  es: ¿Es una buena espera?
+  en: Is it a good wait?
+grupos:
+- id: si
+  nombre:
+    es: Buena
+    en: Good
+- id: 'no'
+  nombre:
+    es: Mala
+    en: Bad
+elementos:
+- texto:
+    es: Dormir 30 segundos "para ir seguros"
+    en: Sleep 30 seconds "to be safe"
+  grupo: 'no'
+  porque:
+    es: Lento siempre.
+    en: Always slow.
+- texto:
+    es: Mirar cada 100 ms si está, 10 segundos como mucho
+    en: Check every 100 ms, 10 seconds at most
+  grupo: si
+  porque:
+    es: La señal, con un máximo.
+    en: The signal, with a maximum.
+- texto:
+    es: Dormir 3 segundos
+    en: Sleep 3 seconds
+  grupo: 'no'
+  porque:
+    es: Un tiempo fijo.
+    en: A fixed time.
+- texto:
+    es: Mirar sin parar hasta que esté
+    en: Check forever until it is there
+  grupo: 'no'
+  porque:
+    es: Sin máximo.
+    en: No maximum.
+pistas:
+- es: ¿Sigue en cuanto puede? ¿Se rinde algún día?
+  en: Does it go on as soon as it can? Does it ever give up?
+explicacion:
+  es: Hacen falta las dos cosas.
+  en: Both are needed.

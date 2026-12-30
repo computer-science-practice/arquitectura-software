@@ -1,0 +1,22 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- esperar-a-la-senal
+enunciado:
+  es: Una prueba espera 8 segundos fijos a que llegue un aviso, que suele tardar 1. Se cambia por mirar
+    cada segundo, con un máximo de 15. Hay 30 pruebas así, una detrás de otra. ¿Cuántos **segundos** se
+    ahorran, si el aviso tarda 1 siempre?
+  en: A test waits a fixed 8 seconds for a notice that usually takes 1. It is changed to checking every
+    second, up to 15. There are 30 such tests, one after another. How many **seconds** are saved, if the
+    notice always takes 1?
+respuestas:
+  es:
+  - '210'
+  en:
+  - '210'
+pistas:
+- es: De 8 a 1 en cada una.
+  en: From 8 to 1 in each.
+explicacion:
+  es: 30 · 7 = 210. Y el día que tarde 9, no fallará.
+  en: 30 · 7 = 210. And the day it takes 9, it will not fail.

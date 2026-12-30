@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- contrato-de-quien-llama
+- cambio-compatible
+enunciado:
+  es: 'Tres servicios usan Clientes. Sus contratos piden: A, `nombre`; B, `nombre` y `correo`; C, `correo`.
+    Clientes quiere quitar `telefono`. ¿Qué contratos se rompen?'
+  en: 'Three services use Customers. Their contracts ask for: A, `name`; B, `name` and `email`; C, `email`.
+    Customers wants to remove `phone`. Which contracts break?'
+opciones:
+- texto:
+    es: Solo B
+    en: Only B
+  porque:
+    es: Pide nombre y correo.
+    en: It asks for name and email.
+- texto:
+    es: No se puede saber
+    en: There is no way to know
+  porque:
+    es: Para eso están los contratos.
+    en: That is what contracts are for.
+- texto:
+    es: Los tres
+    en: All three
+  porque:
+    es: No lo piden.
+    en: They do not ask for it.
+- texto:
+    es: Ninguno
+    en: None
+  correcta: true
+  porque:
+    es: Nadie dice que lo use.
+    en: Nobody says they use it.
+pistas:
+- es: Busca `telefono` en los contratos.
+  en: Look for `phone` in the contracts.
+explicacion:
+  es: Sin contratos, nadie se atrevería a quitarlo.
+  en: Without contracts, nobody would dare remove it.

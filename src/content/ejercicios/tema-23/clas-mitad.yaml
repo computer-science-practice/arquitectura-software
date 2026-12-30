@@ -1,0 +1,51 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- dos-mitades-del-contrato
+enunciado:
+  es: ¿Quién lo hace en una prueba de contrato?
+  en: Who does it in a contract test?
+grupos:
+- id: lla
+  nombre:
+    es: Quien llama
+    en: The caller
+- id: con
+  nombre:
+    es: Quien contesta
+    en: The one answering
+elementos:
+- texto:
+    es: Probar con un doble del otro
+    en: Testing with a double of the other
+  grupo: lla
+  porque:
+    es: La primera mitad.
+    en: The first half.
+- texto:
+    es: Lanzar las peticiones del contrato contra su servicio de verdad
+    en: Sending the contract's requests to its real service
+  grupo: con
+  porque:
+    es: La segunda mitad.
+    en: The second half.
+- texto:
+    es: Arreglar un cambio que lo incumple
+    en: Fixing a change that breaks it
+  grupo: con
+  porque:
+    es: Lo ha roto él.
+    en: It broke it.
+- texto:
+    es: Escribir qué campos usa
+    en: Writing which fields it uses
+  grupo: lla
+  porque:
+    es: Solo él lo sabe.
+    en: Only it knows.
+pistas:
+- es: ¿Quién pide y quién cumple?
+  en: Who asks and who delivers?
+explicacion:
+  es: Cada uno prueba en su casa, a su hora.
+  en: Each tests at home, in its own time.

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- contrato-de-un-mensaje
+enunciado:
+  es: Almacén publica "pedido enviado". Avisos lee `correo`; Informes lee `numero`. Cada uno tiene su
+    contrato. ¿Qué campo puede quitar Almacén sin que falle nada?
+  en: Warehouse publishes "order shipped". Notices reads `email`; Reports reads `number`. Each has its
+    contract. Which field can Warehouse remove without anything failing?
+opciones:
+- texto:
+    es: '`correo`, porque Informes no lo lee'
+    en: '`email`, because Reports does not read it'
+  porque:
+    es: Lo lee Avisos.
+    en: Notices reads it.
+- texto:
+    es: Ninguno, porque ya hay quien los recibe
+    en: None, because someone already receives them
+  porque:
+    es: Importa quién los usa.
+    en: What matters is who uses them.
+- texto:
+    es: '`numero`, porque Avisos no lo lee'
+    en: '`number`, because Notices does not read it'
+  porque:
+    es: Lo lee Informes.
+    en: Reports reads it.
+- texto:
+    es: '`transportista`, que no pide nadie'
+    en: '`carrier`, which nobody asks for'
+  correcta: true
+  porque:
+    es: No está en ningún contrato.
+    en: It is in no contract.
+pistas:
+- es: Junta lo que piden los dos.
+  en: Put together what both ask for.
+explicacion:
+  es: 'Con mensajes, Almacén ni sabe quién lee: los contratos se lo dicen.'
+  en: 'With messages, Warehouse does not even know who reads: the contracts tell it.'

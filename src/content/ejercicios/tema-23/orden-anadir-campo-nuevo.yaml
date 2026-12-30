@@ -1,0 +1,25 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- se-puede-publicar
+- dos-mitades-del-contrato
+enunciado:
+  es: Tienda necesita un dato que Envíos aún no da. Ordena los pasos.
+  en: Shop needs data that Shipping does not yet provide. Put the steps in order.
+pasos:
+- es: Tienda lo pide en su contrato
+  en: Shop asks for it in its contract
+- es: Envíos ve que no lo cumple y añade el dato
+  en: Shipping sees it does not comply and adds the data
+- es: Se publica Envíos
+  en: Shipping is released
+- es: Tienda comprueba que el Envíos en marcha lo cumple
+  en: Shop checks that the running Shipping complies
+- es: Se publica Tienda
+  en: Shop is released
+pistas:
+- es: El contrato es también una manera de pedir.
+  en: A contract is also a way of asking.
+explicacion:
+  es: Al revés, Tienda llamaría a un Envíos que no sabe contestar.
+  en: The other way round, Shop would call a Shipping that cannot answer.

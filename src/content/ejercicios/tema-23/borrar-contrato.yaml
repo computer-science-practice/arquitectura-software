@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- contrato-de-quien-llama
+- se-puede-publicar
+enunciado:
+  es: Un contrato de Informes impide quitar `zona`. El equipo de Informes dice que hace un año que no
+    lo usa. ¿Qué se hace?
+  en: A Reports contract prevents removing `zone`. The Reports team says it has not used it for a year.
+    What is done?
+opciones:
+- texto:
+    es: Se borra el contrato entero
+    en: The whole contract is deleted
+  porque:
+    es: Protege lo demás que usa.
+    en: It protects the rest that it uses.
+- texto:
+    es: Se deja `zona` para siempre
+    en: '`zone` is kept forever'
+  porque:
+    es: No la usa nadie.
+    en: Nobody uses it.
+- texto:
+    es: Informes quita `zona` de su contrato
+    en: Reports removes `zone` from its contract
+  correcta: true
+  porque:
+    es: Es suyo y pide de más.
+    en: It is theirs and asks too much.
+- texto:
+    es: Se quita `zona` sin mirar los contratos
+    en: '`zone` is removed ignoring the contracts'
+  porque:
+    es: Mañana se ignorará uno que sí importe.
+    en: Tomorrow one that matters will be ignored.
+pistas:
+- es: ¿De quién es el contrato?
+  en: Whose contract is it?
+explicacion:
+  es: 'Un contrato se cuida como el código: también se poda.'
+  en: 'A contract is looked after like code: it gets pruned too.'

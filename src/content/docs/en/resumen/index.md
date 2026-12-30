@@ -41,7 +41,7 @@ A condensed version of each topic, for revision.
 ## Testing
 
 22. [Testing strategy and unit tests](tema-22/)
-23. Integration, contract and end-to-end tests
+23. [Integration, contract and end-to-end tests](tema-23/)
 
 ## Taking it to production
 

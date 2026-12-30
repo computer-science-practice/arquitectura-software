@@ -1,0 +1,52 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- esperar-a-la-senal
+- datos-de-cada-prueba
+enunciado:
+  es: Pruebas que fallan a ratos. ¿Qué les pasa?
+  en: Tests that fail now and then. What is wrong with them?
+grupos:
+- id: esp
+  nombre:
+    es: Esperan mal
+    en: They wait badly
+- id: dat
+  nombre:
+    es: Comparten datos
+    en: They share data
+elementos:
+- texto:
+    es: Falla cuando el ordenador va cargado
+    en: It fails when the computer is busy
+  grupo: esp
+  porque:
+    es: El tiempo fijo no llega.
+    en: The fixed time is not enough.
+- texto:
+    es: Pasa sola y falla con todas
+    en: It passes alone and fails with all
+  grupo: dat
+  porque:
+    es: Alguien toca lo suyo.
+    en: Someone touches its data.
+- texto:
+    es: Falla si se lanza después de otra
+    en: It fails if run after another
+  grupo: dat
+  porque:
+    es: La otra le deja algo.
+    en: The other leaves something behind.
+- texto:
+    es: Mira la pantalla medio segundo después de pulsar
+    en: It looks at the screen half a second after clicking
+  grupo: esp
+  porque:
+    es: A veces aún no está.
+    en: Sometimes it is not there yet.
+pistas:
+- es: ¿Depende del tiempo o del orden?
+  en: Does it depend on time or on order?
+explicacion:
+  es: 'Dos causas, dos arreglos: mirar la señal y crear los datos propios.'
+  en: 'Two causes, two fixes: watch the signal and create your own data.'

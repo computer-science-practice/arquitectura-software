@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- dos-mitades-del-contrato
+enunciado:
+  es: Radio llama a Noticias. Radio escribió el contrato y sus pruebas pasan con un doble. ¿Qué falta?
+  en: Radio calls News. Radio wrote the contract and its tests pass with a double. What is missing?
+opciones:
+- texto:
+    es: Juntar los dos servicios
+    en: Merging the two services
+  porque:
+    es: No hace falta.
+    en: Not needed.
+- texto:
+    es: 'Nada: el contrato ya está escrito'
+    en: 'Nothing: the contract is written'
+  porque:
+    es: Escrito, no cumplido.
+    en: Written, not met.
+- texto:
+    es: Que Radio lo escriba otra vez, más largo
+    en: Radio writing it again, longer
+  porque:
+    es: Ya está.
+    en: It is done.
+- texto:
+    es: Que Noticias lo compruebe en su casa
+    en: News checking it at home
+  correcta: true
+  porque:
+    es: Es la segunda mitad.
+    en: That is the second half.
+pistas:
+- es: Un trato necesita a los dos.
+  en: A deal needs both sides.
+explicacion:
+  es: Con una sola mitad, Noticias ni sabe que existe.
+  en: With only one half, News does not even know it exists.

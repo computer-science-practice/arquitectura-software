@@ -1,0 +1,21 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- pocas-de-extremo-a-extremo
+- disponibilidad-de-varias-piezas
+enunciado:
+  es: Una prueba de extremo a extremo usa 7 servicios de prueba, y cada uno está en pie el 90 % del tiempo,
+    sin relación. ¿Qué porcentaje de las veces están todos, redondeado a un entero?
+  en: An end-to-end test uses 7 test services, and each is up 90% of the time, independently. What percentage
+    of the time are they all up, rounded to a whole number?
+respuestas:
+  es:
+  - '48'
+  en:
+  - '48'
+pistas:
+- es: 0,9 siete veces.
+  en: 0,9 seven times.
+explicacion:
+  es: 0,9 elevado a 7 es 0,478. Más de la mitad de las veces falla sin que nadie haya roto nada.
+  en: 0,9 to the power of 7 is 0,478. More than half the time it fails without anyone having broken anything.

@@ -1,0 +1,64 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- prueba-de-integracion
+- prueba-de-contrato
+- pocas-de-extremo-a-extremo
+enunciado:
+  es: ¿Qué prueba lo ve?
+  en: Which test sees it?
+grupos:
+- id: int
+  nombre:
+    es: De integración
+    en: Integration
+- id: con
+  nombre:
+    es: De contrato
+    en: Contract
+- id: ext
+  nombre:
+    es: De extremo a extremo
+    en: End to end
+elementos:
+- texto:
+    es: La puerta manda `/compra` al servicio equivocado
+    en: The gateway sends `/buy` to the wrong service
+  grupo: ext
+  porque:
+    es: Solo se ve con todo conectado.
+    en: It only shows with everything connected.
+- texto:
+    es: Un texto que no cabe en la columna
+    en: A text that does not fit in the column
+  grupo: int
+  porque:
+    es: Lo sabe la base.
+    en: The database knows.
+- texto:
+    es: El otro servicio llama ahora `total` a `suma`
+    en: The other service now calls `sum` `total`
+  grupo: con
+  porque:
+    es: No se entienden.
+    en: They do not understand each other.
+- texto:
+    es: Una consulta que ordena al revés
+    en: A query that sorts backwards
+  grupo: int
+  porque:
+    es: Hace falta la base.
+    en: You need the database.
+- texto:
+    es: El precio llega como texto y no como número
+    en: The price arrives as text, not as a number
+  grupo: con
+  porque:
+    es: El tipo es parte del contrato.
+    en: The type is part of the contract.
+pistas:
+- es: ¿Una pieza, un acuerdo o todo conectado?
+  en: A piece, an agreement or everything connected?
+explicacion:
+  es: La más pequeña que lo vea.
+  en: The smallest one that sees it.

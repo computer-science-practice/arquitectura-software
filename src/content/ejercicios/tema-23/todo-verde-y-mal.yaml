@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- lo-que-no-dice-el-contrato
+enunciado:
+  es: Billetes manda el importe en euros. Pagos lo entiende en céntimos. Los dos usan `importe`, un número
+    entero, y el contrato se cumple. Se cobran 18 céntimos por un billete de 18 €. ¿Qué lo habría evitado
+    mejor?
+  en: Tickets sends the amount in euros. Payments reads it as cents. Both use `amount`, a whole number,
+    and the contract is met. 18 cents are charged for an €18 ticket. What would best have prevented it?
+opciones:
+- texto:
+    es: Cambiar REST por gRPC
+    en: Changing REST for gRPC
+  porque:
+    es: Sería el mismo número.
+    en: It would be the same number.
+- texto:
+    es: Más pruebas unitarias en cada lado
+    en: More unit tests on each side
+  porque:
+    es: Cada lado hace bien lo que cree.
+    en: Each side does right what it believes.
+- texto:
+    es: Llamar al campo `centimos`
+    en: Calling the field `cents`
+  correcta: true
+  porque:
+    es: El nombre dice la unidad.
+    en: The name states the unit.
+- texto:
+    es: Pedir que sea un número entero
+    en: Asking for it to be a whole number
+  porque:
+    es: Ya se pedía.
+    en: That was already asked for.
+pistas:
+- es: El contrato mira la forma. ¿Dónde está el significado?
+  en: The contract looks at the shape. Where is the meaning?
+explicacion:
+  es: Y una sola prueba de extremo a extremo que mire lo cobrado.
+  en: And a single end-to-end test looking at what was charged.

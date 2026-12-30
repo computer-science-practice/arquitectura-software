@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- se-puede-publicar
+enunciado:
+  es: 'Cobros tiene en marcha la versión 7. La 8 cumple los contratos de todos los que están en marcha.
+    Se publica la 8 y sale mal por otra cosa: hay que volver a la 7. Entre medias se publicó Tienda 5,
+    que usa un campo nuevo de la 8. ¿Se puede volver?'
+  en: 'Charges is running version 7. Version 8 meets the contracts of everyone running. Version 8 is released
+    and goes wrong for another reason: version 7 must return. In between, Shop 5 was released, which uses
+    a new field of version 8. Can you go back?'
+opciones:
+- texto:
+    es: 'Sí: volver atrás no cambia ningún contrato'
+    en: 'Yes: going back changes no contract'
+  porque:
+    es: Cambia quién los cumple.
+    en: It changes who meets them.
+- texto:
+    es: 'No: una versión retirada no se puede usar'
+    en: 'No: a withdrawn version cannot be used'
+  porque:
+    es: Se puede si encaja.
+    en: It can if it fits.
+- texto:
+    es: 'Sí: la 7 ya funcionaba ayer'
+    en: 'Yes: version 7 was working yesterday'
+  porque:
+    es: Ayer estaba Tienda 4.
+    en: Yesterday it was Shop 4.
+- texto:
+    es: 'No: la 7 no cumple el contrato de Tienda 5'
+    en: 'No: version 7 does not meet Shop 5''s contract'
+  correcta: true
+  porque:
+    es: Volver atrás también es publicar.
+    en: Going back is releasing too.
+pistas:
+- es: Haz la misma pregunta de siempre con la 7.
+  en: Ask the usual question about version 7.
+explicacion:
+  es: Habría que volver también a Tienda 4, y antes que Cobros.
+  en: Shop 4 would have to return as well, and before Charges.

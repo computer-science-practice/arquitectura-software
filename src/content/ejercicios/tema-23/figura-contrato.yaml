@@ -1,0 +1,68 @@
+tipo: test
+dificultad: baja
+conceptos:
+- contrato-de-quien-llama
+- dos-mitades-del-contrato
+enunciado:
+  es: Según la figura, ¿qué servicio **llama** al otro?
+  en: According to the figure, which service **calls** the other?
+figura:
+  diagrama:
+    tipo: arquitectura
+    piezas:
+      m:
+        nombre: Mapa|Map
+        en:
+        - 0.0
+        - 0.5
+      c:
+        tipo: base
+        nombre: Contrato|Contract
+        en:
+        - 1.7
+        - 0.5
+        resalta: true
+      t:
+        nombre: Tiempo|Weather
+        en:
+        - 3.4
+        - 0.5
+    llamadas:
+    - de: m
+      a: c
+      texto: lo escribe|writes it
+    - de: t
+      a: c
+      texto: lo cumple|meets it
+opciones:
+- texto:
+    es: Mapa llama a Tiempo
+    en: Map calls Weather
+  correcta: true
+  porque:
+    es: Lo escribe quien llama.
+    en: The caller writes it.
+- texto:
+    es: Tiempo llama a Mapa
+    en: Weather calls Map
+  porque:
+    es: Tiempo es quien contesta.
+    en: Weather is the one answering.
+- texto:
+    es: Ninguno
+    en: Neither
+  porque:
+    es: Entonces no haría falta contrato.
+    en: Then no contract would be needed.
+- texto:
+    es: Se llaman los dos
+    en: They call each other
+  porque:
+    es: Habría otro contrato.
+    en: There would be another contract.
+pistas:
+- es: ¿Quién lo escribe?
+  en: Who writes it?
+explicacion:
+  es: Quien contesta, lo cumple.
+  en: The one answering meets it.

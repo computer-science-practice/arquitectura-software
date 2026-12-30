@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- probar-los-fallos
+enunciado:
+  es: ¿Qué prueba comprueba lo que pasa **cuando algo va mal**?
+  en: Which test checks what happens **when something goes wrong**?
+opciones:
+- texto:
+    es: Contar las líneas del código
+    en: Counting the lines of code
+  porque:
+    es: No es una prueba.
+    en: It is not a test.
+- texto:
+    es: Comprar un libro con todo en marcha
+    en: Buying a book with everything running
+  porque:
+    es: Eso prueba lo que va bien.
+    en: That tests what goes well.
+- texto:
+    es: Mirar que el logo sale centrado
+    en: Checking that the logo is centred
+  porque:
+    es: No falla nada.
+    en: Nothing is failing.
+- texto:
+    es: Apagar el servicio de Correo y comprar
+    en: Switching off the Email service and buying
+  correcta: true
+  porque:
+    es: ¿Se vende igual?
+    en: Is it still sold?
+pistas:
+- es: ¿En cuál hay algo roto a propósito?
+  en: In which is something broken on purpose?
+explicacion:
+  es: Lo que no se ensaya sale mal el día que ocurre.
+  en: What is not rehearsed goes wrong on the day.

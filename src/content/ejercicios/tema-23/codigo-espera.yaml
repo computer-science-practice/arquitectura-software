@@ -1,0 +1,49 @@
+tipo: test
+dificultad: alta
+conceptos:
+- esperar-a-la-senal
+enunciado:
+  es: ¿Qué hace esta espera si el informe está listo a los 300 ms?
+  en: What does this wait do if the report is ready after 300 ms?
+figura:
+  java:
+    es: "class Espera {\n    static void esperar(BooleanSupplier listo) throws InterruptedException {\n\
+      \        for (int i = 0; i < 50; i++) {\n            if (listo.getAsBoolean()) {\n             \
+      \   return;\n            }\n            Thread.sleep(100);\n        }\n        throw new AssertionError(\"\
+      no ha llegado\");\n    }\n}"
+    en: "class Wait {\n    static void waitFor(BooleanSupplier ready) throws InterruptedException {\n\
+      \        for (int i = 0; i < 50; i++) {\n            if (ready.getAsBoolean()) {\n             \
+      \   return;\n            }\n            Thread.sleep(100);\n        }\n        throw new AssertionError(\"\
+      it did not arrive\");\n    }\n}"
+opciones:
+- texto:
+    es: Sigue a los 5 segundos
+    en: It goes on after 5 seconds
+  porque:
+    es: Ese es el máximo.
+    en: That is the maximum.
+- texto:
+    es: Falla a los 5 segundos
+    en: It fails after 5 seconds
+  porque:
+    es: Solo si no llega.
+    en: Only if it never arrives.
+- texto:
+    es: No espera nada
+    en: It does not wait at all
+  porque:
+    es: Mira cada 100 ms.
+    en: It looks every 100 ms.
+- texto:
+    es: Sigue a los 0,3 segundos
+    en: It goes on after 0,3 seconds
+  correcta: true
+  porque:
+    es: 'Más o menos: en cuanto lo ve.'
+    en: 'Roughly: as soon as it sees it.'
+pistas:
+- es: ¿Cuándo se sale del bucle?
+  en: When does it leave the loop?
+explicacion:
+  es: '50 vueltas de 100 ms: 5 segundos como mucho.'
+  en: '50 rounds of 100 ms: 5 seconds at most.'

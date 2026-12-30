@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- contrato-de-quien-llama
+- lo-que-no-dice-el-contrato
+enunciado:
+  es: 'Un contrato dice: "`temperatura` tiene que ser **exactamente 21**". Por la noche falla. ¿Cómo se
+    arregla?'
+  en: 'A contract says: "`temperature` must be **exactly 21**". At night it fails. How is it fixed?'
+opciones:
+- texto:
+    es: Pidiendo 21 o 22
+    en: Asking for 21 or 22
+  porque:
+    es: Fallará con 23.
+    en: It will fail with 23.
+- texto:
+    es: Calentando la sala
+    en: Heating the room
+  porque:
+    es: El dato no tiene la culpa.
+    en: The data is not to blame.
+- texto:
+    es: Pidiendo que sea un número
+    en: Asking for it to be a number
+  correcta: true
+  porque:
+    es: La forma, no el dato.
+    en: The shape, not the data.
+- texto:
+    es: Lanzando la prueba solo de día
+    en: Running the test only by day
+  porque:
+    es: Mañana puede hacer 19.
+    en: Tomorrow it may be 19.
+pistas:
+- es: ¿Qué necesita saber quien llama?
+  en: What does the caller need to know?
+explicacion:
+  es: El contrato habla de tipos y nombres.
+  en: A contract is about types and names.

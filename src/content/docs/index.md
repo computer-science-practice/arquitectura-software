@@ -62,7 +62,7 @@ Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
 ### Probar
 
 22. [Estrategia de pruebas y pruebas unitarias](temario/tema-22/) · [resumen](resumen/tema-22/) · [ejercicios](ejercicios/tema-22/) · [examen](ejercicios/tema-22/examen/)
-23. Pruebas de integración, de contrato y de extremo a extremo
+23. [Pruebas de integración, de contrato y de extremo a extremo](temario/tema-23/) · [resumen](resumen/tema-23/) · [ejercicios](ejercicios/tema-23/) · [examen](ejercicios/tema-23/examen/)
 
 ### Llevarlo a producción
 

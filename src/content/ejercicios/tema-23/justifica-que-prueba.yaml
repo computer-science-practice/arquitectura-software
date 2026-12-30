@@ -1,0 +1,49 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- prueba-de-integracion
+- doble-de-prueba
+enunciado:
+  es: Una consulta SQL busca los socios que no han pagado. Las pruebas usan una lista en memoria y pasan.
+    En la calle, la consulta da error. Explica por qué no se vio y qué prueba añadirías.
+  en: An SQL query finds members who have not paid. The tests use a list in memory and pass. In real use,
+    the query errors. Explain why it was not seen and which test you would add.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 40
+  max: 90
+criterios:
+- es: Explica que la lista no ejecuta el SQL
+  en: It explains that the list does not run the SQL
+- es: Propone una prueba de integración con la base de verdad
+  en: It proposes an integration test with the real database
+- es: Dice que sea la misma base, o cómo se arranca
+  en: It says it should be the same database, or how it is started
+ejemplo:
+  es: 'No se vio porque la lista no entiende de SQL. La prueba comprobaba el código de alrededor, y la
+    consulta no se llegó a ejecutar nunca.
+
+
+    Añadiría una prueba de integración. Arrancaría en un contenedor la misma base de datos que usamos
+    de verdad, en la misma versión. Guardaría un socio que ha pagado y otro que no, y comprobaría que
+    solo sale el segundo.
+
+
+    La lista la seguiría usando en las unitarias, que son rápidas.'
+  en: 'It was not seen because the list knows no SQL. The test checked the surrounding code, and the query
+    was never run.
+
+
+    I would add an integration test. I would start, in a container, the same database we really use, in
+    the same version. I would store one member who has paid and one who has not, and check that only the
+    second comes out.
+
+
+    I would keep using the list in the unit tests, which are fast.'
+pistas:
+- es: ¿Quién leyó el SQL en las pruebas?
+  en: Who read the SQL in the tests?
+explicacion:
+  es: Cada doble deja un hueco que alguien tiene que cubrir.
+  en: Each double leaves a gap that someone has to cover.

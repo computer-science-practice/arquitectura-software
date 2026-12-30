@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- dos-mitades-del-contrato
+enunciado:
+  es: Billetes tiene un doble de Pagos escrito a mano hace un año. Pact genera otro a partir del contrato.
+    ¿Qué gana con el segundo?
+  en: Tickets has a double of Payments handwritten a year ago. Pact generates another from the contract.
+    What does the second gain?
+opciones:
+- texto:
+    es: Que contesta más deprisa que el escrito a mano
+    en: It answers faster than the handwritten one
+  porque:
+    es: Los dos son rápidos.
+    en: Both are fast.
+- texto:
+    es: Que Pagos comprueba esas mismas respuestas
+    en: Payments checks those same answers
+  correcta: true
+  porque:
+    es: El doble no puede mentir mucho tiempo.
+    en: The double cannot lie for long.
+- texto:
+    es: Que ya no hacen falta pruebas en Billetes
+    en: Tickets no longer needs tests
+  porque:
+    es: Salen de ellas.
+    en: They come from them.
+- texto:
+    es: Que prueba también si Pagos cobra bien
+    en: It also tests whether Payments charges properly
+  porque:
+    es: Eso no lo dice un contrato.
+    en: A contract does not say that.
+pistas:
+- es: ¿Quién vigila que el doble siga siendo verdad?
+  en: Who watches that the double is still true?
+explicacion:
+  es: El de a mano se queda viejo sin que nadie lo note.
+  en: The handwritten one goes stale unnoticed.

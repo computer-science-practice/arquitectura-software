@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- datos-de-cada-prueba
+enunciado:
+  es: Dos pruebas usan el mismo cliente "Ana", que ya estaba en la base. Una lo borra. ¿Qué pasará?
+  en: Two tests use the same customer "Ana", already in the database. One deletes it. What will happen?
+opciones:
+- texto:
+    es: La base creará otra Ana
+    en: The database will create another Ana
+  porque:
+    es: No lo hace sola.
+    en: It does not do that by itself.
+- texto:
+    es: La otra fallará algunas veces
+    en: The other will fail some of the time
+  correcta: true
+  porque:
+    es: Según cuál vaya primero.
+    en: Depending on which goes first.
+- texto:
+    es: 'Nada: cada prueba ve su copia'
+    en: 'Nothing: each test sees its own copy'
+  porque:
+    es: Solo si cada una crea el suyo.
+    en: Only if each creates its own.
+- texto:
+    es: Las dos fallarán siempre
+    en: Both will always fail
+  porque:
+    es: Depende del orden.
+    en: It depends on the order.
+pistas:
+- es: ¿Y si la que borra va antes?
+  en: What if the deleting one goes first?
+explicacion:
+  es: Cada prueba, con su propia Ana.
+  en: Each test with its own Ana.

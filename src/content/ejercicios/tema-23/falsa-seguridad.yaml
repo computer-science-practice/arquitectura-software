@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- base-distinta
+enunciado:
+  es: Las pruebas usan una base ligera en memoria, que trata igual "ana" y "ANA". La de la calle, no.
+    ¿Qué fallo llegará a los usuarios?
+  en: Tests use a light in-memory database that treats "ana" and "ANA" alike. The real one does not. Which
+    fault will reach users?
+opciones:
+- texto:
+    es: Que se borren las cuentas al reiniciar el servidor
+    en: Accounts being deleted when the server restarts
+  porque:
+    es: La de la calle guarda en disco.
+    en: The real one stores to disk.
+- texto:
+    es: 'Ninguno: las pruebas pasan'
+    en: 'None: the tests pass'
+  porque:
+    es: Pasan en otra base.
+    en: They pass on another database.
+- texto:
+    es: Que la web vaya más lenta
+    en: The website being slower
+  porque:
+    es: No es de velocidad.
+    en: It is not about speed.
+- texto:
+    es: No encontrar su cuenta por escribirla en mayúsculas
+    en: Not finding their account because they typed capitals
+  correcta: true
+  porque:
+    es: La prueba decía que iba bien.
+    en: The test said it was fine.
+pistas:
+- es: ¿Qué hace distinto la de la calle?
+  en: What does the real one do differently?
+explicacion:
+  es: Se prueba con la misma, en un contenedor.
+  en: Test with the same one, in a container.

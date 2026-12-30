@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- pocas-de-extremo-a-extremo
+enunciado:
+  es: Las de extremo a extremo fallan, y resulta que Avisos publicó hoy una versión mala. El equipo de
+    Billetes no puede publicar por eso. ¿Qué enseña?
+  en: The end-to-end tests fail, and it turns out Notices released a bad version today. The Tickets team
+    cannot release because of it. What does it show?
+opciones:
+- texto:
+    es: Que Avisos no debería publicar
+    en: That Notices should not release
+  porque:
+    es: Tiene que poder hacerlo.
+    en: It has to be able to.
+- texto:
+    es: Que faltan pruebas de extremo a extremo
+    en: That more end-to-end tests are needed
+  porque:
+    es: Atarían más.
+    en: They would tie more.
+- texto:
+    es: Que esas pruebas atan a todos los equipos
+    en: That those tests tie all the teams together
+  correcta: true
+  porque:
+    es: El fallo de uno para a los demás.
+    en: One team's fault stops the rest.
+- texto:
+    es: Que Billetes debería arreglar Avisos
+    en: That Tickets should fix Notices
+  porque:
+    es: Es de otro equipo.
+    en: It belongs to another team.
+pistas:
+- es: ¿De quién era el fallo y quién lo paga?
+  en: Whose fault was it, and who pays?
+explicacion:
+  es: Con contratos, Billetes sabe que lo suyo encaja sin esperar a nadie.
+  en: With contracts, Tickets knows its part fits without waiting for anyone.

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- dos-mitades-del-contrato
+- datos-de-cada-prueba
+enunciado:
+  es: El contrato dice `given("existe el cobro 7")`. Cuando Pagos lo comprueba, ¿qué tiene que hacer con
+    esa frase?
+  en: The contract says `given("charge 7 exists")`. When Payments checks it, what must it do with that
+    sentence?
+opciones:
+- texto:
+    es: Crear el cobro 7 antes de recibir la petición
+    en: Create charge 7 before receiving the request
+  correcta: true
+  porque:
+    es: Si no, contestaría un 404.
+    en: Otherwise it would answer a 404.
+- texto:
+    es: 'Nada: es un comentario para las personas'
+    en: 'Nothing: it is a comment for people'
+  porque:
+    es: Prepara los datos.
+    en: It arranges the data.
+- texto:
+    es: Buscar el cobro 7 en la base de la calle
+    en: Look for charge 7 in the real database
+  porque:
+    es: No se prueba con datos de clientes.
+    en: Customer data is not used for testing.
+- texto:
+    es: Contestar siempre 1800
+    en: Always answer 1800
+  porque:
+    es: Entonces no probaría su servicio.
+    en: Then it would not test its service.
+pistas:
+- es: Preparar, actuar, comprobar.
+  en: Arrange, act, assert.
+explicacion:
+  es: Es la parte de "preparar", y la hace quien contesta.
+  en: It is the "arrange" part, done by the one answering.

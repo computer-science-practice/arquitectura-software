@@ -1,0 +1,51 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- prueba-de-contrato
+enunciado:
+  es: ¿Compensa un contrato guiado por quien llama?
+  en: Is a consumer-driven contract worth it?
+grupos:
+- id: si
+  nombre:
+    es: Sí
+    en: 'Yes'
+- id: 'no'
+  nombre:
+    es: 'No'
+    en: 'No'
+elementos:
+- texto:
+    es: Un servicio que llaman seis equipos de la casa
+    en: A service called by six in-house teams
+  grupo: si
+  porque:
+    es: Hay a quien romper.
+    en: There are people to break.
+- texto:
+    es: Tu servicio y una web pública enorme que no te va a hacer caso
+    en: Your service and a huge public website that will not listen to you
+  grupo: 'no'
+  porque:
+    es: No va a comprobar la segunda mitad.
+    en: It will not check the second half.
+- texto:
+    es: Dos módulos del mismo programa
+    en: Two modules of the same program
+  grupo: 'no'
+  porque:
+    es: El compilador ya lo mira.
+    en: The compiler already checks it.
+- texto:
+    es: Dos servicios de equipos distintos que publican por separado
+    en: Two services of different teams releasing separately
+  grupo: si
+  porque:
+    es: Es su sitio.
+    en: That is its place.
+pistas:
+- es: ¿Harán los dos su mitad?
+  en: Will both do their half?
+explicacion:
+  es: 'Con un tercero, se vigila desde fuera: una llamada de prueba cada día.'
+  en: 'With a third party, you watch from outside: one test call a day.'

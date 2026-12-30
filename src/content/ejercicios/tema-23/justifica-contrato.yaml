@@ -1,0 +1,58 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- prueba-de-contrato
+- dos-mitades-del-contrato
+- contrato-de-quien-llama
+enunciado:
+  es: Rutas llama a Clima para saber si va a nevar. La semana pasada Clima cambió un campo y Rutas se
+    cayó. Un jefe propone "probar siempre los dos juntos antes de publicar". Explica por qué preferirías
+    una prueba de contrato, cómo funcionan sus dos mitades y qué pondrías en el contrato.
+  en: Routes calls Weather to know whether it will snow. Last week Weather changed a field and Routes
+    went down. A manager proposes "always testing both together before releasing". Explain why you would
+    prefer a contract test, how its two halves work and what you would put in the contract.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 70
+  max: 140
+criterios:
+- es: Dice qué se pierde al probarlos siempre juntos
+  en: It says what is lost by always testing them together
+- es: Explica la mitad de quien llama
+  en: It explains the caller's half
+- es: Explica la mitad de quien contesta
+  en: It explains the half of the one answering
+- es: Pone en el contrato solo lo que se usa
+  en: It puts only what is used in the contract
+ejemplo:
+  es: 'Probarlos siempre juntos obliga a los dos equipos a esperarse, y a tener los dos servicios en marcha.
+    Se dividieron para no tener que hacerlo.
+
+
+    Con un contrato, cada uno prueba en su casa. Rutas escribe lo que necesita y lo prueba con un Clima
+    de mentira. Si pasa, el contrato queda guardado. Clima lo recoge y le lanza esas peticiones a su servicio
+    de verdad. Si alguien cambia el campo, falla la prueba de Clima, antes de publicar.
+
+
+    En el contrato pondría muy poco: que al pedir una ciudad y un día contesta un 200, con `nieve`, que
+    es sí o no. Y que una ciudad que no existe da un 404. No pondría la temperatura ni el viento, porque
+    Rutas no los usa y Clima debe poder cambiarlos.'
+  en: 'Always testing them together forces the two teams to wait for each other, and to have both services
+    running. They were split precisely so as not to have to.
+
+
+    With a contract, each tests at home. Routes writes what it needs and tests it with a fake Weather.
+    If it passes, the contract is stored. Weather picks it up and sends those requests to its real service.
+    If someone changes the field, Weather''s test fails, before releasing.
+
+
+    I would put very little in the contract: that on requesting a city and a day it answers a 200, with
+    `snow`, which is yes or no. And that a city that does not exist gives a 404. I would not include temperature
+    or wind, because Routes does not use them and Weather must be able to change them.'
+pistas:
+- es: ¿Quién se entera del cambio, y cuándo?
+  en: Who finds out about the change, and when?
+explicacion:
+  es: El fallo aparece en casa de quien lo causa.
+  en: The fault shows up at the home of whoever causes it.

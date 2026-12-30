@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- lo-que-no-dice-el-contrato
+enunciado:
+  es: El contrato con Banco se cumple. ¿Qué **no** asegura?
+  en: The contract with Bank is met. What does it **not** ensure?
+opciones:
+- texto:
+    es: Que hay un campo `saldo`
+    en: That there is a `balance` field
+  porque:
+    es: También.
+    en: That too.
+- texto:
+    es: Que los intereses están bien
+    en: That the interest is right
+  correcta: true
+  porque:
+    es: Eso lo prueba Banco.
+    en: Bank tests that.
+- texto:
+    es: Que contesta con un código 200
+    en: That it answers with a 200 code
+  porque:
+    es: Eso sí está en el contrato.
+    en: That is in the contract.
+- texto:
+    es: Que `saldo` es un número
+    en: That `balance` is a number
+  porque:
+    es: También.
+    en: That too.
+pistas:
+- es: Entenderse no es hacerlo bien.
+  en: Understanding is not doing it right.
+explicacion:
+  es: Forma, sí; cálculos, no.
+  en: Shape, yes; calculations, no.

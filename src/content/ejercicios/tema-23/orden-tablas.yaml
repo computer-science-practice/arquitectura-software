@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- prueba-de-integracion
+- pieza-en-contenedor
+enunciado:
+  es: La base de la calle se creó con unos guiones SQL. La de las pruebas la crea Hibernate a partir de
+    las clases. ¿Qué puede pasar?
+  en: The real database was created with SQL scripts. The test one is created by Hibernate from the classes.
+    What can happen?
+opciones:
+- texto:
+    es: Que las tablas no sean iguales
+    en: The tables may not be the same
+  correcta: true
+  porque:
+    es: Se prueba con unas y se trabaja con otras.
+    en: You test with some and work with others.
+- texto:
+    es: Que las pruebas no arranquen nunca
+    en: The tests may never start
+  porque:
+    es: Arrancan, y ese es el peligro.
+    en: They start, and that is the danger.
+- texto:
+    es: 'Nada: el motor de la base es el mismo'
+    en: 'Nothing: the database engine is the same'
+  porque:
+    es: El motor sí; las tablas quizá no.
+    en: The engine is; the tables may not be.
+- texto:
+    es: Que se borre la base de la calle
+    en: The real database may be deleted
+  porque:
+    es: Las pruebas usan la suya.
+    en: Tests use their own.
+pistas:
+- es: ¿Quién ha comprobado los guiones?
+  en: Who has checked the scripts?
+explicacion:
+  es: Con los mismos guiones se prueban también ellos.
+  en: Using the same scripts tests them too.

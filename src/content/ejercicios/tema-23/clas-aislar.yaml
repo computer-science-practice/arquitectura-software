@@ -1,0 +1,52 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- datos-de-cada-prueba
+- pieza-en-contenedor
+enunciado:
+  es: ¿Se estorbarán estas pruebas si se lanzan a la vez?
+  en: Will these tests get in each other's way if run at the same time?
+grupos:
+- id: si
+  nombre:
+    es: Sí
+    en: 'Yes'
+- id: 'no'
+  nombre:
+    es: 'No'
+    en: 'No'
+elementos:
+- texto:
+    es: Cada una vacía la tabla común antes de empezar
+    en: Each empties the shared table before starting
+  grupo: si
+  porque:
+    es: Borra los datos de otra a medias.
+    en: It deletes another's data halfway through.
+- texto:
+    es: Todas cuentan cuántos clientes hay en la misma tabla
+    en: All count how many customers are in the same table
+  grupo: si
+  porque:
+    es: Ven los de las otras.
+    en: They see the others'.
+- texto:
+    es: Cada una crea un cliente con un número al azar y busca ese
+    en: Each creates a customer with a random number and looks for that one
+  grupo: 'no'
+  porque:
+    es: Cada una mira lo suyo.
+    en: Each looks at its own.
+- texto:
+    es: Cada una arranca su propia base
+    en: Each starts its own database
+  grupo: 'no'
+  porque:
+    es: No comparten nada, aunque es más lento.
+    en: They share nothing, though it is slower.
+pistas:
+- es: ¿Alguna ve o toca lo de las demás?
+  en: Does any see or touch the others' data?
+explicacion:
+  es: Vaciar antes sirve si van de una en una; a la vez, no.
+  en: Emptying first works one at a time; not all at once.

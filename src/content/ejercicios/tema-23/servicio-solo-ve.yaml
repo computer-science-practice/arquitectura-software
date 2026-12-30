@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- servicio-entero-solo
+enunciado:
+  es: 'Las unitarias y las de integración pasan, pero al arrancar el servicio da error: falta una línea
+    de configuración. ¿Qué prueba pequeña lo habría visto?'
+  en: 'Unit and integration tests pass, but the service errors on starting: a configuration line is missing.
+    Which small test would have seen it?'
+opciones:
+- texto:
+    es: Más unitarias
+    en: More unit tests
+  porque:
+    es: No leen la configuración.
+    en: They do not read the configuration.
+- texto:
+    es: Una de navegador con los ocho servicios en marcha
+    en: A browser one with all eight services running
+  porque:
+    es: Lo vería, pero no es pequeña.
+    en: It would see it, but it is not small.
+- texto:
+    es: Arrancar el servicio entero, él solo, y llamarlo
+    en: Starting the whole service, on its own, and calling it
+  correcta: true
+  porque:
+    es: Usa la configuración de verdad.
+    en: It uses the real configuration.
+- texto:
+    es: Una prueba de contrato escrita por quien lo llama
+    en: A contract test written by its caller
+  porque:
+    es: La primera mitad no arranca este servicio.
+    en: The first half does not start this service.
+pistas:
+- es: ¿Qué hay que poner en marcha para leer esa línea?
+  en: What must be running to read that line?
+explicacion:
+  es: Con una o dos por servicio basta.
+  en: One or two per service are enough.

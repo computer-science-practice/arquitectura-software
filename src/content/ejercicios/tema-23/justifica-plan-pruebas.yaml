@@ -1,0 +1,87 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- pocas-de-extremo-a-extremo
+- prueba-de-contrato
+- probar-los-fallos
+- prueba-de-integracion
+enunciado:
+  es: 'Una empresa de comida a domicilio tiene cuatro servicios: Pedidos (muchas reglas, llama a Cobros
+    y publica "pedido hecho"), Cobros (habla con un banco externo), Cocina (recibe "pedido hecho") y Reparto
+    (casi todo son consultas a su base). Hoy solo hay 60 pruebas de navegador. Propón qué pruebas pondrías
+    en cada servicio y entre ellos, cuántas de navegador dejarías, qué fallos provocarías y qué harías
+    con el banco.'
+  en: 'A food delivery company has four services: Orders (many rules, calls Charges and publishes "order
+    placed"), Charges (talks to an external bank), Kitchen (receives "order placed") and Delivery (almost
+    all queries to its database). Today there are only 60 browser tests. Propose which tests you would
+    put in each service and between them, how many browser tests you would keep, which failures you would
+    provoke and what you would do about the bank.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 120
+  max: 220
+criterios:
+- es: Elige según el riesgo de cada servicio
+  en: It chooses by each service's risk
+- es: Propone contratos entre los que se hablan, también para el mensaje
+  en: It proposes contracts between those that talk, including the message
+- es: Deja unas pocas de navegador y dice cuáles
+  en: It keeps a few browser tests and says which
+- es: Provoca al menos un fallo concreto
+  en: It provokes at least one specific failure
+- es: Trata aparte al banco, que no comprobará un contrato
+  en: It treats the bank separately, since it will not check a contract
+ejemplo:
+  es: 'Miraría dónde se puede romper cada uno.
+
+
+    Pedidos tiene muchas reglas: muchas unitarias, sobre todo en los límites de precios y horarios. Reparto
+    son consultas: de integración, con su misma base en un contenedor. En Cocina y Cobros, unas pocas
+    de cada.
+
+
+    Entre ellos pondría dos contratos. Pedidos escribe lo que usa de Cobros. Cocina escribe qué campos
+    necesita del mensaje "pedido hecho", y Pedidos comprueba que los manda. Antes de publicar, se mira
+    si la versión cumple los contratos de lo que está en marcha.
+
+
+    De navegador dejaría tres: pedir y pagar, anular, y seguir el reparto. Las demás las quitaría poco
+    a poco, según tuviera la prueba pequeña que las sustituye.
+
+
+    Provocaría que Cobros no conteste, para ver que no se cobra dos veces al reintentar. Y mandaría "pedido
+    hecho" repetido, para que Cocina no haga dos cenas.
+
+
+    El banco no va a comprobar nuestro contrato. En las pruebas usaría un doble. Aparte, cada noche, haría
+    una llamada a su entorno de pruebas, para enterarnos si cambia algo.'
+  en: 'I would look at where each one can break.
+
+
+    Orders has many rules: many unit tests, above all at the boundaries of prices and hours. Delivery
+    is queries: integration tests, with its same database in a container. In Kitchen and Charges, a few
+    of each.
+
+
+    Between them I would put two contracts. Orders writes what it uses from Charges. Kitchen writes which
+    fields it needs from the "order placed" message, and Orders checks that it sends them. Before releasing,
+    we check whether the version meets the contracts of what is running.
+
+
+    I would keep three browser tests: ordering and paying, cancelling, and following the delivery. I would
+    remove the rest little by little, as I got the small test replacing each.
+
+
+    I would make Charges not answer, to see that retrying does not charge twice. And I would send "order
+    placed" twice, so that Kitchen does not cook two dinners.
+
+
+    The bank will not check our contract. In tests I would use a double. Separately, every night, I would
+    make a call to its test environment, to find out if anything changes.'
+pistas:
+- es: ¿Dónde se puede equivocar cada servicio?
+  en: Where can each service go wrong?
+explicacion:
+  es: Un buen plan de pruebas se parece al sistema que protege.
+  en: A good test plan resembles the system it protects.

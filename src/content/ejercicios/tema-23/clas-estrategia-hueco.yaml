@@ -1,0 +1,62 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- prueba-de-contrato
+- pocas-de-extremo-a-extremo
+- probar-los-fallos
+- servicio-entero-solo
+enunciado:
+  es: Un fallo llegó a la calle. ¿Qué prueba **pequeña** faltaba?
+  en: A fault reached real users. Which **small** test was missing?
+grupos:
+- id: uni
+  nombre:
+    es: Unitaria
+    en: Unit
+- id: int
+  nombre:
+    es: De integración
+    en: Integration
+- id: con
+  nombre:
+    es: De contrato
+    en: Contract
+- id: fal
+  nombre:
+    es: Provocar un fallo
+    en: Provoking a failure
+elementos:
+- texto:
+    es: Informes esperaba una lista y Billetes mandó un objeto
+    en: Reports expected a list and Tickets sent an object
+  grupo: con
+  porque:
+    es: La forma.
+    en: The shape.
+- texto:
+    es: El 29 de febrero el cálculo de edad da un año de más
+    en: On 29 February the age calculation is a year out
+  grupo: uni
+  porque:
+    es: Una cuenta en un límite.
+    en: A sum at a boundary.
+- texto:
+    es: El reintento cobró dos veces cuando la red se cortó
+    en: The retry charged twice when the network dropped
+  grupo: fal
+  porque:
+    es: Nadie la cortó antes.
+    en: Nobody had cut it before.
+- texto:
+    es: Un pedido con dos pagos sale dos veces en la lista que da la base
+    en: An order with two payments comes out twice in the list the database gives
+  grupo: int
+  porque:
+    es: La consulta une mal las tablas.
+    en: The query joins the tables badly.
+pistas:
+- es: ¿Cuál es la más pequeña que lo ve?
+  en: Which is the smallest one that sees it?
+explicacion:
+  es: Ninguna de las cuatro necesita un navegador.
+  en: None of the four needs a browser.

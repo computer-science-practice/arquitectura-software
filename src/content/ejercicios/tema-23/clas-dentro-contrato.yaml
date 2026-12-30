@@ -1,0 +1,59 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- contrato-de-quien-llama
+- lo-que-no-dice-el-contrato
+enunciado:
+  es: ¿Va en un contrato?
+  en: Does it go in a contract?
+grupos:
+- id: si
+  nombre:
+    es: Sí
+    en: 'Yes'
+- id: 'no'
+  nombre:
+    es: 'No'
+    en: 'No'
+elementos:
+- texto:
+    es: Que el cálculo del seguro es correcto
+    en: That the insurance calculation is right
+  grupo: 'no'
+  porque:
+    es: Lo prueba su dueño.
+    en: Its owner tests that.
+- texto:
+    es: Que `edad` es un número entero
+    en: That `age` is a whole number
+  grupo: si
+  porque:
+    es: Un tipo.
+    en: A type.
+- texto:
+    es: Un campo que devuelve y tú no usas
+    en: A field it returns and you do not use
+  grupo: 'no'
+  porque:
+    es: Ataría al otro sin motivo.
+    en: It would tie the other for no reason.
+- texto:
+    es: Que una ficha que no existe da un 404
+    en: That a missing record gives a 404
+  grupo: si
+  porque:
+    es: Un código.
+    en: A code.
+- texto:
+    es: Que la edad de Eva es 34
+    en: That Eva's age is 34
+  grupo: 'no'
+  porque:
+    es: Un dato que cambiará.
+    en: Data that will change.
+pistas:
+- es: ¿Lo necesitas para entenderlo?
+  en: Do you need it to understand it?
+explicacion:
+  es: Cuanto menos pide, menos se rompe.
+  en: The less it asks, the less it breaks.

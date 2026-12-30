@@ -1,0 +1,25 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- se-puede-publicar
+- dos-mitades-del-contrato
+enunciado:
+  es: Ordena cómo se cambia el nombre de un campo con contratos.
+  en: Put in order how a field is renamed with contracts.
+pasos:
+- es: Quien contesta añade el nombre nuevo y deja el viejo
+  en: The one answering adds the new name and keeps the old
+- es: Cada servicio que llama cambia su contrato y su código
+  en: Each caller changes its contract and code
+- es: Se publican los que llaman
+  en: The callers are released
+- es: Se comprueba que ningún contrato en marcha pide el viejo
+  en: It is checked that no running contract asks for the old one
+- es: Se quita el nombre viejo
+  en: The old name is removed
+pistas:
+- es: Quitar es lo último.
+  en: Removing comes last.
+explicacion:
+  es: Cada equipo publica a su ritmo.
+  en: Each team releases at its own pace.

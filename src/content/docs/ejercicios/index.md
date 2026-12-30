@@ -45,3 +45,4 @@ Al final de cada tema hay unos pocos para justificar una decisión por escrito, 
 ## Probar
 
 22. [Estrategia de pruebas y pruebas unitarias](tema-22/) · [examen](tema-22/examen/)
+23. [Pruebas de integración, de contrato y de extremo a extremo](tema-23/) · [examen](tema-23/examen/)

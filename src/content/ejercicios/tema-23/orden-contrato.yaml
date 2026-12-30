@@ -1,0 +1,25 @@
+tipo: ordenar
+dificultad: baja
+conceptos:
+- dos-mitades-del-contrato
+- se-puede-publicar
+enunciado:
+  es: Ordena la vida de un contrato.
+  en: Put a contract's life in order.
+pasos:
+- es: Quien llama escribe lo que usa
+  en: The caller writes what it uses
+- es: Sus pruebas pasan con un doble
+  en: Its tests pass with a double
+- es: El contrato se guarda en el sitio común
+  en: The contract is stored in the shared place
+- es: Quien contesta lo comprueba con su servicio de verdad
+  en: The one answering checks it with its real service
+- es: Se da permiso para publicar
+  en: Permission to release is given
+pistas:
+- es: Escribir, guardar, comprobar, publicar.
+  en: Write, store, check, release.
+explicacion:
+  es: Sin juntar nunca los dos servicios.
+  en: Without ever joining the two services.

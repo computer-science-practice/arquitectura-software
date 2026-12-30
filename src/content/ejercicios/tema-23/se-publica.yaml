@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- se-puede-publicar
+enunciado:
+  es: En marcha están Web 5 y Móvil 9. Pagos 12 cumple los contratos de Web 5, Web 6 y Móvil 10, pero
+    **no** el de Móvil 9. ¿Se puede publicar Pagos 12 ahora?
+  en: Web 5 and Mobile 9 are running. Payments 12 meets the contracts of Web 5, Web 6 and Mobile 10, but
+    **not** that of Mobile 9. Can Payments 12 be released now?
+opciones:
+- texto:
+    es: 'No: hace falta cumplir los de todas las versiones de la historia'
+    en: 'No: it must meet those of every version ever'
+  porque:
+    es: Solo los de las que están en marcha.
+    en: Only those running.
+- texto:
+    es: 'Sí: cumple tres de cuatro'
+    en: 'Yes: it meets three out of four'
+  porque:
+    es: Importa cuáles están en marcha.
+    en: What matters is which are running.
+- texto:
+    es: 'Sí: cumple el de la versión más nueva'
+    en: 'Yes: it meets the newest version''s'
+  porque:
+    es: La nueva aún no está.
+    en: The new one is not there yet.
+- texto:
+    es: 'No: Móvil 9 está en marcha'
+    en: 'No: Mobile 9 is running'
+  correcta: true
+  porque:
+    es: Se rompería hoy mismo.
+    en: It would break today.
+pistas:
+- es: Mira solo lo que está en marcha.
+  en: Look only at what is running.
+explicacion:
+  es: Cuando se publique Móvil 10 y se retire el 9, podrá salir.
+  en: Once Mobile 10 is out and 9 is retired, it can go.

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- base-distinta
+enunciado:
+  es: En la calle se usa PostgreSQL 18. ¿Con qué se prueban las consultas?
+  en: PostgreSQL 18 is used for real. What are the queries tested with?
+opciones:
+- texto:
+    es: Con una lista en memoria
+    en: A list in memory
+  porque:
+    es: No entiende de SQL.
+    en: It knows no SQL.
+- texto:
+    es: Con otra más ligera que arranca antes
+    en: A lighter one that starts sooner
+  porque:
+    es: Admite y rechaza cosas distintas.
+    en: It accepts and rejects different things.
+- texto:
+    es: Con PostgreSQL 18
+    en: PostgreSQL 18
+  correcta: true
+  porque:
+    es: La misma, en la misma versión.
+    en: The same one, in the same version.
+- texto:
+    es: Con una hoja de cálculo
+    en: A spreadsheet
+  porque:
+    es: Tampoco.
+    en: Nor that.
+pistas:
+- es: ¿Qué quieres saber?
+  en: What do you want to know?
+explicacion:
+  es: Lo que funciona en otra no dice nada de la tuya.
+  en: What works in another says nothing about yours.

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- contrato-de-quien-llama
+enunciado:
+  es: Tienda **llama** a Envíos. ¿Quién escribe el contrato guiado por el consumidor?
+  en: Shop **calls** Shipping. Who writes the consumer-driven contract?
+opciones:
+- texto:
+    es: La puerta de entrada
+    en: The API gateway
+  porque:
+    es: Solo pasa peticiones.
+    en: It only passes requests on.
+- texto:
+    es: Un usuario
+    en: A user
+  porque:
+    es: No sabe de campos.
+    en: They know nothing about fields.
+- texto:
+    es: Envíos
+    en: Shipping
+  porque:
+    es: Lo comprueba.
+    en: It checks it.
+- texto:
+    es: Tienda
+    en: Shop
+  correcta: true
+  porque:
+    es: Es quien llama y sabe lo que usa.
+    en: It is the caller and knows what it uses.
+pistas:
+- es: ¿Quién necesita algo del otro?
+  en: Who needs something from the other?
+explicacion:
+  es: '"Consumidor" es quien usa el servicio.'
+  en: '"Consumer" is whoever uses the service.'

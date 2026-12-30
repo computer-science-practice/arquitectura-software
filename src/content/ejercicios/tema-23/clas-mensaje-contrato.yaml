@@ -1,0 +1,51 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- contrato-de-un-mensaje
+enunciado:
+  es: Avisos recibe "pedido enviado" de Almacén. ¿Quién lo hace?
+  en: Notices receives "order shipped" from Warehouse. Who does it?
+grupos:
+- id: avi
+  nombre:
+    es: Avisos
+    en: Notices
+- id: alm
+  nombre:
+    es: Almacén
+    en: Warehouse
+elementos:
+- texto:
+    es: Escribir que necesita `correo` y `numero`
+    en: Writing that it needs `email` and `number`
+  grupo: avi
+  porque:
+    es: Es quien lo usa.
+    en: It is the one using it.
+- texto:
+    es: Probar que entiende un mensaje de ejemplo
+    en: Testing that it understands a sample message
+  grupo: avi
+  porque:
+    es: La primera mitad.
+    en: The first half.
+- texto:
+    es: Comprobar que su mensaje lleva esos campos
+    en: Checking that its message carries those fields
+  grupo: alm
+  porque:
+    es: Es quien publica.
+    en: It is the publisher.
+- texto:
+    es: Pararse antes de quitar `numero`
+    en: Stopping before removing `number`
+  grupo: alm
+  porque:
+    es: Su prueba fallará.
+    en: Its test will fail.
+pistas:
+- es: En los mensajes, el "consumidor" es quien recibe.
+  en: With messages, the "consumer" is the receiver.
+explicacion:
+  es: Ni siquiera hace falta arrancar la cola.
+  en: The queue does not even have to be started.

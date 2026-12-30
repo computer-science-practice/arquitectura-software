@@ -1,0 +1,52 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- dos-mitades-del-contrato
+- contrato-de-quien-llama
+enunciado:
+  es: Falla una prueba de contrato entre Tienda (llama) y Stock (contesta). ¿Quién cambia algo?
+  en: A contract test between Shop (calls) and Stock (answers) fails. Who changes something?
+grupos:
+- id: tie
+  nombre:
+    es: Tienda
+    en: Shop
+- id: sto
+  nombre:
+    es: Stock
+    en: Stock
+elementos:
+- texto:
+    es: El contrato exige que haya justo 40 unidades
+    en: The contract demands exactly 40 units
+  grupo: tie
+  porque:
+    es: Pide un dato, no una forma.
+    en: It asks for data, not a shape.
+- texto:
+    es: Stock quitó por error un campo que Tienda usa
+    en: Stock removed by mistake a field Shop uses
+  grupo: sto
+  porque:
+    es: Ha roto el trato.
+    en: It broke the deal.
+- texto:
+    es: El contrato pide un campo que Tienda dejó de usar hace meses
+    en: The contract asks for a field Shop stopped using months ago
+  grupo: tie
+  porque:
+    es: Pide de más.
+    en: It asks too much.
+- texto:
+    es: Stock contesta 500 cuando el producto no existe, y se acordó un 404
+    en: Stock answers 500 when the product does not exist, and 404 was agreed
+  grupo: sto
+  porque:
+    es: No cumple.
+    en: It does not comply.
+pistas:
+- es: ¿El contrato pide algo razonable?
+  en: Does the contract ask for something reasonable?
+explicacion:
+  es: Un contrato que falla abre una conversación, no una pelea.
+  en: A failing contract starts a conversation, not a fight.

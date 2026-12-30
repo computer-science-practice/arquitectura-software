@@ -1,0 +1,18 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- contrato-de-quien-llama
+enunciado:
+  es: Mapas devuelve 30 campos, y tu servicio usa 2. ¿Cuántos pones en tu contrato?
+  en: Maps returns 30 fields, and your service uses 2. How many do you put in your contract?
+respuestas:
+  es:
+  - '2'
+  en:
+  - '2'
+pistas:
+- es: Solo lo que usas.
+  en: Only what you use.
+explicacion:
+  es: Los otros 28 los pueden cambiar sin romperte.
+  en: They can change the other 28 without breaking you.

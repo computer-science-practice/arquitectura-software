@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- dos-mitades-del-contrato
+- cambio-compatible
+enunciado:
+  es: Iván quiere que `cp` pase a llamarse `codigoPostal`. Dos servicios tienen `cp` en su contrato. ¿Qué
+    puede publicar **hoy**?
+  en: Iván wants `pc` to be called `postcode`. Two services have `pc` in their contract. What can be released
+    **today**?
+opciones:
+- texto:
+    es: Solo `codigoPostal`, avisando por correo
+    en: Only `postcode`, with an email warning
+  porque:
+    es: Los dos contratos fallarían.
+    en: Both contracts would fail.
+- texto:
+    es: Nada, hasta que los dos equipos cambien
+    en: Nothing, until both teams change
+  porque:
+    es: Se puede añadir ya.
+    en: It can be added already.
+- texto:
+    es: Los dos campos a la vez
+    en: Both fields at once
+  correcta: true
+  porque:
+    es: Nadie pierde nada.
+    en: Nobody loses anything.
+- texto:
+    es: Solo `codigoPostal`, cambiando él los contratos
+    en: Only `postcode`, changing the contracts himself
+  porque:
+    es: Los programas seguirían leyendo `cp`.
+    en: The programs would still read `pc`.
+pistas:
+- es: Primero ampliar…
+  en: First expand…
+explicacion:
+  es: Cuando ningún contrato pida `cp`, se quita.
+  en: When no contract asks for `pc`, it is removed.

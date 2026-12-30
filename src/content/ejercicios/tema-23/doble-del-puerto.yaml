@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- servicio-entero-solo
+- probar-los-fallos
+enunciado:
+  es: Se quiere probar que, si Pagos **acepta** la conexión y no contesta nunca, Billetes se rinde a los
+    2 segundos. ¿Con qué se prueba?
+  en: You want to test that, if Payments **accepts** the connection and never answers, Tickets gives up
+    after 2 seconds. What do you test it with?
+opciones:
+- texto:
+    es: Con un doble del puerto que lanza un error al momento
+    en: A double of the port that throws an error at once
+  porque:
+    es: No pasa por el cliente ni por su límite.
+    en: It goes through neither the client nor its limit.
+- texto:
+    es: Con una prueba de contrato en la que Pagos da un 503
+    en: A contract test in which Payments gives a 503
+  porque:
+    es: Un 503 es una respuesta.
+    en: A 503 is an answer.
+- texto:
+    es: Con un Pagos falso que contesta por la red a los 10 segundos
+    en: A fake Payments that answers over the network after 10 seconds
+  correcta: true
+  porque:
+    es: El límite está en el cliente de red de verdad.
+    en: The limit is in the real network client.
+- texto:
+    es: Con un Pagos falso que rechaza la conexión al momento
+    en: A fake Payments that refuses the connection at once
+  porque:
+    es: Ese es otro fallo, y se nota enseguida.
+    en: That is another failure, noticed at once.
+pistas:
+- es: ¿Dónde está escrito el límite de 2 segundos?
+  en: Where is the 2-second limit written?
+explicacion:
+  es: Para probar una espera, algo tiene que tardar de verdad.
+  en: To test a wait, something must really take time.

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- contrato-de-quien-llama
+enunciado:
+  es: Una empresa abre su servicio de mapas a miles de programadores que no conoce. ¿Puede vivir solo
+    de contratos escritos por quien llama?
+  en: A company opens its maps service to thousands of programmers it does not know. Can it rely only
+    on contracts written by callers?
+opciones:
+- texto:
+    es: No, porque con REST no hay contratos
+    en: No, because REST has no contracts
+  porque:
+    es: 'Sí que los hay: OpenAPI.'
+    en: 'It does: OpenAPI.'
+- texto:
+    es: 'Sí: puede exigir uno a cada programador'
+    en: 'Yes: it can demand one from each programmer'
+  porque:
+    es: Nadie lo haría.
+    en: Nobody would do it.
+- texto:
+    es: 'No: no los van a escribir ni enviar'
+    en: 'No: they will not write or send them'
+  correcta: true
+  porque:
+    es: Publica el suyo y no rompe nada de él.
+    en: It publishes its own and breaks none of it.
+- texto:
+    es: 'Sí: con uno representa a todos'
+    en: 'Yes: one represents them all'
+  porque:
+    es: Cada uno usa cosas distintas.
+    en: Each uses different things.
+pistas:
+- es: ¿Con quién puede hablar?
+  en: Who can it talk to?
+explicacion:
+  es: Van bien dentro de casa, entre equipos que se conocen.
+  en: They work well in-house, between teams that know each other.

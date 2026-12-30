@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- pocas-de-extremo-a-extremo
+enunciado:
+  es: ¿Para qué se guardan las pruebas de extremo a extremo?
+  en: What are end-to-end tests kept for?
+opciones:
+- texto:
+    es: Para unos pocos caminos vitales
+    en: For a few vital paths
+  correcta: true
+  porque:
+    es: Comprar, sí; el redondeo, no.
+    en: Buying, yes; rounding, no.
+- texto:
+    es: Para no escribir unitarias
+    en: To avoid writing unit tests
+  porque:
+    es: Sería la pirámide del revés.
+    en: That would be the upside-down pyramid.
+- texto:
+    es: Para medir la cobertura
+    en: For measuring coverage
+  porque:
+    es: No es su papel.
+    en: That is not their role.
+- texto:
+    es: Para todos los casos raros
+    en: For all the odd cases
+  porque:
+    es: Mejor una unitaria para cada uno.
+    en: A unit test for each is better.
+pistas:
+- es: 'Lentas y frágiles: hay que elegir.'
+  en: 'Slow and fragile: you have to choose.'
+explicacion:
+  es: Cuatro o cinco buenas valen más que cien.
+  en: Four or five good ones are worth more than a hundred.

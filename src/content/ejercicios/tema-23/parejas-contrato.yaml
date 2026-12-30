@@ -1,0 +1,20 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- prueba-de-contrato
+enunciado:
+  es: 'Hay 6 servicios. Las llamadas son: A a B, A a C, B a D, C a D y E a F. ¿Cuántos contratos hacen
+    falta?'
+  en: 'There are 6 services. The calls are: A to B, A to C, B to D, C to D and E to F. How many contracts
+    are needed?'
+respuestas:
+  es:
+  - '5'
+  en:
+  - '5'
+pistas:
+- es: Uno por cada pareja que se llama.
+  en: One for each pair that call each other.
+explicacion:
+  es: Cinco flechas, cinco contratos. No hace falta juntar nunca los seis.
+  en: Five arrows, five contracts. There is never a need to join all six.

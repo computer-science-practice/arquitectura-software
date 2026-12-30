@@ -1,0 +1,62 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- prueba-de-integracion
+- prueba-de-contrato
+- pocas-de-extremo-a-extremo
+- probar-los-fallos
+enunciado:
+  es: Un servicio de bibliotecas. ¿Con qué se prueba?
+  en: A library service. What is it tested with?
+grupos:
+- id: int
+  nombre:
+    es: Integración
+    en: Integration
+- id: con
+  nombre:
+    es: Contrato
+    en: Contract
+- id: ext
+  nombre:
+    es: Extremo a extremo
+    en: End to end
+- id: fal
+  nombre:
+    es: Provocando un fallo
+    en: Provoking a failure
+elementos:
+- texto:
+    es: Que una persona puede reservar desde el móvil y recibir el aviso
+    en: That a person can book from a phone and get the notice
+  grupo: ext
+  porque:
+    es: El camino entero.
+    en: The whole path.
+- texto:
+    es: Que se puede prestar aunque Avisos esté apagado
+    en: That lending works even with Notices off
+  grupo: fal
+  porque:
+    es: Hay que apagarlo.
+    en: You have to switch it off.
+- texto:
+    es: Que "libros sin devolver" salga bien de la base
+    en: That "unreturned books" comes out right from the database
+  grupo: int
+  porque:
+    es: Una consulta.
+    en: A query.
+- texto:
+    es: Que Socios sigue mandando `bloqueado`
+    en: That Members still sends `blocked`
+  grupo: con
+  porque:
+    es: Un campo del otro.
+    en: The other's field.
+pistas:
+- es: ¿Qué quieres saber en cada caso?
+  en: What do you want to know in each case?
+explicacion:
+  es: Cuatro preguntas, cuatro pruebas.
+  en: Four questions, four tests.

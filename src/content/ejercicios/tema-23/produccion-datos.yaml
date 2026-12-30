@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- datos-de-cada-prueba
+enunciado:
+  es: Para que las pruebas sean "más reales", alguien copia en ellas la base de clientes de la calle.
+    ¿Cuál es el problema más grave?
+  en: To make tests "more realistic", someone copies the real customer database into them. What is the
+    most serious problem?
+opciones:
+- texto:
+    es: 'Ninguno: así se prueba mejor'
+    en: 'None: testing is better that way'
+  porque:
+    es: Se pueden inventar datos parecidos.
+    en: Similar data can be made up.
+- texto:
+    es: Que los nombres son repetidos
+    en: That names are repeated
+  porque:
+    es: No importa.
+    en: It does not matter.
+- texto:
+    es: Que hay datos personales sin proteger
+    en: That personal data is left unprotected
+  correcta: true
+  porque:
+    es: Y seguramente sin permiso legal.
+    en: And probably without legal grounds.
+- texto:
+    es: Que ocupa mucho sitio en el disco
+    en: That it takes up a lot of disk space
+  porque:
+    es: Es lo de menos.
+    en: That is the least of it.
+pistas:
+- es: ¿Aceptó esa gente que se usaran para eso?
+  en: Did those people agree to that use?
+explicacion:
+  es: 'Se inventan datos con las mismas rarezas: nombres largos, tildes, fechas límite.'
+  en: 'Data is made up with the same oddities: long names, accents, boundary dates.'

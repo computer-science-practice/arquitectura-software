@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- se-puede-publicar
+enunciado:
+  es: 'En marcha: Tienda 8, Envíos 3 y Facturas 5. Tienda 8 llama a los otros dos. Se quiere publicar
+    **Tienda 9**, que ahora también usa `peso` de Envíos. Envíos 4, sin publicar, ya lo devuelve; Envíos
+    3, no. ¿Qué sale primero?'
+  en: 'Running: Shop 8, Shipping 3 and Invoices 5. Shop 8 calls the other two. **Shop 9** is to be released,
+    which now also uses `weight` from Shipping. Shipping 4, unreleased, already returns it; Shipping 3
+    does not. What goes out first?'
+opciones:
+- texto:
+    es: Facturas, porque también la llama Tienda
+    en: Invoices, because Shop calls it too
+  porque:
+    es: No ha cambiado.
+    en: It has not changed.
+- texto:
+    es: Las dos en el mismo segundo
+    en: Both in the same second
+  porque:
+    es: No se puede asegurar.
+    en: That cannot be ensured.
+- texto:
+    es: Envíos 4, y después Tienda 9
+    en: Shipping 4, and then Shop 9
+  correcta: true
+  porque:
+    es: Primero quien da el campo; después quien lo usa.
+    en: First whoever gives the field; then whoever uses it.
+- texto:
+    es: Tienda 9, y después Envíos 4
+    en: Shop 9, and then Shipping 4
+  porque:
+    es: Tienda 9 no encontraría `peso`.
+    en: Shop 9 would not find `weight`.
+pistas:
+- es: ¿Qué pasa en el rato que hay entre una y otra?
+  en: What happens in the time between one and the other?
+explicacion:
+  es: Para añadir, primero quien contesta. Para quitar, primero quien llama.
+  en: To add, first the one answering. To remove, first the caller.

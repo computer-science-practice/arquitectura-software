@@ -1,0 +1,51 @@
+tipo: test
+dificultad: alta
+conceptos:
+- prueba-de-integracion
+enunciado:
+  es: Con una lista en memoria esta búsqueda pasaba. Con la base de verdad, ¿qué error saldrá al buscar
+    una fecha?
+  en: With a list in memory this search passed. With the real database, which error will come up on searching
+    for a date?
+figura:
+  java:
+    es: "// CREATE TABLE salida (id int, hora timestamp, plazas int)\nrecord Salidas(JdbcClient base)\
+      \ {\n    List<Integer> deEseDia(LocalDate dia) {\n        return base.sql(\"SELECT plazas FROM salida\
+      \ WHERE fecha = :dia\")\n            .param(\"dia\", dia)\n            .query(Integer.class)\n \
+      \           .list();\n    }\n}"
+    en: "// CREATE TABLE departure (id int, hour timestamp, places int)\nrecord Departures(JdbcClient\
+      \ database) {\n    List<Integer> on(LocalDate day) {\n        return database.sql(\"SELECT places\
+      \ FROM departure WHERE date = :day\")\n            .param(\"day\", day)\n            .query(Integer.class)\n\
+      \            .list();\n    }\n}"
+opciones:
+- texto:
+    es: Devuelve siempre una lista vacía
+    en: It always returns an empty list
+  porque:
+    es: Da un error antes.
+    en: It errors first.
+- texto:
+    es: No compila, porque el SQL está mal
+    en: It does not compile, because the SQL is wrong
+  porque:
+    es: Para Java es un texto.
+    en: To Java it is just text.
+- texto:
+    es: '`plazas` no se puede leer como entero'
+    en: '`places` cannot be read as an integer'
+  porque:
+    es: Es un `int`.
+    en: It is an `int`.
+- texto:
+    es: La columna de la fecha no existe con ese nombre
+    en: The date column does not exist under that name
+  correcta: true
+  porque:
+    es: La tabla la llama de otra manera.
+    en: The table calls it something else.
+pistas:
+- es: Compara la consulta con la tabla.
+  en: Compare the query with the table.
+explicacion:
+  es: Ni el compilador ni un doble leen el SQL.
+  en: Neither the compiler nor a double reads the SQL.

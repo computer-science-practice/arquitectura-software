@@ -1,0 +1,53 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- pieza-en-contenedor
+- prueba-de-integracion
+- doble-de-prueba
+enunciado:
+  es: ¿Hace falta la pieza de verdad en un contenedor?
+  en: Is the real piece in a container needed?
+grupos:
+- id: si
+  nombre:
+    es: Sí
+    en: 'Yes'
+- id: 'no'
+  nombre:
+    es: 'No'
+    en: 'No'
+elementos:
+- texto:
+    es: Ver que un menor de 4 años no paga
+    en: Seeing that a child under 4 does not pay
+  grupo: 'no'
+  porque:
+    es: Es una regla en memoria.
+    en: It is a rule in memory.
+- texto:
+    es: Ver que dos compras a la vez no se quedan la misma fila
+    en: Seeing that two purchases at once do not take the same row
+  grupo: si
+  porque:
+    es: Depende de cómo bloquea la base.
+    en: It depends on how the database locks.
+- texto:
+    es: Ver que un mensaje no leído vuelve a la cola
+    en: Seeing that an unread message goes back to the queue
+  grupo: si
+  porque:
+    es: Lo decide la cola.
+    en: The queue decides that.
+- texto:
+    es: Ver que un nombre vacío se rechaza
+    en: Seeing that an empty name is rejected
+  grupo: 'no'
+  porque:
+    es: Una unitaria.
+    en: A unit test.
+pistas:
+- es: ¿Quién toma la decisión que quieres probar?
+  en: Who takes the decision you want to test?
+explicacion:
+  es: Si la toma tu código, basta con tu código.
+  en: If your code takes it, your code is enough.

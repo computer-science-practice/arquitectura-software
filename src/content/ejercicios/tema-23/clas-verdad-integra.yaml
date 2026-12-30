@@ -1,0 +1,54 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- prueba-de-integracion
+- prueba-de-contrato
+- contrato-de-un-mensaje
+- servicio-entero-solo
+enunciado:
+  es: ¿Es cierto?
+  en: Is it true?
+grupos:
+- id: cie
+  nombre:
+    es: Cierto
+    en: 'True'
+- id: fal
+  nombre:
+    es: Falso
+    en: 'False'
+elementos:
+- texto:
+    es: Una prueba de integración comprueba todas las reglas del negocio
+    en: An integration test checks every business rule
+  grupo: fal
+  porque:
+    es: De eso se encargan las unitarias.
+    en: The unit tests take care of that.
+- texto:
+    es: Para una prueba de contrato hay que arrancar los dos servicios
+    en: A contract test needs both services running
+  grupo: fal
+  porque:
+    es: Cada uno, en su casa.
+    en: Each at home.
+- texto:
+    es: Los mensajes de una cola también pueden tener contrato
+    en: Messages in a queue can have a contract too
+  grupo: cie
+  porque:
+    es: Qué campos llevan.
+    en: Which fields they carry.
+- texto:
+    es: Se puede arrancar un servicio solo, con los demás sustituidos
+    en: A service can be started alone, with the others replaced
+  grupo: cie
+  porque:
+    es: Para ver que está bien montado.
+    en: To see that it is put together properly.
+pistas:
+- es: Cada prueba tiene su papel.
+  en: Each test has its role.
+explicacion:
+  es: Juntas cubren lo que ninguna ve sola.
+  en: Together they cover what none sees alone.

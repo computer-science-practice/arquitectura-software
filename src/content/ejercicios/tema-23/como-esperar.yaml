@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- esperar-a-la-senal
+enunciado:
+  es: Un informe aparece "al poco rato". ¿Cómo lo espera una buena prueba?
+  en: A report appears "a little later". How does a good test wait for it?
+opciones:
+- texto:
+    es: Parándose cinco segundos justos
+    en: Stopping for exactly five seconds
+  porque:
+    es: A veces sobran y a veces faltan.
+    en: Sometimes too many, sometimes too few.
+- texto:
+    es: Mirando cada poco, con un máximo
+    en: Checking every so often, up to a maximum
+  correcta: true
+  porque:
+    es: Sigue en cuanto aparece.
+    en: It goes on as soon as it appears.
+- texto:
+    es: Mirando cada poco, sin ningún máximo
+    en: Checking every so often, with no maximum
+  porque:
+    es: Si no llega, no acaba nunca.
+    en: If it never comes, it never ends.
+- texto:
+    es: Sin esperar
+    en: Without waiting
+  porque:
+    es: Fallaría casi siempre.
+    en: It would nearly always fail.
+pistas:
+- es: La señal, no el reloj.
+  en: The signal, not the clock.
+explicacion:
+  es: El máximo es para que falle si no llega nunca.
+  en: The maximum is so that it fails if it never comes.

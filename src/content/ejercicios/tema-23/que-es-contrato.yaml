@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- prueba-de-contrato
+enunciado:
+  es: ¿Qué comprueba una **prueba de contrato** entre dos servicios?
+  en: What does a **contract test** between two services check?
+opciones:
+- texto:
+    es: Que el cliente ha firmado
+    en: That the customer has signed
+  porque:
+    es: No es un papel legal.
+    en: It is not a legal document.
+- texto:
+    es: Que tardan lo mismo
+    en: That they take the same time
+  porque:
+    es: No mide tiempos.
+    en: It does not measure times.
+- texto:
+    es: Que se entienden, sin juntarlos
+    en: That they understand each other, without joining them
+  correcta: true
+  porque:
+    es: Cada uno, en su casa.
+    en: Each at home.
+- texto:
+    es: Que los dos los hizo el mismo equipo
+    en: That the same team made both
+  porque:
+    es: Suelen ser de equipos distintos.
+    en: They usually belong to different teams.
+pistas:
+- es: ¿Hablan el mismo idioma?
+  en: Do they speak the same language?
+explicacion:
+  es: Nombres de campos, tipos y códigos de respuesta.
+  en: Field names, types and response codes.
