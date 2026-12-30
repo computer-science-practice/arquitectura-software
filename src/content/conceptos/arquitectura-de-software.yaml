@@ -1,0 +1,9 @@
+nombre: { es: "Arquitectura de software", en: "Software architecture" }
+tipo: definicion
+definicion:
+  es: "La forma general de un sistema y las decisiones que después cuesta cambiar: estructura, características, decisiones y principios."
+  en: "The general shape of a system and the decisions that are later expensive to change: structure, characteristics, decisions and principles."
+relacionados: [arquitectura-o-diseno, decision-o-principio, { id: diseno-software/arquitectura-de-software, nombre: { es: "Arquitectura (Diseño de Software)", en: "Architecture (Software Design)" } }]
+errores:
+  - es: "Creer que es solo el dibujo de las cajas: sin las características y las reglas, está a medias."
+    en: "Believing it is just the drawing of the boxes: without the characteristics and the rules, it is only half there."

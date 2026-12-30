@@ -1,0 +1,6 @@
+nombre: { es: "El porqué de una decisión", en: "The why of a decision" }
+tipo: regla
+definicion:
+  es: "Importa más que el cómo: el cómo se ve en el sistema; el porqué se pierde si nadie lo apunta."
+  en: "It matters more than the how: the how can be seen in the system; the why is lost if nobody writes it down."
+relacionados: [compromiso, decision-o-principio]

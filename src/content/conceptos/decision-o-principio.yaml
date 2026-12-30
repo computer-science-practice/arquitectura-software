@@ -1,0 +1,9 @@
+nombre: { es: "Decisión o principio", en: "Decision or principle" }
+tipo: definicion
+definicion:
+  es: "Una decisión es una regla que se cumple siempre, salvo excepción pedida; un principio es una guía que admite elegir."
+  en: "A decision is a rule that is always followed, unless an exception is requested; a principle is a guideline that leaves room to choose."
+ejemplo:
+  es: "\"Solo billetes escribe en su tabla\" es una decisión; \"mejor mensajes que llamadas\", un principio."
+  en: "\"Only tickets writes to its table\" is a decision; \"better messages than calls\", a principle."
+relacionados: [arquitectura-de-software, el-porque]

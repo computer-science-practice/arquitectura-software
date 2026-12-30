@@ -1,0 +1,13 @@
+nombre: { es: "Compromiso", en: "Trade-off" }
+tipo: definicion
+definicion:
+  es: "Lo que se pierde a cambio de lo que se gana con una decisión."
+  en: "What is lost in exchange for what is gained with a decision."
+ejemplo:
+  es: "Una cola de mensajes hace fácil añadir interesados, y a cambio es una pieza más que vigilar."
+  en: "A message queue makes it easy to add interested parts, and in exchange it is one more piece to look after."
+alias: { es: ["Trade-off"], en: ["Trade off"] }
+relacionados: [el-porque, motivos-del-negocio]
+errores:
+  - es: "Presentar una opción como perfecta: falta buscarle la pega."
+    en: "Presenting an option as perfect: its drawback has yet to be found."

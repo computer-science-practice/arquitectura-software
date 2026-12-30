@@ -1,0 +1,7 @@
+nombre: { es: "Arquitectura que evoluciona", en: "Evolving architecture" }
+tipo: definicion
+definicion:
+  es: "La que decide lo necesario para ahora y queda preparada para cambiar por partes."
+  en: "One that decides what is needed for now and is left ready to change part by part."
+alias: { es: ["Arquitectura evolutiva"], en: ["Evolutionary architecture"] }
+relacionados: [ultimo-momento-razonable, motivos-del-negocio]

@@ -1,0 +1,170 @@
+---
+title: 'Topic 1. What architecture is and what an architect decides'
+description: 'What a system''s architecture is, which decisions are architectural, why something is always lost in exchange and what an architect does.'
+sidebar:
+  label: '1. What architecture is and what an architect decides'
+  order: 1
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+**Vencejo** is a small coach company that connects six cities. Until now it sold its tickets at the ticket office. This year it wants to sell them online and commissions the program from a team of four people. Nora acts as the architect.
+
+At the first meeting many questions come up. What colour is the buy button? Is there one database or several? What is the class for tickets called? A single program or several that talk to each other? They all have to be answered, but they do not weigh the same. The colour can be changed in a minute. Splitting in two a program that already works may take months.
+
+## What is expensive to change
+
+<Explica concepto="arquitectura-de-software">
+
+**Software architecture** is the general shape of a system and the important decisions that hold it up, the ones that are later **expensive to change**. It has four parts:
+
+- the **structure**: which parts it is divided into and how they communicate;
+- the **characteristics** it must have, such as coping with many users or being secure;
+- the **decisions**: rules that must be respected when building it;
+- the **principles**: advice that guides, although it allows exceptions.
+
+</Explica>
+
+Saying "we use microservices" only describes the structure. We still need to know what for (the characteristics) and with which rules. Two systems with the same drawing may have different architectures if one is designed never to go down and the other to be cheap.
+
+Vencejo's starts like this:
+
+| Part | At Vencejo |
+|---|---|
+| Structure | A single program with one database |
+| Characteristics | Cheap, easy to change and never selling a seat twice |
+| Decision | Only the tickets module writes to the tickets table |
+| Principle | If two parts do not need to wait for each other, better that they do not |
+
+<Explica concepto="decision-o-principio">
+
+A **decision** is a rule: whoever builds the system follows it, and skipping it means asking for an exception. A **principle** is a guideline: it says what is preferred, and whoever builds the system chooses in each case.
+
+</Explica>
+
+"The screens do not read the database" is a decision. "Better messages than calls whenever possible" is a principle.
+
+## Architecture or design?
+
+There is no exact border. It is more like a scale, with what the architect decides at one end and what the programmer decides at the other.
+
+<Explica concepto="arquitectura-o-diseno">
+
+A decision is more about **architecture** the more it costs to change later, the more parts of the system it affects and the more is lost if it goes wrong. It is more about **design** the more local, cheap and easy to undo it is.
+
+</Explica>
+
+Three questions help to place it:
+
+1. How much would it cost to change it a year from now?
+2. Does it affect the whole system or one piece?
+3. Is something important gained and lost, or does it hardly matter?
+
+For the button, the three answers are "little", "one" and "it hardly matters": it is design. For choosing between one program or several they are "a lot", "the whole system" and "yes". In between there are doubtful cases, such as splitting a large class in two. It is almost always design, but if the whole system uses that class, it gets closer to architecture.
+
+## Something is always lost
+
+Nora wonders how to notify travellers when a coach is delayed. There are two ways:
+
+<Diagrama nombre="tema-1/avisar" />
+
+In the first one, the trips module calls each of them. It is understood at a glance, and if something fails you know straight away. In the second one, it leaves a message and whoever is interested picks it up. Adding text messages will be very easy, but there is one more piece to look after, and you do not know who has received what without going to look.
+
+Which one is better? **It depends.** If there will only ever be two ways of notifying, the first. If a new one is added every month, the second.
+
+<Explica concepto="compromiso">
+
+A **trade-off** is what is lost in exchange for what is gained. Every architecture decision has one: more security usually means less speed; more independent pieces, more work to maintain them.
+
+</Explica>
+
+If an option seems to have no drawbacks, most likely they have not been found yet. That is why in architecture we do not look for the best solution, but for the **least bad** one for this case.
+
+<Explica concepto="el-porque">
+
+The **why** of a decision matters more than the how. The how can be seen by looking at the system. The why, if nobody writes it down, is lost, and without it nobody knows when the decision stops being valid.
+
+</Explica>
+
+Imagine that someone joins Vencejo three years from now and sees a single database. Was it to save money, by oversight or because it was needed? If it was to save money and the company now has some, it can be changed. In topic 6 you will see how these reasons are written down.
+
+## What the business asks for
+
+The best architecture does not come from fashionable technology; it comes from what the company needs.
+
+<Explica concepto="motivos-del-negocio">
+
+The **business drivers** are the company's reasons that push the architecture: the money available, the deadline, the laws, how much it expects to grow. The architect translates them into characteristics of the system.
+
+</Explica>
+
+| The company says | The system needs |
+|---|---|
+| "We have to be selling before Easter" | To be simple, to be finished on time |
+| "We change the offers every week" | To be easy to change |
+| "At Christmas we sell ten times more" | To grow and shrink with demand |
+| "If it goes down on a Friday, we lose the week" | Not to go down, or to get up very quickly |
+
+You cannot have everything. Building a system that never goes down is expensive, and for a company with six cities it may not be worth it.
+
+## When to decide
+
+Deciding early gives certainty, but you decide knowing little. Deciding late gives more information, but the team cannot sit waiting.
+
+<Explica concepto="ultimo-momento-razonable">
+
+Deciding at the **last responsible moment** means waiting to have more information, but only until waiting longer costs more than being wrong.
+
+</Explica>
+
+Vencejo does not yet know how many visits the website will have. There is no need to decide today how many servers to use at Christmas. It does need to decide now whether tickets and payments go in the same database, because the team starts programming them on Monday.
+
+<Explica concepto="arquitectura-que-evoluciona">
+
+An **evolving** architecture accepts that the business will change. You decide what is needed for now and leave the system ready to change part by part, instead of trying to guess the future.
+
+</Explica>
+
+## What an architect does
+
+<Explica concepto="funciones-del-arquitecto">
+
+Whoever acts as the **architect**:
+
+- makes or guides the architecture decisions and explains why;
+- checks that they are followed as the system is built;
+- reviews from time to time whether they are still valid;
+- knows the business, in order to know what the system needs;
+- knows many technologies and keeps up to date.
+
+</Explica>
+
+**Guiding** is not deciding everything. "The website will be built with a component library" guides. "The website will use this library, version 4" already decides for the team, and is only justified if there is an architectural reason. Inside each module, the best person to decide is the one who programs it.
+
+The architect programs too, but does not take the part the others depend on: if there is a meeting, the whole team stops. Trying out an idea, fixing bugs or building a small feature suit the architect better.
+
+## Knowing a little about everything
+
+<Explica concepto="amplitud-tecnica">
+
+Technical **breadth** is how many things you know exist and what they are for. **Depth** is how much you know about one of them. A programmer needs depth above all. Someone doing architecture needs breadth above all, to be able to compare.
+
+</Explica>
+
+What a person knows falls into three groups: what they know how to do, what they know they cannot do, and what they do not even know exists. The third is the dangerous one, because you cannot choose what you do not know. If you only know one database, every problem will look made for it.
+
+## Vencejo's first architecture
+
+With what she knows, Nora decides on a single program with one database:
+
+- **Gains**: it is cheap, four people understand all of it and it is finished on time.
+- **Loses**: if one day it sells ten times more, everything will have to be enlarged at once. And a failure in the notifications may stop the sales.
+- **Why**: today there are six cities and the deadline is short.
+- **When to review it**: if sales multiply or the team grows a lot.
+
+It is a good architecture for today. In the following topics the company will grow, and you will see when it stops being one.
+
+## Practice
+
+In the exercises you will see small and large decisions, and say which ones are architectural, what is gained, what is lost and which fact decides.

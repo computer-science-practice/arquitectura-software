@@ -1,0 +1,72 @@
+tipo: arquitectura
+piezas:
+  viajes:
+    tipo: modulo
+    nombre: Viajes|Trips
+    en:
+    - 0.0
+    - 0.0
+  correo:
+    tipo: modulo
+    nombre: Correo|Email
+    en:
+    - 1.0
+    - 0.0
+  app:
+    tipo: modulo
+    nombre: Aplicación|App
+    en:
+    - 1.0
+    - 1.0
+  viajes2:
+    tipo: modulo
+    nombre: Viajes|Trips
+    en:
+    - 0.0
+    - 2.6
+  cola:
+    tipo: cola
+    nombre: Retrasos|Delays
+    en:
+    - 1.0
+    - 2.6
+  correo2:
+    tipo: modulo
+    nombre: Correo|Email
+    en:
+    - 2.0
+    - 2.6
+  app2:
+    tipo: modulo
+    nombre: Aplicación|App
+    en:
+    - 2.0
+    - 3.6
+areas:
+- nombre: Directa|Direct
+  piezas:
+  - viajes
+  - correo
+  - app
+- nombre: Con mensajes|With messages
+  piezas:
+  - viajes2
+  - cola
+  - correo2
+  - app2
+llamadas:
+- de: viajes
+  a: correo
+  texto: avisa|notifies
+- de: viajes
+  a: app
+  texto: avisa|notifies
+- de: viajes2
+  a: cola
+  tipo: mensaje
+- de: cola
+  a: correo2
+  tipo: mensaje
+- de: cola
+  a: app2
+  tipo: mensaje

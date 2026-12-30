@@ -1,0 +1,9 @@
+nombre: { es: "Arquitectura o diseño", en: "Architecture or design" }
+tipo: regla
+definicion:
+  es: "Es más de arquitectura lo que más cuesta cambiar, a más partes afecta y más se pierde si sale mal."
+  en: "The more it costs to change, the more parts it affects and the more is lost if it goes wrong, the more architectural it is."
+relacionados: [arquitectura-de-software, compromiso, { id: diseno-software/decision-de-diseno, nombre: { es: "Decisión de diseño", en: "Design decision" } }]
+errores:
+  - es: "Buscar una frontera exacta: es una escala."
+    en: "Looking for an exact border: it is a scale."

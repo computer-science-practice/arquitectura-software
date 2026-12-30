@@ -1,0 +1,9 @@
+nombre: { es: "Último momento razonable", en: "Last responsible moment" }
+tipo: metodo
+definicion:
+  es: "Esperar para decidir con más información, hasta que esperar más cueste más que equivocarse."
+  en: "Waiting to decide with more information, until waiting longer costs more than being wrong."
+relacionados: [arquitectura-que-evoluciona, compromiso]
+errores:
+  - es: "Confundirlo con decidir siempre lo más tarde posible."
+    en: "Confusing it with always deciding as late as possible."

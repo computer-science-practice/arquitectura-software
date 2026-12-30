@@ -1,0 +1,9 @@
+nombre: { es: "Amplitud y profundidad técnicas", en: "Technical breadth and depth" }
+tipo: definicion
+definicion:
+  es: "Amplitud: de cuántas cosas sabes para qué sirven. Profundidad: cuánto sabes de una."
+  en: "Breadth: how many things you know the purpose of. Depth: how much you know about one of them."
+relacionados: [funciones-del-arquitecto]
+errores:
+  - es: "Elegir siempre lo que ya se conoce, sin saber que hay otras opciones."
+    en: "Always choosing what you already know, without knowing there are other options."

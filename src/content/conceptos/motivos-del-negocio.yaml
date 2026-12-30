@@ -1,0 +1,9 @@
+nombre: { es: "Motivos del negocio", en: "Business drivers" }
+tipo: definicion
+definicion:
+  es: "Razones de la empresa que empujan la arquitectura: dinero, plazo, leyes, crecimiento."
+  en: "The company's reasons that push the architecture: money, deadline, laws, growth."
+ejemplo:
+  es: "\"En Navidad vendemos diez veces más\" pide un sistema que crezca y encoja."
+  en: "\"At Christmas we sell ten times more\" asks for a system that grows and shrinks."
+relacionados: [compromiso, funciones-del-arquitecto]

@@ -1,0 +1,9 @@
+nombre: { es: "Qué hace un arquitecto", en: "What an architect does" }
+tipo: definicion
+definicion:
+  es: "Decide o guía, explica el porqué, vigila que se cumpla, revisa si sigue valiendo, y conoce el negocio y muchas tecnologías."
+  en: "Decides or guides, explains why, checks that it is followed, reviews whether it is still valid, and knows the business and many technologies."
+relacionados: [amplitud-tecnica, decision-o-principio, motivos-del-negocio]
+errores:
+  - es: "Decidir por el equipo detalles que no son de arquitectura."
+    en: "Deciding for the team details that are not architectural."

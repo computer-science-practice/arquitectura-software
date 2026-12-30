@@ -1,0 +1,170 @@
+---
+title: 'Tema 1. Qué es la arquitectura y qué decide un arquitecto'
+description: 'Qué es la arquitectura de un sistema, qué decisiones son de arquitectura, por qué siempre se pierde algo a cambio y qué hace un arquitecto.'
+sidebar:
+  label: '1. Qué es la arquitectura y qué decide un arquitecto'
+  order: 1
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+**Vencejo** es una empresa pequeña de autobuses que une seis ciudades. Hasta ahora vendía los billetes en la taquilla. Este año quiere venderlos por Internet y encarga el programa a un equipo de cuatro personas. Nora hace de arquitecta.
+
+En la primera reunión salen muchas preguntas. ¿De qué color es el botón de comprar? ¿Se usa una base de datos o varias? ¿Cómo se llama la clase de los billetes? ¿Un solo programa o varios que hablan entre sí? Todas hay que contestarlas, pero no pesan igual. El color se cambia en un minuto. Partir en dos un programa que ya funciona puede costar meses.
+
+## Lo que cuesta cambiar
+
+<Explica concepto="arquitectura-de-software">
+
+La **arquitectura de software** es la forma general de un sistema y las decisiones importantes que la sostienen, las que después **cuesta cambiar**. Tiene cuatro partes:
+
+- la **estructura**: en qué partes se divide y cómo se comunican;
+- las **características** que tiene que cumplir, como aguantar muchos usuarios o ser seguro;
+- las **decisiones**: reglas que hay que respetar al construirlo;
+- los **principios**: consejos que guían, aunque admiten excepciones.
+
+</Explica>
+
+Decir "usamos microservicios" solo describe la estructura. Falta saber para qué (las características) y con qué reglas. Dos sistemas con el mismo dibujo pueden tener arquitecturas distintas si uno está pensado para no caerse nunca y el otro para costar poco.
+
+La de Vencejo empieza así:
+
+| Parte | En Vencejo |
+|---|---|
+| Estructura | Un solo programa con una base de datos |
+| Características | Barato, fácil de cambiar y que no venda dos veces un asiento |
+| Decisión | Solo el módulo de billetes escribe en la tabla de billetes |
+| Principio | Si dos partes no necesitan esperarse, mejor que no se esperen |
+
+<Explica concepto="decision-o-principio">
+
+Una **decisión** es una regla: quien construye la cumple, y saltársela exige pedir una excepción. Un **principio** es una guía: dice qué se prefiere, y quien construye elige en cada caso.
+
+</Explica>
+
+"Las pantallas no leen la base de datos" es una decisión. "Mejor mensajes que llamadas cuando se pueda" es un principio.
+
+## ¿Arquitectura o diseño?
+
+No hay una frontera exacta. Es más bien una escala, con lo que decide el arquitecto en un extremo y lo que decide quien programa en el otro.
+
+<Explica concepto="arquitectura-o-diseno">
+
+Una decisión es más de **arquitectura** cuanto más cuesta cambiarla después, a más partes del sistema afecta y más se pierde si sale mal. Es más de **diseño** cuanto más local, barata y fácil de deshacer es.
+
+</Explica>
+
+Tres preguntas ayudan a situarla:
+
+1. ¿Cuánto costaría cambiarla dentro de un año?
+2. ¿Afecta a todo el sistema o a una pieza?
+3. ¿Se gana y se pierde algo importante, o da casi igual?
+
+Para el botón, las tres respuestas son "poco", "a una" y "da igual": es diseño. Para elegir entre un programa o varios son "mucho", "a todo" y "sí". En medio hay casos dudosos, como partir en dos una clase grande. Casi siempre es diseño, pero si esa clase la usa todo el sistema se acerca a la arquitectura.
+
+## Siempre se pierde algo
+
+Nora se pregunta cómo avisar a los viajeros cuando un autobús se retrasa. Hay dos formas:
+
+<Diagrama nombre="tema-1/avisar" />
+
+En la primera, el módulo de viajes llama a cada uno. Se entiende de un vistazo, y si algo falla se sabe enseguida. En la segunda, deja un mensaje y cada interesado lo recoge. Añadir los SMS será muy fácil, pero hay una pieza más que vigilar, y no se sabe quién ha recibido qué sin ir a mirarlo.
+
+¿Cuál es mejor? **Depende.** Si solo va a haber dos formas de avisar, la primera. Si cada mes se añade una, la segunda.
+
+<Explica concepto="compromiso">
+
+Un **compromiso** (*trade-off*) es lo que se pierde a cambio de lo que se gana. Todas las decisiones de arquitectura lo tienen: más seguridad suele ser más lentitud; más piezas independientes, más trabajo para mantenerlas.
+
+</Explica>
+
+Si una opción parece no tener ninguna pega, lo más probable es que todavía no se haya encontrado. Por eso en arquitectura no se busca la mejor solución, sino la **menos mala** para este caso.
+
+<Explica concepto="el-porque">
+
+El **porqué** de una decisión importa más que el cómo. El cómo se ve mirando el sistema. El porqué, si nadie lo apunta, se pierde, y sin él no se sabe cuándo la decisión deja de valer.
+
+</Explica>
+
+Imagina que alguien llega a Vencejo dentro de tres años y ve una sola base de datos. ¿Fue por ahorrar, por descuido o porque hacía falta? Si fue por ahorrar y la empresa ya tiene dinero, se puede cambiar. En el tema 6 verás cómo se dejan apuntadas estas razones.
+
+## Lo que pide el negocio
+
+La mejor arquitectura no sale de la tecnología de moda, sale de lo que necesita la empresa.
+
+<Explica concepto="motivos-del-negocio">
+
+Los **motivos del negocio** son las razones de la empresa que empujan la arquitectura: el dinero que hay, el plazo, las leyes, cuánto se espera crecer. El arquitecto los traduce a características del sistema.
+
+</Explica>
+
+| La empresa dice | El sistema necesita |
+|---|---|
+| "Hay que vender antes de Semana Santa" | Ser sencillo, para acabarlo a tiempo |
+| "Cada semana cambiamos las ofertas" | Ser fácil de cambiar |
+| "En Navidad vendemos diez veces más" | Crecer y encoger con la demanda |
+| "Si se cae un viernes, perdemos la semana" | No caerse, o levantarse muy rápido |
+
+No se puede tener todo. Hacer un sistema que no se caiga nunca es caro, y a una empresa de seis ciudades quizá no le compensa.
+
+## Cuándo decidir
+
+Decidir pronto da seguridad, pero se decide sabiendo poco. Decidir tarde da más información, pero el equipo no puede esperar parado.
+
+<Explica concepto="ultimo-momento-razonable">
+
+Decidir en el **último momento razonable** es esperar para tener más información, pero solo hasta que esperar más cueste más que equivocarse.
+
+</Explica>
+
+Vencejo no sabe aún cuántas visitas tendrá la web. No hace falta decidir hoy cuántos servidores usar en Navidad. Sí hace falta decidir ya si los billetes y los pagos van en la misma base de datos, porque el equipo empieza a programarlos el lunes.
+
+<Explica concepto="arquitectura-que-evoluciona">
+
+Una arquitectura **que evoluciona** acepta que el negocio cambiará. Se decide lo necesario para ahora y se deja el sistema preparado para cambiar por partes, en vez de intentar adivinar el futuro.
+
+</Explica>
+
+## Qué hace un arquitecto
+
+<Explica concepto="funciones-del-arquitecto">
+
+Quien hace de **arquitecto**:
+
+- toma o guía las decisiones de arquitectura y explica el porqué;
+- comprueba que se cumplen según se construye;
+- revisa de vez en cuando si siguen valiendo;
+- conoce el negocio, para saber qué necesita el sistema;
+- conoce muchas tecnologías y se mantiene al día.
+
+</Explica>
+
+**Guiar** no es decidirlo todo. "La web se hará con una biblioteca de componentes" guía. "La web usará tal biblioteca, versión 4" ya decide por el equipo, y solo se justifica si hay una razón de arquitectura. Dentro de cada módulo, quien mejor decide es quien lo programa.
+
+El arquitecto también programa, pero no se queda con la parte de la que dependen los demás: si tiene una reunión, todo el equipo se para. Le van mejor las pruebas de una idea, los fallos o una funcionalidad pequeña.
+
+## Saber de todo un poco
+
+<Explica concepto="amplitud-tecnica">
+
+La **amplitud** técnica es de cuántas cosas sabes que existen y para qué sirven. La **profundidad** es cuánto sabes de una. A quien programa le hace falta sobre todo profundidad. A quien hace arquitectura, sobre todo amplitud, para poder comparar.
+
+</Explica>
+
+Lo que uno sabe se reparte en tres grupos: lo que sabe hacer, lo que sabe que no sabe hacer, y lo que ni sabe que existe. El tercero es el peligroso, porque no se puede elegir lo que no se conoce. Si solo conoces una base de datos, todos los problemas te parecerán hechos para ella.
+
+## La primera arquitectura de Vencejo
+
+Con lo que sabe, Nora decide un solo programa con una base de datos:
+
+- **Gana**: es barato, cuatro personas lo entienden entero y se acaba a tiempo.
+- **Pierde**: si un día vende diez veces más, habrá que ampliar todo a la vez. Y un fallo en los avisos puede parar la venta.
+- **Por qué**: hoy son seis ciudades y el plazo es corto.
+- **Cuándo revisarlo**: si las ventas se multiplican o el equipo crece mucho.
+
+Es una buena arquitectura para hoy. En los temas siguientes la empresa crecerá, y verás cuándo deja de serlo.
+
+## Para practicar
+
+En los ejercicios verás decisiones pequeñas y grandes, y dirás cuáles son de arquitectura, qué se gana, qué se pierde y qué dato decide.
