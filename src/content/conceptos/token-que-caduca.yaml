@@ -1,0 +1,6 @@
+nombre: { es: "Token que caduca", en: "Expiring token" }
+tipo: regla
+definicion:
+  es: "Vale hasta que caduca; por eso dura minutos y se renueva con otro que sí se puede anular."
+  en: "It is valid until it expires; so it lasts minutes and is renewed with another that can be cancelled."
+relacionados: [token-firmado]

@@ -1,0 +1,160 @@
+---
+title: 'Topic 21. The entry gateway and security'
+description: 'A single door for many services, what is done at it and what is not, and how each service knows who is calling and what they may do.'
+sidebar:
+  label: '21. The entry gateway and security'
+  order: 21
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Vencejo has eight services, and the mobile app calls them all. It knows their eight addresses, logs in to each one and, for the home screen, makes eleven calls with the coverage of a station.
+
+When Iván split Office in two, the old app, installed on thousands of phones, stopped working.
+
+## A single door
+
+<Explica concepto="puerta-de-entrada">
+
+The **API gateway** is the **only address** that outside clients know. It receives each request and sends it to the right service.
+
+</Explica>
+
+<Diagrama nombre="tema-21/puerta" />
+
+Inside, a service can be split, two can be merged or they can be moved elsewhere. From outside nobody notices.
+
+<Explica concepto="tareas-de-la-puerta">
+
+The gateway does **what is the same for everyone**: routing, encrypting the connection, checking that the session is valid, limiting requests and noting each one.
+
+</Explica>
+
+<Explica concepto="limitar-peticiones">
+
+**Rate limiting** sets a maximum per client: 100 a minute. Whoever goes over it gets a **429** and has to wait. It protects from abuse and from faulty programs.
+
+</Explica>
+
+<Explica concepto="puerta-gorda">
+
+What does **not** belong there is **business rules**. If the gateway decides discounts or who may cancel, every team has to touch it, and the SOA bus from topic 10 is back.
+
+</Explica>
+
+The gateway has a price too. It is one more piece, and everything goes through it. If it goes down, everything does: **several copies** are needed.
+
+### One gateway for each kind of client
+
+<Explica concepto="puerta-por-cliente">
+
+The mobile wants little data and few calls; the staff website, whole tables. A **backend for frontend** (BFF) gives each its own, and is run by the same team that makes that screen.
+
+</Explica>
+
+It is a good place for **joining answers**. The mobile's home screen goes from eleven calls to one.
+
+## Who you are and what you may do
+
+<Explica concepto="autenticar-y-autorizar">
+
+**Authenticating** is knowing **who you are**. **Authorising** is deciding **what you may do**. First one, then the other.
+
+</Explica>
+
+Having each service ask for and store passwords is a bad idea: eight places to steal from.
+
+<Explica concepto="servicio-de-identidad">
+
+An **identity service** is the only one that sees the password. It checks who the person is and gives them a **token** to show with each request. It is usual to use a ready-made one that speaks **OpenID Connect**.
+
+</Explica>
+
+Inventing your own is a very expensive way of learning security.
+
+<Explica concepto="token-firmado">
+
+A **signed token** (often a *JWT*) says who the person is, which permissions they have and **when it expires**. The **signature** lets you check that nobody has changed it: the identity service's public key is enough, without calling it each time.
+
+</Explica>
+
+```codigo
+{
+  "sub": "customer-1207",
+  "roles": ["passenger"],
+  "exp": 1798640000
+}
+```
+
+It is signed, **not encrypted**: whoever has it can read it. No sensitive data goes in there. And whoever steals it can use it, so it always travels over an encrypted connection.
+
+<Explica concepto="token-que-caduca">
+
+A signed token **is valid until it expires**, even if the account is closed. That is why it lasts a short time, a few minutes, and is renewed with another, the **refresh token**, which is only for that and **can be cancelled**.
+
+</Explica>
+
+## The gateway is not enough
+
+The gateway knows you are customer 1207. It does not know whether ticket 88 is yours. Only Tickets knows that.
+
+<Explica concepto="permiso-en-el-servicio">
+
+**Each service checks its own permissions**. A good token does not mean that you may see **that** ticket.
+
+</Explica>
+
+```java
+class ViewTicket {
+    Ticket view(Ticket ticket, Person who) {
+        boolean theirs = ticket.owner().equals(who.id());
+        if (!theirs && !who.isOffice()) {
+            throw new NotAllowed();
+        }
+        return ticket;
+    }
+}
+```
+
+Forgetting it is one of the most common flaws there are: you change 88 to 89 in the address and see someone else's ticket.
+
+| Code | What it says |
+|---|---|
+| **401** | I do not know who you are: log in |
+| **403** | I know who you are, and you may not |
+| **404** | It does not exist; or I will not tell you that it does |
+
+<Explica concepto="no-fiarse-de-la-red">
+
+**Being inside gives no permission** (*zero trust*). If someone gets into a small service, they should not be able to call Payments just by being on the same network. Between services you also check who is calling.
+
+</Explica>
+
+For that, each service carries its own **certificate**, and both sides show theirs on connecting (*mTLS*). The person's token travels too, so it is known on whose behalf the request is made.
+
+<Explica concepto="minimo-permiso">
+
+**Least privilege**: each person and each service gets only what they need. Notices may read the passenger's name, and nothing from Payments.
+
+</Explica>
+
+### Secrets
+
+<Explica concepto="secretos-fuera">
+
+The services' passwords and keys **do not go in the code** or in the repository. The platform provides them at start-up, from a **secrets store**, and they can be changed without touching the program.
+
+</Explica>
+
+A key that has been in a repository is burnt, even if it is deleted later: it is still in the history. It has to be **changed**.
+
+## What Vencejo does
+
+Nora adds a gateway, with two copies, and behind it a backend for the mobile. She uses a ready-made identity service. Tokens last ten minutes.
+
+A week later, Iván tries changing a number in the address and sees someone else's ticket. The check was missing at just one of the forty addresses. Now there is a test that goes through all of them with a customer who is not the owner.
+
+## Practice
+
+In the exercises you will decide what goes in the gateway and what in each service, tell 401 from 403, read tokens and look for the hole.

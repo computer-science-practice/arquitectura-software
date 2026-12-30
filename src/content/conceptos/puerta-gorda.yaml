@@ -1,0 +1,6 @@
+nombre: { es: "Puerta gorda", en: "Bloated gateway" }
+tipo: regla
+definicion:
+  es: "Una puerta con reglas del negocio: todos los equipos tienen que tocarla."
+  en: "A gateway with business rules: every team has to touch it."
+relacionados: [tareas-de-la-puerta, bus-de-servicios]

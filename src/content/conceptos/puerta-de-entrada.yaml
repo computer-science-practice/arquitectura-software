@@ -1,0 +1,7 @@
+nombre: { es: "Puerta de entrada", en: "API gateway" }
+tipo: definicion
+definicion:
+  es: "La única dirección que conocen los clientes de fuera; manda cada petición al servicio que toca."
+  en: "The only address outside clients know; it sends each request to the right service."
+alias: { es: ["API gateway"], en: ["Gateway"] }
+relacionados: [tareas-de-la-puerta, puerta-por-cliente]

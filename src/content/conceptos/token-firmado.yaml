@@ -1,0 +1,10 @@
+nombre: { es: "Token firmado", en: "Signed token" }
+tipo: definicion
+definicion:
+  es: "Dice quién es la persona, sus permisos y cuándo caduca; la firma demuestra que nadie lo ha cambiado."
+  en: "It says who the person is, their permissions and when it expires; the signature proves nobody has changed it."
+alias: { es: ["JWT"], en: ["JWT"] }
+relacionados: [token-que-caduca, servicio-de-identidad]
+errores:
+  - es: "Meter en él datos delicados: está firmado, no cifrado."
+    en: "Putting sensitive data in it: it is signed, not encrypted."

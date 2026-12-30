@@ -1,0 +1,49 @@
+tipo: arquitectura
+piezas:
+  m:
+    tipo: pantalla
+    nombre: Móvil|Mobile
+    en:
+    - 0.0
+    - 0.2
+  w:
+    tipo: pantalla
+    nombre: Web|Web
+    en:
+    - 0.0
+    - 1.8
+  g:
+    tipo: puerta
+    nombre: Puerta|Gateway
+    en:
+    - 1.6
+    - 1.0
+  b:
+    nombre: Billetes|Tickets
+    en:
+    - 3.2
+    - 0.0
+  h:
+    nombre: Horarios|Timetables
+    en:
+    - 3.2
+    - 1.0
+  p:
+    nombre: Pagos|Payments
+    en:
+    - 3.2
+    - 2.0
+llamadas:
+- de: m
+  a: g
+- de: w
+  a: g
+- de: g
+  a: b
+- de: g
+  a: h
+- de: g
+  a: p
+descripcion: El móvil y la web llaman a la puerta de entrada, que manda cada petición a Billetes, Horarios
+  o Pagos.|The mobile and the web call the gateway, which sends each request to Tickets, Timetables or
+  Payments.

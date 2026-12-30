@@ -1,0 +1,6 @@
+nombre: { es: "Mínimo permiso", en: "Least privilege" }
+tipo: regla
+definicion:
+  es: "A cada persona y a cada servicio, solo lo que necesita."
+  en: "To each person and each service, only what they need."
+relacionados: [no-fiarse-de-la-red]

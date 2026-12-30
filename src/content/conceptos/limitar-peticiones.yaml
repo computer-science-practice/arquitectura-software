@@ -1,0 +1,6 @@
+nombre: { es: "Limitar las peticiones", en: "Rate limiting" }
+tipo: metodo
+definicion:
+  es: "Un máximo por cliente; quien se pasa recibe un 429 y espera."
+  en: "A maximum per client; whoever goes over it gets a 429 and waits."
+relacionados: [tareas-de-la-puerta, tormenta-de-reintentos]

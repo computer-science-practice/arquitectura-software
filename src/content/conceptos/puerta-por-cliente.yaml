@@ -1,0 +1,7 @@
+nombre: { es: "Puerta por cliente", en: "Backend for frontend" }
+tipo: metodo
+definicion:
+  es: "Una para cada tipo de pantalla, con los datos que esa necesita; la lleva su mismo equipo."
+  en: "One for each kind of screen, with the data it needs; run by that same team."
+alias: { es: ["BFF"], en: ["BFF"] }
+relacionados: [puerta-de-entrada, juntar-respuestas]

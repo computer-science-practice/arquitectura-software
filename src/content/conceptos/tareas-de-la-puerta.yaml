@@ -1,0 +1,6 @@
+nombre: { es: "Lo que hace la puerta", en: "What the gateway does" }
+tipo: regla
+definicion:
+  es: "Lo que es igual para todos: encaminar, cifrar, comprobar la sesión, limitar y apuntar."
+  en: "What is the same for everyone: routing, encrypting, checking the session, limiting and noting."
+relacionados: [puerta-gorda, limitar-peticiones]

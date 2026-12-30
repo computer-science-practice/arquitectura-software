@@ -1,0 +1,160 @@
+---
+title: 'Tema 21. La puerta de entrada y la seguridad'
+description: 'Una sola puerta para muchos servicios, qué se hace en ella y qué no, y cómo sabe cada servicio quién llama y qué puede hacer.'
+sidebar:
+  label: '21. La puerta de entrada y la seguridad'
+  order: 21
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Vencejo tiene ocho servicios, y la aplicación del móvil los llama a todos. Conoce sus ocho direcciones, inicia sesión en cada uno y, para la pantalla de inicio, hace once llamadas con la cobertura de una estación.
+
+Cuando Iván partió Oficina en dos, la aplicación vieja, instalada en miles de móviles, dejó de funcionar.
+
+## Una sola puerta
+
+<Explica concepto="puerta-de-entrada">
+
+La **puerta de entrada** (*API gateway*) es la **única dirección** que conocen los clientes de fuera. Recibe cada petición y la manda al servicio que toca.
+
+</Explica>
+
+<Diagrama nombre="tema-21/puerta" />
+
+Por dentro se puede partir un servicio, juntar dos o cambiarlos de sitio. Desde fuera no se nota.
+
+<Explica concepto="tareas-de-la-puerta">
+
+En la puerta va **lo que es igual para todos**: encaminar, cifrar la conexión, comprobar que la sesión vale, limitar las peticiones y apuntar cada una.
+
+</Explica>
+
+<Explica concepto="limitar-peticiones">
+
+**Limitar las peticiones** (*rate limiting*) pone un máximo por cliente: 100 por minuto. Quien se pasa recibe un **429** y tiene que esperar. Protege de abusos y de programas con errores.
+
+</Explica>
+
+<Explica concepto="puerta-gorda">
+
+Lo que **no** va son las **reglas del negocio**. Si la puerta decide descuentos o quién puede anular, todos los equipos tienen que tocarla, y vuelve el bus de SOA del tema 10.
+
+</Explica>
+
+La puerta también tiene un precio. Es una pieza más, por la que pasa todo. Si se cae, se cae todo: hacen falta **varias copias**.
+
+### Una puerta para cada tipo de cliente
+
+<Explica concepto="puerta-por-cliente">
+
+El móvil quiere pocos datos y pocas llamadas; la web de los empleados, tablas enteras. Una **puerta por cliente** (*backend for frontend*, BFF) da a cada uno lo suyo, y la lleva el mismo equipo que hace esa pantalla.
+
+</Explica>
+
+Es un buen sitio para **juntar respuestas**. La pantalla de inicio del móvil pasa de once llamadas a una.
+
+## Quién eres y qué puedes hacer
+
+<Explica concepto="autenticar-y-autorizar">
+
+**Autenticar** es saber **quién eres**. **Autorizar** es decidir **qué puedes hacer**. Primero uno y después el otro.
+
+</Explica>
+
+Que cada servicio pida y guarde contraseñas es mala idea: ocho sitios que robar.
+
+<Explica concepto="servicio-de-identidad">
+
+Un **servicio de identidad** es el único que ve la contraseña. Comprueba quién es la persona y le da un **token** para que lo enseñe en cada petición. Lo normal es usar uno ya hecho, que hable **OpenID Connect**.
+
+</Explica>
+
+Inventarse uno propio es una manera muy cara de aprender seguridad.
+
+<Explica concepto="token-firmado">
+
+Un **token firmado** (a menudo, un *JWT*) dice quién es la persona, qué permisos tiene y **cuándo caduca**. La **firma** permite comprobar que nadie lo ha cambiado: basta la clave pública del servicio de identidad, sin llamarlo cada vez.
+
+</Explica>
+
+```codigo
+{
+  "sub": "cliente-1207",
+  "roles": ["viajero"],
+  "exp": 1798640000
+}
+```
+
+Está firmado, **no cifrado**: quien lo tenga lo puede leer. Ahí no se meten datos delicados. Y quien lo robe lo puede usar, así que siempre viaja por una conexión cifrada.
+
+<Explica concepto="token-que-caduca">
+
+Un token firmado **vale hasta que caduca**, aunque se cierre la cuenta. Por eso dura poco, unos minutos, y se renueva con otro, el **de refresco**, que solo sirve para eso y **se puede anular**.
+
+</Explica>
+
+## La puerta no basta
+
+La puerta sabe que eres el cliente 1207. No sabe si el billete 88 es tuyo. Eso solo lo sabe Billetes.
+
+<Explica concepto="permiso-en-el-servicio">
+
+**Cada servicio comprueba sus permisos**. Que el token sea bueno no quiere decir que puedas ver **ese** billete.
+
+</Explica>
+
+```java
+class VerBillete {
+    Billete ver(Billete billete, Persona quien) {
+        boolean suyo = billete.dueno().equals(quien.id());
+        if (!suyo && !quien.esOficina()) {
+            throw new NoPermitido();
+        }
+        return billete;
+    }
+}
+```
+
+Olvidarlo es uno de los fallos más comunes que hay: cambias el 88 por el 89 en la dirección y ves el billete de otra persona.
+
+| Código | Qué dice |
+|---|---|
+| **401** | No sé quién eres: inicia sesión |
+| **403** | Sé quién eres, y no puedes |
+| **404** | No existe; o no te digo que existe |
+
+<Explica concepto="no-fiarse-de-la-red">
+
+**Estar dentro no da permiso** (*zero trust*). Si alguien entra en un servicio pequeño, no debería poder llamar a Pagos solo por estar en la misma red. Entre servicios también se comprueba quién llama.
+
+</Explica>
+
+Para eso, cada servicio lleva su propio **certificado**, y los dos lados se lo enseñan al conectar (*mTLS*). El token de la persona viaja además, para saber en nombre de quién se pide.
+
+<Explica concepto="minimo-permiso">
+
+**Mínimo permiso**: a cada persona y a cada servicio, solo lo que necesita. Avisos puede leer el nombre del viajero, y nada de Pagos.
+
+</Explica>
+
+### Los secretos
+
+<Explica concepto="secretos-fuera">
+
+Las contraseñas y claves de los servicios **no van en el código** ni en el repositorio. Las da la plataforma al arrancar, desde un **almacén de secretos**, y se pueden cambiar sin tocar el programa.
+
+</Explica>
+
+Una clave que ha estado en un repositorio está quemada, aunque se borre después: sigue en la historia. Hay que **cambiarla**.
+
+## Lo que hace Vencejo
+
+Nora pone una puerta, con dos copias, y detrás una puerta por cliente para el móvil. Usa un servicio de identidad ya hecho. Los tokens duran diez minutos.
+
+A la semana, Iván prueba a cambiar un número en la dirección y ve el billete de otra persona. Faltaba la comprobación en una sola dirección de las cuarenta. Ahora hay una prueba que las recorre todas con un cliente que no es el dueño.
+
+## Para practicar
+
+En los ejercicios decidirás qué va en la puerta y qué en cada servicio, distinguirás 401 y 403, leerás tokens y buscarás el agujero.

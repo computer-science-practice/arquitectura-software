@@ -1,0 +1,9 @@
+nombre: { es: "Autenticar y autorizar", en: "Authenticate and authorise" }
+tipo: regla
+definicion:
+  es: "Autenticar es saber quién eres; autorizar, decidir qué puedes hacer."
+  en: "Authenticating is knowing who you are; authorising, deciding what you may do."
+ejemplo:
+  es: "401: no sé quién eres. 403: no puedes."
+  en: "401: I do not know who you are. 403: you may not."
+relacionados: [servicio-de-identidad, permiso-en-el-servicio]

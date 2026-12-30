@@ -1,0 +1,9 @@
+nombre: { es: "Permiso en el servicio", en: "Permission in the service" }
+tipo: regla
+definicion:
+  es: "Cada servicio comprueba que quien llama puede ver o cambiar ese dato concreto."
+  en: "Each service checks that the caller may see or change that particular piece of data."
+relacionados: [autenticar-y-autorizar, no-fiarse-de-la-red]
+errores:
+  - es: "Fiarse de que la puerta ya lo ha comprobado."
+    en: "Trusting that the gateway has already checked it."

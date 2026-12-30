@@ -1,0 +1,7 @@
+nombre: { es: "Servicio de identidad", en: "Identity service" }
+tipo: definicion
+definicion:
+  es: "El único que ve la contraseña; comprueba quién es la persona y le da un token."
+  en: "The only one that sees the password; it checks who the person is and gives them a token."
+alias: { es: ["OpenID Connect", "OAuth"], en: ["OpenID Connect", "OAuth"] }
+relacionados: [token-firmado]

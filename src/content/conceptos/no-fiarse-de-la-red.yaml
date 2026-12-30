@@ -1,0 +1,7 @@
+nombre: { es: "No fiarse de la red", en: "Not trusting the network" }
+tipo: regla
+definicion:
+  es: "Estar dentro no da permiso: entre servicios también se comprueba quién llama."
+  en: "Being inside gives no permission: between services you also check who is calling."
+alias: { es: ["Confianza cero"], en: ["Zero trust"] }
+relacionados: [minimo-permiso, permiso-en-el-servicio]
