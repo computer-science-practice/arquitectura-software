@@ -1,0 +1,7 @@
+nombre: { es: "Una llamada por fila", en: "One call per row" }
+tipo: regla
+definicion:
+  es: "Pedir una lista y después llamar por cada elemento; se evita pidiéndolos todos juntos."
+  en: "Requesting a list and then calling for each item; avoided by requesting them all together."
+alias: { es: ["N + 1"], en: ["N + 1"] }
+relacionados: [llamadas-pequenas, juntar-respuestas]

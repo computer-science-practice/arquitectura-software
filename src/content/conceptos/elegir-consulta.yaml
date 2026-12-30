@@ -1,0 +1,6 @@
+nombre: { es: "Elegir cómo consultar", en: "Choosing how to query" }
+tipo: regla
+definicion:
+  es: "Un servicio, preguntarle; pocas cosas por identificador, juntar; buscar o sumar entre varios, copia."
+  en: "One service, ask it; a few things by identifier, join; searching or adding up across several, a copy."
+relacionados: [juntar-respuestas, copia-para-leer]

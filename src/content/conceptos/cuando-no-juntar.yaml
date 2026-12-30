@@ -1,0 +1,6 @@
+nombre: { es: "Cuándo no juntar respuestas", en: "When not to join answers" }
+tipo: regla
+definicion:
+  es: "Cuando hay que buscar, ordenar o sumar con datos de varios servicios."
+  en: "When you have to search, sort or add up with data from several services."
+relacionados: [juntar-respuestas, copia-para-leer]

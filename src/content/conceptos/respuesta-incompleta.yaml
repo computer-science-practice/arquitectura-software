@@ -1,0 +1,6 @@
+nombre: { es: "Respuesta incompleta", en: "Incomplete answer" }
+tipo: regla
+definicion:
+  es: "Si una parte no contesta, se enseña el resto y se dice qué falta."
+  en: "If one part does not answer, the rest is shown and what is missing is stated."
+relacionados: [plan-de-reserva, juntar-respuestas]

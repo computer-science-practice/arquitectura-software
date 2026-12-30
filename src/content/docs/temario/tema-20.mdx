@@ -1,0 +1,173 @@
+---
+title: 'Tema 20. Consultas entre servicios y CQRS'
+description: 'Cómo contestar una pregunta cuando los datos están repartidos en varios servicios: preguntar a cada uno, guardar una copia preparada o separar del todo leer y escribir.'
+sidebar:
+  label: '20. Consultas entre servicios y CQRS'
+  order: 20
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+La pantalla "Mis viajes" enseña los billetes de una persona, el horario de cada uno y su recibo. Cuando todo era un programa, bastaba una consulta que uniera tres tablas.
+
+Ahora los billetes están en Billetes, los horarios en Horarios y los pagos en Pagos. **Nadie puede unir las tres tablas**, porque cada servicio guarda las suyas.
+
+## Preguntar a cada uno
+
+<Explica concepto="juntar-respuestas">
+
+**Juntar respuestas** (*composición*): una pieza llama a los servicios que tienen los datos, une lo que contestan y lo devuelve en una sola respuesta.
+
+</Explica>
+
+<Diagrama nombre="tema-20/junta" />
+
+Es lo más sencillo, y es por donde se empieza. Primero pide los billetes. Con ellos sabe qué viajes son, y pregunta a Horarios y a Pagos **a la vez**.
+
+<Explica concepto="una-llamada-por-fila">
+
+La trampa es hacer **una llamada por cada fila**: 1 para los billetes y 20 más, una para cada horario. Se evita pidiendo los 20 horarios **en una sola llamada**.
+
+</Explica>
+
+<Explica concepto="respuesta-incompleta">
+
+Si Pagos no contesta, se enseña **lo que hay** y se dice qué falta: "el recibo no se puede ver ahora mismo". Una pantalla de consulta no debería caerse entera por una parte.
+
+</Explica>
+
+### Cuando deja de servir
+
+Nora quiere otra pantalla: "los cien viajes de esta semana con más dinero devuelto". Las devoluciones están en Pagos, y de qué viaje es cada billete, en Billetes. Habría que pedir **todo** a los dos, y cruzarlos en memoria. Son 300 000 filas para enseñar cien.
+
+<Explica concepto="cuando-no-juntar">
+
+Juntar respuestas va bien si se piden **pocas cosas, por su identificador**. Va mal si hay que **buscar, ordenar o sumar** con datos de varios servicios.
+
+</Explica>
+
+## Una copia preparada
+
+<Explica concepto="copia-para-leer">
+
+Una **copia para leer** es una tabla con los datos de varios servicios **ya unidos**, pensada para una pantalla. Se pone al día escuchando los **eventos** de cada uno.
+
+</Explica>
+
+<Diagrama nombre="tema-20/copia" />
+
+La pantalla lee **una tabla** y no llama a nadie. Va rápida, y sigue funcionando aunque Pagos esté caído.
+
+<Explica concepto="dueno-del-dato">
+
+El **dueño** del dato sigue siendo uno. La copia **solo se lee**: para cambiar un pago se le pide a Pagos, y la copia se entera por su evento.
+
+</Explica>
+
+Es la vista del tema 19, pero con eventos de varios servicios. No hace falta que ellos guarden los eventos: basta con que los publiquen.
+
+## Separar leer y escribir
+
+<Explica concepto="cqrs">
+
+**CQRS** es usar **un modelo para escribir y otro para leer**. El de escribir cuida las reglas; el de leer está hecho para las pantallas.
+
+</Explica>
+
+<Explica concepto="orden-y-consulta">
+
+Una **orden** cambia algo y no devuelve datos de consulta: "anula el billete 88". Una **consulta** devuelve datos y **no cambia nada**.
+
+</Explica>
+
+| | Modelo de escribir | Modelo de leer |
+|---|---|---|
+| Hecho para | Las reglas | Las pantallas |
+| Datos | Cada cosa, una vez | Repetidos y ya unidos |
+| Cuántos | Uno | Los que hagan falta |
+| Al día | Siempre | Un poco después |
+
+<Explica concepto="grados-de-cqrs">
+
+Hay **grados**. Se puede empezar por separar las clases, con **la misma base de datos**: las consultas van directas con SQL y no pasan por los agregados. Después, una tabla aparte. Al final, otra base de datos.
+
+</Explica>
+
+El primer grado casi no cuesta, y a menudo es suficiente:
+
+```java
+record FilaViaje(String destino, LocalDate dia, int vendidos) {}
+
+class ConsultaViajes {
+    private final JdbcClient base;
+
+    ConsultaViajes(JdbcClient base) {
+        this.base = base;
+    }
+
+    List<FilaViaje> delDia(LocalDate dia) {
+        return base.sql("""
+                SELECT destino, dia, vendidos
+                FROM viajes_para_leer
+                WHERE dia = :dia
+                ORDER BY vendidos DESC""")
+            .param("dia", dia)
+            .query(FilaViaje.class)
+            .list();
+    }
+}
+```
+
+Aquí no hay agregados, puertos ni reglas. Una consulta no puede romper ninguna.
+
+CQRS y guardar los eventos **no son lo mismo**. Van bien juntos, porque quien guarda eventos necesita vistas. Pero se puede tener cada uno sin el otro.
+
+## La copia va por detrás
+
+<Explica concepto="leer-lo-que-acabas-de-escribir">
+
+Alguien anula un billete, vuelve a la lista y **sigue ahí**. La copia aún no se ha enterado. Hay que contar con ello.
+
+</Explica>
+
+Hay cuatro maneras de tratarlo:
+
+- Enseñar en la pantalla lo que se acaba de hacer, sin esperar a la copia.
+- Decir la verdad: "tu cambio puede tardar unos segundos en verse".
+- Esperar a que la copia llegue a ese cambio, con un tiempo límite.
+- Leer del **dueño** cuando el dato tiene que ser exacto.
+
+<Explica concepto="decidir-con-el-dueno">
+
+**No se decide con la copia**. La búsqueda dice "quedan 3 asientos", pero quien lo asegura es Billetes, al reservar.
+
+</Explica>
+
+## Que la copia no mienta
+
+<Explica concepto="vigilar-la-copia">
+
+Se mide **cuánto va por detrás**, y se avisa si pasa de lo normal. También se **compara** de vez en cuando con los dueños, porque se pudo perder un evento.
+
+</Explica>
+
+Al montarla por primera vez hay que **cargar lo que ya existía**: se copia de cada dueño y, desde ese punto, se siguen los eventos. Y conviene poder tirarla y rehacerla.
+
+## Qué elegir
+
+<Explica concepto="elegir-consulta">
+
+Empieza por lo sencillo: **¿lo tiene todo un servicio?** Pregúntale. **¿Pocas cosas, por identificador?** Junta respuestas. **¿Buscar, ordenar o sumar entre varios, o muchísimas lecturas?** Una copia para leer.
+
+</Explica>
+
+Y antes de todo eso: si dos servicios se preguntan sin parar, quizá deberían ser uno.
+
+## Lo que hace Vencejo
+
+"Mis viajes" junta respuestas. Son pocos billetes, y cuando Pagos no contesta, se ve todo lo demás. La pantalla de Nora lee una copia, que va unos dos segundos por detrás. Pero para devolver dinero a alguien, nadie mira la copia: se pregunta a Pagos.
+
+## Para practicar
+
+En los ejercicios contarás llamadas, elegirás entre juntar y copiar, separarás órdenes y consultas, y buscarás decisiones tomadas con datos viejos.

@@ -1,0 +1,6 @@
+nombre: { es: "Vigilar la copia", en: "Watching the copy" }
+tipo: metodo
+definicion:
+  es: "Medir cuánto va por detrás y compararla de vez en cuando con los dueños."
+  en: "Measuring how far behind it is and comparing it now and then with the owners."
+relacionados: [copia-para-leer, rehacer-una-vista]

@@ -1,0 +1,9 @@
+nombre: { es: "Dueño del dato", en: "Data owner" }
+tipo: regla
+definicion:
+  es: "Solo un servicio cambia el dato; las copias se leen y se enteran por sus eventos."
+  en: "Only one service changes the data; copies are read and find out through its events."
+relacionados: [copia-para-leer, datos-de-cada-servicio]
+errores:
+  - es: "Escribir en la copia."
+    en: "Writing to the copy."

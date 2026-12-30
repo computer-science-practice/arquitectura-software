@@ -1,0 +1,6 @@
+nombre: { es: "Leer lo que acabas de escribir", en: "Reading what you have just written" }
+tipo: regla
+definicion:
+  es: "La copia tarda en enterarse: se enseña el cambio en la pantalla, se avisa, se espera o se lee del dueño."
+  en: "The copy takes time to find out: show the change on the screen, say so, wait or read from the owner."
+relacionados: [coherencia-final, copia-para-leer]

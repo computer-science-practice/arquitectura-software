@@ -1,0 +1,44 @@
+tipo: arquitectura
+piezas:
+  b:
+    nombre: Billetes|Tickets
+    en:
+    - 0.0
+    - 0.0
+  p:
+    nombre: Pagos|Payments
+    en:
+    - 0.0
+    - 1.0
+  c:
+    tipo: cola
+    nombre: Eventos|Events
+    en:
+    - 1.5
+    - 0.5
+  v:
+    nombre: Consultas|Queries
+    en:
+    - 3.0
+    - 0.5
+  t:
+    tipo: base
+    nombre: Devuelto por viaje|Refunds by trip
+    en:
+    - 4.7
+    - 0.5
+llamadas:
+- de: b
+  a: c
+  tipo: mensaje
+- de: p
+  a: c
+  tipo: mensaje
+- de: c
+  a: v
+  tipo: mensaje
+- de: v
+  a: t
+descripcion: Billetes y Pagos publican eventos; el servicio de consultas los escucha y mantiene una tabla
+  ya unida.|Tickets and Payments publish events; the queries service listens and maintains an already
+  joined table.

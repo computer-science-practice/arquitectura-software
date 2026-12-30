@@ -1,0 +1,6 @@
+nombre: { es: "Orden y consulta", en: "Command and query" }
+tipo: regla
+definicion:
+  es: "Una orden cambia algo; una consulta devuelve datos y no cambia nada."
+  en: "A command changes something; a query returns data and changes nothing."
+relacionados: [cqrs, verbos-que-se-repiten]

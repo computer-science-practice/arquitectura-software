@@ -1,0 +1,6 @@
+nombre: { es: "Copia para leer", en: "Read copy" }
+tipo: definicion
+definicion:
+  es: "Una tabla con datos de varios servicios ya unidos, que se pone al día con sus eventos."
+  en: "A table with several services' data already joined, kept up to date with their events."
+relacionados: [vista-desde-eventos, dueno-del-dato]

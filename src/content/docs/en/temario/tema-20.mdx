@@ -1,0 +1,173 @@
+---
+title: 'Topic 20. Queries across services and CQRS'
+description: 'How to answer a question when the data is spread over several services: asking each one, keeping a prepared copy or fully separating reading from writing.'
+sidebar:
+  label: '20. Queries across services and CQRS'
+  order: 20
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+The "My trips" screen shows a person's tickets, the timetable of each and its receipt. When everything was one program, one query joining three tables was enough.
+
+Now the tickets are in Tickets, the timetables in Timetables and the payments in Payments. **Nobody can join the three tables**, because each service keeps its own.
+
+## Asking each one
+
+<Explica concepto="juntar-respuestas">
+
+**Joining answers** (*API composition*): one piece calls the services that have the data, joins what they answer and returns it in a single answer.
+
+</Explica>
+
+<Diagrama nombre="tema-20/junta" />
+
+It is the simplest, and the place to start. First it requests the tickets. With them it knows which trips they are, and asks Timetables and Payments **at the same time**.
+
+<Explica concepto="una-llamada-por-fila">
+
+The trap is making **one call per row**: 1 for the tickets and 20 more, one for each timetable. It is avoided by requesting the 20 timetables **in a single call**.
+
+</Explica>
+
+<Explica concepto="respuesta-incompleta">
+
+If Payments does not answer, you show **what there is** and say what is missing: "the receipt cannot be shown right now". A read-only screen should not go down entirely because of one part.
+
+</Explica>
+
+### When it stops working
+
+Nora wants another screen: "this week's hundred trips with the most money refunded". The refunds are in Payments, and which trip each ticket belongs to, in Tickets. It would have to request **everything** from both and match them in memory. That is 300 000 rows to show a hundred.
+
+<Explica concepto="cuando-no-juntar">
+
+Joining answers works well if you request **a few things, by identifier**. It works badly if you have to **search, sort or add up** with data from several services.
+
+</Explica>
+
+## A prepared copy
+
+<Explica concepto="copia-para-leer">
+
+A **read copy** is a table with the data of several services **already joined**, designed for a screen. It is kept up to date by listening to each one's **events**.
+
+</Explica>
+
+<Diagrama nombre="tema-20/copia" />
+
+The screen reads **one table** and calls nobody. It is fast, and keeps working even if Payments is down.
+
+<Explica concepto="dueno-del-dato">
+
+The data still has a single **owner**. The copy is **only read**: to change a payment you ask Payments, and the copy finds out through its event.
+
+</Explica>
+
+It is the view from topic 19, but with events from several services. They do not need to store their events: publishing them is enough.
+
+## Separating reading and writing
+
+<Explica concepto="cqrs">
+
+**CQRS** means using **one model for writing and another for reading**. The writing one looks after the rules; the reading one is made for the screens.
+
+</Explica>
+
+<Explica concepto="orden-y-consulta">
+
+A **command** changes something and returns no query data: "cancel ticket 88". A **query** returns data and **changes nothing**.
+
+</Explica>
+
+| | Writing model | Reading model |
+|---|---|---|
+| Made for | The rules | The screens |
+| Data | Each thing, once | Repeated and already joined |
+| How many | One | As many as needed |
+| Up to date | Always | A little later |
+
+<Explica concepto="grados-de-cqrs">
+
+There are **degrees**. You can start by separating the classes, with **the same database**: queries go straight through SQL and skip the aggregates. Next, a separate table. In the end, another database.
+
+</Explica>
+
+The first degree costs hardly anything, and is often enough:
+
+```java
+record TripRow(String destination, LocalDate day, int sold) {}
+
+class TripQueries {
+    private final JdbcClient database;
+
+    TripQueries(JdbcClient database) {
+        this.database = database;
+    }
+
+    List<TripRow> on(LocalDate day) {
+        return database.sql("""
+                SELECT destination, day, sold
+                FROM trips_for_reading
+                WHERE day = :day
+                ORDER BY sold DESC""")
+            .param("day", day)
+            .query(TripRow.class)
+            .list();
+    }
+}
+```
+
+There are no aggregates, ports or rules here. A query cannot break any.
+
+CQRS and event sourcing **are not the same**. They go well together, because whoever stores events needs views. But you can have either without the other.
+
+## The copy lags behind
+
+<Explica concepto="leer-lo-que-acabas-de-escribir">
+
+Someone cancels a ticket, goes back to the list and **it is still there**. The copy has not found out yet. You have to allow for it.
+
+</Explica>
+
+There are four ways of dealing with it:
+
+- Showing on the screen what has just been done, without waiting for the copy.
+- Telling the truth: "your change may take a few seconds to show".
+- Waiting for the copy to reach that change, with a timeout.
+- Reading from the **owner** when the data has to be exact.
+
+<Explica concepto="decidir-con-el-dueno">
+
+**You do not decide with the copy**. The search says "3 seats left", but it is Tickets that makes sure, on booking.
+
+</Explica>
+
+## Keeping the copy honest
+
+<Explica concepto="vigilar-la-copia">
+
+You measure **how far behind it is**, and raise an alert if it goes beyond normal. You also **compare** it now and then with the owners, because an event may have been lost.
+
+</Explica>
+
+When setting it up for the first time you have to **load what already existed**: it is copied from each owner and, from that point on, the events are followed. And it is wise to be able to throw it away and rebuild it.
+
+## What to choose
+
+<Explica concepto="elegir-consulta">
+
+Start with the simple option: **does one service have it all?** Ask it. **A few things, by identifier?** Join answers. **Searching, sorting or adding up across several, or a huge number of reads?** A read copy.
+
+</Explica>
+
+And before all that: if two services ask each other non-stop, perhaps they should be one.
+
+## What Vencejo does
+
+"My trips" joins answers. There are few tickets, and when Payments does not answer, everything else is shown. Nora's screen reads a copy, which lags about two seconds behind. But to refund someone, nobody looks at the copy: they ask Payments.
+
+## Practice
+
+In the exercises you will count calls, choose between joining and copying, separate commands and queries, and look for decisions made with stale data.

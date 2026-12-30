@@ -1,0 +1,6 @@
+nombre: { es: "Decidir con el dueño", en: "Deciding with the owner" }
+tipo: regla
+definicion:
+  es: "La copia informa; quien decide es el servicio dueño del dato."
+  en: "The copy informs; the service owning the data decides."
+relacionados: [dueno-del-dato]

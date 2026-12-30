@@ -1,0 +1,6 @@
+nombre: { es: "Grados de CQRS", en: "Degrees of CQRS" }
+tipo: metodo
+definicion:
+  es: "Separar las clases, después una tabla para leer y, al final, otra base de datos."
+  en: "Separating the classes, then a table for reading and, in the end, another database."
+relacionados: [cqrs]

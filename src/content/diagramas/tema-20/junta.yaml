@@ -1,0 +1,39 @@
+tipo: arquitectura
+piezas:
+  w:
+    tipo: pantalla
+    nombre: Mis viajes|My trips
+    en:
+    - 0.0
+    - 1.0
+  j:
+    nombre: Juntador|Composer
+    en:
+    - 1.7
+    - 1.0
+  b:
+    nombre: Billetes|Tickets
+    en:
+    - 3.4
+    - 0.0
+  h:
+    nombre: Horarios|Timetables
+    en:
+    - 3.4
+    - 1.0
+  p:
+    nombre: Pagos|Payments
+    en:
+    - 3.4
+    - 2.0
+llamadas:
+- de: w
+  a: j
+- de: j
+  a: b
+- de: j
+  a: h
+- de: j
+  a: p
+descripcion: La pantalla llama a una pieza que pregunta a Billetes, Horarios y Pagos y junta las respuestas.|The
+  screen calls a piece that asks Tickets, Timetables and Payments and joins the answers.

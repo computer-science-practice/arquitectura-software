@@ -1,0 +1,9 @@
+nombre: { es: "CQRS", en: "CQRS" }
+tipo: definicion
+definicion:
+  es: "Un modelo para escribir, que cuida las reglas, y otro para leer, hecho para las pantallas."
+  en: "One model for writing, which looks after the rules, and another for reading, made for the screens."
+relacionados: [orden-y-consulta, grados-de-cqrs]
+errores:
+  - es: "Creer que obliga a guardar los eventos o a tener dos bases de datos."
+    en: "Thinking it forces event sourcing or two databases."

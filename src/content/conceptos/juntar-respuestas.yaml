@@ -1,0 +1,7 @@
+nombre: { es: "Juntar respuestas", en: "Joining answers" }
+tipo: metodo
+definicion:
+  es: "Una pieza llama a los servicios que tienen los datos y une lo que contestan."
+  en: "One piece calls the services that have the data and joins what they answer."
+alias: { es: ["Composición de API"], en: ["API composition"] }
+relacionados: [una-llamada-por-fila, respuesta-incompleta, cuando-no-juntar]
