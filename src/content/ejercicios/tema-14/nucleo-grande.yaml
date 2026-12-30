@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- nucleo-compartido
+enunciado:
+  es: Dos equipos comparten una clase `Dinero` de 40 líneas. Va bien. Ahora proponen compartir también
+    `Pedido`, `Cliente` y `Envío`. ¿Qué contestas?
+  en: Two teams share a 40-line `Money` class. It works well. Now they propose sharing `Order`, `Customer`
+    and `Shipment` too. What do you answer?
+opciones:
+- texto:
+    es: 'Que sí: cuanto más se comparte, menos código'
+    en: 'Yes: the more shared, the less code'
+  porque:
+    es: Menos código y más ataduras.
+    en: Less code and more ties.
+- texto:
+    es: 'Que no: ataría a los dos equipos'
+    en: 'No: it would tie both teams'
+  correcta: true
+  porque:
+    es: El núcleo tiene que ser muy pequeño.
+    en: The kernel must be very small.
+- texto:
+    es: Que sí, si están en el mismo repositorio
+    en: Yes, if they are in the same repository
+  porque:
+    es: El sitio no quita la atadura.
+    en: The place does not remove the tie.
+- texto:
+    es: Que no, y hay que quitar también `Dinero`
+    en: No, and `Money` must go too
+  porque:
+    es: Es pequeña y estable.
+    en: It is small and stable.
+pistas:
+- es: ¿Cuánto cambian esas clases?
+  en: How much do those classes change?
+explicacion:
+  es: Se comparte lo pequeño que casi no cambia.
+  en: You share what is small and hardly changes.

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- comprobar-el-reparto
+enunciado:
+  es: '"Este servicio calcula las rutas de los camiones, y además guarda los contratos de los conductores".
+    ¿Qué te dice la frase?'
+  en: '"This service calculates lorry routes, and also stores the drivers'' contracts". What does the
+    sentence tell you?'
+opciones:
+- texto:
+    es: Que hay que partirlo en diez
+    en: That it must be split into ten
+  porque:
+    es: Solo se ven dos.
+    en: Only two are visible.
+- texto:
+    es: Que quizá hay dos contextos juntos
+    en: That there may be two contexts together
+  correcta: true
+  porque:
+    es: Rutas y contratos son trabajos distintos.
+    en: Routes and contracts are different jobs.
+- texto:
+    es: Que falta una base de datos
+    en: That a database is missing
+  porque:
+    es: No tiene que ver.
+    en: It is unrelated.
+- texto:
+    es: Que está bien, porque los dos hablan de camiones
+    en: That it is fine, because both are about lorries
+  porque:
+    es: Los contratos hablan de personas.
+    en: Contracts are about people.
+pistas:
+- es: Es la segunda prueba del reparto.
+  en: It is the second test of the division.
+explicacion:
+  es: El "y además" avisa; luego hay que mirar los motivos.
+  en: The "and also" warns; then you look at the reasons.

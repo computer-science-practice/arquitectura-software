@@ -1,0 +1,25 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- capa-traductora
+- mapa-de-contextos
+enunciado:
+  es: Se compra un billete de Golondrina desde la web de Vencejo. Ordena los pasos.
+  en: A Golondrina ticket is bought from Vencejo's website. Put the steps in order.
+pasos:
+- es: Billetes pide "reservar viaje 88, asiento 5"
+  en: Tickets asks to "book trip 88, seat 5"
+- es: El traductor lo cambia por "service 88, seat E"
+  en: The translator turns it into "service 88, seat E"
+- es: Golondrina contesta con sus palabras
+  en: Golondrina answers in its own words
+- es: El traductor lo cambia por "asiento reservado"
+  en: The translator turns it into "seat booked"
+- es: Billetes emite el billete
+  en: Tickets issues the ticket
+pistas:
+- es: Se traduce a la ida y a la vuelta.
+  en: It is translated on the way there and back.
+explicacion:
+  es: Billetes no ha visto ni una palabra de Golondrina.
+  en: Tickets has not seen a single word of Golondrina's.

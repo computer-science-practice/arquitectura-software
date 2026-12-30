@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- contexto-delimitado
+enunciado:
+  es: Dos contextos hablan del mismo pedido, cada uno con su modelo. ¿Qué comparten, como mínimo?
+  en: Two contexts talk about the same order, each with its model. What do they share, at the very least?
+opciones:
+- texto:
+    es: La tabla
+    en: The table
+  porque:
+    es: Cada uno tiene la suya.
+    en: Each has its own.
+- texto:
+    es: La clase entera, con todos sus métodos
+    en: The whole class, with all its methods
+  porque:
+    es: Se atarían.
+    en: They would be tied.
+- texto:
+    es: El identificador
+    en: The identifier
+  correcta: true
+  porque:
+    es: Así saben que es el mismo.
+    en: That way they know it is the same one.
+- texto:
+    es: 'Nada: nunca se sabe si es el mismo'
+    en: 'Nothing: you never know if it is the same'
+  porque:
+    es: Algo tiene que unirlos.
+    en: Something must link them.
+pistas:
+- es: El número de pedido.
+  en: The order number.
+explicacion:
+  es: Con eso basta para preguntar o para unir datos.
+  en: That is enough to ask or to join data.

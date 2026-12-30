@@ -1,0 +1,59 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- contexto-delimitado
+- idioma-del-negocio
+enunciado:
+  es: ¿Es el mismo significado o son dos contextos?
+  en: Is it the same meaning or two contexts?
+grupos:
+- id: mis
+  nombre:
+    es: El mismo
+    en: The same
+- id: dos
+  nombre:
+    es: Dos contextos
+    en: Two contexts
+elementos:
+- texto:
+    es: '"Alumno" y "estudiante", dichos por la misma secretaria'
+    en: '"Pupil" and "student", said by the same secretary'
+  grupo: mis
+  porque:
+    es: 'Una cosa con dos nombres: elige uno.'
+    en: 'One thing with two names: pick one.'
+- texto:
+    es: '"Reserva" en la web y "reserva" en el teléfono del mismo hotel'
+    en: '"Booking" on the website and "booking" on the same hotel''s phone'
+  grupo: mis
+  porque:
+    es: Solo cambia el medio.
+    en: Only the channel changes.
+- texto:
+    es: '"Turno": en la carnicería, un número; en Personal, unas horas de trabajo'
+    en: '"Turn": at the butcher''s, a queue number; in Staff, working hours'
+  grupo: dos
+  porque:
+    es: Dos significados.
+    en: Two meanings.
+- texto:
+    es: '"Producto": en la tienda, una foto y un precio; en la fábrica, una receta'
+    en: '"Product": in the shop, a photo and a price; at the factory, a recipe'
+  grupo: dos
+  porque:
+    es: Dos modelos.
+    en: Two models.
+- texto:
+    es: '"Cuenta": en el banco, el dinero; en la web, el usuario y la contraseña'
+    en: '"Account": at the bank, the money; on the website, the username and password'
+  grupo: dos
+  porque:
+    es: No tienen nada que ver.
+    en: They are unrelated.
+pistas:
+- es: ¿Se podría usar una clase para las dos sin estorbos?
+  en: Could one class serve both without trouble?
+explicacion:
+  es: A veces sobra una palabra y a veces falta una frontera.
+  en: Sometimes there is a word too many and sometimes a boundary missing.

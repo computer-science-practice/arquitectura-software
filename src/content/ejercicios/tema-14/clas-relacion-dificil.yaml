@@ -1,0 +1,65 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- mapa-de-contextos
+- capa-traductora
+- conformarse
+- nucleo-compartido
+enunciado:
+  es: Elige la relación que mejor encaja con los datos.
+  en: Choose the relationship that best fits the facts.
+grupos:
+- id: con
+  nombre:
+    es: Conformarse
+    en: Conform
+- id: tra
+  nombre:
+    es: Traducir
+    en: Translate
+- id: com
+  nombre:
+    es: Compartir un trozo
+    en: Share a piece
+elementos:
+- texto:
+    es: Su modelo es bueno para ellos, pero mezcla lo que nosotros separamos en tres
+    en: Their model is good for them, but mixes what we separate into three
+  grupo: tra
+  porque:
+    es: Bueno para ellos no es bueno para nosotros.
+    en: Good for them is not good for us.
+- texto:
+    es: Vamos a cambiar de proveedor el año que viene
+    en: We are changing supplier next year
+  grupo: tra
+  porque:
+    es: Solo se cambiará el traductor.
+    en: Only the translator will change.
+- texto:
+    es: Una prueba de dos semanas que luego se tira
+    en: A two-week trial that is then thrown away
+  grupo: con
+  porque:
+    es: No compensa protegerse.
+    en: Protection is not worth it.
+- texto:
+    es: Nuestro servicio solo reenvía sus avisos, sin mirarlos
+    en: Our service just forwards their notices, without looking at them
+  grupo: con
+  porque:
+    es: No hay modelo propio que proteger.
+    en: There is no model of our own to protect.
+- texto:
+    es: Dos equipos hermanos con las mismas reglas de impuestos, que cambian por ley y a la vez
+    en: Two sister teams with the same tax rules, which change by law and at once
+  grupo: com
+  porque:
+    es: Pequeño, común y cambia para los dos.
+    en: Small, shared and changes for both.
+pistas:
+- es: ¿Hay un modelo propio que proteger? ¿Durante cuánto tiempo?
+  en: Is there a model of our own to protect? For how long?
+explicacion:
+  es: La mejor relación depende de lo que tienes que perder.
+  en: The best relationship depends on what you have to lose.

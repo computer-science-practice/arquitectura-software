@@ -1,0 +1,65 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- contexto-delimitado
+- pistas-de-frontera
+enunciado:
+  es: Una web de entradas de teatro tiene **Venta**, **Sala** (el montaje y las butacas físicas) y **Socios**
+    (ventajas). ¿A quién le toca cada regla?
+  en: A theatre ticket website has **Sales**, **House** (the staging and the physical seats) and **Members**
+    (benefits). Whose rule is each?
+grupos:
+- id: ven
+  nombre:
+    es: Venta
+    en: Sales
+- id: sal
+  nombre:
+    es: Sala
+    en: House
+- id: soc
+  nombre:
+    es: Socios
+    en: Members
+elementos:
+- texto:
+    es: Con el decorado grande, la fila 1 no se usa
+    en: With the large set, row 1 is not used
+  grupo: sal
+  porque:
+    es: Es del montaje.
+    en: It is about the staging.
+- texto:
+    es: Una reserva sin pagar se suelta a los 15 minutos
+    en: An unpaid booking is released after 15 minutes
+  grupo: ven
+  porque:
+    es: Es la venta.
+    en: It is sales.
+- texto:
+    es: Una butaca rota se quita del plano
+    en: A broken seat is taken off the plan
+  grupo: sal
+  porque:
+    es: Es el sitio físico.
+    en: It is the physical place.
+- texto:
+    es: Una butaca no se vende dos veces para la misma función
+    en: A seat is not sold twice for the same show
+  grupo: ven
+  porque:
+    es: Es de la venta, aunque hable de butacas.
+    en: It belongs to sales, though it is about seats.
+- texto:
+    es: Tras diez compras se gana una entrada gratis
+    en: After ten purchases you earn a free ticket
+  grupo: soc
+  porque:
+    es: Es una ventaja.
+    en: It is a benefit.
+pistas:
+- es: '"Butaca" significa dos cosas.'
+  en: '"Seat" means two things.'
+explicacion:
+  es: En Venta es algo que se vende; en Sala, algo que se rompe.
+  en: In Sales it is something sold; in House, something that breaks.

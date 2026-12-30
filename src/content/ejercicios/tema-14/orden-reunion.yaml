@@ -1,0 +1,22 @@
+tipo: ordenar
+dificultad: baja
+conceptos:
+- pistas-de-frontera
+enunciado:
+  es: Ordena los pasos para encontrar contextos con una pared y notas.
+  en: Put the steps for finding contexts with a wall and notes in order.
+pasos:
+- es: Pegar los sucesos en el orden en que pasan
+  en: Stick up the events in the order they happen
+- es: Poner quién provoca cada uno
+  en: Add who causes each one
+- es: Señalar los sucesos de paso
+  en: Mark the turning-point events
+- es: Rodear cada grupo entre dos de esos sucesos
+  en: Circle each group between two of those events
+pistas:
+- es: Primero lo que pasa y al final las fronteras.
+  en: First what happens, boundaries last.
+explicacion:
+  es: Cada grupo rodeado es un contexto candidato.
+  en: Each circled group is a candidate context.

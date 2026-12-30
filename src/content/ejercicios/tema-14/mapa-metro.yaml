@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- modelo-del-negocio
+enunciado:
+  es: ¿Por qué un mapa del metro es un buen **modelo**?
+  en: Why is an underground map a good **model**?
+opciones:
+- texto:
+    es: Porque deja fuera lo que no hace falta
+    en: Because it leaves out what is not needed
+  correcta: true
+  porque:
+    es: Un modelo simplifica.
+    en: A model simplifies.
+- texto:
+    es: Porque enseña todas las calles y edificios
+    en: Because it shows every street and building
+  porque:
+    es: No los enseña.
+    en: It does not.
+- texto:
+    es: Porque está hecho a escala exacta
+    en: Because it is exactly to scale
+  porque:
+    es: Casi nunca lo está.
+    en: It hardly ever is.
+- texto:
+    es: Porque vale para cualquier cosa
+    en: Because it works for anything
+  porque:
+    es: Para ir a pie es malo.
+    en: For walking it is bad.
+pistas:
+- es: Piensa en lo que **no** sale.
+  en: Think about what is **not** there.
+explicacion:
+  es: Un modelo para todo no sirve para nada.
+  en: A model for everything is good for nothing.

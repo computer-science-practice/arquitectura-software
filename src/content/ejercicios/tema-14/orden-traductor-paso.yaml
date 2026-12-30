@@ -1,0 +1,26 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- capa-traductora
+- sustituir-poco-a-poco
+enunciado:
+  es: El modelo de un proveedor está metido en todo el código. Ordena cómo ponerle una frontera sin parar.
+  en: A supplier's model has spread through all the code. Put in order how to give it a boundary without
+    stopping.
+pasos:
+- es: Escribir nuestro modelo, con nuestras palabras
+  en: Write our model, with our words
+- es: Escribir el traductor entre los dos
+  en: Write the translator between both
+- es: Cambiar una pantalla para que use nuestro modelo
+  en: Change one screen to use our model
+- es: Cambiar las demás, de una en una
+  en: Change the others, one at a time
+- es: Prohibir con una prueba automática que nadie importe sus clases fuera del traductor
+  en: Forbid, with an automatic test, anyone importing their classes outside the translator
+pistas:
+- es: La prueba se pone cuando ya nadie lo incumple.
+  en: The test goes in when nobody breaks it any more.
+explicacion:
+  es: 'Es una función de aptitud: la frontera se vigila sola.'
+  en: 'It is a fitness function: the boundary watches itself.'

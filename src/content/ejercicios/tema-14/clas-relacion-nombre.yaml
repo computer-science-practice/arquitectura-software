@@ -1,0 +1,62 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- acordar-el-contrato
+- conformarse
+- capa-traductora
+- nucleo-compartido
+enunciado:
+  es: ¿Qué manera de llevarse es?
+  en: Which way of getting along is it?
+grupos:
+- id: aco
+  nombre:
+    es: Acordar el contrato
+    en: Agreeing the contract
+- id: con
+  nombre:
+    es: Conformarse
+    en: Conforming
+- id: tra
+  nombre:
+    es: Traducir
+    en: Translating
+- id: com
+  nombre:
+    es: Compartir un trozo
+    en: Sharing a piece
+elementos:
+- texto:
+    es: Usamos su modelo tal como viene
+    en: We use their model just as it comes
+  grupo: con
+  porque:
+    es: Sin tocar nada.
+    en: Without touching anything.
+- texto:
+    es: Una pieza cambia sus palabras por las nuestras
+    en: A piece swaps its words for ours
+  grupo: tra
+  porque:
+    es: En la frontera.
+    en: At the boundary.
+- texto:
+    es: Antes de cambiar, nos preguntan qué necesitamos
+    en: Before changing, they ask what we need
+  grupo: aco
+  porque:
+    es: Nos escuchan.
+    en: They listen to us.
+- texto:
+    es: Los dos usamos la misma clase `Dinero` y ninguno la cambia solo
+    en: We both use the same `Money` class and neither changes it alone
+  grupo: com
+  porque:
+    es: Un trozo común.
+    en: A common piece.
+pistas:
+- es: ¿Quién se adapta a quién?
+  en: Who adapts to whom?
+explicacion:
+  es: Cada una vale según la confianza y lo bueno que sea el modelo ajeno.
+  en: Each suits depending on trust and how good the foreign model is.

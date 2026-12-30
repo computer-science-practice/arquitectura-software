@@ -1,0 +1,73 @@
+tipo: test
+dificultad: baja
+conceptos:
+- capa-traductora
+- mapa-de-contextos
+enunciado:
+  es: ¿Qué pieza es el rectángulo del medio?
+  en: Which piece is the rectangle in the middle?
+figura:
+  diagrama:
+    tipo: arquitectura
+    piezas:
+      a:
+        nombre: Reservas|Bookings
+        en:
+        - 0.0
+        - 0.0
+      t:
+        tipo: puerta
+        nombre: ?|?
+        en:
+        - 1.6
+        - 0.0
+      x:
+        tipo: externo
+        nombre: Hotel ajeno|Other hotel
+        en:
+        - 3.3
+        - 0.0
+    areas:
+    - nombre: Nuestro|Ours
+      piezas:
+      - a
+      - t
+    llamadas:
+    - de: a
+      a: t
+      texto: habitación|room
+    - de: t
+      a: x
+      texto: unit_type
+opciones:
+- texto:
+    es: Una base de datos
+    en: A database
+  porque:
+    es: No guarda nada.
+    en: It stores nothing.
+- texto:
+    es: Un director
+    en: A director
+  porque:
+    es: No ordena pasos.
+    en: It does not order steps.
+- texto:
+    es: Un núcleo compartido
+    en: A shared kernel
+  porque:
+    es: No comparten ningún modelo.
+    en: They share no model.
+- texto:
+    es: Una capa traductora
+    en: A translation layer
+  correcta: true
+  porque:
+    es: Cambia "habitación" por la palabra del otro.
+    en: It swaps "room" for the other's word.
+pistas:
+- es: Mira la palabra que entra y la que sale.
+  en: Look at the word going in and the one coming out.
+explicacion:
+  es: Reservas no sabe qué es "unit_type".
+  en: Bookings does not know what "unit_type" is.

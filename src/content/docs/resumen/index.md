@@ -29,7 +29,7 @@ Versión condensada de cada tema, pensada para repasar.
 
 ## Diseñar microservicios
 
-14. Dividir por áreas del negocio
+14. [Dividir por áreas del negocio](tema-14/)
 15. Arquitectura hexagonal y lógica de negocio
 16. Llamadas directas: REST, gRPC y qué hacer si algo falla
 17. Mensajes y colas

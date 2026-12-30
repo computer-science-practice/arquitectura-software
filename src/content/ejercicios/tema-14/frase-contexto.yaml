@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- comprobar-el-reparto
+- pistas-de-frontera
+enunciado:
+  es: ¿Cuál de estos cuatro repartos de un veterinario pasa mejor las tres pruebas?
+  en: Which of these four divisions of a vet's practice best passes the three tests?
+opciones:
+- texto:
+    es: Animal, Dueño, Vacuna, Factura
+    en: Animal, Owner, Vaccine, Invoice
+  porque:
+    es: Un servicio por tabla.
+    en: One service per table.
+- texto:
+    es: Citas, Historial, Cobros
+    en: Appointments, Records, Charges
+  correcta: true
+  porque:
+    es: Cada uno, un trabajo entero.
+    en: Each, a whole job.
+- texto:
+    es: Pantallas, Reglas, Datos
+    en: Screens, Rules, Data
+  porque:
+    es: Es división técnica.
+    en: It is technical division.
+- texto:
+    es: Perros, Gatos, Otros animales
+    en: Dogs, Cats, Other animals
+  porque:
+    es: Una novedad tocaría los tres.
+    en: A new feature would touch all three.
+pistas:
+- es: Prueba con la novedad "recordar la vacuna por teléfono".
+  en: Try the new feature "phone reminder for the vaccine".
+explicacion:
+  es: Los otros tres son la división por casos, la técnica y la trampa de la entidad.
+  en: The other three are division by cases, technical division and the entity trap.

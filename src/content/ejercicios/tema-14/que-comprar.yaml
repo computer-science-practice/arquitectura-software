@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- areas-del-negocio
+enunciado:
+  es: Una empresa de cursos de cocina en directo tiene presupuesto para **un** desarrollo propio. Lo que
+    la gente valora es que el profesor ve tu sartén y te corrige. ¿Qué desarrolla?
+  en: A company giving live cookery classes has a budget for **one** in-house development. What people
+    value is that the teacher sees your pan and corrects you. What does it develop?
+opciones:
+- texto:
+    es: Un sistema propio para iniciar sesión
+    en: Its own login system
+  porque:
+    es: 'Es genérico y delicado: mejor uno hecho.'
+    en: 'It is generic and sensitive: better a ready-made one.'
+- texto:
+    es: La clase con cámara y correcciones
+    en: The class with camera and corrections
+  correcta: true
+  porque:
+    es: Es su área central.
+    en: It is its core area.
+- texto:
+    es: El envío de facturas
+    en: Sending invoices
+  porque:
+    es: Es genérico.
+    en: It is generic.
+- texto:
+    es: El cobro con tarjeta
+    en: Card payment
+  porque:
+    es: 'Es genérico: se contrata.'
+    en: 'It is generic: hire it.'
+pistas:
+- es: ¿Por qué se apuntan a esta y no a otra?
+  en: Why do people sign up for this one and not another?
+explicacion:
+  es: Se escribe a mano lo que distingue.
+  en: You hand-write what sets you apart.

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- areas-del-negocio
+enunciado:
+  es: Una zapatería necesita enviar correos. ¿Qué hace?
+  en: A shoe shop needs to send emails. What does it do?
+opciones:
+- texto:
+    es: Programar su propio sistema de correo
+    en: Program its own email system
+  porque:
+    es: Gasta lo mejor en lo que no la distingue.
+    en: It spends its best on what does not set it apart.
+- texto:
+    es: Poner a su mejor equipo a mejorarlo durante un año
+    en: Put its best team on improving it for a year
+  porque:
+    es: Nadie elige zapatería por sus correos.
+    en: Nobody chooses a shoe shop for its emails.
+- texto:
+    es: Dejar de enviar correos
+    en: Stop sending emails
+  porque:
+    es: Le hacen falta.
+    en: It needs them.
+- texto:
+    es: Contratar un servicio que ya lo haga
+    en: Hire a service that already does it
+  correcta: true
+  porque:
+    es: Es un área genérica.
+    en: It is a generic area.
+pistas:
+- es: ¿Lo tiene cualquier empresa?
+  en: Does any company have it?
+explicacion:
+  es: Lo genérico se compra; lo central se cuida.
+  en: The generic is bought; the core is looked after.

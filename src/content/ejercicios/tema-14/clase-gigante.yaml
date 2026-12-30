@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- contexto-delimitado
+- modelo-del-negocio
+enunciado:
+  es: La clase `Paciente` de un hospital tiene 90 atributos. Cada área usa unos diez. Cambiar el seguro
+    rompió la dieta. ¿Qué haces?
+  en: A hospital's `Patient` class has 90 attributes. Each area uses about ten. Changing the insurance
+    broke the diet. What do you do?
+opciones:
+- texto:
+    es: Partirla en nueve clases y que todas las áreas usen las nueve
+    en: Splitting it into nine classes, with every area using all nine
+  porque:
+    es: Seguirían atadas.
+    en: They would still be tied.
+- texto:
+    es: Un `Paciente` por área, con lo suyo
+    en: One `Patient` per area, with its own
+  correcta: true
+  porque:
+    es: Los cambios se quedan en casa.
+    en: Changes stay at home.
+- texto:
+    es: Hacer privados los 90 atributos
+    en: Making all 90 attributes private
+  porque:
+    es: No separa las áreas.
+    en: It does not separate the areas.
+- texto:
+    es: Pedir a la gente que tenga más cuidado
+    en: Asking people to be more careful
+  porque:
+    es: La estructura sigue mal.
+    en: The structure is still wrong.
+pistas:
+- es: ¿Quién usa cada atributo?
+  en: Who uses each attribute?
+explicacion:
+  es: Es un solo modelo para varios contextos.
+  en: It is a single model for several contexts.

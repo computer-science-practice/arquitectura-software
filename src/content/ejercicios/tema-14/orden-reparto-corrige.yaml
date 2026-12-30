@@ -1,0 +1,25 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- comprobar-el-reparto
+- fronteras-de-servicio
+enunciado:
+  es: Casi todas las novedades tocan a la vez los módulos Tarifas y Ofertas. Ordena lo que haces.
+  en: Almost every new feature touches the Rates and Offers modules at once. Put what you do in order.
+pasos:
+- es: Contar cuántos cambios tocaron los dos
+  en: Count how many changes touched both
+- es: Hablar con quien lleva las tarifas y las ofertas
+  en: Talk to those in charge of rates and offers
+- es: Ver si usan las mismas palabras y las mismas reglas
+  en: See whether they use the same words and rules
+- es: Unir los dos módulos en uno
+  en: Join both modules into one
+- es: Volver a contar al mes siguiente
+  en: Count again the following month
+pistas:
+- es: Primero el dato, después la conversación y al final el cambio.
+  en: First the fact, then the conversation, then the change.
+explicacion:
+  es: Corregir una frontera es normal, y barato mientras son módulos.
+  en: Correcting a boundary is normal, and cheap while they are modules.

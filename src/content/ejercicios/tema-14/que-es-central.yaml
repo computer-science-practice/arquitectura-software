@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- areas-del-negocio
+enunciado:
+  es: ¿Qué es un área **central** de una empresa?
+  en: What is a **core** area of a company?
+opciones:
+- texto:
+    es: La que está en el centro del edificio
+    en: The one in the centre of the building
+  porque:
+    es: No es un lugar.
+    en: It is not a place.
+- texto:
+    es: La que tiene cualquier empresa
+    en: The one any company has
+  porque:
+    es: Esa es genérica.
+    en: That one is generic.
+- texto:
+    es: La que la hace mejor que las demás
+    en: The one that makes it better than the rest
+  correcta: true
+  porque:
+    es: Ahí va la mejor gente.
+    en: The best people go there.
+- texto:
+    es: La que tiene más tablas
+    en: The one with the most tables
+  porque:
+    es: El tamaño no decide.
+    en: Size does not decide.
+pistas:
+- es: ¿Por qué la eligen a ella y no a otra?
+  en: Why do people choose it and not another?
+explicacion:
+  es: Lo central no se compra hecho.
+  en: The core is not bought ready-made.

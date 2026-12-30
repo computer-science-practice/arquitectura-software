@@ -30,3 +30,7 @@ Al final de cada tema hay unos pocos para justificar una decisión por escrito, 
 11. [Arquitectura dirigida por eventos](tema-11/) · [examen](tema-11/examen/)
 12. [Microservicios](tema-12/) · [examen](tema-12/examen/)
 13. [Elegir un estilo](tema-13/) · [examen](tema-13/examen/)
+
+## Diseñar microservicios
+
+14. [Dividir por áreas del negocio](tema-14/) · [examen](tema-14/examen/)

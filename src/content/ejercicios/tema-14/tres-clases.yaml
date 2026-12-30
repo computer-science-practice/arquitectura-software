@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- contexto-delimitado
+- modelo-del-negocio
+enunciado:
+  es: Hay una clase `Cliente` en Ventas y otra, distinta, en Reclamaciones. ¿Está mal?
+  en: There is a `Customer` class in Sales and a different one in Claims. Is that wrong?
+opciones:
+- texto:
+    es: 'Sí: Java no lo permite'
+    en: 'Yes: Java does not allow it'
+  porque:
+    es: Están en paquetes distintos.
+    en: They are in different packages.
+- texto:
+    es: Solo está bien si tienen los mismos atributos
+    en: It is only fine if they have the same attributes
+  porque:
+    es: Precisamente son distintas.
+    en: They are precisely different.
+- texto:
+    es: 'No: cada contexto tiene su modelo'
+    en: 'No: each context has its model'
+  correcta: true
+  porque:
+    es: Cada uno guarda lo que necesita.
+    en: Each keeps what it needs.
+- texto:
+    es: 'Sí: siempre hay que tener una sola clase por palabra'
+    en: 'Yes: there must always be a single class per word'
+  porque:
+    es: Se llenaría de cosas de todos.
+    en: It would fill up with everyone's things.
+pistas:
+- es: ¿Necesitan saber lo mismo del cliente?
+  en: Do they need to know the same about the customer?
+explicacion:
+  es: Comparten el identificador, no la clase.
+  en: They share the identifier, not the class.

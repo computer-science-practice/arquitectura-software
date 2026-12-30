@@ -1,0 +1,62 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- contexto-delimitado
+enunciado:
+  es: En Vencejo, ¿de qué "viaje" se habla?
+  en: At Vencejo, which "trip" is being talked about?
+grupos:
+- id: hor
+  nombre:
+    es: El de Horarios
+    en: Timetables'
+- id: bil
+  nombre:
+    es: El de Billetes
+    en: Tickets'
+- id: avi
+  nombre:
+    es: El de Avisos
+    en: Notices'
+elementos:
+- texto:
+    es: '"Hay que llamar a 40 personas"'
+    en: '"40 people must be called"'
+  grupo: avi
+  porque:
+    es: Una lista de teléfonos.
+    en: A list of phone numbers.
+- texto:
+    es: '"En verano pasa por Palencia"'
+    en: '"In summer it goes through Palencia"'
+  grupo: hor
+  porque:
+    es: Es la ruta.
+    en: It is the route.
+- texto:
+    es: '"El 7B está reservado"'
+    en: '"7B is booked"'
+  grupo: bil
+  porque:
+    es: Asientos.
+    en: Seats.
+- texto:
+    es: '"Sale todos los días a las ocho"'
+    en: '"It leaves every day at eight"'
+  grupo: hor
+  porque:
+    es: Ruta y hora.
+    en: Route and time.
+- texto:
+    es: '"Quedan doce asientos para mañana"'
+    en: '"Twelve seats are left for tomorrow"'
+  grupo: bil
+  porque:
+    es: Fecha y asientos.
+    en: Date and seats.
+pistas:
+- es: Ruta, asientos o teléfonos.
+  en: Route, seats or phone numbers.
+explicacion:
+  es: Tres modelos de lo mismo, y los tres están bien.
+  en: Three models of the same thing, and all three are right.

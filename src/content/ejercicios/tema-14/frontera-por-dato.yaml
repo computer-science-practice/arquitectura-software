@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- pistas-de-frontera
+- fronteras-de-servicio
+enunciado:
+  es: En una academia, Matrícula **cambia** el nombre del alumno. Aulas lo **enseña** en la puerta y Diplomas
+    lo **imprime**. ¿En qué contexto vive el nombre?
+  en: At a school, Enrolment **changes** the student's name. Classrooms **shows** it on the door and Diplomas
+    **prints** it. In which context does the name live?
+opciones:
+- texto:
+    es: En uno nuevo, llamado Nombres
+    en: In a new one, called Names
+  porque:
+    es: Sería un contexto sin trabajo.
+    en: It would be a context without a job.
+- texto:
+    es: En los tres, y que cada uno lo cambie
+    en: In all three, each changing it
+  porque:
+    es: Acabarían distintos.
+    en: They would end up different.
+- texto:
+    es: En Matrícula; los otros tienen una copia
+    en: In Enrolment; the others have a copy
+  correcta: true
+  porque:
+    es: Es quien lo cambia.
+    en: It is the one that changes it.
+- texto:
+    es: En Diplomas, porque es donde más importa
+    en: In Diplomas, because that is where it matters most
+  porque:
+    es: Solo lo lee.
+    en: It only reads it.
+pistas:
+- es: Usar un dato y cambiarlo son cosas distintas.
+  en: Using data and changing it are different.
+explicacion:
+  es: Un dato que ya solo se lee es pista de frontera.
+  en: Data that is only read is a boundary clue.

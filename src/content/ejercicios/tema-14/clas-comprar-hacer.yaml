@@ -1,0 +1,63 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- areas-del-negocio
+- compromiso
+enunciado:
+  es: Una empresa de patinetes destaca por tener siempre uno cerca. ¿Hacer, comprar o hacer sencillo?
+  en: A scooter company stands out for always having one nearby. Build, buy or build simple?
+grupos:
+- id: hac
+  nombre:
+    es: Hacerlo con la mejor gente
+    en: Build it with the best people
+- id: com
+  nombre:
+    es: Comprarlo
+    en: Buy it
+- id: sen
+  nombre:
+    es: Hacerlo propio y sencillo
+    en: Build it simple
+elementos:
+- texto:
+    es: El registro de averías de sus patinetes
+    en: The log of its scooters' breakdowns
+  grupo: sen
+  porque:
+    es: Es propio y sin misterio.
+    en: It is its own and simple.
+- texto:
+    es: La firma digital de contratos
+    en: Digital signing of contracts
+  grupo: com
+  porque:
+    es: Es genérico.
+    en: It is generic.
+- texto:
+    es: Repartir las furgonetas para mover los patinetes a tiempo
+    en: Assigning the vans to move scooters in time
+  grupo: hac
+  porque:
+    es: Sin eso no hay uno cerca.
+    en: Without it there is not one nearby.
+- texto:
+    es: Adivinar dónde harán falta patinetes dentro de una hora
+    en: Guessing where scooters will be needed in an hour
+  grupo: hac
+  porque:
+    es: Es lo que promete la empresa.
+    en: It is what the company promises.
+- texto:
+    es: Los mapas de las calles
+    en: Street maps
+  grupo: com
+  porque:
+    es: Ya los hacen otros mejor.
+    en: Others already do them better.
+pistas:
+- es: ¿Cuál hace que haya uno cerca?
+  en: Which one makes sure there is one nearby?
+explicacion:
+  es: El dinero y la gente siguen a lo central.
+  en: Money and people follow the core.

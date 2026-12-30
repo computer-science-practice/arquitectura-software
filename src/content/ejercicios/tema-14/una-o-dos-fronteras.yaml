@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- fronteras-de-servicio
+- motivos-para-juntar
+enunciado:
+  es: Un hotel piensa separar **Reservas** de **Habitaciones libres**. Las dos usan "noche" con el mismo
+    significado, las lleva la misma gente y reservar resta una habitación en el acto. ¿Qué decides?
+  en: A hotel is thinking of separating **Bookings** from **Free rooms**. Both use "night" with the same
+    meaning, the same people look after them and booking takes away a room there and then. What do you
+    decide?
+opciones:
+- texto:
+    es: 'Es un solo contexto: no se parte'
+    en: 'It is a single context: do not split it'
+  correcta: true
+  porque:
+    es: Ninguna pista de frontera, y una transacción común.
+    en: No boundary clue, and a shared transaction.
+- texto:
+    es: Son dos, con una capa traductora entre ellos
+    en: They are two, with a translation layer between them
+  porque:
+    es: No hay nada que traducir.
+    en: There is nothing to translate.
+- texto:
+    es: 'Son dos: tienen nombres distintos'
+    en: 'They are two: they have different names'
+  porque:
+    es: El nombre no hace la frontera.
+    en: The name does not make the boundary.
+- texto:
+    es: Son dos, y que compartan la tabla
+    en: They are two, sharing the table
+  porque:
+    es: Quedarían atados por los datos.
+    en: They would be tied by the data.
+pistas:
+- es: Repasa las cuatro pistas.
+  en: Go through the four clues.
+explicacion:
+  es: 'Mismo significado, misma gente y mismo momento: juntos.'
+  en: 'Same meaning, same people and same moment: together.'

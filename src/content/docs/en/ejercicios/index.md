@@ -30,3 +30,7 @@ At the end of each topic there are a few to justify a decision in writing, which
 11. [Event-driven architecture](tema-11/) · [exam](tema-11/examen/)
 12. [Microservices](tema-12/) · [exam](tema-12/examen/)
 13. [Choosing a style](tema-13/) · [exam](tema-13/examen/)
+
+## Designing microservices
+
+14. [Dividing by areas of the business](tema-14/) · [exam](tema-14/examen/)

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- contexto-delimitado
+- evento-con-datos
+enunciado:
+  es: Billetes necesita la hora de salida de cada viaje, que decide Horarios. La consulta 400 veces por
+    minuto y cambia una vez al mes. ¿Qué guarda Billetes?
+  en: Tickets needs each trip's departure time, decided by Timetables. It looks it up 400 times a minute
+    and it changes once a month. What does Tickets keep?
+opciones:
+- texto:
+    es: 'Nada: la pregunta a Horarios cada vez'
+    en: 'Nothing: it asks Timetables every time'
+  porque:
+    es: 400 llamadas por minuto por un dato quieto.
+    en: 400 calls a minute for data that stands still.
+- texto:
+    es: La hora en su propio "viaje", puesta al día con eventos
+    en: The time in its own "trip", brought up to date by events
+  correcta: true
+  porque:
+    es: Es parte de su modelo, aunque no la decida.
+    en: It is part of its model, though it does not decide it.
+- texto:
+    es: La hora, y que también pueda cambiarla
+    en: The time, with the power to change it too
+  porque:
+    es: Habría dos dueños.
+    en: There would be two owners.
+- texto:
+    es: Una copia completa de la base de datos de Horarios
+    en: A full copy of the Timetables database
+  porque:
+    es: Se traería un modelo que no es el suyo.
+    en: It would bring in a model that is not its own.
+pistas:
+- es: Se puede guardar un dato sin ser su dueño.
+  en: You can keep data without owning it.
+explicacion:
+  es: Cada contexto guarda lo que necesita, con sus palabras.
+  en: Each context keeps what it needs, in its own words.

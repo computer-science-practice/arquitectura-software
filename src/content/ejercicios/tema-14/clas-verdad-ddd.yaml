@@ -1,0 +1,60 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- contexto-delimitado
+- fronteras-de-servicio
+- areas-del-negocio
+enunciado:
+  es: ¿Es cierto?
+  en: Is it true?
+grupos:
+- id: cie
+  nombre:
+    es: Cierto
+    en: 'True'
+- id: fal
+  nombre:
+    es: Falso
+    en: 'False'
+elementos:
+- texto:
+    es: Dos personas pueden usar una palabra de forma distinta y tener las dos razón
+    en: Two people can use a word differently and both be right
+  grupo: cie
+  porque:
+    es: Cada una en su contexto.
+    en: Each in its context.
+- texto:
+    es: Lo genérico no es importante para la empresa
+    en: The generic is not important to the company
+  grupo: fal
+  porque:
+    es: Sin cobrar no hay empresa; pero no la distingue.
+    en: Without charging there is no company; but it does not set it apart.
+- texto:
+    es: Si dos clases se llaman igual, sobra una
+    en: If two classes have the same name, one is unnecessary
+  grupo: fal
+  porque:
+    es: Pueden ser de contextos distintos.
+    en: They may belong to different contexts.
+- texto:
+    es: Un dato puede estar copiado en tres contextos
+    en: Data can be copied in three contexts
+  grupo: cie
+  porque:
+    es: Con un solo dueño.
+    en: With a single owner.
+- texto:
+    es: Cada contexto delimitado tiene que ser un microservicio
+    en: Every bounded context must be a microservice
+  grupo: fal
+  porque:
+    es: Puede ser un módulo.
+    en: It can be a module.
+pistas:
+- es: '"Tiene que" y "sobra" son palabras muy fuertes.'
+  en: '"Must" and "unnecessary" are very strong words.'
+explicacion:
+  es: El contexto es una frontera del significado; el servicio, una de los programas.
+  en: The context is a boundary of meaning; the service, one of programs.

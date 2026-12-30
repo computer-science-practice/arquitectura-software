@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- idioma-del-negocio
+enunciado:
+  es: ¿De dónde salen los nombres de las clases y los métodos?
+  en: Where do the names of classes and methods come from?
+opciones:
+- texto:
+    es: De las palabras de quienes trabajan en el negocio
+    en: From the words of those who work in the business
+  correcta: true
+  porque:
+    es: Así todos se entienden.
+    en: That way everyone understands each other.
+- texto:
+    es: Del inglés técnico, para que lo entienda cualquier programador
+    en: From technical English, so any programmer understands
+  porque:
+    es: Quien conoce el negocio no lo entendería.
+    en: Those who know the business would not understand.
+- texto:
+    es: De un generador de nombres
+    en: From a name generator
+  porque:
+    es: No dirían nada.
+    en: They would say nothing.
+- texto:
+    es: De los nombres de las tablas, sin cambiarles nada
+    en: From the table names, without changing anything
+  porque:
+    es: La tabla no manda.
+    en: The table does not rule.
+pistas:
+- es: ¿Cómo lo dice la oficina?
+  en: How does the office say it?
+explicacion:
+  es: Si en la oficina se "anula", en el código también.
+  en: If the office "cancels", so does the code.

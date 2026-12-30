@@ -50,7 +50,7 @@ Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
 
 ### Diseñar microservicios
 
-14. Dividir por áreas del negocio
+14. [Dividir por áreas del negocio](temario/tema-14/) · [resumen](resumen/tema-14/) · [ejercicios](ejercicios/tema-14/) · [examen](ejercicios/tema-14/examen/)
 15. Arquitectura hexagonal y lógica de negocio
 16. Llamadas directas: REST, gRPC y qué hacer si algo falla
 17. Mensajes y colas

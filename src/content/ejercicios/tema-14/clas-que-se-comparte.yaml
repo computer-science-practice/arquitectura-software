@@ -1,0 +1,59 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- nucleo-compartido
+- contexto-delimitado
+enunciado:
+  es: Dos contextos de una misma empresa. ¿Se puede compartir esto sin atarlos mucho?
+  en: Two contexts of the same company. Can this be shared without tying them much?
+grupos:
+- id: si
+  nombre:
+    es: Sí
+    en: 'Yes'
+- id: 'no'
+  nombre:
+    es: Mejor no
+    en: Better not
+elementos:
+- texto:
+    es: La base de datos, "solo para leer"
+    en: The database, "just for reading"
+  grupo: 'no'
+  porque:
+    es: Un cambio en una tabla rompería al otro.
+    en: A change in a table would break the other.
+- texto:
+    es: El identificador del cliente
+    en: The customer identifier
+  grupo: si
+  porque:
+    es: Es lo mínimo para entenderse.
+    en: It is the minimum for understanding.
+- texto:
+    es: La clase `Pedido`, con sus reglas
+    en: The `Order` class, with its rules
+  grupo: 'no'
+  porque:
+    es: Es el corazón de cada uno.
+    en: It is the heart of each.
+- texto:
+    es: La forma de escribir las fechas en los mensajes
+    en: The way dates are written in messages
+  grupo: si
+  porque:
+    es: Es un acuerdo pequeño.
+    en: It is a small agreement.
+- texto:
+    es: Una clase `Dinero`, con cantidad y moneda
+    en: A `Money` class, with amount and currency
+  grupo: si
+  porque:
+    es: Pequeña y estable.
+    en: Small and stable.
+pistas:
+- es: ¿Es pequeño y casi no cambia?
+  en: Is it small and does it hardly change?
+explicacion:
+  es: Se comparte lo que no lleva decisiones del negocio.
+  en: You share what carries no business decisions.

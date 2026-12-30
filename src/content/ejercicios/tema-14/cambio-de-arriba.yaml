@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- mapa-de-contextos
+- acordar-el-contrato
+enunciado:
+  es: Horarios decide el contrato y Billetes lo usa. Los dos equipos son de la casa y comen juntos. Horarios
+    quiere quitar un campo. ¿Qué hace?
+  en: Timetables decides the contract and Tickets uses it. Both teams are in-house and have lunch together.
+    Timetables wants to remove a field. What does it do?
+opciones:
+- texto:
+    es: Pasarle a Billetes todas las decisiones, para siempre
+    en: Hand Tickets all the decisions, forever
+  porque:
+    es: Horarios sigue siendo el dueño.
+    en: Timetables is still the owner.
+- texto:
+    es: Quitarlo, porque está arriba
+    en: Remove it, because it is upstream
+  porque:
+    es: Rompería a Billetes sin necesidad.
+    en: It would break Tickets needlessly.
+- texto:
+    es: Fundir los dos equipos
+    en: Merge both teams
+  porque:
+    es: Es mucho para un campo.
+    en: That is a lot for one field.
+- texto:
+    es: Preguntar antes a Billetes y acordar una fecha
+    en: Ask Tickets first and agree a date
+  correcta: true
+  porque:
+    es: Es lo que permite estar en la misma casa.
+    en: That is what being in the same house allows.
+pistas:
+- es: Decidir no es lo mismo que no escuchar.
+  en: Deciding is not the same as not listening.
+explicacion:
+  es: Quien está arriba decide, pero conoce a quien tiene debajo.
+  en: Whoever is upstream decides, but knows who is downstream.

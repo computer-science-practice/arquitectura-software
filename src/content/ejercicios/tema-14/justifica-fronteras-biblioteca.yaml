@@ -1,0 +1,67 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- pistas-de-frontera
+- contexto-delimitado
+- comprobar-el-reparto
+enunciado:
+  es: 'En una biblioteca pasa esto: se compra un libro, se le pone una etiqueta, se coloca en la estantería,
+    alguien lo busca, se lo lleva, se retrasa, paga la multa y lo devuelve. Compras lo lleva una persona;
+    la sala, otras tres; las multas, el ayuntamiento. Propón los contextos, di qué pistas has usado y
+    comprueba tu reparto con una novedad: "avisar dos días antes de que venza el préstamo".'
+  en: 'In a library this happens: a book is bought, labelled, put on the shelf, someone looks for it,
+    takes it, is late, pays the fine and returns it. One person handles purchases; three others, the reading
+    room; the town council, the fines. Propose the contexts, say which clues you used and check your division
+    with a new feature: "give notice two days before the loan is due".'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 80
+  max: 150
+criterios:
+- es: Propone entre dos y cuatro contextos con su trabajo
+  en: It proposes two to four contexts with their job
+- es: Nombra al menos dos pistas de frontera
+  en: It names at least two boundary clues
+- es: Dice algo que significa "libro" en dos de ellos
+  en: It says what "book" means in two of them
+- es: Comprueba la novedad y dice cuántos contextos toca
+  en: It checks the new feature and says how many contexts it touches
+ejemplo:
+  es: 'Propongo tres: Compras, Préstamos y Multas.
+
+
+    La primera pista es la gente. Compras lo lleva una persona, la sala la llevan tres y las multas, el
+    ayuntamiento. La segunda es la palabra "libro". En Compras es un pedido con un precio y un proveedor.
+    En Préstamos es un ejemplar que está en la estantería o en casa de alguien. En Multas casi no aparece:
+    solo hay una deuda.
+
+
+    El suceso "libro colocado" es de paso entre Compras y Préstamos. "Préstamo vencido" lo es entre Préstamos
+    y Multas.
+
+
+    La novedad solo toca Préstamos. Allí están la fecha y el socio, así que puede preparar el aviso. Multas
+    ni se entera, porque dos días antes no hay deuda. Eso me dice que la frontera está bien puesta.'
+  en: 'I propose three: Purchases, Loans and Fines.
+
+
+    The first clue is the people. One person handles Purchases, three handle the reading room and the
+    town council, the fines. The second is the word "book". In Purchases it is an order with a price and
+    a supplier. In Loans it is a copy that is on the shelf or at someone''s home. In Fines it hardly appears:
+    there is only a debt.
+
+
+    The event "book shelved" is a turning point between Purchases and Loans. "Loan overdue" is one between
+    Loans and Fines.
+
+
+    The new feature only touches Loans. The date and the member are there, so it can prepare the notice.
+    Fines does not even notice, because two days before there is no debt. That tells me the boundary is
+    well placed.'
+pistas:
+- es: Sigue la historia y mira cuándo cambian las personas.
+  en: Follow the story and see when the people change.
+explicacion:
+  es: Otros repartos valen si pasan la prueba.
+  en: Other divisions are fine if they pass the test.

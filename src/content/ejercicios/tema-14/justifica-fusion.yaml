@@ -1,0 +1,83 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- mapa-de-contextos
+- capa-traductora
+- nucleo-compartido
+- conformarse
+- areas-del-negocio
+enunciado:
+  es: 'Dos bancos se unen. En el A, "cliente" es una persona; en el B, un contrato, y la misma persona
+    puede ser tres clientes. En seis meses hay que ofrecer una sola aplicación con las cuentas de los
+    dos. El programa de B se apagará dentro de tres años. **Opción 1**: rehacer ya un modelo único. **Opción
+    2**: compartir una clase `Cliente` entre los dos. **Opción 3**: dejar los dos y traducir en la frontera.
+    Elige, dibuja con palabras quién está arriba y abajo, y di qué problema queda sin resolver.'
+  en: 'Two banks merge. In A, "customer" is a person; in B, a contract, and the same person can be three
+    customers. Within six months a single app with the accounts of both must be offered. B''s program
+    will be switched off in three years. **Option 1**: build a single model now. **Option 2**: share a
+    `Customer` class between both. **Option 3**: leave both and translate at the boundary. Choose, describe
+    in words who is upstream and downstream, and say which problem remains unsolved.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 120
+  max: 220
+criterios:
+- es: Elige traducir y lo apoya en el plazo o en que B se apagará
+  en: It chooses translating and supports it with the deadline or with B being switched off
+- es: Descarta las otras dos con un motivo para cada una
+  en: It rules out the other two with a reason for each
+- es: Explica quién está arriba y quién abajo
+  en: It explains who is upstream and who downstream
+- es: Dice qué hace el traductor con una persona que es tres clientes
+  en: It says what the translator does with a person who is three customers
+- es: Reconoce un problema que queda
+  en: It admits a remaining problem
+ejemplo:
+  es: 'Elijo la opción 3. Tenemos seis meses, y el programa de B se va a apagar en tres años. No compensa
+    rehacerlo, y tampoco dejar que su manera de ver al cliente entre en el nuestro.
+
+
+    La opción 1 es la más bonita, pero dos modelos con reglas distintas no se unen en seis meses. Con
+    la opción 2, cada cambio en `Cliente` necesitaría a los dos equipos, y además la palabra significa
+    cosas distintas: la clase tendría dos significados a la vez.
+
+
+    La aplicación nueva usaría el modelo de A: un cliente es una persona. Los dos programas quedan arriba,
+    porque deciden sus datos, y la aplicación, abajo. Entre B y la aplicación iría la capa traductora.
+    Buscaría los contratos con el mismo documento de identidad y los enseñaría como una sola persona con
+    tres cuentas.
+
+
+    Queda un problema: hay contratos con el documento mal escrito, y saldrían como personas distintas.
+    Haría una lista para que la oficina los revise.
+
+
+    Cuando B se apague, pasaremos sus cuentas a A y borraremos el traductor. El resto no lo notará.'
+  en: 'I choose option 3. We have six months, and B''s program will be switched off in three years. It
+    is not worth rebuilding it, nor letting its way of seeing the customer into ours.
+
+
+    Option 1 is the nicest, but two models with different rules are not merged in six months. With option
+    2, every change to `Customer` would need both teams, and the word also means different things: the
+    class would have two meanings at once.
+
+
+    The new app would use A''s model: a customer is a person. Both programs are upstream, because they
+    decide their data, and the app is downstream. The translation layer would go between B and the app.
+    It would look for contracts with the same identity document and show them as a single person with
+    three accounts.
+
+
+    One problem remains: some contracts have the document mistyped, and would appear as different people.
+    I would make a list for the office to review.
+
+
+    When B is switched off, we will move its accounts to A and delete the translator. The rest will not
+    notice.'
+pistas:
+- es: ¿Cuánto tiempo va a vivir cada pieza?
+  en: How long will each piece live?
+explicacion:
+  es: Un traductor es una buena solución para algo que va a desaparecer.
+  en: A translator is a good solution for something that is going to disappear.

@@ -1,0 +1,61 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- capa-traductora
+- conformarse
+- mapa-de-contextos
+enunciado:
+  es: 'Tu tienda usa el servicio de una empresa de transporte. Llama "bulto" a lo que tú llamas "paquete",
+    manda los estados con números del 1 al 14 y el año pasado cambió tres veces. Un compañero propone
+    usar sus clases en todo el programa, "que es más rápido". Contesta: qué pondrías, dónde y qué se pierde
+    con tu solución.'
+  en: 'Your shop uses a transport company''s service. It calls "piece" what you call "parcel", sends statuses
+    as numbers from 1 to 14 and changed three times last year. A colleague proposes using their classes
+    throughout the program, "which is quicker". Answer: what you would put in, where, and what is lost
+    with your solution.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 70
+  max: 140
+criterios:
+- es: Propone una capa traductora
+  en: It proposes a translation layer
+- es: La sitúa en la frontera y dice qué convierte
+  en: It places it at the boundary and says what it converts
+- es: 'Usa un dato: los cambios o los números de estado'
+  en: 'It uses a fact: the changes or the status numbers'
+- es: Reconoce un coste
+  en: It admits a cost
+ejemplo:
+  es: 'Pondría una capa traductora en la frontera con el transporte. Sería la única parte que conoce sus
+    palabras. Cambiaría "bulto" por "paquete", y los catorce números por los pocos estados que usamos:
+    "en camino", "entregado" y "con problemas".
+
+
+    Usar sus clases en todas partes es más rápido esta semana. Pero el año pasado cambiaron tres veces,
+    y cada cambio nos habría obligado a tocar todo el programa. Con el traductor, se toca un archivo.
+    Y si un día cambiamos de empresa, el resto no se entera.
+
+
+    También tiene un coste. Hay que escribir y probar esa pieza, y cuando ellos añadan algo útil tendremos
+    que traducirlo antes de poder usarlo. Con un proveedor que cambia tanto, me parece barato.'
+  en: 'I would put in a translation layer at the boundary with the transport company. It would be the
+    only part that knows its words. It would turn "piece" into "parcel", and the fourteen numbers into
+    the few statuses we use: "on its way", "delivered" and "with problems".
+
+
+    Using their classes everywhere is quicker this week. But last year they changed three times, and each
+    change would have forced us to touch the whole program. With the translator, one file is touched.
+    And if we change company one day, the rest does not notice.
+
+
+    It has a cost too. That piece must be written and tested, and when they add something useful we will
+    have to translate it before we can use it. With a supplier that changes so much, it seems cheap to
+    me.'
+pistas:
+- es: ¿Cuántos sitios deberían saber qué es el estado 9?
+  en: How many places should know what status 9 is?
+explicacion:
+  es: Traducir es pagar un poco siempre para no pagar mucho de golpe.
+  en: Translating is paying a little all the time so as not to pay a lot at once.

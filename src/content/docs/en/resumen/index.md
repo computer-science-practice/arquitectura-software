@@ -29,7 +29,7 @@ A condensed version of each topic, for revision.
 
 ## Designing microservices
 
-14. Dividing by areas of the business
+14. [Dividing by areas of the business](tema-14/)
 15. Hexagonal architecture and business logic
 16. Direct calls: REST, gRPC and what to do when something fails
 17. Messages and queues

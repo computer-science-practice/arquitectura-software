@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- conformarse
+- capa-traductora
+enunciado:
+  es: Una web del tiempo usa los datos de una agencia. Su modelo es claro, estable desde hace diez años,
+    y la web solo los enseña. ¿Qué compensa?
+  en: A weather website uses an agency's data. Its model is clear, stable for ten years, and the website
+    only displays it. What is worth it?
+opciones:
+- texto:
+    es: Una capa traductora con un modelo propio completo
+    en: A translation layer with a complete model of our own
+  porque:
+    es: Sería una copia con otros nombres.
+    en: It would be a copy with other names.
+- texto:
+    es: Medir el tiempo por nuestra cuenta
+    en: Measuring the weather ourselves
+  porque:
+    es: Es otro negocio.
+    en: That is another business.
+- texto:
+    es: Pedir a la agencia un núcleo compartido
+    en: Asking the agency for a shared kernel
+  porque:
+    es: No hace falta tanta unión.
+    en: Such closeness is not needed.
+- texto:
+    es: Conformarse con su modelo
+    en: Conforming to its model
+  correcta: true
+  porque:
+    es: Traducir costaría sin ganar nada.
+    en: Translating would cost without gaining anything.
+pistas:
+- es: ¿Estorba el modelo ajeno?
+  en: Is the foreign model a nuisance?
+explicacion:
+  es: Conformarse no es rendirse si el modelo es bueno.
+  en: Conforming is not giving up if the model is good.

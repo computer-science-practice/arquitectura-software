@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- capa-traductora
+- nucleo-compartido
+- conformarse
+enunciado:
+  es: Tu empresa compra a otra más pequeña. Las dos tienen "contrato", con reglas distintas. Hay que enseñar
+    los contratos de las dos en una pantalla **en un mes**. ¿Qué haces?
+  en: Your company buys a smaller one. Both have "contract", with different rules. The contracts of both
+    must be shown on one screen **within a month**. What do you do?
+opciones:
+- texto:
+    es: Obligarles a usar nuestras reglas desde mañana
+    en: Make them use our rules from tomorrow
+  porque:
+    es: Sus contratos ya firmados son como son.
+    en: Their signed contracts are what they are.
+- texto:
+    es: Conformarnos y cambiar nuestro modelo por el suyo
+    en: Conform and swap our model for theirs
+  porque:
+    es: El nuestro sirve, y todo depende de él.
+    en: Ours works, and everything depends on it.
+- texto:
+    es: Unir los dos modelos en una sola clase `Contrato`
+    en: Merge both models into a single `Contract` class
+  porque:
+    es: Mezcla reglas distintas, y no da tiempo.
+    en: It mixes different rules, and there is no time.
+- texto:
+    es: Traducir los suyos a nuestro modelo solo para esa pantalla
+    en: Translate theirs into our model just for that screen
+  correcta: true
+  porque:
+    es: Los dos contextos siguen vivos y se cumple el plazo.
+    en: Both contexts live on and the deadline is met.
+pistas:
+- es: Un significado distinto en cada empresa.
+  en: A different meaning in each company.
+explicacion:
+  es: Dos contextos pueden convivir años.
+  en: Two contexts can live together for years.

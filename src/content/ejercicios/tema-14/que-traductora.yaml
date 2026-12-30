@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- capa-traductora
+enunciado:
+  es: ¿Para qué sirve una **capa traductora**?
+  en: What is a **translation layer** for?
+opciones:
+- texto:
+    es: Para dejar fuera las palabras del otro
+    en: To keep the other's words out
+  correcta: true
+  porque:
+    es: Se cambian en la frontera.
+    en: They are changed at the boundary.
+- texto:
+    es: Para cifrar los mensajes
+    en: To encrypt messages
+  porque:
+    es: Eso es seguridad.
+    en: That is security.
+- texto:
+    es: Para pasar la web al inglés
+    en: To put the website into English
+  porque:
+    es: No va de idiomas humanos.
+    en: It is not about human languages.
+- texto:
+    es: Para que el otro cambie su modelo por el nuestro
+    en: To make the other swap its model for ours
+  porque:
+    es: El otro sigue igual.
+    en: The other stays the same.
+pistas:
+- es: Está en la frontera.
+  en: It sits at the boundary.
+explicacion:
+  es: Si el otro cambia, solo se toca esa capa.
+  en: If the other changes, only that layer is touched.

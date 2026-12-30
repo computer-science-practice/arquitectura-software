@@ -1,0 +1,51 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- idioma-del-negocio
+enunciado:
+  es: ¿Está en el idioma del negocio de una biblioteca?
+  en: Is it in the language of a library's business?
+grupos:
+- id: si
+  nombre:
+    es: Sí
+    en: 'Yes'
+- id: 'no'
+  nombre:
+    es: 'No'
+    en: 'No'
+elementos:
+- texto:
+    es: '`procesarDatos(x)`'
+    en: '`processData(x)`'
+  grupo: 'no'
+  porque:
+    es: No dice qué hace.
+    en: It does not say what it does.
+- texto:
+    es: '`libro.prestar(socio)`'
+    en: '`book.lend(member)`'
+  grupo: si
+  porque:
+    es: Se entiende sin programar.
+    en: You understand it without programming.
+- texto:
+    es: '`item.setFlag2(true)`'
+    en: '`item.setFlag2(true)`'
+  grupo: 'no'
+  porque:
+    es: Nadie dice "flag2" en el mostrador.
+    en: Nobody says "flag2" at the counter.
+- texto:
+    es: '`socio.renovarCarnet()`'
+    en: '`member.renewCard()`'
+  grupo: si
+  porque:
+    es: Es lo que piden.
+    en: It is what people ask for.
+pistas:
+- es: ¿Lo diría quien atiende el mostrador?
+  en: Would the person at the counter say it?
+explicacion:
+  es: Leerlo en voz alta es una buena prueba.
+  en: Reading it aloud is a good test.

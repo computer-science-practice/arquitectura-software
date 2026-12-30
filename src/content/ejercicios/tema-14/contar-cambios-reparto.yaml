@@ -1,0 +1,20 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- comprobar-el-reparto
+enunciado:
+  es: 'En un mes hubo 25 novedades: 20 tocaron un solo contexto y las demás, dos. ¿Qué tanto por ciento
+    tocó **uno solo**?'
+  en: 'In a month there were 25 new features: 20 touched a single context and the rest, two. What percentage
+    touched **just one**?'
+respuestas:
+  es:
+  - '80'
+  en:
+  - '80'
+pistas:
+- es: 20 de cada 25.
+  en: 20 out of 25.
+explicacion:
+  es: '20 / 25 = 0,8: el 80 %. Buen reparto; las otras cinco conviene mirarlas.'
+  en: '20 / 25 = 0,8: 80%. A good division; the other five are worth a look.'

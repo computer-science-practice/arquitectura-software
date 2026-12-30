@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- pistas-de-frontera
+enunciado:
+  es: En una clínica, "consulta" es una visita para Recepción y una habitación para Limpieza. ¿Qué indica?
+  en: At a clinic, "surgery" is an operation for the surgeons and a room for Cleaning. What does it suggest?
+opciones:
+- texto:
+    es: Que alguien habla mal
+    en: That someone is speaking badly
+  porque:
+    es: Los dos tienen razón.
+    en: Both are right.
+- texto:
+    es: Que hay que prohibir la palabra
+    en: That the word must be banned
+  porque:
+    es: Cada uno la usa bien en lo suyo.
+    en: Each uses it well in their area.
+- texto:
+    es: Que hay dos contextos
+    en: That there are two contexts
+  correcta: true
+  porque:
+    es: La misma palabra cambia de significado.
+    en: The same word changes meaning.
+- texto:
+    es: Que hace falta una clase con los dos significados
+    en: That a class with both meanings is needed
+  porque:
+    es: Mezclaría dos modelos.
+    en: It would mix two models.
+pistas:
+- es: Es la primera pista.
+  en: It is the first clue.
+explicacion:
+  es: Cada uno sigue con su palabra, dentro de su frontera.
+  en: Each keeps its word, inside its boundary.

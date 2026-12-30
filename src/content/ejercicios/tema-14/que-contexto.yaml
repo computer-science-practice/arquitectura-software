@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- contexto-delimitado
+enunciado:
+  es: ¿Qué es un **contexto delimitado**?
+  en: What is a **bounded context**?
+opciones:
+- texto:
+    es: Una zona donde cada palabra significa una sola cosa
+    en: A zone where each word means a single thing
+  correcta: true
+  porque:
+    es: Fuera puede significar otra.
+    en: Outside it may mean another.
+- texto:
+    es: Un dibujo de toda la empresa
+    en: A drawing of the whole company
+  porque:
+    es: Eso se acerca más al mapa.
+    en: That is closer to the map.
+- texto:
+    es: El tiempo máximo que se espera una respuesta
+    en: The longest an answer is waited for
+  porque:
+    es: Eso es un tiempo límite.
+    en: That is a timeout.
+- texto:
+    es: Una carpeta con todas las clases del mismo tipo
+    en: A folder with all the classes of the same kind
+  porque:
+    es: Eso es división técnica.
+    en: That is technical division.
+pistas:
+- es: Piensa en "viaje" en Vencejo.
+  en: Think of "trip" at Vencejo.
+explicacion:
+  es: Una palabra, un significado y un modelo.
+  en: One word, one meaning and one model.

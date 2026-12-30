@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- idioma-del-negocio
+- evento
+enunciado:
+  es: Al anular un curso por falta de alumnos, el equipo publica `CursoEstadoCambiado(5)`. La academia
+    dice "el curso no sale". ¿Qué evento es mejor?
+  en: When a course is dropped for lack of students, the team publishes `CourseStatusChanged(5)`. The
+    school says "the course is not running". Which event is better?
+opciones:
+- texto:
+    es: '`CursoAnuladoPorFaltaDeAlumnos`'
+    en: '`CourseCancelledForLackOfStudents`'
+  correcta: true
+  porque:
+    es: Dice qué ha pasado y por qué, con sus palabras.
+    en: It says what happened and why, in their words.
+- texto:
+    es: '`AnularCursoPorFaltaDeAlumnosYAvisar`'
+    en: '`CancelCourseForLackOfStudentsAndNotify`'
+  porque:
+    es: Es una orden, y doble.
+    en: It is a command, and a double one.
+- texto:
+    es: '`CursoEstadoCambiado` con un número más claro, como 50'
+    en: '`CourseStatusChanged` with a clearer number, such as 50'
+  porque:
+    es: Sigue sin decir qué ha pasado.
+    en: It still does not say what happened.
+- texto:
+    es: '`Curso`'
+    en: '`Course`'
+  porque:
+    es: No cuenta ningún hecho.
+    en: It tells no fact.
+pistas:
+- es: Un hecho, en pasado, que se entienda en la oficina.
+  en: A fact, in the past, that the office understands.
+explicacion:
+  es: Los receptores no tendrán que aprender qué es el 5.
+  en: Receivers will not have to learn what 5 is.

@@ -1,0 +1,20 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- contexto-delimitado
+enunciado:
+  es: En una editorial, "libro" es un texto por corregir (Edición), unas cajas por mover (Almacén) y un
+    precio (Tienda). ¿Cuántos modelos de "libro" conviene tener?
+  en: At a publisher's, "book" is a text to correct (Editing), some boxes to move (Warehouse) and a price
+    (Shop). How many models of "book" is it best to have?
+respuestas:
+  es:
+  - '3'
+  en:
+  - '3'
+pistas:
+- es: Uno por cada significado.
+  en: One per meaning.
+explicacion:
+  es: Tres, unidos por el mismo identificador.
+  en: Three, linked by the same identifier.

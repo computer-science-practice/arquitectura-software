@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- areas-del-negocio
+enunciado:
+  es: Una tienda de discos competía por su enorme catálogo. Hoy cualquiera tiene el mismo, y la gente
+    va por sus **conciertos íntimos en la tienda**. ¿Qué cambia en sus áreas?
+  en: A record shop used to compete on its huge catalogue. Today anyone has the same one, and people come
+    for its **intimate in-store concerts**. What changes in its areas?
+opciones:
+- texto:
+    es: Los conciertos pasan a ser lo central
+    en: Concerts become core
+  correcta: true
+  porque:
+    es: Lo que distingue ha cambiado.
+    en: What sets it apart has changed.
+- texto:
+    es: Los conciertos son genéricos, porque otros también los hacen
+    en: Concerts are generic, because others hold them too
+  porque:
+    es: Son el motivo para elegirla.
+    en: They are the reason for choosing it.
+- texto:
+    es: Las dos son centrales para siempre
+    en: Both are core forever
+  porque:
+    es: El catálogo ya lo tiene cualquiera.
+    en: Anyone has the catalogue now.
+- texto:
+    es: 'Nada: el área central se decide una vez'
+    en: 'Nothing: the core area is decided once'
+  porque:
+    es: Depende del mercado.
+    en: It depends on the market.
+pistas:
+- es: ¿Por qué van a esa tienda hoy?
+  en: Why do people go to that shop today?
+explicacion:
+  es: La mejor gente tiene que moverse a lo que hoy distingue.
+  en: The best people must move to what sets it apart today.

@@ -1,0 +1,25 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- nucleo-compartido
+- acordar-el-contrato
+- capa-traductora
+enunciado:
+  es: Ordena estas relaciones de la que **más** ata a dos contextos a la que **menos**.
+  en: Put these relationships in order from the one that ties two contexts **most** to the one that ties
+    them **least**.
+pasos:
+- es: Escribir los dos en la misma base de datos
+  en: Both writing to the same database
+- es: Compartir un trozo pequeño de código
+  en: Sharing a small piece of code
+- es: Usar el modelo del otro tal como viene
+  en: Using the other's model just as it comes
+- es: Traducirlo en la frontera
+  en: Translating it at the boundary
+pistas:
+- es: ¿Cuánto de lo ajeno entra en casa?
+  en: How much of what is foreign comes into the house?
+explicacion:
+  es: Cuanto menos entra, más libre es cada uno, y más trabajo cuesta la frontera.
+  en: The less comes in, the freer each is, and the more work the boundary takes.

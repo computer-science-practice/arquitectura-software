@@ -1,0 +1,44 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- areas-del-negocio
+enunciado:
+  es: 'Una empresa reparte cestas de fruta y destaca porque elige la fruta en su punto para cada casa.
+    Quiere programar tres cosas: elegir la fruta, cobrar con tarjeta y enviar correos. Di cuál harías
+    y cuáles no, y por qué.'
+  en: 'A company delivers fruit baskets and stands out because it picks perfectly ripe fruit for each
+    home. It wants to program three things: picking the fruit, charging by card and sending emails. Say
+    which you would build and which not, and why.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 40
+  max: 90
+criterios:
+- es: Elige hacer lo de elegir la fruta y dice que es lo que la distingue
+  en: It chooses to build the fruit picking and says it sets the company apart
+- es: Propone comprar o contratar los otros dos
+  en: It proposes buying or hiring the other two
+- es: Da un motivo para no hacerlos
+  en: It gives a reason for not building them
+ejemplo:
+  es: 'Haría yo mismo la elección de la fruta. Es el área central: la gente compra ahí y no en otra tienda
+    porque la fruta llega en su punto. Pondría a la mejor gente.
+
+
+    Cobrar con tarjeta y enviar correos son áreas genéricas. Las tiene cualquier empresa, y ya hay servicios
+    que lo hacen bien. Contratarlos sale más barato y más seguro. Nadie va a elegir esta empresa porque
+    sus correos sean mejores.'
+  en: 'I would build the fruit picking myself. It is the core area: people buy there and not at another
+    shop because the fruit arrives perfectly ripe. I would put the best people on it.
+
+
+    Charging by card and sending emails are generic areas. Any company has them, and there are already
+    services that do it well. Hiring them is cheaper and safer. Nobody will choose this company because
+    its emails are better.'
+pistas:
+- es: ¿Por qué le compran a ella?
+  en: Why do people buy from it?
+explicacion:
+  es: El esfuerzo propio, donde se nota.
+  en: Your own effort goes where it shows.

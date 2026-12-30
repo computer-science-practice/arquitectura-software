@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- pistas-de-frontera
+enunciado:
+  es: ¿Es pista de que se cruza una frontera?
+  en: Is it a clue that a boundary is being crossed?
+grupos:
+- id: si
+  nombre:
+    es: Sí
+    en: 'Yes'
+- id: 'no'
+  nombre:
+    es: 'No'
+    en: 'No'
+elementos:
+- texto:
+    es: A partir de ahí se encarga otra gente
+    en: From there on other people take charge
+  grupo: si
+  porque:
+    es: Cambia el equipo.
+    en: The team changes.
+- texto:
+    es: La misma palabra pasa a significar otra cosa
+    en: The same word comes to mean something else
+  grupo: si
+  porque:
+    es: Es la pista más clara.
+    en: It is the clearest clue.
+- texto:
+    es: Un dato ya solo se consulta
+    en: Data is only looked up from then on
+  grupo: si
+  porque:
+    es: Lo cambia otro.
+    en: Someone else changes it.
+- texto:
+    es: La clase tiene más de cien líneas
+    en: The class has over a hundred lines
+  grupo: 'no'
+  porque:
+    es: El tamaño no dice nada.
+    en: Size says nothing.
+- texto:
+    es: Se escribió en otro mes
+    en: It was written in another month
+  grupo: 'no'
+  porque:
+    es: No es del negocio.
+    en: It is not about the business.
+pistas:
+- es: ¿Habla del negocio o del código?
+  en: Is it about the business or the code?
+explicacion:
+  es: Las fronteras se escuchan en las conversaciones.
+  en: Boundaries are heard in conversations.

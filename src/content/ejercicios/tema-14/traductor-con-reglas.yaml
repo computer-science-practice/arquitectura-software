@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- capa-traductora
+enunciado:
+  es: 'En la capa traductora de un proveedor hay ya 2000 líneas: cambia nombres, calcula nuestros descuentos
+    y decide si se acepta un pedido. ¿Qué sobra?'
+  en: 'A supplier''s translation layer already has 2000 lines: it changes names, works out our discounts
+    and decides whether an order is accepted. What does not belong?'
+opciones:
+- texto:
+    es: 'Toda la capa: es demasiado larga'
+    en: 'The whole layer: it is too long'
+  porque:
+    es: Hace falta, pero más pequeña.
+    en: It is needed, but smaller.
+- texto:
+    es: 'Los descuentos y la decisión: son nuestro negocio'
+    en: 'The discounts and the decision: they are our business'
+  correcta: true
+  porque:
+    es: El traductor solo traduce.
+    en: The translator only translates.
+- texto:
+    es: 'El cambio de nombres: cada clase puede hacer el suyo'
+    en: 'The change of names: each class can do its own'
+  porque:
+    es: Es justo su trabajo.
+    en: That is precisely its job.
+- texto:
+    es: 'Nada: el traductor es de nuestro lado'
+    en: 'Nothing: the translator is on our side'
+  porque:
+    es: Está de nuestro lado, pero en la frontera.
+    en: It is on our side, but at the boundary.
+pistas:
+- es: Si mañana cambias de proveedor, ¿qué tirarías con la capa?
+  en: If you change supplier tomorrow, what would you throw away with the layer?
+explicacion:
+  es: Al cambiar de proveedor, las reglas propias tienen que quedarse.
+  en: On changing supplier, your own rules must stay.

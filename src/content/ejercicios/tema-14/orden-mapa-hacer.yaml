@@ -1,0 +1,25 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- mapa-de-contextos
+- areas-del-negocio
+enunciado:
+  es: Llegas nueva a una empresa y nadie sabe por dónde empezar a dividir. Ordena el trabajo.
+  en: You are new at a company and nobody knows where to start dividing. Put the work in order.
+pasos:
+- es: Escuchar a cada área y apuntar sus palabras
+  en: Listen to each area and note its words
+- es: Rodear los contextos
+  en: Circle the contexts
+- es: Dibujar quién depende de quién
+  en: Draw who depends on whom
+- es: Marcar cuáles son centrales
+  en: Mark which are core
+- es: Empezar por ordenar uno central que duela
+  en: Start by tidying a core one that hurts
+pistas:
+- es: Primero escuchar, después dibujar y al final tocar código.
+  en: First listen, then draw, and touch code last.
+explicacion:
+  es: El mapa se hace con lo que hay, no con lo que gustaría.
+  en: The map is made of what there is, not of what one would like.

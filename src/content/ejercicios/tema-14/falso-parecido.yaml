@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- contexto-delimitado
+- comprobar-el-reparto
+enunciado:
+  es: '`Direccion` se repite en Envíos y en Facturas, con los mismos cinco campos. Un compañero la quiere
+    compartir. Envíos va a añadir "piso sin ascensor" y "código del portal". ¿Qué haces?'
+  en: '`Address` is repeated in Shipping and Invoices, with the same five fields. A colleague wants to
+    share it. Shipping is going to add "no lift" and "door code". What do you do?'
+opciones:
+- texto:
+    es: Dejar una en cada contexto
+    en: Leave one in each context
+  correcta: true
+  porque:
+    es: Se parecen hoy, pero cambian por motivos distintos.
+    en: They look alike today, but change for different reasons.
+- texto:
+    es: Llevarla a un servicio Direcciones
+    en: Move it to an Addresses service
+  porque:
+    es: Un servicio sin trabajo propio, al que llaman todos.
+    en: A service without a job of its own, called by all.
+- texto:
+    es: Prohibir a Envíos que añada campos
+    en: Forbid Shipping from adding fields
+  porque:
+    es: Los necesita.
+    en: It needs them.
+- texto:
+    es: Compartirla, y que Facturas no haga caso de los campos nuevos
+    en: Share it, with Invoices ignoring the new fields
+  porque:
+    es: Se empieza a llenar de lo ajeno.
+    en: It starts filling up with what is foreign.
+pistas:
+- es: ¿Van a seguir siendo iguales?
+  en: Will they stay the same?
+explicacion:
+  es: Repetir código no siempre es repetir conocimiento.
+  en: Repeating code is not always repeating knowledge.

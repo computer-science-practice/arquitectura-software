@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- comprobar-el-reparto
+enunciado:
+  es: ¿Es buena o mala señal de un reparto?
+  en: Is it a good or bad sign for a division?
+grupos:
+- id: bue
+  nombre:
+    es: Buena
+    en: Good
+- id: mal
+  nombre:
+    es: Mala
+    en: Bad
+elementos:
+- texto:
+    es: '"Lleva las multas, y además los horarios, y además…"'
+    en: '"It handles fines, and also timetables, and also…"'
+  grupo: mal
+  porque:
+    es: Son varias cosas.
+    en: They are several things.
+- texto:
+    es: Se mandan un evento al día
+    en: They send each other one event a day
+  grupo: bue
+  porque:
+    es: Poco lazo.
+    en: Little tie.
+- texto:
+    es: Dos contextos se preguntan en cada paso
+    en: Two contexts ask each other at every step
+  grupo: mal
+  porque:
+    es: Quizá sean uno.
+    en: Perhaps they are one.
+- texto:
+    es: '"Este se ocupa de los préstamos" y nada más'
+    en: '"This one handles loans" and nothing else'
+  grupo: bue
+  porque:
+    es: Se explica en una frase.
+    en: It is explained in one sentence.
+- texto:
+    es: Cada novedad toca cuatro contextos
+    en: Each new feature touches four contexts
+  grupo: mal
+  porque:
+    es: La frontera está mal puesta.
+    en: The boundary is badly placed.
+pistas:
+- es: Una frase, un cambio y pocas preguntas.
+  en: One sentence, one change and few questions.
+explicacion:
+  es: Las tres pruebas se pasan sin escribir código.
+  en: All three tests can be done without writing code.

@@ -1,0 +1,81 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- contexto-delimitado
+- comprobar-el-reparto
+- fronteras-de-servicio
+- areas-del-negocio
+enunciado:
+  es: 'Una residencia de mayores tiene un solo programa con una clase `Residente` de 70 atributos. Áreas:
+    **Enfermería** (medicinas y tensión, a todas horas), **Cocina** (alergias y dietas), **Administración**
+    (habitación y cuota) y **Familias** (visitas y mensajes, lo que más valoran al elegirla). Hay cuatro
+    programadores. Propón los contextos, di qué significa "residente" en cada uno, quién es el dueño de
+    las **alergias**, cuál es el área central y si harías servicios.'
+  en: 'A care home has a single program with a `Resident` class of 70 attributes. Areas: **Nursing** (medicines
+    and blood pressure, at all hours), **Kitchen** (allergies and diets), **Administration** (room and
+    fee) and **Families** (visits and messages, what people value most when choosing it). There are four
+    programmers. Propose the contexts, say what "resident" means in each, who owns the **allergies**,
+    which is the core area and whether you would make services.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 120
+  max: 220
+criterios:
+- es: Da a cada contexto su propio "residente"
+  en: It gives each context its own "resident"
+- es: Decide un solo dueño de las alergias y cómo le llegan al otro
+  en: It decides a single owner of the allergies and how they reach the other
+- es: Elige el área central con el dato del enunciado
+  en: It chooses the core area with the fact from the text
+- es: Decide entre módulos y servicios con un motivo
+  en: It decides between modules and services with a reason
+- es: Comprueba el reparto con un ejemplo de cambio
+  en: It checks the division with an example of a change
+ejemplo:
+  es: 'Haría cuatro contextos, uno por área. Para Enfermería, un residente es alguien con tratamientos
+    y medidas. Para Cocina, una dieta y lo que no puede comer. Para Administración, una habitación y una
+    cuota. Para Familias, una persona con visitas y mensajes. Los cuatro comparten solo el número de residente.
+
+
+    Las alergias las decide Enfermería, porque es quien las descubre y las cambia. Cocina solo las lee.
+    Tendría su copia, que se actualiza cuando Enfermería publica "alergia apuntada". Aquí un retraso es
+    peligroso, así que Cocina debería ver de qué hora es su lista, y Enfermería, si ha llegado.
+
+
+    El área central es Familias: es por lo que eligen esta residencia. Pondría ahí el mayor cuidado.
+
+
+    No haría servicios. Son cuatro personas, y casi todo necesita lo mismo. Haría cuatro módulos con sus
+    tablas en un solo programa. Así las alergias pueden llegar a Cocina en la misma transacción, que es
+    lo más seguro.
+
+
+    Lo compruebo con "cobrar aparte el gimnasio": solo toca Administración. Con "nuevo tipo de dieta",
+    solo Cocina.'
+  en: 'I would make four contexts, one per area. For Nursing, a resident is someone with treatments and
+    readings. For Kitchen, a diet and what they cannot eat. For Administration, a room and a fee. For
+    Families, a person with visits and messages. The four share only the resident number.
+
+
+    Nursing decides the allergies, because it discovers and changes them. Kitchen only reads them. It
+    would have its copy, updated when Nursing publishes "allergy noted". A delay here is dangerous, so
+    Kitchen should see what time its list is from, and Nursing, whether it has arrived.
+
+
+    The core area is Families: it is why people choose this home. I would take the greatest care there.
+
+
+    I would not make services. There are four people, and almost everything needs the same. I would make
+    four modules with their tables in a single program. That way allergies can reach Kitchen in the same
+    transaction, which is the safest thing.
+
+
+    I check it with "charge separately for the gym": it only touches Administration. With "new kind of
+    diet", only Kitchen.'
+pistas:
+- es: Empieza por preguntar qué hace cada área con un residente.
+  en: Start by asking what each area does with a resident.
+explicacion:
+  es: Buenas fronteras no obligan a tener una red en medio.
+  en: Good boundaries do not force you to have a network in between.

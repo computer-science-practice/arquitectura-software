@@ -1,0 +1,64 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- acordar-el-contrato
+- conformarse
+- capa-traductora
+enunciado:
+  es: ¿Qué compensa en cada caso?
+  en: What is worth it in each case?
+grupos:
+- id: aco
+  nombre:
+    es: Acordar el contrato
+    en: Agree the contract
+- id: con
+  nombre:
+    es: Conformarse
+    en: Conform
+- id: tra
+  nombre:
+    es: Traducir
+    en: Translate
+elementos:
+- texto:
+    es: Un socio que cambia sus datos cada trimestre sin avisar
+    en: A partner that changes its data every quarter without notice
+  grupo: tra
+  porque:
+    es: El cambio se queda en la frontera.
+    en: The change stays at the boundary.
+- texto:
+    es: El calendario de fiestas del ayuntamiento, con dos campos
+    en: The town hall's holiday calendar, with two fields
+  grupo: con
+  porque:
+    es: 'Es simple: no hay nada que traducir.'
+    en: 'It is simple: there is nothing to translate.'
+- texto:
+    es: Un formato oficial de facturas, claro y que hay que cumplir
+    en: An official invoice format, clear and mandatory
+  grupo: con
+  porque:
+    es: Es bueno y no se discute.
+    en: It is good and not up for discussion.
+- texto:
+    es: Un programa de hace 30 años con nombres como `X2_CTA`, que no se puede tocar
+    en: A 30-year-old program with names like `X2_ACC`, which cannot be touched
+  grupo: tra
+  porque:
+    es: Ensuciaría el nuestro.
+    en: It would dirty ours.
+- texto:
+    es: El equipo de al lado, que nos escucha
+    en: The team next door, which listens to us
+  grupo: aco
+  porque:
+    es: Se puede hablar.
+    en: You can talk.
+pistas:
+- es: ¿Se puede hablar con ellos? ¿Es bueno su modelo?
+  en: Can you talk to them? Is their model good?
+explicacion:
+  es: 'Traducir cuesta: se hace cuando protege de algo.'
+  en: 'Translating costs: it is done when it protects from something.'

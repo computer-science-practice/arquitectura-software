@@ -1,0 +1,26 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- pistas-de-frontera
+enunciado:
+  es: Un taller de coches. Ordena los sucesos tal como pasan.
+  en: A car repair shop. Put the events in the order they happen.
+pasos:
+- es: Cita pedida
+  en: Appointment requested
+- es: Coche recibido
+  en: Car received
+- es: Avería encontrada
+  en: Fault found
+- es: Presupuesto aceptado
+  en: Quote accepted
+- es: Coche reparado
+  en: Car repaired
+- es: Factura pagada
+  en: Invoice paid
+pistas:
+- es: Cuéntalo como una historia.
+  en: Tell it as a story.
+explicacion:
+  es: 'Con la fila hecha, se buscan los de paso: "cita pedida", "presupuesto aceptado"…'
+  en: 'With the row done, look for the turning points: "appointment requested", "quote accepted"…'

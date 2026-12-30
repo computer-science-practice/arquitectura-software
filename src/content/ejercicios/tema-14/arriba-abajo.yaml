@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- mapa-de-contextos
+enunciado:
+  es: En un mapa de contextos, ¿quién está **arriba**?
+  en: In a context map, who is **upstream**?
+opciones:
+- texto:
+    es: Quien se adapta
+    en: Whoever adapts
+  porque:
+    es: Ese está abajo.
+    en: That one is downstream.
+- texto:
+    es: Quien decide el contrato
+    en: Whoever decides the contract
+  correcta: true
+  porque:
+    es: El de abajo se adapta.
+    en: The downstream one adapts.
+- texto:
+    es: El jefe
+    en: The boss
+  porque:
+    es: Son contextos, no personas.
+    en: They are contexts, not people.
+- texto:
+    es: El que tenga más código
+    en: The one with more lines of code
+  porque:
+    es: El tamaño no cuenta.
+    en: Size does not count.
+pistas:
+- es: 'El agua baja: ¿a quién le llegan los cambios?'
+  en: 'Water flows down: who gets the changes?'
+explicacion:
+  es: Si cambia el de arriba, lo nota el de abajo.
+  en: If the upstream one changes, the downstream one notices.

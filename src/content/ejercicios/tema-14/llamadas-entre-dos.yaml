@@ -1,0 +1,21 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- comprobar-el-reparto
+- motivos-para-juntar
+enunciado:
+  es: Dos contextos se llaman 12 veces por pedido y se atienden 500 pedidos por hora. Si se unen, quedan
+    2 llamadas por pedido a otros. ¿Cuántas llamadas por hora se **ahorran**?
+  en: Two contexts call each other 12 times per order, and 500 orders an hour are handled. If joined,
+    2 calls per order to others remain. How many calls an hour are **saved**?
+respuestas:
+  es:
+  - '5000'
+  en:
+  - '5000'
+pistas:
+- es: 12 menos 2, por cada pedido.
+  en: 12 minus 2, for each order.
+explicacion:
+  es: 10 · 500 = 5000. Preguntarse sin parar es señal de frontera mal puesta.
+  en: 10 · 500 = 5000. Asking each other non-stop is a sign of a badly placed boundary.

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- pistas-de-frontera
+enunciado:
+  es: 'En una tienda, los sucesos son: carrito lleno, dirección escrita, **pedido confirmado**, caja preparada,
+    caja recogida. ¿Por qué "pedido confirmado" es de paso?'
+  en: 'In a shop, the events are: cart filled, address entered, **order confirmed**, box prepared, box
+    collected. Why is "order confirmed" a turning point?'
+opciones:
+- texto:
+    es: Porque desde ahí ya no puede fallar nada
+    en: Because nothing can fail from there on
+  porque:
+    es: La caja puede faltar.
+    en: The box may be missing.
+- texto:
+    es: Porque es el más largo
+    en: Because it is the longest
+  porque:
+    es: El nombre no importa.
+    en: The name does not matter.
+- texto:
+    es: Porque está en el medio de la lista
+    en: Because it is in the middle of the list
+  porque:
+    es: El sitio no importa.
+    en: The position does not matter.
+- texto:
+    es: Desde ahí se ocupa el almacén
+    en: From there the warehouse takes over
+  correcta: true
+  porque:
+    es: Cambian la gente y la conversación.
+    en: The people and the conversation change.
+pistas:
+- es: ¿Quién trabaja antes y quién después?
+  en: Who works before and who after?
+explicacion:
+  es: A un lado queda Compra y al otro, Almacén.
+  en: Purchase is on one side and Warehouse on the other.

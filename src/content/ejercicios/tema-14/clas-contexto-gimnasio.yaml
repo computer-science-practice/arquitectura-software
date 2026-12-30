@@ -1,0 +1,65 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- contexto-delimitado
+- pistas-de-frontera
+enunciado:
+  es: 'Un gimnasio tiene tres contextos: **Clases** (horarios y plazas), **Cuotas** (lo que paga cada
+    socio) y **Taller** (máquinas que se rompen). ¿Dónde va cada cosa?'
+  en: 'A gym has three contexts: **Classes** (timetables and places), **Fees** (what each member pays)
+    and **Workshop** (machines that break). Where does each thing go?'
+grupos:
+- id: cla
+  nombre:
+    es: Clases
+    en: Classes
+- id: cuo
+  nombre:
+    es: Cuotas
+    en: Fees
+- id: tal
+  nombre:
+    es: Taller
+    en: Workshop
+elementos:
+- texto:
+    es: Apuntarse a la lista de espera de natación
+    en: Joining the swimming waiting list
+  grupo: cla
+  porque:
+    es: Son plazas.
+    en: They are places.
+- texto:
+    es: Apuntar que la cinta 4 hace ruido
+    en: Noting that treadmill 4 is noisy
+  grupo: tal
+  porque:
+    es: Es una avería.
+    en: It is a breakdown.
+- texto:
+    es: Devolver un mes cobrado dos veces
+    en: Refunding a month charged twice
+  grupo: cuo
+  porque:
+    es: Es dinero.
+    en: It is money.
+- texto:
+    es: Aplicar el descuento de estudiante
+    en: Applying the student discount
+  grupo: cuo
+  porque:
+    es: Cambia lo que se paga.
+    en: It changes what is paid.
+- texto:
+    es: Cambiar el yoga a las siete
+    en: Moving yoga to seven
+  grupo: cla
+  porque:
+    es: Es un horario.
+    en: It is a timetable.
+pistas:
+- es: Fíjate en quién se encarga.
+  en: Look at who takes charge.
+explicacion:
+  es: Cada cosa cae en un sitio sin forzarla.
+  en: Each thing falls into place without forcing it.

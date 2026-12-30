@@ -1,0 +1,64 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- areas-del-negocio
+enunciado:
+  es: Una compañía de seguros de viaje destaca porque paga las reclamaciones **en una hora**. ¿Qué clase
+    de área es?
+  en: A travel insurance company stands out because it pays claims **within an hour**. What kind of area
+    is it?
+grupos:
+- id: cen
+  nombre:
+    es: Central
+    en: Core
+- id: apo
+  nombre:
+    es: De apoyo
+    en: Supporting
+- id: gen
+  nombre:
+    es: Genérica
+    en: Generic
+elementos:
+- texto:
+    es: Decidir solo con una foto si una reclamación es buena
+    en: Deciding from just a photo whether a claim is good
+  grupo: cen
+  porque:
+    es: Es lo que permite la hora.
+    en: It is what makes the hour possible.
+- texto:
+    es: El chat con los clientes
+    en: Customer chat
+  grupo: gen
+  porque:
+    es: Se compra hecho.
+    en: It is bought ready-made.
+- texto:
+    es: Detectar los fraudes en segundos
+    en: Detecting fraud within seconds
+  grupo: cen
+  porque:
+    es: Sin eso, no se podría pagar tan deprisa.
+    en: Without it, paying so fast would be impossible.
+- texto:
+    es: La contabilidad
+    en: Accounting
+  grupo: gen
+  porque:
+    es: La tiene cualquiera.
+    en: Anyone has it.
+- texto:
+    es: El catálogo de sus propias coberturas
+    en: The catalogue of its own cover
+  grupo: apo
+  porque:
+    es: Es propio, pero no la distingue.
+    en: It is its own, but does not set it apart.
+pistas:
+- es: ¿Ayuda a pagar en una hora?
+  en: Does it help to pay within an hour?
+explicacion:
+  es: El área central depende de lo que promete la empresa.
+  en: The core area depends on what the company promises.

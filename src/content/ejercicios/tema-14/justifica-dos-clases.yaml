@@ -1,0 +1,51 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- contexto-delimitado
+- modelo-del-negocio
+enunciado:
+  es: En una escuela de idiomas, la secretaría y los profesores usan la palabra "curso". Para la secretaría
+    es un precio, unas fechas y una lista de matriculados. Para los profesores, un nivel y un programa
+    de temas. Explica por qué harías dos clases `Curso` y cómo sabrían que hablan del mismo.
+  en: At a language school, the office and the teachers use the word "course". For the office it is a
+    price, some dates and a list of enrolled people. For the teachers, a level and a syllabus. Explain
+    why you would make two `Course` classes and how they would know they are talking about the same one.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 40
+  max: 90
+criterios:
+- es: Dice que la palabra tiene dos significados o que son dos contextos
+  en: It says the word has two meanings or that they are two contexts
+- es: Explica qué pasaría con una sola clase
+  en: It explains what would happen with a single class
+- es: Dice que comparten un identificador
+  en: It says they share an identifier
+ejemplo:
+  es: 'Son dos contextos. Para la secretaría, un curso es algo que se vende. Para los profesores, algo
+    que se enseña. Cada uno necesita datos distintos.
+
+
+    Con una sola clase, cambiar los precios obligaría a tocar el código de los profesores, y al revés.
+    Además, tendría muchos datos que cada uno no usa.
+
+
+    Haría una clase `Curso` en cada parte, con lo suyo. Las dos llevarían el mismo número de curso, y
+    así se sabe que es el mismo.'
+  en: 'They are two contexts. For the office, a course is something sold. For the teachers, something
+    taught. Each needs different data.
+
+
+    With a single class, changing the prices would force changes in the teachers'' code, and the other
+    way round. It would also hold plenty of data that each one does not use.
+
+
+    I would make a `Course` class in each part, with its own data. Both would carry the same course number,
+    and that way you know it is the same one.'
+pistas:
+- es: ¿Qué hace cada uno con un curso?
+  en: What does each do with a course?
+explicacion:
+  es: Los dos tienen razón, cada uno en su contexto.
+  en: Both are right, each in its context.

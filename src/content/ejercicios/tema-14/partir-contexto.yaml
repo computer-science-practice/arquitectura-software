@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- fronteras-de-servicio
+enunciado:
+  es: ¿Qué **no** debe hacer un servicio con un contexto?
+  en: What must a service **not** do with a context?
+opciones:
+- texto:
+    es: Contenerlo entero
+    en: Contain it whole
+  porque:
+    es: Es lo normal.
+    en: That is the usual thing.
+- texto:
+    es: Tener dentro dos contextos pequeños
+    en: Hold two small contexts
+  porque:
+    es: Se puede.
+    en: It can.
+- texto:
+    es: Partirlo en dos
+    en: Split it in two
+  correcta: true
+  porque:
+    es: Lo que iba junto quedaría con una red en medio.
+    en: What went together would have a network in between.
+- texto:
+    es: Llamarse igual que él
+    en: Have the same name
+  porque:
+    es: Ayuda a entenderlo.
+    en: It helps understanding.
+pistas:
+- es: Uno o varios contextos por servicio, pero…
+  en: One or several contexts per service, but…
+explicacion:
+  es: El contexto es la pieza que no se corta.
+  en: The context is the piece you do not cut.

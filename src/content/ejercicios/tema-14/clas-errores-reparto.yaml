@@ -1,0 +1,64 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- trampa-de-la-entidad
+- comprobar-el-reparto
+- division-tecnica
+enunciado:
+  es: ¿Qué error tiene cada reparto?
+  en: What mistake does each division have?
+grupos:
+- id: ent
+  nombre:
+    es: Un servicio por tabla
+    en: One service per table
+- id: tec
+  nombre:
+    es: Reparto por técnica
+    en: Division by technique
+- id: par
+  nombre:
+    es: Un contexto partido
+    en: A split context
+elementos:
+- texto:
+    es: Servicios Cliente, Dirección y Teléfono
+    en: Customer, Address and Phone services
+  grupo: ent
+  porque:
+    es: Solo guardan y leen.
+    en: They only save and read.
+- texto:
+    es: Un servicio de pantallas, otro de reglas y otro de datos
+    en: One service for screens, one for rules and one for data
+  grupo: tec
+  porque:
+    es: Son capas con red.
+    en: They are layers with a network.
+- texto:
+    es: Calcular el precio y aplicar el descuento en dos servicios que se llaman ocho veces
+    en: Working out the price and applying the discount in two services that call each other eight times
+  grupo: par
+  porque:
+    es: Se preguntan sin parar.
+    en: They ask each other non-stop.
+- texto:
+    es: Un servicio para todos los correos, PDF y Excel de la empresa, con las reglas de cada área dentro
+    en: A service for all the company's emails, PDFs and Excel files, with each area's rules inside
+  grupo: tec
+  porque:
+    es: Agrupa por técnica reglas de muchos negocios.
+    en: It groups many businesses' rules by technique.
+- texto:
+    es: Reservar la mesa en un servicio y ocuparla en otro, y a veces no cuadran
+    en: Booking the table in one service and occupying it in another, and sometimes they do not match
+  grupo: par
+  porque:
+    es: Iban en una transacción.
+    en: They belonged in one transaction.
+pistas:
+- es: Tablas, técnica o tijeras.
+  en: Tables, technique or scissors.
+explicacion:
+  es: Los tres hacen que una novedad toque varios servicios.
+  en: All three make a new feature touch several services.

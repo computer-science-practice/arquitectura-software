@@ -1,0 +1,55 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- mapa-de-contextos
+enunciado:
+  es: Según cada frase, ¿qué contexto está **arriba**?
+  en: According to each sentence, which context is **upstream**?
+grupos:
+- id: ta
+  nombre:
+    es: Tarifas
+    en: Rates
+- id: ve
+  nombre:
+    es: Ventas
+    en: Sales
+- id: ba
+  nombre:
+    es: El banco
+    en: The bank
+elementos:
+- texto:
+    es: Ventas usa los precios que publica Tarifas
+    en: Sales uses the prices Rates publishes
+  grupo: ta
+  porque:
+    es: Tarifas decide.
+    en: Rates decides.
+- texto:
+    es: Informes lee los eventos de Ventas
+    en: Reports reads the events of Sales
+  grupo: ve
+  porque:
+    es: Ventas decide qué cuentan.
+    en: Sales decides what they tell.
+- texto:
+    es: Cuando Tarifas cambia un campo, Ventas se adapta
+    en: When Rates changes a field, Sales adapts
+  grupo: ta
+  porque:
+    es: Ventas está abajo.
+    en: Sales is downstream.
+- texto:
+    es: Ventas cobra con las normas del banco
+    en: Sales charges by the bank's rules
+  grupo: ba
+  porque:
+    es: El banco decide.
+    en: The bank decides.
+pistas:
+- es: ¿Quién decide lo que se dicen?
+  en: Who decides what they tell each other?
+explicacion:
+  es: El mismo contexto puede estar arriba con unos y abajo con otros.
+  en: The same context may be upstream of some and downstream of others.

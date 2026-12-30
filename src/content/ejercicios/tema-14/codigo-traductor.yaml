@@ -1,0 +1,47 @@
+tipo: test
+dificultad: media
+conceptos:
+- capa-traductora
+enunciado:
+  es: Este traductor recibe los datos de una empresa ajena. ¿Qué devuelve `traducir(new Ajeno("AVE-1",
+    "O", 65))`?
+  en: This translator receives a foreign company's data. What does `translate(new Foreign("AVE-1", "O",
+    65))` return?
+figura:
+  java:
+    es: "class Traductor {\n    Viaje traducir(Ajeno a) {\n        return new Viaje(a.svcCode(), a.st().equals(\"\
+      O\"), a.occ());\n    }\n}"
+    en: "class Translator {\n    Trip translate(Foreign f) {\n        return new Trip(f.svcCode(), f.st().equals(\"\
+      O\"), f.occ());\n    }\n}"
+opciones:
+- texto:
+    es: Un viaje cerrado con 65 plazas ocupadas
+    en: A closed trip with 65 seats taken
+  porque:
+    es: '`st` es "O", así que es verdadero.'
+    en: '`st` is "O", so it is true.'
+- texto:
+    es: Un viaje abierto con 65 plazas ocupadas
+    en: An open trip with 65 seats taken
+  correcta: true
+  porque:
+    es: '"O" es abierto para el otro.'
+    en: '"O" means open to the other.'
+- texto:
+    es: Un objeto `Ajeno` con otros nombres
+    en: A `Foreign` object with other names
+  porque:
+    es: Devuelve uno nuestro.
+    en: It returns one of ours.
+- texto:
+    es: Un viaje abierto con 65 plazas libres
+    en: An open trip with 65 free seats
+  porque:
+    es: '`occ` pasa a ocupadas.'
+    en: '`occ` becomes taken.'
+pistas:
+- es: Mira qué se compara con "O".
+  en: Look at what is compared with "O".
+explicacion:
+  es: El resto del programa pregunta "¿está abierto?", y no "¿es O?".
+  en: The rest of the program asks "is it open?", not "is it O?".

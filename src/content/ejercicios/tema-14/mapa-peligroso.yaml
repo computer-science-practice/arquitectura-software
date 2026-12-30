@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- mapa-de-contextos
+- comprobar-el-reparto
+enunciado:
+  es: 'En un mapa, **Pedidos** está arriba de Envíos, y **Envíos** está arriba de Pedidos: cada uno se
+    adapta al otro en cada cambio. ¿Qué indica?'
+  en: 'In a map, **Orders** is upstream of Shipping, and **Shipping** is upstream of Orders: each adapts
+    to the other with each change. What does it suggest?'
+opciones:
+- texto:
+    es: Que hay que quitar las flechas del dibujo
+    en: That the arrows must be removed from the drawing
+  porque:
+    es: El problema seguiría.
+    en: The problem would remain.
+- texto:
+    es: Que el mapa está perfecto, porque hay igualdad
+    en: That the map is perfect, because there is equality
+  porque:
+    es: Ninguno puede cambiar solo.
+    en: Neither can change alone.
+- texto:
+    es: Que hace falta un tercero arriba de los dos
+    en: That a third one is needed upstream of both
+  porque:
+    es: Añade otra dependencia.
+    en: It adds another dependency.
+- texto:
+    es: Que quizá son un solo contexto
+    en: That perhaps they are a single context
+  correcta: true
+  porque:
+    es: Un círculo ata a los dos.
+    en: A circle ties both.
+pistas:
+- es: ¿Quién puede cambiar sin preguntar?
+  en: Who can change without asking?
+explicacion:
+  es: Los círculos son tan malos entre contextos como entre módulos.
+  en: Circles are as bad between contexts as between modules.

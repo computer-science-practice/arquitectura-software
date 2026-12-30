@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- capa-traductora
+- conformarse
+enunciado:
+  es: Una mensajería externa cambia los nombres de sus datos dos veces al año. Esos nombres aparecen hoy
+    en 60 clases nuestras. ¿Qué lo arregla?
+  en: An external courier changes the names of its data twice a year. Today those names appear in 60 of
+    our classes. What fixes it?
+opciones:
+- texto:
+    es: Conformarse mejor, copiando sus nombres en todas partes
+    en: Conforming better, copying their names everywhere
+  porque:
+    es: Es lo que ya duele.
+    en: That is what already hurts.
+- texto:
+    es: Exigirles que no cambien nunca
+    en: Demanding that they never change
+  porque:
+    es: No decidimos nosotros.
+    en: We do not decide.
+- texto:
+    es: Un núcleo compartido con la mensajería
+    en: A shared kernel with the courier
+  porque:
+    es: No van a pedirnos permiso.
+    en: They will not ask our permission.
+- texto:
+    es: Una capa traductora en la frontera
+    en: A translation layer at the boundary
+  correcta: true
+  porque:
+    es: El cambio toca una pieza y no 60.
+    en: The change touches one piece, not 60.
+pistas:
+- es: ¿Cuántas clases deberían conocer sus nombres?
+  en: How many classes should know their names?
+explicacion:
+  es: Lo ajeno se queda en la puerta.
+  en: What is foreign stays at the door.

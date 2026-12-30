@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- idioma-del-negocio
+enunciado:
+  es: En una floristería dicen "encargo" a lo que el código llama `Order` en un sitio, `Pedido` en otro
+    y `Peticion` en un tercero. ¿Qué conviene?
+  en: At a florist's they say "commission" for what the code calls `Order` in one place, `Request` in
+    another and `Petition` in a third. What is best?
+opciones:
+- texto:
+    es: Usar números en vez de palabras
+    en: Using numbers instead of words
+  porque:
+    es: Se entendería aún menos.
+    en: It would be understood even less.
+- texto:
+    es: Dejar las tres y escribir un diccionario
+    en: Keeping all three and writing a dictionary
+  porque:
+    es: Hay que traducir cada vez.
+    en: You have to translate every time.
+- texto:
+    es: Pedir a la tienda que diga `Order`
+    en: Asking the shop to say `Order`
+  porque:
+    es: El negocio no cambia por el código.
+    en: The business does not change for the code.
+- texto:
+    es: Llamarlo como en la tienda en los tres sitios
+    en: Calling it what the shop does in all three places
+  correcta: true
+  porque:
+    es: Una palabra, la del negocio.
+    en: One word, the business's.
+pistas:
+- es: ¿Quién pone los nombres?
+  en: Who names things?
+explicacion:
+  es: 'Es el mismo contexto y el mismo significado: una sola palabra.'
+  en: 'It is the same context and the same meaning: a single word.'

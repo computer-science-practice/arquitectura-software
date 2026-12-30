@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- fronteras-de-servicio
+- comprobar-el-reparto
+enunciado:
+  es: Una empresa acaba de dibujar sus contextos y no está segura de dos fronteras. ¿Cómo las prueba con
+    menos riesgo?
+  en: A company has just drawn its contexts and is unsure about two boundaries. How can it test them with
+    less risk?
+opciones:
+- texto:
+    es: Como módulos dentro de un solo programa
+    en: As modules inside a single program
+  correcta: true
+  porque:
+    es: Mover la frontera es una tarde.
+    en: Moving the boundary takes an afternoon.
+- texto:
+    es: Dibujándolas otra vez, más grandes
+    en: By drawing them again, larger
+  porque:
+    es: No se prueba nada.
+    en: Nothing is tested.
+- texto:
+    es: Preguntando a otra empresa
+    en: By asking another company
+  porque:
+    es: Su negocio es otro.
+    en: Its business is another.
+- texto:
+    es: Como servicios, cada uno con su base de datos
+    en: As services, each with its database
+  porque:
+    es: Mover datos entre bases son semanas.
+    en: Moving data between databases takes weeks.
+pistas:
+- es: ¿Dónde cuesta menos equivocarse?
+  en: Where is it cheaper to be wrong?
+explicacion:
+  es: Primero la frontera buena y después la red.
+  en: First the right boundary, then the network.

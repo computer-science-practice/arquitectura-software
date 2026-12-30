@@ -1,0 +1,55 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- areas-del-negocio
+enunciado:
+  es: Una web de cine que destaca por acertar con lo que te va a gustar. ¿Qué clase de área es cada una?
+  en: A film website that stands out for guessing what you will like. What kind of area is each?
+grupos:
+- id: cen
+  nombre:
+    es: Central
+    en: Core
+- id: apo
+  nombre:
+    es: De apoyo
+    en: Supporting
+- id: gen
+  nombre:
+    es: Genérica
+    en: Generic
+elementos:
+- texto:
+    es: Cobrar la cuota con tarjeta
+    en: Charging the fee by card
+  grupo: gen
+  porque:
+    es: Lo tiene cualquiera.
+    en: Anyone has it.
+- texto:
+    es: Preparar las fichas de cada película a su manera
+    en: Preparing each film's record its own way
+  grupo: apo
+  porque:
+    es: Es propio, pero no la distingue.
+    en: It is its own, but does not set it apart.
+- texto:
+    es: Recomendar películas
+    en: Recommending films
+  grupo: cen
+  porque:
+    es: Es por lo que la eligen.
+    en: It is why people choose it.
+- texto:
+    es: Iniciar sesión
+    en: Logging in
+  grupo: gen
+  porque:
+    es: Lo tiene cualquiera.
+    en: Anyone has it.
+pistas:
+- es: ¿La distingue, es solo suyo o lo tiene cualquiera?
+  en: Does it set it apart, is it just its own or does anyone have it?
+explicacion:
+  es: Lo que para una empresa es central, para otra es genérico.
+  en: What is core for one company is generic for another.
