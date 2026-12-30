@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- reglas-de-un-dibujo
+enunciado:
+  es: En un dibujo, una línea sin punta une "Pedidos" y "Stock". Un programador entiende que Pedidos pregunta;
+    otra, que Stock avisa. ¿Cómo se arregla?
+  en: In a drawing, a line without an arrowhead joins "Orders" and "Stock". One programmer understands
+    that Orders asks; another, that Stock tells. How is it fixed?
+opciones:
+- texto:
+    es: Explicándolo en la próxima reunión
+    en: Explaining it at the next meeting
+  porque:
+    es: El dibujo debe entenderse solo.
+    en: The drawing must be understood by itself.
+- texto:
+    es: Poniendo las dos cajas más juntas
+    en: Putting the two boxes closer together
+  porque:
+    es: La duda es la misma.
+    en: The doubt is the same.
+- texto:
+    es: Con una línea más gruesa y de color
+    en: With a thicker, coloured line
+  porque:
+    es: Sigue sin decir quién empieza.
+    en: It still does not say who starts.
+- texto:
+    es: Con una punta de flecha y un verbo
+    en: With an arrowhead and a verb
+  correcta: true
+  porque:
+    es: Se lee como una frase.
+    en: It reads like a sentence.
+pistas:
+- es: '"Pedidos pregunta a Stock".'
+  en: '"Orders asks Stock".'
+explicacion:
+  es: Una línea sin sentido es una discusión futura.
+  en: A line without direction is a future argument.

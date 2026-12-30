@@ -1,0 +1,24 @@
+tipo: ordenar
+dificultad: baja
+conceptos:
+- buscar-riesgos-en-equipo
+enunciado:
+  es: Ordena una sesión para buscar riesgos.
+  en: Put a session for finding risks in order.
+pasos:
+- es: Repartir el dibujo de la arquitectura
+  en: Hand out the architecture drawing
+- es: Cada persona pone sus notas, en silencio
+  en: Each person puts their notes, in silence
+- es: Se juntan las notas y se habla donde no coinciden
+  en: The notes are gathered and differences are discussed
+- es: Se acuerda un número para cada riesgo
+  en: A number is agreed for each risk
+- es: Se busca cómo reducir los más altos
+  en: Ways to reduce the highest ones are sought
+pistas:
+- es: Primero solos, después juntos.
+  en: First alone, then together.
+explicacion:
+  es: 'Reducir es lo último: hay que saber cuáles son los altos.'
+  en: 'Reducing comes last: you must know which are the high ones.'

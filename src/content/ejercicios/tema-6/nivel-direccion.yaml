@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- modelo-c4
+enunciado:
+  es: La dirección quiere ver en un dibujo quién usa el sistema y con qué otras empresas habla. ¿Qué nivel
+    de C4 le enseñas?
+  en: Management wants a drawing showing who uses the system and which other companies it talks to. Which
+    C4 level do you show?
+opciones:
+- texto:
+    es: Contexto
+    en: Context
+  correcta: true
+  porque:
+    es: El sistema es una sola caja.
+    en: The system is a single box.
+- texto:
+    es: Contenedores
+    en: Containers
+  porque:
+    es: Ya abre la caja.
+    en: It already opens the box.
+- texto:
+    es: Código
+    en: Code
+  porque:
+    es: Son clases.
+    en: That is classes.
+- texto:
+    es: Componentes
+    en: Components
+  porque:
+    es: Es el interior de un programa.
+    en: It is the inside of a program.
+pistas:
+- es: Es el que se ve desde más lejos.
+  en: It is the one seen from furthest away.
+explicacion:
+  es: Lo entiende cualquiera, sin saber programar.
+  en: Anyone understands it without knowing how to program.

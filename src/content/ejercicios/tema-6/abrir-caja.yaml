@@ -1,0 +1,23 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- modelo-c4
+enunciado:
+  es: 'Un dibujo de contenedores tiene cuatro cajas: la web, el programa de reservas, su base de datos
+    y una cola. ¿Cuántos dibujos de **componentes** se podrían hacer, como mucho, si solo se abren los
+    programas propios?'
+  en: 'A container drawing has four boxes: the website, the bookings program, its database and a queue.
+    How many **component** drawings could be made, at most, if only your own programs are opened?'
+respuestas:
+  es:
+  - '2'
+  en:
+  - '2'
+pistas:
+- es: La base de datos y la cola las ha hecho otra gente.
+  en: The database and the queue were made by other people.
+- es: Se hace un dibujo por cada caja que se abre.
+  en: One drawing is made for each box opened.
+explicacion:
+  es: Uno de la web y otro del programa de reservas. Se hacen solo si ayudan.
+  en: One of the website and one of the bookings program. They are made only if they help.

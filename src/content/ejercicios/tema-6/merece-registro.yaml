@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- registro-de-decision
+enunciado:
+  es: ¿Cuál de estas decisiones merece un registro?
+  en: Which of these decisions deserves a record?
+opciones:
+- texto:
+    es: Cada servicio tendrá su propia base de datos
+    en: Each service will have its own database
+  correcta: true
+  porque:
+    es: Cambia la estructura.
+    en: It changes the structure.
+- texto:
+    es: La variable se llamará `total` y no `suma`
+    en: The variable will be called `total` and not `sum`
+  porque:
+    es: Es un detalle del código.
+    en: It is a code detail.
+- texto:
+    es: La reunión semanal pasa a ser los martes
+    en: The weekly meeting moves to Tuesdays
+  porque:
+    es: Es organización del equipo.
+    en: It is team organisation.
+- texto:
+    es: El botón de comprar será de color verde
+    en: The buy button will be green
+  porque:
+    es: No cambia la estructura.
+    en: It does not change the structure.
+pistas:
+- es: ¿Cuál costaría más cambiar dentro de un año?
+  en: Which would cost most to change in a year?
+explicacion:
+  es: Merece registro lo que afecta a la estructura, las características, las dependencias, la comunicación
+    o las herramientas que las condicionan.
+  en: What deserves a record is what affects structure, characteristics, dependencies, communication or
+    the tools that shape them.

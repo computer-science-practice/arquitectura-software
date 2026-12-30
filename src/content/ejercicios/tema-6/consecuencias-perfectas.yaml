@@ -1,0 +1,34 @@
+tipo: test
+dificultad: baja
+conceptos:
+- partes-del-registro
+- compromiso
+enunciado:
+  es: 'Un registro tiene estas consecuencias: "más rápido, más sencillo y más barato". ¿Qué le falta?'
+  en: 'A record has these consequences: "faster, simpler and cheaper". What is missing?'
+opciones:
+- texto:
+    es: Lo que se pierde
+    en: What is lost
+  correcta: true
+  porque:
+    es: Toda decisión tiene un precio.
+    en: Every decision has a price.
+- texto:
+    es: Más ventajas
+    en: More advantages
+  porque:
+    es: Ya hay tres.
+    en: There are three already.
+- texto:
+    es: Los nombres de los autores
+    en: The authors' names
+  porque:
+    es: No son consecuencias.
+    en: They are not consequences.
+pistas:
+- es: Todo es un compromiso.
+  en: Everything is a trade-off.
+explicacion:
+  es: Si no se ve lo malo, es que no se ha buscado.
+  en: If you cannot see the bad side, you have not looked for it.

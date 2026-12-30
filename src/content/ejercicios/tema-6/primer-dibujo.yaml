@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- modelo-c4
+enunciado:
+  es: Entra en el equipo una programadora. Mañana tiene que arreglar un fallo en "Cobros", un componente
+    del programa. Hoy solo sabe a qué se dedica la empresa. ¿En qué orden le enseñas los dibujos?
+  en: A programmer joins the team. Tomorrow she must fix a bug in "Charges", a component of the program.
+    Today she only knows what the company does. In which order do you show her the drawings?
+opciones:
+- texto:
+    es: Contexto, contenedores y componentes del programa
+    en: Context, containers and components of the program
+  correcta: true
+  porque:
+    es: Cada uno abre una caja del anterior.
+    en: Each opens a box of the previous one.
+- texto:
+    es: Solo el código de Cobros, que es donde está el fallo
+    en: Only the code of Charges, which is where the bug is
+  porque:
+    es: No sabría con qué habla.
+    en: She would not know what it talks to.
+- texto:
+    es: Componentes de todos los programas, sin excepción
+    en: Components of every program, without exception
+  porque:
+    es: Demasiado para arreglar uno.
+    en: Too much for fixing one.
+- texto:
+    es: Componentes, contenedores y después el contexto
+    en: Components, containers and then the context
+  porque:
+    es: Empezaría sin saber dónde está.
+    en: She would start without knowing where she is.
+pistas:
+- es: De lejos a cerca, y solo por el camino que hace falta.
+  en: From far to near, and only along the path needed.
+explicacion:
+  es: No hace falta abrir todas las cajas.
+  en: There is no need to open every box.

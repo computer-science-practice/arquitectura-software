@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- buscar-riesgos-en-equipo
+enunciado:
+  es: ¿Por qué conviene que en la búsqueda de riesgos haya programadoras y no solo arquitectos?
+  en: Why is it worth having programmers, and not only architects, when looking for risks?
+opciones:
+- texto:
+    es: Porque los arquitectos no pueden poner notas
+    en: Because architects cannot put notes
+  porque:
+    es: También las ponen.
+    en: They do so too.
+- texto:
+    es: Así se reparte la culpa si algo sale mal después
+    en: That way blame is shared if something goes wrong later
+  porque:
+    es: No se busca culpables.
+    en: It is not about blame.
+- texto:
+    es: Ven problemas que solo se notan al trabajar dentro
+    en: They see problems only noticed when working inside
+  correcta: true
+  porque:
+    es: Conocen los atajos y las averías.
+    en: They know the shortcuts and breakdowns.
+- texto:
+    es: Porque hacen falta al menos diez personas
+    en: Because at least ten people are needed
+  porque:
+    es: No hay un mínimo.
+    en: There is no minimum.
+pistas:
+- es: ¿Quién se levanta de madrugada cuando falla?
+  en: Who gets up at dawn when it fails?
+explicacion:
+  es: Y después entenderán por qué se gasta en reducirlos.
+  en: And later they will understand why money is spent reducing them.

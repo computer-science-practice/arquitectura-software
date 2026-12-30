@@ -1,0 +1,27 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- puntuar-un-riesgo
+- buscar-riesgos-en-equipo
+enunciado:
+  es: Hay 1000 €. Cada medida deja el riesgo en 2 y cuesta 1000 €. Ordena por cuánto riesgo quita, de
+    **más** a menos.
+  en: There are 1000 €. Each measure brings the risk to 2 and costs 1000 €. Put in order by how much risk
+    is removed, from **most** to least.
+pasos:
+- es: Impacto 3, probabilidad 3
+  en: Impact 3, likelihood 3
+- es: Impacto 2, probabilidad 3
+  en: Impact 2, likelihood 3
+- es: Impacto 2, probabilidad 2
+  en: Impact 2, likelihood 2
+- es: Impacto 3, probabilidad 1
+  en: Impact 3, likelihood 1
+- es: Impacto 2, probabilidad 1
+  en: Impact 2, likelihood 1
+pistas:
+- es: Resta 2 a cada producto.
+  en: Subtract 2 from each product.
+explicacion:
+  es: Quitan 7, 4, 2, 1 y 0. Con el mismo dinero, se empieza por el primero.
+  en: They remove 7, 4, 2, 1 and 0. With the same money, you start with the first.

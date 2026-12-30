@@ -1,0 +1,62 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- modelo-c4
+enunciado:
+  es: Una app para reservar pistas de tenis. ¿En qué nivel de C4 sale **por primera vez** cada cosa?
+  en: An app for booking tennis courts. At which C4 level does each thing appear **for the first time**?
+grupos:
+- id: ctx
+  nombre:
+    es: Contexto
+    en: Context
+- id: con
+  nombre:
+    es: Contenedores
+    en: Containers
+- id: com
+  nombre:
+    es: Componentes
+    en: Components
+elementos:
+- texto:
+    es: El paquete que calcula precios, dentro del programa
+    en: The package that works out prices, inside the program
+  grupo: com
+  porque:
+    es: Es una pieza de un contenedor.
+    en: It is a piece of a container.
+- texto:
+    es: La base de datos de reservas
+    en: The bookings database
+  grupo: con
+  porque:
+    es: Se ejecuta por separado.
+    en: It runs separately.
+- texto:
+    es: La web, que funciona aparte del programa del servidor
+    en: The website, which runs apart from the server program
+  grupo: con
+  porque:
+    es: Es otro programa.
+    en: It is another program.
+- texto:
+    es: El sistema de pagos de otra empresa
+    en: Another company's payment system
+  grupo: ctx
+  porque:
+    es: Es un sistema de fuera.
+    en: It is an outside system.
+- texto:
+    es: El jugador que reserva
+    en: The player who books
+  grupo: ctx
+  porque:
+    es: Los usuarios salen en el contexto.
+    en: Users appear in the context.
+pistas:
+- es: ¿Está fuera, es una pieza que funciona sola o va dentro de una?
+  en: Is it outside, a piece that runs alone or inside one?
+explicacion:
+  es: Cada nivel abre una caja del anterior.
+  en: Each level opens a box of the one before.

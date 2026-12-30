@@ -36,7 +36,7 @@ Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
 3. [Qué características necesita un sistema](temario/tema-3/) · [resumen](resumen/tema-3/) · [ejercicios](ejercicios/tema-3/) · [examen](ejercicios/tema-3/examen/)
 4. [Medir y vigilar las características](temario/tema-4/) · [resumen](resumen/tema-4/) · [ejercicios](ejercicios/tema-4/) · [examen](ejercicios/tema-4/examen/)
 5. [Dividir un sistema en componentes](temario/tema-5/) · [resumen](resumen/tema-5/) · [ejercicios](ejercicios/tema-5/) · [examen](ejercicios/tema-5/examen/)
-6. Decidir, documentar y valorar riesgos
+6. [Decidir, documentar y valorar riesgos](temario/tema-6/) · [resumen](resumen/tema-6/) · [ejercicios](ejercicios/tema-6/) · [examen](ejercicios/tema-6/examen/)
 
 ### Estilos
 

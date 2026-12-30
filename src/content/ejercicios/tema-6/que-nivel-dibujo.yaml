@@ -1,0 +1,68 @@
+tipo: test
+dificultad: baja
+conceptos:
+- modelo-c4
+enunciado:
+  es: ¿Qué nivel de C4 es este dibujo?
+  en: Which C4 level is this drawing?
+figura:
+  diagrama:
+    tipo: arquitectura
+    piezas:
+      app:
+        tipo: pantalla
+        nombre: App del móvil|Mobile app
+        en:
+        - 0.0
+        - 0.0
+      pro:
+        nombre: Programa|Program
+        en:
+        - 1.6
+        - 0.0
+        nota: Java|Java
+      bd:
+        tipo: base
+        nombre: Reservas|Bookings
+        en:
+        - 3.2
+        - 0.0
+    llamadas:
+    - de: app
+      a: pro
+      texto: pide|asks
+    - de: pro
+      a: bd
+      texto: guarda|stores
+opciones:
+- texto:
+    es: Contexto
+    en: Context
+  porque:
+    es: Ahí el sistema es una sola caja.
+    en: There the system is a single box.
+- texto:
+    es: Componentes
+    en: Components
+  porque:
+    es: No se ve el interior del programa.
+    en: The inside of the program is not shown.
+- texto:
+    es: Contenedores
+    en: Containers
+  correcta: true
+  porque:
+    es: Son cosas que se ejecutan o guardan por separado.
+    en: They are things that run or store separately.
+- texto:
+    es: Código
+    en: Code
+  porque:
+    es: No hay clases.
+    en: There are no classes.
+pistas:
+- es: Una aplicación, un programa y una base de datos.
+  en: An app, a program and a database.
+explicacion:
+  es: Es el nivel que más se usa entre programadores.
+  en: It is the level programmers use most.

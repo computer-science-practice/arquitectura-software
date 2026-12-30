@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- puntuar-un-riesgo
+- elasticidad-del-sistema
+enunciado:
+  es: 'Una floristería vende casi todo el año con calma. En junio, su servidor aguanta de sobra: I 3,
+    P 1. ¿Es razonable mantener ese 3 en la lista del 10 de febrero?'
+  en: 'A florist sells calmly most of the year. In June, its server copes easily: I 3, L 1. Is it reasonable
+    to keep that 3 on the 10 February list?'
+opciones:
+- texto:
+    es: 'No: antes de San Valentín la probabilidad sube'
+    en: 'No: before Valentine''s Day the likelihood rises'
+  correcta: true
+  porque:
+    es: El riesgo depende de cuándo se mira.
+    en: The risk depends on when you look.
+- texto:
+    es: 'No: en febrero baja el impacto de la caída'
+    en: 'No: in February the impact of going down drops'
+  porque:
+    es: 'Al contrario: se vende más.'
+    en: 'On the contrary: more is sold.'
+- texto:
+    es: 'Sí: el servidor y el programa son los mismos'
+    en: 'Yes: the server and the program are the same'
+  porque:
+    es: Los clientes no.
+    en: The customers are not.
+- texto:
+    es: 'Sí: el impacto es 3 en cualquier fecha'
+    en: 'Yes: the impact is 3 on any date'
+  porque:
+    es: Falta mirar la probabilidad.
+    en: You must also look at likelihood.
+pistas:
+- es: ¿Qué cambia en San Valentín?
+  en: What changes on Valentine's Day?
+explicacion:
+  es: Las listas de riesgos se repasan, sobre todo antes de las fechas malas.
+  en: Risk lists are reviewed, above all before difficult dates.

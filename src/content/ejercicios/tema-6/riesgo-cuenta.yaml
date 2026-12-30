@@ -1,0 +1,18 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- puntuar-un-riesgo
+enunciado:
+  es: Un fallo tendría un impacto de 3 y una probabilidad de 2. ¿Cuánto puntúa el riesgo?
+  en: A failure would have an impact of 3 and a likelihood of 2. What is the risk score?
+respuestas:
+  es:
+  - '6'
+  en:
+  - '6'
+pistas:
+- es: Se multiplica.
+  en: Multiply.
+explicacion:
+  es: '3 · 2 = 6: es alto.'
+  en: '3 · 2 = 6: it is high.'

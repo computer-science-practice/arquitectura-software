@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- buscar-riesgos-en-equipo
+enunciado:
+  es: Cinco personas ponen un 2 al servicio de mapas. Una pone un 9. ¿Qué se hace?
+  en: Five people give the maps service a 2. One gives it a 9. What is done?
+opciones:
+- texto:
+    es: Apuntar un 3, que es más o menos la media
+    en: Write down a 3, roughly the average
+  porque:
+    es: Se perdería lo que sabe.
+    en: What they know would be lost.
+- texto:
+    es: Dejar el 2, porque son cinco contra una
+    en: Leave the 2, because it is five against one
+  porque:
+    es: No es una votación.
+    en: It is not a vote.
+- texto:
+    es: Pedirle que cuente qué ha visto
+    en: Ask them to say what they have seen
+  correcta: true
+  porque:
+    es: Quizá sabe algo que los demás no.
+    en: They may know something the others do not.
+- texto:
+    es: Poner un 9, porque siempre manda el peor
+    en: Put a 9, because the worst always wins
+  porque:
+    es: Quizá sea un malentendido.
+    en: It may be a misunderstanding.
+pistas:
+- es: ¿Para qué se compararon las notas?
+  en: Why were the notes compared?
+explicacion:
+  es: El desacuerdo es la información más valiosa.
+  en: Disagreement is the most valuable information.

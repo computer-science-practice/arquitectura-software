@@ -1,0 +1,62 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- partes-del-registro
+enunciado:
+  es: ¿En qué parte del registro va cada frase?
+  en: Which part of the record does each sentence go in?
+grupos:
+- id: ctx
+  nombre:
+    es: Contexto
+    en: Context
+- id: dec
+  nombre:
+    es: Decisión
+    en: Decision
+- id: con
+  nombre:
+    es: Consecuencias
+    en: Consequences
+elementos:
+- texto:
+    es: '"La copia de seguridad pasará de tres horas a diez minutos"'
+    en: '"The backup will go from three hours to ten minutes"'
+  grupo: con
+  porque:
+    es: Es lo bueno que trae.
+    en: It is the good side.
+- texto:
+    es: '"Se miraron tres opciones: seguir igual, otra base de datos o archivos"'
+    en: '"Three options were looked at: staying the same, another database or files"'
+  grupo: ctx
+  porque:
+    es: Opciones que había.
+    en: The options there were.
+- texto:
+    es: '"Habrá que borrar a mano las fotos que se queden sin dueño"'
+    en: '"Photos left without an owner will have to be deleted by hand"'
+  grupo: con
+  porque:
+    es: Es lo malo que trae.
+    en: It is the bad side.
+- texto:
+    es: '"Las fotos ocupan ya el 80 % de la base de datos"'
+    en: '"Photos already take up 80% of the database"'
+  grupo: ctx
+  porque:
+    es: Es el problema.
+    en: It is the problem.
+- texto:
+    es: '"Guardaremos las fotos fuera, porque abaratan las copias de seguridad"'
+    en: '"We will store photos outside, because it makes backups cheaper"'
+  grupo: dec
+  porque:
+    es: Lo que se hará y por qué.
+    en: What will be done and why.
+pistas:
+- es: ¿Antes, durante o después de decidir?
+  en: Before, during or after deciding?
+explicacion:
+  es: Las consecuencias son buenas y malas.
+  en: Consequences are both good and bad.

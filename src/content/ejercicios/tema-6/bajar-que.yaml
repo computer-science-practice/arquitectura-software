@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- puntuar-un-riesgo
+- tolerancia-a-fallos
+enunciado:
+  es: '"Si se rompe el único servidor, se para el hospital." El servidor es nuevo y muy fiable: I 3, P
+    1. Alguien propone comprar otro igual de bueno que siga trabajando si cae el primero. ¿Qué baja?'
+  en: '"If the only server breaks, the hospital stops." The server is new and very reliable: I 3, L 1.
+    Someone proposes buying an equally good one that carries on working if the first goes down. What goes
+    down?'
+opciones:
+- texto:
+    es: Las dos cosas, porque hay el doble de servidores
+    en: Both, because there are twice as many servers
+  porque:
+    es: Con dos, es más fácil que se rompa alguno.
+    en: With two, it is more likely that one breaks.
+- texto:
+    es: El impacto de que se rompa un servidor
+    en: The impact of a server breaking
+  correcta: true
+  porque:
+    es: Se rompe igual, pero el hospital sigue.
+    en: It breaks just the same, but the hospital carries on.
+- texto:
+    es: La probabilidad de que se rompa ese servidor
+    en: The likelihood of that server breaking
+  porque:
+    es: El primero falla lo mismo que antes.
+    en: The first one fails as before.
+- texto:
+    es: Nada, porque el riesgo solo vale 3
+    en: Nothing, because the risk is only 3
+  porque:
+    es: Puede bajar a 1.
+    en: It can go down to 1.
+pistas:
+- es: ¿Falla menos el primer servidor?
+  en: Does the first server fail less?
+explicacion:
+  es: Hay que fijarse en qué suceso se ha puntuado.
+  en: You must look at which event was scored.

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- hasta-donde-decide
+- decidir-tarde-por-miedo
+enunciado:
+  es: En una empresa todo tiene que aprobarlo un comité que se reúne una vez al mes. Los equipos han dejado
+    de proponer cambios. ¿Qué propones?
+  en: In a company everything must be approved by a committee that meets once a month. Teams have stopped
+    proposing changes. What do you propose?
+opciones:
+- texto:
+    es: Quitar el comité y que decida cada uno
+    en: Removing the committee and letting everyone decide
+  porque:
+    es: Lo que afecta a varios se rompería.
+    en: Whatever affects several would break.
+- texto:
+    es: Acordar qué se decide sin el comité
+    en: Agreeing what is decided without the committee
+  correcta: true
+  porque:
+    es: Solo sube lo caro, compartido o de seguridad.
+    en: Only what is expensive, shared or about security goes up.
+- texto:
+    es: Reunir al comité todos los días a las nueve
+    en: Having the committee meet every day at nine
+  porque:
+    es: Seguiría mirando también lo pequeño.
+    en: It would still look at small things.
+- texto:
+    es: Obligar a cada equipo a proponer algo al mes
+    en: Forcing each team to propose something every month
+  porque:
+    es: El problema es la espera.
+    en: The problem is the waiting.
+pistas:
+- es: ¿Hace falta el comité para todo?
+  en: Is the committee needed for everything?
+explicacion:
+  es: Un límite claro da libertad por debajo y control por encima.
+  en: A clear limit gives freedom below it and control above it.

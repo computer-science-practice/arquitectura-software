@@ -1,0 +1,65 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- registro-de-decision
+- hasta-donde-decide
+enunciado:
+  es: 'Acuerdo de un equipo: con registro, lo que cambia la estructura o las características; con aprobación,
+    además, si afecta a otro equipo o a la seguridad. ¿Qué necesita cada cambio?'
+  en: 'A team''s agreement: with a record, whatever changes structure or characteristics; with approval
+    as well, if it affects another team or security. What does each change need?'
+grupos:
+- id: nad
+  nombre:
+    es: Nada
+    en: Nothing
+- id: reg
+  nombre:
+    es: Solo registro
+    en: Only a record
+- id: apr
+  nombre:
+    es: Registro y aprobación
+    en: Record and approval
+elementos:
+- texto:
+    es: Mover las claves de los clientes a un servicio externo
+    en: Moving customers' keys to an outside service
+  grupo: apr
+  porque:
+    es: Toca la seguridad.
+    en: It touches security.
+- texto:
+    es: Dejar que otro equipo lea su base de datos
+    en: Letting another team read its database
+  grupo: apr
+  porque:
+    es: Une a dos equipos.
+    en: It ties two teams.
+- texto:
+    es: Ordenar un método largo sin cambiar lo que hace
+    en: Tidying up a long method without changing what it does
+  grupo: nad
+  porque:
+    es: No cambia la estructura del sistema.
+    en: It does not change the system's structure.
+- texto:
+    es: Guardar las búsquedas en memoria para ir más rápido, a cambio de datos menos frescos
+    en: Keeping searches in memory to go faster, in exchange for less fresh data
+  grupo: reg
+  porque:
+    es: Cambia las características de lo suyo.
+    en: It changes the characteristics of its own part.
+- texto:
+    es: Separar en dos el único programa del equipo
+    en: Splitting the team's only program in two
+  grupo: reg
+  porque:
+    es: Cambia la estructura, pero queda en casa.
+    en: It changes the structure, but stays at home.
+pistas:
+- es: 'Primero: ¿cambia la estructura? Después: ¿a quién más afecta?'
+  en: 'First: does it change the structure? Then: who else does it affect?'
+explicacion:
+  es: 'Son dos preguntas distintas: apuntar y pedir permiso.'
+  en: 'They are two different questions: writing down and asking permission.'

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- motivos-del-negocio
+- discutir-lo-mismo
+- compromiso
+enunciado:
+  es: '"Separaremos el buscador porque así se amplía solo." El director pregunta: "¿Y eso qué nos da?".
+    El equipo no sabe contestar. ¿Qué puede significar?'
+  en: '"We will separate search because that way it can be enlarged alone." The director asks: "And what
+    does that give us?". The team cannot answer. What may it mean?'
+opciones:
+- texto:
+    es: Que hay que explicarlo con un dibujo de clases
+    en: That it must be explained with a class diagram
+  porque:
+    es: El problema no es el dibujo.
+    en: The drawing is not the problem.
+- texto:
+    es: Que el director no entiende de arquitectura
+    en: That the director knows nothing about architecture
+  porque:
+    es: Pregunta justo lo que hay que preguntar.
+    en: They ask exactly what should be asked.
+- texto:
+    es: Que quizá la decisión no haga falta
+    en: That perhaps the decision is not needed
+  correcta: true
+  porque:
+    es: Sin beneficio para la empresa, puede sobrar.
+    en: Without a benefit for the company, it may be unnecessary.
+- texto:
+    es: Que la razón técnica escrita en el registro es falsa
+    en: That the technical reason in the record is false
+  porque:
+    es: Puede ser verdad y no importar.
+    en: It may be true and not matter.
+pistas:
+- es: Una razón técnica cierta, ¿basta?
+  en: Is a true technical reason enough?
+explicacion:
+  es: Buscar la razón del negocio también sirve para descartar.
+  en: Looking for the business reason is also a way of discarding.

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- puntuar-un-riesgo
+- disponibilidad-de-varias-piezas
+- buscar-riesgos-en-equipo
+enunciado:
+  es: Para que la base de datos no se llene, el equipo añade una caché entre ella y la web. El riesgo
+    de la base de datos baja de 9 a 3. ¿Qué falta por hacer?
+  en: So that the database is not flooded, the team adds a cache between it and the website. The database's
+    risk goes from 9 to 3. What is still to be done?
+opciones:
+- texto:
+    es: 'Nada: el riesgo más alto ya se ha reducido'
+    en: 'Nothing: the highest risk has been reduced'
+  porque:
+    es: Hay una pieza que nadie ha mirado.
+    en: There is a piece nobody has looked at.
+- texto:
+    es: Quitar la base de datos, que ya no hace falta
+    en: Remove the database, no longer needed
+  porque:
+    es: Los datos siguen allí.
+    en: The data is still there.
+- texto:
+    es: Valorar los riesgos nuevos que trae la caché
+    en: Assess the new risks the cache brings
+  correcta: true
+  porque:
+    es: Puede caerse o dar datos viejos.
+    en: It may go down or give old data.
+- texto:
+    es: Volver a poner un 9 hasta que pase un año
+    en: Put a 9 again until a year goes by
+  porque:
+    es: La medida ya se nota.
+    en: The measure already works.
+pistas:
+- es: El dibujo ha cambiado.
+  en: The drawing has changed.
+explicacion:
+  es: Cada cambio en la arquitectura cambia también sus riesgos.
+  en: Every change in the architecture also changes its risks.

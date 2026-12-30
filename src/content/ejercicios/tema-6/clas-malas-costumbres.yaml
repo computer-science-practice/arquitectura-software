@@ -1,0 +1,64 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- decidir-tarde-por-miedo
+- discutir-lo-mismo
+- decidir-en-correos
+enunciado:
+  es: ¿Qué mala costumbre es cada una?
+  en: Which bad habit is each one?
+grupos:
+- id: mie
+  nombre:
+    es: No decidir por miedo
+    en: Not deciding out of fear
+- id: mis
+  nombre:
+    es: Discutir siempre lo mismo
+    en: Always the same argument
+- id: cor
+  nombre:
+    es: Decidir en correos
+    en: Deciding in emails
+elementos:
+- texto:
+    es: '"¿Por qué no usamos otra cola?" "Eso ya lo hablamos, pero no sé qué salió"'
+    en: '"Why don''t we use another queue?" "We talked about that, but I don''t know the outcome"'
+  grupo: mis
+  porque:
+    es: Falta el porqué escrito.
+    en: The written why is missing.
+- texto:
+    es: '"Si elijo yo y sale mal, me echarán la culpa"'
+    en: '"If I choose and it goes wrong, they''ll blame me"'
+  grupo: mie
+  porque:
+    es: El miedo frena.
+    en: Fear holds things back.
+- texto:
+    es: '"A mí no me pusieron en copia"'
+    en: '"I wasn''t copied in"'
+  grupo: cor
+  porque:
+    es: La decisión no está en un sitio común.
+    en: The decision is not in a shared place.
+- texto:
+    es: '"Creo que se dijo en un mensaje de marzo… ¿o de abril?"'
+    en: '"I think it was said in a March message… or April?"'
+  grupo: cor
+  porque:
+    es: Nadie encuentra la última.
+    en: Nobody finds the latest one.
+- texto:
+    es: '"Mejor lo vemos el mes que viene, por si acaso" (y van cinco)'
+    en: '"Let''s look at it next month, just in case" (for the fifth time)'
+  grupo: mie
+  porque:
+    es: Se aplaza sin final.
+    en: It is put off without end.
+pistas:
+- es: ¿No se decide, se olvida el porqué o no se encuentra?
+  en: Is it not decided, is the why forgotten or can it not be found?
+explicacion:
+  es: Las tres se curan decidiendo en equipo y con registros.
+  en: All three are cured by deciding as a team and keeping records.

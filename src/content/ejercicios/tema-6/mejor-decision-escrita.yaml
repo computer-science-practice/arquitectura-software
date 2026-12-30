@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- partes-del-registro
+- motivos-del-negocio
+enunciado:
+  es: ¿Cuál es la mejor frase para la parte "Decisión"?
+  en: Which is the best sentence for the "Decision" part?
+opciones:
+- texto:
+    es: Se ha comentado que tal vez convendría tener alguna copia en otra ciudad
+    en: It has been mentioned that a copy in another city might perhaps be useful
+  porque:
+    es: No decide nada.
+    en: It decides nothing.
+- texto:
+    es: 'Guardaremos una copia en otra ciudad: parar un día cuesta 40 000 €'
+    en: 'We will keep a copy in another city: stopping for a day costs 40 000 €'
+  correcta: true
+  porque:
+    es: En afirmativo y con razón del negocio.
+    en: Stated positively and with a business reason.
+- texto:
+    es: Guardaremos una copia en otra ciudad, porque es lo que hace todo el mundo
+    en: We will keep a copy in another city, because it is what everyone does
+  porque:
+    es: No es una razón de este sistema.
+    en: That is not a reason of this system.
+- texto:
+    es: No guardaremos los datos en un solo sitio, pero queda por ver en cuáles
+    en: We will not keep the data in one place, but which ones remains to be seen
+  porque:
+    es: Dice qué no, y no qué sí.
+    en: It says what not, but not what.
+pistas:
+- es: Tiene que decir qué se hace y por qué.
+  en: It must say what is done and why.
+explicacion:
+  es: Una decisión se escribe como una decisión.
+  en: A decision is written like a decision.

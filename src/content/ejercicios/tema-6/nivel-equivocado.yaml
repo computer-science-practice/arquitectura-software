@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- modelo-c4
+- contenedor-de-c4
+- quantum-de-arquitectura
+enunciado:
+  es: Un equipo quiere discutir si Pagos y Pedidos pueden publicarse por separado. Lleva un dibujo de
+    los componentes de Pagos. ¿Por qué no sirve?
+  en: A team wants to discuss whether Payments and Orders can be released separately. It brings a drawing
+    of the components of Payments. Why does it not help?
+opciones:
+- texto:
+    es: No enseña qué comparten ni cómo se llaman
+    en: It does not show what they share or how they call each other
+  correcta: true
+  porque:
+    es: Eso se ve en el de contenedores.
+    en: That is seen in the containers one.
+- texto:
+    es: Para eso solo vale el dibujo de contexto
+    en: Only the context drawing works for that
+  porque:
+    es: Ahí los dos van en la misma caja.
+    en: There both are in the same box.
+- texto:
+    es: Los componentes nunca se deben dibujar
+    en: Components should never be drawn
+  porque:
+    es: Sirven para otras preguntas.
+    en: They serve other questions.
+- texto:
+    es: Le falta el nivel de código de cada componente
+    en: It lacks the code level of each component
+  porque:
+    es: Aún más cerca, y peor para esto.
+    en: Even closer, and worse for this.
+pistas:
+- es: ¿Dónde se ve si dos programas usan la misma base de datos?
+  en: Where do you see whether two programs use the same database?
+explicacion:
+  es: Primero la pregunta y luego el nivel.
+  en: First the question, then the level.

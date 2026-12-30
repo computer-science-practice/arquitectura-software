@@ -1,0 +1,22 @@
+tipo: ordenar
+dificultad: baja
+conceptos:
+- modelo-c4
+enunciado:
+  es: Ordena los niveles de C4, del más lejano al más cercano.
+  en: Put the C4 levels in order, from furthest to closest.
+pasos:
+- es: Contexto
+  en: Context
+- es: Contenedores
+  en: Containers
+- es: Componentes
+  en: Components
+- es: Código
+  en: Code
+pistas:
+- es: Como un mapa que se va ampliando.
+  en: Like a map being zoomed in.
+explicacion:
+  es: El último casi nunca se dibuja.
+  en: The last one is hardly ever drawn.

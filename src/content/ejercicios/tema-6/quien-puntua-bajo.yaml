@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- buscar-riesgos-en-equipo
+- puntuar-un-riesgo
+enunciado:
+  es: 'En una sesión, primero habla el jefe: "Yo veo todo bien". Después, todos ponen unos y doses. Un
+    mes más tarde se cae el sistema por algo que dos personas ya temían. ¿Qué cambiarías?'
+  en: 'In a session, the boss speaks first: "It all looks fine to me". Then everyone gives ones and twos.
+    A month later the system goes down because of something two people already feared. What would you
+    change?'
+opciones:
+- texto:
+    es: Subir la escala, de 1 a 10
+    en: Raising the scale, from 1 to 10
+  porque:
+    es: Pondrían unos y doses igual.
+    en: They would still give ones and twos.
+- texto:
+    es: Apuntar solo los riesgos de más de 6
+    en: Writing down only risks above 6
+  porque:
+    es: No habría ninguno.
+    en: There would be none.
+- texto:
+    es: Poner las notas antes de hablar
+    en: Putting the notes before talking
+  correcta: true
+  porque:
+    es: Cada uno se compromete con lo que ve.
+    en: Each one commits to what they see.
+- texto:
+    es: Repetir la misma sesión cada semana
+    en: Repeating the same session every week
+  porque:
+    es: Volvería a hablar primero el jefe.
+    en: The boss would speak first again.
+pistas:
+- es: ¿Qué oyeron todos antes de puntuar?
+  en: What did everyone hear before scoring?
+explicacion:
+  es: El orden de los pasos es la mitad del método.
+  en: The order of the steps is half the method.

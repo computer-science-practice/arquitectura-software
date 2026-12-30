@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- registro-de-decision
+enunciado:
+  es: Un equipo guarda sus decisiones en un único documento de cincuenta páginas que se reescribe cada
+    vez. ¿Qué se pierde frente a los registros?
+  en: A team keeps its decisions in a single fifty-page document that is rewritten every time. What is
+    lost compared with records?
+opciones:
+- texto:
+    es: 'Nada: están todas en un solo sitio'
+    en: 'Nothing: they are all in one place'
+  porque:
+    es: El sitio está bien; la historia se pierde.
+    en: The place is fine; the history is lost.
+- texto:
+    es: La posibilidad de poner dibujos
+    en: The possibility of adding drawings
+  porque:
+    es: Se pueden poner igual.
+    en: They can be added just the same.
+- texto:
+    es: Qué se decidió antes y por qué cambió
+    en: What was decided before and why it changed
+  correcta: true
+  porque:
+    es: Al reescribir, desaparece.
+    en: Rewriting makes it disappear.
+- texto:
+    es: Que lo pueda leer todo el equipo
+    en: Letting the whole team read it
+  porque:
+    es: También se puede leer.
+    en: It can be read too.
+pistas:
+- es: ¿Qué pasa con el texto de antes?
+  en: What happens to the earlier text?
+explicacion:
+  es: Un registro por decisión, corto y sin reescribir.
+  en: One record per decision, short and never rewritten.

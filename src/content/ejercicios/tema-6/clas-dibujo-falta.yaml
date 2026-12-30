@@ -1,0 +1,62 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- reglas-de-un-dibujo
+enunciado:
+  es: ¿Qué le falta a cada dibujo?
+  en: What is each drawing missing?
+grupos:
+- id: tit
+  nombre:
+    es: Título
+    en: Title
+- id: ley
+  nombre:
+    es: Leyenda
+    en: Key
+- id: ver
+  nombre:
+    es: Verbo en las flechas
+    en: A verb on the arrows
+elementos:
+- texto:
+    es: '"¿Por qué unas líneas son discontinuas?"'
+    en: '"Why are some lines dashed?"'
+  grupo: ley
+  porque:
+    es: Es una convención sin explicar.
+    en: It is an unexplained convention.
+- texto:
+    es: '"¿Las cajas naranjas qué son?"'
+    en: '"What are the orange boxes?"'
+  grupo: ley
+  porque:
+    es: Hay colores sin explicar.
+    en: There are unexplained colours.
+- texto:
+    es: '"¿Esto es el sistema de ahora o el del año que viene?"'
+    en: '"Is this the current system or next year''s?"'
+  grupo: tit
+  porque:
+    es: Tendría que decirlo arriba.
+    en: It should say so at the top.
+- texto:
+    es: '"¿La web le da los datos al programa o se los pide?"'
+    en: '"Does the website give data to the program or ask for it?"'
+  grupo: ver
+  porque:
+    es: La flecha no lo cuenta.
+    en: The arrow does not say.
+- texto:
+    es: '"¿Qué parte de la empresa estoy viendo?"'
+    en: '"Which part of the company am I looking at?"'
+  grupo: tit
+  porque:
+    es: El título lo dice.
+    en: The title says it.
+pistas:
+- es: Cada pregunta se evita con una de las tres cosas.
+  en: Each question is avoided by one of the three things.
+explicacion:
+  es: Un dibujo bueno contesta sin que esté quien lo dibujó.
+  en: A good drawing answers without its author being there.

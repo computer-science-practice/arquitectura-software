@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- puntuar-un-riesgo
+enunciado:
+  es: ¿Cada medida reduce el impacto o la probabilidad?
+  en: Does each measure reduce impact or likelihood?
+grupos:
+- id: imp
+  nombre:
+    es: El impacto
+    en: Impact
+- id: pro
+  nombre:
+    es: La probabilidad
+    en: Likelihood
+elementos:
+- texto:
+    es: Formar al equipo en la tecnología nueva
+    en: Training the team in the new technology
+  grupo: pro
+  porque:
+    es: Habrá menos errores.
+    en: There will be fewer mistakes.
+- texto:
+    es: Probar cada cambio antes de publicarlo
+    en: Testing every change before releasing it
+  grupo: pro
+  porque:
+    es: Llegan menos fallos.
+    en: Fewer failures get through.
+- texto:
+    es: Hacer copia de los datos cada hora y no cada semana
+    en: Backing up data every hour instead of every week
+  grupo: imp
+  porque:
+    es: Se pierde menos si pasa.
+    en: Less is lost if it happens.
+- texto:
+    es: Tener preparado cómo vender a mano si se cae el sistema
+    en: Having a way ready to sell by hand if the system goes down
+  grupo: imp
+  porque:
+    es: Falla igual, pero duele menos.
+    en: It fails just the same, but hurts less.
+- texto:
+    es: Cambiar los discos antes de que envejezcan
+    en: Replacing disks before they get old
+  grupo: pro
+  porque:
+    es: Fallarán menos.
+    en: They will fail less.
+pistas:
+- es: ¿Pasa menos veces o duele menos cuando pasa?
+  en: Does it happen less often or hurt less when it happens?
+explicacion:
+  es: Se puede bajar el número por cualquiera de los dos lados.
+  en: The number can be lowered from either side.

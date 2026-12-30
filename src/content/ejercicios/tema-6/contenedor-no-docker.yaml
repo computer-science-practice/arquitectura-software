@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- contenedor-de-c4
+enunciado:
+  es: En C4, ¿cuál de estos es un **contenedor**?
+  en: In C4, which of these is a **container**?
+opciones:
+- texto:
+    es: La base de datos de la tienda
+    en: The shop's database
+  correcta: true
+  porque:
+    es: Guarda datos por separado.
+    en: It stores data separately.
+- texto:
+    es: La clienta que compra
+    en: The customer who buys
+  porque:
+    es: 'Es una persona: sale en el contexto.'
+    en: 'She is a person: she appears in the context.'
+- texto:
+    es: El paquete `facturas` del programa
+    en: The program's `invoices` package
+  porque:
+    es: 'Va dentro de un contenedor: es un componente.'
+    en: 'It is inside a container: it is a component.'
+- texto:
+    es: La clase `Pedido`
+    en: The `Order` class
+  porque:
+    es: Es código.
+    en: It is code.
+pistas:
+- es: ¿Qué se ejecuta o guarda datos por su cuenta?
+  en: What runs or stores data on its own?
+explicacion:
+  es: No tiene por qué ser un contenedor de Docker.
+  en: It does not have to be a Docker container.

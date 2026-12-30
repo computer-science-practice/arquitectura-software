@@ -19,3 +19,4 @@ At the end of each topic there are a few to justify a decision in writing, which
 3. [Which characteristics a system needs](tema-3/) · [exam](tema-3/examen/)
 4. [Measuring and guarding the characteristics](tema-4/) · [exam](tema-4/examen/)
 5. [Dividing a system into components](tema-5/) · [exam](tema-5/examen/)
+6. [Deciding, documenting and assessing risks](tema-6/) · [exam](tema-6/examen/)

@@ -1,0 +1,26 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- estado-de-una-decision
+enunciado:
+  es: Ordena la vida de una decisión que necesita aprobación y que con el tiempo se cambia.
+  en: Put in order the life of a decision that needs approval and is changed over time.
+pasos:
+- es: Se escribe el registro 9 como "propuesta"
+  en: Record 9 is written as "proposed"
+- es: Lo leen los otros equipos y opinan
+  en: The other teams read it and give their opinion
+- es: Pasa a "aceptada" y se empieza a trabajar así
+  en: It becomes "accepted" and work starts that way
+- es: Un año después cambian las necesidades
+  en: A year later the needs change
+- es: Se acepta el registro 21, que decide otra cosa
+  en: Record 21, which decides something else, is accepted
+- es: El 9 pasa a "sustituida por el 21"
+  en: Record 9 becomes "superseded by 21"
+pistas:
+- es: El antiguo no se marca hasta que hay otro aceptado.
+  en: The old one is not marked until another is accepted.
+explicacion:
+  es: Los dos se conservan, con enlace.
+  en: Both are kept, with a link.

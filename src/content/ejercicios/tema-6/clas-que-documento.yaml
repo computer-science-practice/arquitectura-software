@@ -1,0 +1,71 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- registro-de-decision
+- modelo-c4
+- puntuar-un-riesgo
+enunciado:
+  es: ¿Dónde se busca cada respuesta?
+  en: Where do you look for each answer?
+grupos:
+- id: adr
+  nombre:
+    es: Registros de decisión
+    en: Decision records
+- id: c4
+  nombre:
+    es: Dibujos de C4
+    en: C4 drawings
+- id: rie
+  nombre:
+    es: Lista de riesgos
+    en: List of risks
+elementos:
+- texto:
+    es: ¿Con qué otras empresas habla el sistema?
+    en: Which other companies does the system talk to?
+  grupo: c4
+  porque:
+    es: Es el contexto.
+    en: It is the context.
+- texto:
+    es: ¿Qué se perdió al elegir la cola de mensajes?
+    en: What was lost by choosing the message queue?
+  grupo: adr
+  porque:
+    es: Son consecuencias.
+    en: Those are consequences.
+- texto:
+    es: ¿Qué programas se ejecutan y quién llama a quién?
+    en: Which programs run and who calls whom?
+  grupo: c4
+  porque:
+    es: Es la estructura.
+    en: It is the structure.
+- texto:
+    es: ¿Por qué usamos dos bases de datos?
+    en: Why do we use two databases?
+  grupo: adr
+  porque:
+    es: Es un porqué.
+    en: It is a why.
+- texto:
+    es: ¿Dónde conviene gastar primero?
+    en: Where is it worth spending first?
+  grupo: rie
+  porque:
+    es: En lo más alto.
+    en: On the highest one.
+- texto:
+    es: ¿Qué es lo que más nos puede parar el sistema?
+    en: What is most likely to stop our system?
+  grupo: rie
+  porque:
+    es: Lo que puede salir mal.
+    en: What may go wrong.
+pistas:
+- es: Por qué, qué hay o qué puede fallar.
+  en: Why, what there is or what may fail.
+explicacion:
+  es: 'Los tres se completan: el dibujo sirve también para buscar riesgos.'
+  en: 'The three complement each other: the drawing is also used to look for risks.'

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- discutir-lo-mismo
+enunciado:
+  es: Cada tres meses el equipo vuelve a discutir si cambia de base de datos. Nadie recuerda por qué se
+    eligió esta. ¿Qué ha faltado?
+  en: Every three months the team argues again about changing database. Nobody remembers why this one
+    was chosen. What was missing?
+opciones:
+- texto:
+    es: Hacer las reuniones más largas
+    en: Having longer meetings
+  porque:
+    es: El problema es que se repiten.
+    en: The problem is that they repeat.
+- texto:
+    es: Escribir el motivo cuando se decidió
+    en: Writing down the reason when it was decided
+  correcta: true
+  porque:
+    es: Con el motivo, basta con ver si sigue valiendo.
+    en: With the reason, you only check whether it still holds.
+- texto:
+    es: Esperar más antes de decidirlo
+    en: Waiting longer before deciding
+  porque:
+    es: Ya está decidido; falta el porqué.
+    en: It is decided already; the why is missing.
+- texto:
+    es: Elegir una base de datos más conocida
+    en: Choosing a better-known database
+  porque:
+    es: También se discutiría.
+    en: That would be argued about too.
+pistas:
+- es: Mira la segunda frase.
+  en: Look at the second sentence.
+explicacion:
+  es: Hacen falta la razón técnica y la del negocio.
+  en: Both the technical and the business reason are needed.

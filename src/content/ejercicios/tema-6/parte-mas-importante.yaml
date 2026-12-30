@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- partes-del-registro
+- el-porque
+enunciado:
+  es: ¿Qué es lo que **no** se puede averiguar leyendo el código, y por eso es lo más importante del registro?
+  en: What can **not** be found out by reading the code, and is therefore the most important thing in
+    the record?
+opciones:
+- texto:
+    es: Qué clases tiene el programa
+    en: Which classes the program has
+  porque:
+    es: Están en el código.
+    en: They are in the code.
+- texto:
+    es: Cómo se llaman los servicios
+    en: What the services are called
+  porque:
+    es: También se ve.
+    en: You can see that too.
+- texto:
+    es: Por qué se eligió esa opción
+    en: Why that option was chosen
+  correcta: true
+  porque:
+    es: El código dice cómo, no por qué.
+    en: Code says how, not why.
+- texto:
+    es: Qué base de datos se utiliza
+    en: Which database is used
+  porque:
+    es: Se ve al conectarse.
+    en: You can see it in the connection.
+pistas:
+- es: El cómo ya está escrito.
+  en: The how is already written.
+explicacion:
+  es: Sin el porqué se vuelve a discutir lo mismo.
+  en: Without the why, the same argument comes back.

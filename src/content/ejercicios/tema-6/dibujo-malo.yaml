@@ -1,0 +1,68 @@
+tipo: test
+dificultad: media
+conceptos:
+- reglas-de-un-dibujo
+enunciado:
+  es: ¿Qué regla incumple este dibujo?
+  en: Which rule does this drawing break?
+figura:
+  diagrama:
+    tipo: arquitectura
+    piezas:
+      cli:
+        tipo: usuario
+        nombre: Clienta|Customer
+        en:
+        - 0.0
+        - 0.0
+      tie:
+        nombre: Tienda|Shop
+        en:
+        - 1.6
+        - 0.0
+      fac:
+        tipo: modulo
+        nombre: CalculadoraIva|VatCalculator
+        en:
+        - 3.3
+        - 0.0
+        nota: clase de Java|Java class
+    llamadas:
+    - de: cli
+      a: tie
+      texto: compra|buys
+    - de: tie
+      a: fac
+      texto: usa|uses
+opciones:
+- texto:
+    es: 'Mezcla niveles: personas, sistema y una clase'
+    en: 'It mixes levels: people, a system and a class'
+  correcta: true
+  porque:
+    es: Una clase no va con una clienta.
+    en: A class does not go with a customer.
+- texto:
+    es: Faltan todas las bases de datos del sistema
+    en: All the system's databases are missing
+  porque:
+    es: En el contexto no salen.
+    en: They do not appear in the context.
+- texto:
+    es: Hay pocas cajas para ser una arquitectura
+    en: There are too few boxes for an architecture
+  porque:
+    es: El número no importa.
+    en: The number does not matter.
+- texto:
+    es: Las flechas no tienen sentido ni verbo
+    en: The arrows have no direction or verb
+  porque:
+    es: Sí los tienen.
+    en: They do.
+pistas:
+- es: ¿Desde qué distancia se ve cada caja?
+  en: From what distance is each box seen?
+explicacion:
+  es: Un dibujo, un nivel.
+  en: One drawing, one level.

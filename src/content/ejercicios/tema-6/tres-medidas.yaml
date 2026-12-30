@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- hasta-donde-decide
+enunciado:
+  es: 'Un equipo cambia, gratis, el formato de un mensaje que solo él escribe. Lo leen dos equipos más.
+    El acuerdo dice: menos de 1000 €, un solo equipo y sin tocar la seguridad. ¿Puede hacerlo sin preguntar?'
+  en: 'A team changes, at no cost, the format of a message only it writes. Two other teams read it. The
+    agreement says: under 1000 €, a single team and no security. Can it do so without asking?'
+opciones:
+- texto:
+    es: 'No: afecta a los dos equipos que lo leen'
+    en: 'No: it affects the two teams that read it'
+  correcta: true
+  porque:
+    es: Sus programas dejarían de entenderlo.
+    en: Their programs would stop understanding it.
+- texto:
+    es: 'No: cualquier cambio en un mensaje cuesta dinero'
+    en: 'No: any change to a message costs money'
+  porque:
+    es: El enunciado dice que es gratis.
+    en: The text says it is free.
+- texto:
+    es: 'Sí: el mensaje es suyo y solo lo escribe él'
+    en: 'Yes: the message is theirs and only they write it'
+  porque:
+    es: También importa quién lo lee.
+    en: Who reads it matters too.
+- texto:
+    es: 'Sí: no cuesta nada y no toca la seguridad'
+    en: 'Yes: it costs nothing and does not touch security'
+  porque:
+    es: Cumple dos de tres.
+    en: It meets two out of three.
+pistas:
+- es: ¿A quién se le rompe algo?
+  en: Who has something broken?
+explicacion:
+  es: Se escribe como "propuesta" y se avisa.
+  en: It is written as "proposed" and others are told.

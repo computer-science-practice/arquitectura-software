@@ -15,7 +15,7 @@ Versión condensada de cada tema, pensada para repasar.
 3. [Qué características necesita un sistema](tema-3/)
 4. [Medir y vigilar las características](tema-4/)
 5. [Dividir un sistema en componentes](tema-5/)
-6. Decidir, documentar y valorar riesgos
+6. [Decidir, documentar y valorar riesgos](tema-6/)
 
 ## Estilos
 

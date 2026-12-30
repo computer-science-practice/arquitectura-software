@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- partes-del-registro
+- compromiso
+enunciado:
+  es: 'Dos registros defienden lo mismo. El A dice: "La opción elegida es la mejor en todo". El B: "Es
+    más lenta que la otra (0,3 s frente a 0,1), pero la mitad de cara; el límite es 1 s". ¿Cuál convence
+    más?'
+  en: 'Two records defend the same thing. A says: "The chosen option is the best in everything". B: "It
+    is slower than the other (0,3 s against 0,1), but half the price; the limit is 1 s". Which is more
+    convincing?'
+opciones:
+- texto:
+    es: 'A: una decisión tiene que sonar segura'
+    en: 'A: a decision must sound certain'
+  porque:
+    es: Que algo sea mejor en todo no es creíble.
+    en: Being better at everything is not believable.
+- texto:
+    es: 'Ninguno: los números no van en los registros'
+    en: 'Neither: numbers do not belong in records'
+  porque:
+    es: Son lo que más ayuda.
+    en: They help most.
+- texto:
+    es: 'A: en B se reconoce que se ha elegido mal'
+    en: 'A: B admits that a bad choice was made'
+  porque:
+    es: Se ha elegido con los datos delante.
+    en: The choice was made with the facts in view.
+- texto:
+    es: 'B: enseña lo que pierde y por qué da igual aquí'
+    en: 'B: it shows what is lost and why it does not matter here'
+  correcta: true
+  porque:
+    es: 0,3 s cabe en el límite.
+    en: 0,3 s is within the limit.
+pistas:
+- es: ¿Cuál podrías comprobar dentro de un año?
+  en: Which could you check in a year?
+explicacion:
+  es: Si un día el límite baja a 0,2 s, B dice qué hay que revisar.
+  en: If one day the limit drops to 0,2 s, B says what must be reviewed.

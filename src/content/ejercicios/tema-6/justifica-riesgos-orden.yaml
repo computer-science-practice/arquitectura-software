@@ -1,0 +1,61 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- puntuar-un-riesgo
+- buscar-riesgos-en-equipo
+enunciado:
+  es: 'Una farmacia con venta por internet tiene tres riesgos: pierde los datos de las recetas (impacto
+    3, probabilidad 1), la web va lenta los lunes (impacto 2, probabilidad 3) y los correos llegan con
+    faltas (impacto 1, probabilidad 3). Hay dinero para tratar dos. Decide cuáles y defiéndelo.'
+  en: 'A pharmacy selling online has three risks: losing prescription data (impact 3, likelihood 1), the
+    website is slow on Mondays (impact 2, likelihood 3) and emails go out with spelling mistakes (impact
+    1, likelihood 3). There is money for two. Decide which and defend it.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 70
+  max: 140
+criterios:
+- es: 'Calcula los tres números: 3, 6 y 3'
+  en: 'It works out the three numbers: 3, 6 and 3'
+- es: Elige la web lenta por ser la más alta
+  en: It chooses the slow website for being the highest
+- es: Explica por qué, entre los dos empatados, elige uno
+  en: It explains why it chooses one of the two that tie
+- es: Dice qué se hace para reducir cada uno
+  en: It says what is done to reduce each
+ejemplo:
+  es: 'Los números son 3 para las recetas, 6 para la web lenta y 3 para los correos.
+
+
+    Empezaría por la web: es el más alto y pasa todas las semanas. Mediría qué tarda los lunes y ampliaría
+    esa parte.
+
+
+    El segundo sería perder las recetas, aunque empate con los correos. Una falta de ortografía molesta
+    y se corrige. Perder las recetas quizá no pase nunca, pero si pasa no tiene arreglo, y hay personas
+    que dependen de ellas. Haría una copia diaria en otro sitio y probaría una vez al mes que se puede
+    recuperar.
+
+
+    Los correos los dejaría para después: basta con que alguien repase los textos.'
+  en: 'The numbers are 3 for prescriptions, 6 for the slow website and 3 for the emails.
+
+
+    I would start with the website: it is the highest and happens every week. I would measure what is
+    slow on Mondays and enlarge that part.
+
+
+    The second would be losing prescriptions, even though it ties with the emails. A spelling mistake
+    is annoying and can be corrected. Losing prescriptions may never happen, but if it does it cannot
+    be fixed, and there are people who depend on them. I would make a daily copy elsewhere and test once
+    a month that it can be restored.
+
+
+    I would leave the emails for later: it is enough for someone to go over the texts.'
+pistas:
+- es: Dos empatan a 3. ¿Cuál se puede deshacer?
+  en: Two tie at 3. Which one can be undone?
+explicacion:
+  es: El número da el orden general; en los empates hay que pensar en qué no tiene arreglo.
+  en: The number gives the general order; in ties you must think about what cannot be fixed.

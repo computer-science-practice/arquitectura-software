@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- estado-de-una-decision
+- el-porque
+enunciado:
+  es: 'Hace un año, el registro 3 decía "guardar las sesiones en memoria, porque hay un solo servidor".
+    Alguien lo reescribió: "guardarlas en la base de datos". Hoy hay quien propone volver a la memoria.
+    ¿Qué daño ha hecho reescribirlo?'
+  en: 'A year ago, record 3 said "keep sessions in memory, because there is a single server". Someone
+    rewrote it: "keep them in the database". Today someone proposes going back to memory. What harm did
+    rewriting do?'
+opciones:
+- texto:
+    es: 'Ninguno: el registro dice lo que se hace ahora'
+    en: 'None: the record says what is done now'
+  porque:
+    es: Se repetirá la discusión entera.
+    en: The whole argument will be repeated.
+- texto:
+    es: No se ve que ya se probó ni qué dato cambió
+    en: It does not show that it was tried or which fact changed
+  correcta: true
+  porque:
+    es: Que hoy hay varios servidores no consta.
+    en: That there are several servers today is not recorded.
+- texto:
+    es: Que la base de datos no sirve para las sesiones
+    en: That the database is no good for sessions
+  porque:
+    es: Sí sirve.
+    en: It is.
+- texto:
+    es: Que el registro 3 ya no puede estar aceptado
+    en: That record 3 can no longer be accepted
+  porque:
+    es: El estado no es el problema.
+    en: The status is not the problem.
+pistas:
+- es: ¿Qué sabría quien propone volver, si estuvieran los dos?
+  en: What would the person proposing it know if both were there?
+explicacion:
+  es: Con el 3 sustituido por otro, la respuesta tardaría un minuto.
+  en: With 3 superseded by another, the answer would take a minute.

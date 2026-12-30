@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- decidir-en-correos
+enunciado:
+  es: La decisión de usar una cola se tomó por correo entre tres personas. Una cuarta programa una llamada
+    directa, porque no lo sabía. ¿Qué lo habría evitado?
+  en: The decision to use a queue was made by email among three people. A fourth programs a direct call,
+    because they did not know. What would have prevented it?
+opciones:
+- texto:
+    es: Tener todas las decisiones en un solo sitio
+    en: Having all decisions in a single place
+  correcta: true
+  porque:
+    es: Allí mira quien tenga dudas.
+    en: Anyone in doubt looks there.
+- texto:
+    es: No decidir hasta que estuvieran los cuatro
+    en: Not deciding until all four were there
+  porque:
+    es: Mañana llegará una quinta persona.
+    en: Tomorrow a fifth person will arrive.
+- texto:
+    es: Escribir correos con el asunto en mayúsculas
+    en: Writing emails with the subject in capitals
+  porque:
+    es: Seguiría sin recibirlos.
+    en: They would still not get them.
+- texto:
+    es: Poner en copia a toda la empresa siempre
+    en: Always copying in the whole company
+  porque:
+    es: Se perdería entre cientos de correos.
+    en: It would be lost among hundreds of emails.
+pistas:
+- es: ¿Dónde se mira la decisión si no te llegó el correo?
+  en: Where do you look for the decision if you did not get the email?
+explicacion:
+  es: En el correo se manda el enlace.
+  en: The email carries the link.

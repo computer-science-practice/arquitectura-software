@@ -1,0 +1,114 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- registro-de-decision
+- partes-del-registro
+- motivos-del-negocio
+enunciado:
+  es: Una cadena de cines enseña las películas y vende entradas con el mismo programa. Los viernes, cuando
+    sale un estreno, un millón de personas mira la cartelera y nadie puede comprar. El equipo decide separar
+    la cartelera en otro servicio, con una copia de los datos que se renueva cada cinco minutos. Escribe
+    el registro de decisión.
+  en: A cinema chain shows its films and sells tickets with the same program. On Fridays, when a new film
+    comes out, a million people look at the listings and nobody can buy. The team decides to separate
+    the listings into another service, with a copy of the data refreshed every five minutes. Write the
+    decision record.
+idioma: web
+corrige: razonamiento
+partida:
+  es: '**Título:**
+
+
+    **Estado:**
+
+
+    **Contexto:**
+
+
+    **Decisión:**
+
+
+    **Consecuencias:**
+
+
+    **Cómo se vigila:**'
+  en: '**Title:**
+
+
+    **Status:**
+
+
+    **Context:**
+
+
+    **Decision:**
+
+
+    **Consequences:**
+
+
+    **How it is checked:**'
+extension:
+  min: 90
+  max: 180
+criterios:
+- es: Tiene título, estado, contexto, decisión y consecuencias
+  en: It has a title, status, context, decision and consequences
+- es: El contexto explica el problema de los viernes
+  en: The context explains the Friday problem
+- es: La decisión lleva una razón del negocio
+  en: The decision carries a business reason
+- es: Las consecuencias incluyen los datos de hasta cinco minutos antes
+  en: The consequences include data being up to five minutes old
+- es: Dice cómo se vigilará
+  en: It says how it will be checked
+ejemplo:
+  es: '**Título:** 6. La cartelera va en un servicio aparte
+
+
+    **Estado:** aceptada.
+
+
+    **Contexto:** los viernes de estreno, un millón de personas mira la cartelera. Como va en el mismo
+    programa que la venta, nadie puede comprar. También pensamos en ampliar todo el programa, pero sale
+    más caro.
+
+
+    **Decisión:** pondremos la cartelera en otro servicio, con su copia de los datos, renovada cada cinco
+    minutos. Los viernes son el día de más ventas, y ahora las perdemos.
+
+
+    **Consecuencias:** se podrá comprar aunque la cartelera esté llena, y ampliar solo la cartelera. A
+    cambio, un cambio de horario tardará hasta cinco minutos en verse, y habrá dos servicios que cuidar.
+
+
+    **Cómo se vigila:** cada semana se simula un viernes en la cartelera y se comprueba que la compra
+    siga tardando menos de dos segundos.'
+  en: '**Title:** 6. Listings go in a separate service
+
+
+    **Status:** accepted.
+
+
+    **Context:** on Fridays with a new film, a million people look at the listings. As they are in the
+    same program as sales, nobody can buy. We also considered enlarging the whole program, but it is more
+    expensive.
+
+
+    **Decision:** we will put the listings in another service, with its own copy of the data, refreshed
+    every five minutes. Fridays are the day with most sales, and we are losing them now.
+
+
+    **Consequences:** people will be able to buy even if the listings are full, and only the listings
+    will be enlarged. In exchange, a timetable change will take up to five minutes to show, and there
+    will be two services to look after.
+
+
+    **How it is checked:** every week a Friday is simulated on the listings and buying is checked to still
+    take under two seconds.'
+pistas:
+- es: Usa las partes en orden y no escondas lo malo.
+  en: Use the parts in order and do not hide the bad side.
+explicacion:
+  es: Dentro de un año, esto evitará que alguien vuelva a juntarlo todo "para simplificar".
+  en: In a year, this will stop someone from joining everything again "to simplify".

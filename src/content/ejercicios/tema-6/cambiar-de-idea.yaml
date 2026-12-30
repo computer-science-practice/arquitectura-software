@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- estado-de-una-decision
+enunciado:
+  es: El registro 4 dice "un solo programa". Hoy se decide separar los pagos. ¿Qué se hace con el registro
+    4?
+  en: Record 4 says "a single program". Today it is decided to separate payments. What happens to record
+    4?
+opciones:
+- texto:
+    es: Se deja y se marca como sustituido por el nuevo
+    en: It is kept and marked as superseded by the new one
+  correcta: true
+  porque:
+    es: Se conserva por qué se decidió entonces.
+    en: Why it was decided then is preserved.
+- texto:
+    es: Se corrige el texto, para que diga lo de ahora
+    en: Its text is corrected, to say what holds now
+  porque:
+    es: Parecería que siempre fue así.
+    en: It would look as if it had always been so.
+- texto:
+    es: Se borra, para que nadie lo lea por error
+    en: It is deleted, so that nobody reads it by mistake
+  porque:
+    es: Se perdería la historia.
+    en: The history would be lost.
+- texto:
+    es: Se queda como aceptado, junto con el nuevo
+    en: It stays accepted, along with the new one
+  porque:
+    es: Habría dos que se contradicen.
+    en: There would be two contradicting each other.
+pistas:
+- es: ¿Y si dentro de un año alguien pregunta por la idea antigua?
+  en: What if someone asks about the old idea in a year?
+explicacion:
+  es: Un registro aceptado no se reescribe.
+  en: An accepted record is not rewritten.

@@ -1,0 +1,66 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- partes-del-registro
+- registro-de-decision
+enunciado:
+  es: ¿Qué falla en cada registro?
+  en: What is wrong with each record?
+grupos:
+- id: por
+  nombre:
+    es: Falta el porqué
+    en: The why is missing
+- id: mal
+  nombre:
+    es: Falta lo que se pierde
+    en: What is lost is missing
+- id: var
+  nombre:
+    es: Mezcla varias decisiones
+    en: It mixes several decisions
+elementos:
+- texto:
+    es: '"Usaremos Kotlin. Habrá que formar a la gente."'
+    en: '"We will use Kotlin. People will have to be trained."'
+  grupo: por
+  porque:
+    es: No dice por qué.
+    en: It does not say why.
+- texto:
+    es: '"Copiaremos los datos cada hora, porque hubo una avería. Todo irá mejor y sin ningún coste."'
+    en: '"We will copy the data every hour, because there was a breakdown. Everything will be better at
+      no cost."'
+  grupo: mal
+  porque:
+    es: Copiar ocupa y tarda.
+    en: Copying takes space and time.
+- texto:
+    es: '"Cambiaremos de base de datos, de servidor de correo y de forma de publicar, por precio. Se perderán
+      horas."'
+    en: '"We will change database, email server and way of releasing, because of price. Hours will be
+      lost."'
+  grupo: var
+  porque:
+    es: Son tres decisiones.
+    en: That is three decisions.
+- texto:
+    es: '"Usaremos tres servicios. Tardaremos más en publicar y ganaremos independencia."'
+    en: '"We will use three services. Releasing will take longer and we will gain independence."'
+  grupo: por
+  porque:
+    es: Hay consecuencias, pero no motivo.
+    en: There are consequences, but no reason.
+- texto:
+    es: '"Avisaremos por mensajes, porque el correo falla. Solo hay ventajas."'
+    en: '"We will notify by messages, because email fails. There are only advantages."'
+  grupo: mal
+  porque:
+    es: Hay una cola que cuidar.
+    en: There is a queue to look after.
+pistas:
+- es: 'Busca: una decisión, un motivo y un precio.'
+  en: 'Look for: one decision, one reason and one price.'
+explicacion:
+  es: Una decisión por registro, con su motivo y su precio.
+  en: One decision per record, with its reason and its price.

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- estado-de-una-decision
+enunciado:
+  es: 'Registros: 2 "un solo programa" (sustituida por 9), 9 "tres servicios" (sustituida por 15), 15
+    "un programa con módulos" (aceptada). Llega alguien y dice: "Hay que volver al 2: tenían razón". ¿Qué
+    le contestas?'
+  en: 'Records: 2 "a single program" (superseded by 9), 9 "three services" (superseded by 15), 15 "one
+    program with modules" (accepted). Someone arrives and says: "We must go back to 2: they were right".
+    What do you answer?'
+opciones:
+- texto:
+    es: Que hay que marcar otra vez el 2 como aceptado
+    en: That 2 must be marked as accepted again
+  porque:
+    es: Haría falta un registro nuevo.
+    en: A new record would be needed.
+- texto:
+    es: Que el 2 y el 15 son iguales, y sobra uno
+    en: That 2 and 15 are the same, and one is unnecessary
+  porque:
+    es: Los motivos y la forma son otros.
+    en: The reasons and the form are different.
+- texto:
+    es: Que el 9 fue un error y conviene borrarlo
+    en: That 9 was a mistake and is best deleted
+  porque:
+    es: Es lo que explica el 15.
+    en: It is what explains 15.
+- texto:
+    es: 'Que el 15 no es el 2: hay que leer qué cambió'
+    en: 'That 15 is not 2: you must read what changed'
+  correcta: true
+  porque:
+    es: El 15 añade los módulos, por lo aprendido.
+    en: 15 adds modules, because of what was learned.
+pistas:
+- es: Lee los títulos con cuidado.
+  en: Read the titles carefully.
+explicacion:
+  es: La cadena de registros cuenta qué se aprendió en cada paso.
+  en: The chain of records tells what was learned at each step.

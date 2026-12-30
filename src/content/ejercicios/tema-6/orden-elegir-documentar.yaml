@@ -1,0 +1,26 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- registro-de-decision
+- buscar-riesgos-en-equipo
+- funcion-de-aptitud
+enunciado:
+  es: Un equipo encuentra un riesgo alto y lo reduce cambiando la arquitectura. Ordena.
+  en: A team finds a high risk and reduces it by changing the architecture. Put it in order.
+pasos:
+- es: Buscar riesgos sobre el dibujo actual
+  en: Look for risks on the current drawing
+- es: Comparar maneras de reducir el más alto, con su precio
+  en: Compare ways of reducing the highest, with their price
+- es: Elegir una y escribir el registro
+  en: Choose one and write the record
+- es: Hacer el cambio y ponerle una comprobación automática
+  en: Make the change and give it an automatic check
+- es: Poner al día el dibujo y puntuar otra vez
+  en: Update the drawing and score again
+pistas:
+- es: Se decide antes de cambiar.
+  en: You decide before changing.
+explicacion:
+  es: Dibujo, riesgos y registros se alimentan unos a otros.
+  en: Drawing, risks and records feed each other.

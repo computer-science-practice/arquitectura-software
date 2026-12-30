@@ -1,0 +1,69 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- puntuar-un-riesgo
+enunciado:
+  es: ¿Es bajo, medio o alto?
+  en: Is it low, medium or high?
+grupos:
+- id: baj
+  nombre:
+    es: Bajo
+    en: Low
+- id: med
+  nombre:
+    es: Medio
+    en: Medium
+- id: alt
+  nombre:
+    es: Alto
+    en: High
+elementos:
+- texto:
+    es: Impacto 3, probabilidad 3
+    en: Impact 3, likelihood 3
+  grupo: alt
+  porque:
+    es: '9.'
+    en: '9.'
+- texto:
+    es: Impacto 1, probabilidad 1
+    en: Impact 1, likelihood 1
+  grupo: baj
+  porque:
+    es: '1.'
+    en: '1.'
+- texto:
+    es: Impacto 1, probabilidad 2
+    en: Impact 1, likelihood 2
+  grupo: baj
+  porque:
+    es: '2.'
+    en: '2.'
+- texto:
+    es: Impacto 2, probabilidad 2
+    en: Impact 2, likelihood 2
+  grupo: med
+  porque:
+    es: '4.'
+    en: '4.'
+- texto:
+    es: Impacto 3, probabilidad 1
+    en: Impact 3, likelihood 1
+  grupo: med
+  porque:
+    es: '3.'
+    en: '3.'
+- texto:
+    es: Impacto 2, probabilidad 3
+    en: Impact 2, likelihood 3
+  grupo: alt
+  porque:
+    es: '6.'
+    en: '6.'
+pistas:
+- es: 1-2 bajo, 3-4 medio, 6-9 alto.
+  en: 1-2 low, 3-4 medium, 6-9 high.
+explicacion:
+  es: El 5, el 7 y el 8 no pueden salir.
+  en: 5, 7 and 8 cannot come out.

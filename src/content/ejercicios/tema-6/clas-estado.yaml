@@ -1,0 +1,62 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- estado-de-una-decision
+enunciado:
+  es: ¿En qué estado está cada registro?
+  en: What status does each record have?
+grupos:
+- id: pro
+  nombre:
+    es: Propuesta
+    en: Proposed
+- id: ace
+  nombre:
+    es: Aceptada
+    en: Accepted
+- id: sus
+  nombre:
+    es: Sustituida
+    en: Superseded
+elementos:
+- texto:
+    es: El registro 12 dice que ya no se hace así
+    en: Record 12 says it is no longer done this way
+  grupo: sus
+  porque:
+    es: Otro ocupa su lugar.
+    en: Another takes its place.
+- texto:
+    es: Falta que lo mire la responsable de seguridad
+    en: The security manager still has to look at it
+  grupo: pro
+  porque:
+    es: Aún no se ha aprobado.
+    en: It is not approved yet.
+- texto:
+    es: Se conserva solo para saber qué se pensaba antes
+    en: It is kept only to know what was thought before
+  grupo: sus
+  porque:
+    es: Ya no manda.
+    en: It is no longer in charge.
+- texto:
+    es: El equipo ya trabaja así desde enero
+    en: The team has worked this way since January
+  grupo: ace
+  porque:
+    es: Está en vigor.
+    en: It is in force.
+- texto:
+    es: Cuesta más de lo permitido y se ha pedido opinión
+    en: It costs more than allowed and an opinion has been requested
+  grupo: pro
+  porque:
+    es: Espera respuesta.
+    en: It awaits an answer.
+pistas:
+- es: ¿Aún no manda, manda o ya no manda?
+  en: Is it not yet, now or no longer in charge?
+explicacion:
+  es: El cambio de estado lleva un enlace al registro nuevo.
+  en: The change of status carries a link to the new record.

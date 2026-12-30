@@ -1,0 +1,62 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- modelo-c4
+enunciado:
+  es: ¿Con qué dibujo de C4 se contesta mejor cada pregunta?
+  en: Which C4 drawing answers each question best?
+grupos:
+- id: ctx
+  nombre:
+    es: Contexto
+    en: Context
+- id: con
+  nombre:
+    es: Contenedores
+    en: Containers
+- id: com
+  nombre:
+    es: Componentes
+    en: Components
+elementos:
+- texto:
+    es: ¿Quién se queda sin servicio si apagamos todo un día?
+    en: Who is left without service if we switch everything off for a day?
+  grupo: ctx
+  porque:
+    es: Se ven los usuarios.
+    en: Users are shown.
+- texto:
+    es: ¿Se puede cambiar el cálculo del IVA sin tocar el envío de facturas?
+    en: Can the VAT calculation be changed without touching the sending of invoices?
+  grupo: com
+  porque:
+    es: Son piezas de un mismo programa.
+    en: They are pieces of one program.
+- texto:
+    es: ¿Hay dos programas escribiendo en la misma base de datos?
+    en: Are two programs writing to the same database?
+  grupo: con
+  porque:
+    es: Se ven programas y bases de datos.
+    en: Programs and databases are shown.
+- texto:
+    es: Si el banco cambia de sistema, ¿nos afecta?
+    en: If the bank changes system, does it affect us?
+  grupo: ctx
+  porque:
+    es: Es un sistema de fuera.
+    en: It is an outside system.
+- texto:
+    es: ¿Qué se para si se cae la cola de mensajes?
+    en: What stops if the message queue goes down?
+  grupo: con
+  porque:
+    es: La cola es un contenedor.
+    en: The queue is a container.
+pistas:
+- es: ¿La pregunta mira fuera, entre programas o dentro de uno?
+  en: Does the question look outside, between programs or inside one?
+explicacion:
+  es: Llevar el dibujo equivocado alarga la reunión.
+  en: Bringing the wrong drawing makes the meeting longer.

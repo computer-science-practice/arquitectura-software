@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- decidir-en-correos
+- registro-de-decision
+enunciado:
+  es: 'Hay un sitio con registros. El 14 dice "mensajes en JSON". Un correo posterior de la arquitecta
+    dice: "mejor en binario desde hoy". La mitad de los servicios cambia. ¿Cuál es el fallo de fondo?'
+  en: 'There is a place with records. Number 14 says "messages in JSON". A later email from the architect
+    says: "better in binary from today". Half of the services change. What is the root mistake?'
+opciones:
+- texto:
+    es: El formato binario es peor que JSON para mensajes
+    en: The binary format is worse than JSON for messages
+  porque:
+    es: Puede ser bueno; el fallo es otro.
+    en: It may be good; the mistake is another.
+- texto:
+    es: El registro 14 no debería haberse escrito nunca
+    en: Record 14 should never have been written
+  porque:
+    es: Era correcto entonces.
+    en: It was right at the time.
+- texto:
+    es: La decisión nueva no está donde se buscan todas
+    en: The new decision is not where all are looked up
+  correcta: true
+  porque:
+    es: Hay dos verdades a la vez.
+    en: There are two truths at once.
+- texto:
+    es: La mitad de los equipos no lee bien su correo
+    en: Half of the teams do not read their email properly
+  porque:
+    es: No deberían depender de eso.
+    en: They should not depend on that.
+pistas:
+- es: ¿Dónde mirará quien empiece mañana?
+  en: Where will someone starting tomorrow look?
+explicacion:
+  es: Tocaba un registro nuevo que sustituyera al 14, y el correo con el enlace.
+  en: A new record superseding 14 was needed, and the email with the link.

@@ -1,0 +1,69 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- decidir-tarde-por-miedo
+- discutir-lo-mismo
+- decidir-en-correos
+- reglas-de-un-dibujo
+enunciado:
+  es: Un proyecto tiene problemas. ¿Qué remedio va a la causa?
+  en: A project has problems. Which remedy goes to the cause?
+grupos:
+- id: lim
+  nombre:
+    es: Poner fecha a la decisión
+    en: Set a date for the decision
+- id: por
+  nombre:
+    es: Escribir el porqué
+    en: Write down the why
+- id: sit
+  nombre:
+    es: Tener un solo sitio
+    en: Have a single place
+- id: dib
+  nombre:
+    es: Mejorar el dibujo
+    en: Improve the drawing
+elementos:
+- texto:
+    es: Dos equipos citan decisiones que se contradicen, cada una de un chat distinto
+    en: Two teams quote contradictory decisions, each from a different chat
+  grupo: sit
+  porque:
+    es: No hay una lista común.
+    en: There is no shared list.
+- texto:
+    es: Cada persona nueva propone lo que ya se descartó
+    en: Every new person proposes what was already ruled out
+  grupo: por
+  porque:
+    es: No ven el motivo.
+    en: They do not see the reason.
+- texto:
+    es: Llevan ocho semanas comparando dos opciones casi iguales
+    en: They have spent eight weeks comparing two almost equal options
+  grupo: lim
+  porque:
+    es: Falta un final.
+    en: An end is missing.
+- texto:
+    es: La dirección cree que la cola es otra empresa
+    en: Management thinks the queue is another company
+  grupo: dib
+  porque:
+    es: El dibujo no distingue dentro y fuera.
+    en: The drawing does not tell inside from outside.
+- texto:
+    es: Se cambió la cola y, a los seis meses, se quiere volver, sin saber qué fallaba
+    en: The queue was changed and, six months later, they want to go back, without knowing what was wrong
+  grupo: por
+  porque:
+    es: Se olvidó la razón.
+    en: The reason was forgotten.
+pistas:
+- es: ¿No se decide, se olvida, no se encuentra o no se entiende?
+  en: Is it not decided, forgotten, not found or not understood?
+explicacion:
+  es: Cada síntoma tiene su remedio.
+  en: Each symptom has its remedy.

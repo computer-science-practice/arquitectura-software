@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- registro-de-decision
+enunciado:
+  es: ¿Qué es un registro de decisión (ADR)?
+  en: What is a decision record (ADR)?
+opciones:
+- texto:
+    es: El acta de una reunión, con lo que dijo cada persona
+    en: The minutes of a meeting, with what each person said
+  porque:
+    es: No importa quién habló, sino qué se decidió.
+    en: What matters is what was decided, not who spoke.
+- texto:
+    es: El manual que explica cómo se usa el programa
+    en: The manual that explains how to use the program
+  porque:
+    es: Es para el equipo, no para los usuarios.
+    en: It is for the team, not for users.
+- texto:
+    es: Una lista de todas las tareas pendientes del equipo
+    en: A list of all the team's pending tasks
+  porque:
+    es: Eso es para organizar el trabajo.
+    en: That is for organising work.
+- texto:
+    es: Un texto corto con una decisión y su porqué
+    en: A short text explaining one decision and its why
+  correcta: true
+  porque:
+    es: Una decisión, una o dos páginas.
+    en: One decision, one or two pages.
+pistas:
+- es: ¿Qué le hace falta a quien llega dentro de un año?
+  en: What does someone arriving in a year need?
+explicacion:
+  es: Se numeran y se guardan juntos.
+  en: They are numbered and kept together.

@@ -1,0 +1,24 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- puntuar-un-riesgo
+enunciado:
+  es: Ordena los riesgos, del **más alto** al más bajo. (I = impacto, P = probabilidad)
+  en: Put the risks in order, from **highest** to lowest. (I = impact, L = likelihood)
+pasos:
+- es: 'La web se cae los sábados: I 3, P 3'
+  en: 'The website goes down on Saturdays: I 3, L 3'
+- es: 'Se pierden pedidos al cambiar de turno: I 3, P 2'
+  en: 'Orders are lost at shift changes: I 3, L 2'
+- es: 'Un informe sale con retraso: I 2, P 2'
+  en: 'A report comes out late: I 2, L 2'
+- es: 'Se incendia el edificio: I 3, P 1'
+  en: 'The building catches fire: I 3, L 1'
+- es: 'Falla el logotipo del correo: I 1, P 2'
+  en: 'The email logo breaks: I 1, L 2'
+pistas:
+- es: Multiplica cada par.
+  en: Multiply each pair.
+explicacion:
+  es: 9, 6, 4, 3 y 2.
+  en: 9, 6, 4, 3 and 2.

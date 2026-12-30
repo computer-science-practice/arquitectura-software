@@ -1,0 +1,26 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- partes-del-registro
+enunciado:
+  es: Ordena estos trozos para que formen un registro completo, con el orden visto.
+  en: Put these pieces in order so that they form a complete record, in the order seen.
+pasos:
+- es: 12. Los pedidos grandes se preparan de noche
+  en: 12. Large orders are prepared at night
+- es: Aceptada
+  en: Accepted
+- es: De día, preparar un pedido grande frena a los demás; se pensó también en comprar otra máquina
+  en: By day, preparing a large order slows the others; buying another machine was also considered
+- es: Los de más de cien artículos esperarán a las once de la noche, porque son pocos y no tienen prisa
+  en: Those over a hundred items will wait until eleven at night, because they are few and not urgent
+- es: De día irá más rápido; a cambio, un pedido grande saldrá un día más tarde
+  en: By day it will be faster; in exchange, a large order will leave a day later
+- es: Un aviso salta si de día se prepara uno de más de cien
+  en: An alert goes off if one of more than a hundred is prepared by day
+pistas:
+- es: Título, estado, contexto, decisión, consecuencias, vigilancia.
+  en: Title, status, context, decision, consequences, checking.
+explicacion:
+  es: Seis trozos y menos de una página.
+  en: Six pieces and less than a page.

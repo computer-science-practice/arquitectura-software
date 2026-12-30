@@ -1,0 +1,41 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- partes-del-registro
+- compromiso
+enunciado:
+  es: Un equipo ha decidido enviar los correos por la noche, todos juntos, en vez de uno a uno al momento.
+    El motivo es que de día frenan las ventas. Escribe la parte de **consecuencias** del registro.
+  en: A team has decided to send emails at night, all together, instead of one by one at once. The reason
+    is that by day they slow sales down. Write the **consequences** part of the record.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 40
+  max: 90
+criterios:
+- es: Dice al menos una cosa que se gana
+  en: It states at least one thing gained
+- es: Dice al menos dos cosas que se pierden o hay que cuidar
+  en: It states at least two things lost or to be looked after
+- es: Son consecuencias de esta decisión, no generales
+  en: They are consequences of this decision, not general ones
+ejemplo:
+  es: 'De día, las ventas dejarán de frenarse por culpa de los correos.
+
+
+    A cambio, quien compre por la mañana no recibirá el correo hasta la noche, y habrá quien llame para
+    preguntar. Si el envío nocturno falla, no se entera nadie hasta el día siguiente, así que hará falta
+    un aviso. Los correos urgentes, como cambiar la contraseña, tendrán que seguir saliendo al momento.'
+  en: 'By day, sales will no longer be slowed down by emails.
+
+
+    In exchange, anyone buying in the morning will not get the email until night, and some will call to
+    ask. If the nightly sending fails, nobody finds out until the next day, so an alert will be needed.
+    Urgent emails, such as changing a password, will still have to go out at once.'
+pistas:
+- es: Ponte en el lugar de quien compra y de quien cuida el sistema.
+  en: Put yourself in the place of the buyer and of whoever looks after the system.
+explicacion:
+  es: Si solo has escrito ventajas, vuelve a mirar qué pasa con quien compra a las nueve de la mañana.
+  en: If you only wrote advantages, look again at what happens to someone buying at nine in the morning.

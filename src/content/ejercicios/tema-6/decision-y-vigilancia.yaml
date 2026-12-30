@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- partes-del-registro
+- funcion-de-aptitud
+- cuando-se-comprueba
+enunciado:
+  es: 'Registro: "Ningún servicio leerá la base de datos de otro, para poder publicarlos por separado".
+    ¿Qué escribirías en "Cómo se vigila"?'
+  en: 'Record: "No service will read another''s database, so that they can be released separately". What
+    would you write under "How it is checked"?'
+opciones:
+- texto:
+    es: Cada equipo promete no hacerlo y lo firma en el registro
+    en: Each team promises not to do it and signs the record
+  porque:
+    es: No avisa cuando pasa.
+    en: It gives no warning when it happens.
+- texto:
+    es: El usuario de cada servicio solo ve sus tablas
+    en: Each service logs in with a user that sees only its own tables
+  correcta: true
+  porque:
+    es: Un atajo falla en el acto, sin que nadie mire.
+    en: A shortcut fails on the spot, without anyone looking.
+- texto:
+    es: Se mide cada noche cuánto tarda la compra más lenta
+    en: Every night the slowest purchase is timed
+  porque:
+    es: El tiempo no dice quién lee qué.
+    en: Time does not say who reads what.
+- texto:
+    es: Se repasa todo el código a mano al acabar el año
+    en: All the code is reviewed by hand at the end of the year
+  porque:
+    es: Un año tarde.
+    en: A year late.
+pistas:
+- es: ¿Qué impide el atajo o lo descubre ese mismo día?
+  en: What prevents the shortcut or finds it that same day?
+explicacion:
+  es: La mejor vigilancia es la que hace imposible el fallo.
+  en: The best check is one that makes the failure impossible.

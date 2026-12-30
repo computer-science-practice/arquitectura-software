@@ -1,0 +1,60 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- hasta-donde-decide
+enunciado:
+  es: Un equipo puede decidir solo si cuesta menos de 500 €, no afecta a otros equipos y no toca la seguridad.
+    ¿Puede?
+  en: A team can decide alone if it costs under 500 €, does not affect other teams and does not touch
+    security. Can it?
+grupos:
+- id: si
+  nombre:
+    es: Decide solo
+    en: Decides alone
+- id: 'no'
+  nombre:
+    es: Tiene que preguntar
+    en: Has to ask
+elementos:
+- texto:
+    es: Cambiar cómo se guardan las contraseñas
+    en: Changing how passwords are stored
+  grupo: 'no'
+  porque:
+    es: Toca la seguridad.
+    en: It touches security.
+- texto:
+    es: Usar una biblioteca gratuita, sin fallos conocidos, en su programa
+    en: Using a free library, with no known flaws, in its own program
+  grupo: si
+  porque:
+    es: Cumple las tres.
+    en: It meets all three.
+- texto:
+    es: Cambiar un mensaje que leen otros dos equipos
+    en: Changing a message that two other teams read
+  grupo: 'no'
+  porque:
+    es: Afecta a otros.
+    en: It affects others.
+- texto:
+    es: Partir en dos una clase suya
+    en: Splitting one of its classes in two
+  grupo: si
+  porque:
+    es: Queda dentro del equipo.
+    en: It stays inside the team.
+- texto:
+    es: Contratar un servicio de 900 € al año
+    en: Hiring a service for 900 € a year
+  grupo: 'no'
+  porque:
+    es: Pasa del límite.
+    en: It exceeds the limit.
+pistas:
+- es: Basta con que falle una de las tres.
+  en: It is enough for one of the three to fail.
+explicacion:
+  es: Acordarlo antes ahorra muchas esperas.
+  en: Agreeing it beforehand saves a lot of waiting.

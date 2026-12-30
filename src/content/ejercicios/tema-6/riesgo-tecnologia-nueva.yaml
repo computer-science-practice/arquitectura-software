@@ -1,0 +1,20 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- puntuar-un-riesgo
+enunciado:
+  es: 'Un equipo quiere usar una base de datos que nadie ha probado. Si fallase, se notaría bastante,
+    pero no pararía el trabajo: impacto 2. ¿Qué riesgo se le pone?'
+  en: 'A team wants to use a database nobody has tried. If it failed it would be quite noticeable, but
+    would not stop work: impact 2. What risk is it given?'
+respuestas:
+  es:
+  - '6'
+  en:
+  - '6'
+pistas:
+- es: Si nadie la conoce, ¿qué probabilidad se pone?
+  en: If nobody knows it, which likelihood is given?
+explicacion:
+  es: 'Lo desconocido lleva un 3: 2 · 3 = 6, alto. Una prueba pequeña lo puede bajar.'
+  en: 'The unknown gets a 3: 2 · 3 = 6, high. A small trial can lower it.'

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- decidir-tarde-por-miedo
+- ultimo-momento-razonable
+enunciado:
+  es: Hay que elegir entre dos colas de mensajes. Las dos sirven. El equipo lleva dos semanas parado esperando
+    la decisión. ¿Qué haces?
+  en: You must choose between two message queues. Both will do. The team has been stuck for two weeks
+    waiting for the decision. What do you do?
+opciones:
+- texto:
+    es: Pedir un tercer informe que las compare mejor
+    en: Ask for a third report that compares them better
+  porque:
+    es: Más espera, y las dos sirven.
+    en: More waiting, and both will do.
+- texto:
+    es: Usar las dos, y así no hay que elegir ninguna
+    en: Use both, so there is no need to choose
+  porque:
+    es: Doble trabajo por no decidir.
+    en: Twice the work for not deciding.
+- texto:
+    es: Esperar al último momento, como dice la norma
+    en: Wait for the last moment, as the rule says
+  porque:
+    es: El momento razonable ya ha pasado.
+    en: The responsible moment has already passed.
+- texto:
+    es: Elegir hoy con el equipo y apuntar el porqué
+    en: Choose today with the team and write down the why
+  correcta: true
+  porque:
+    es: Esperar ya cuesta más que equivocarse.
+    en: Waiting already costs more than being wrong.
+pistas:
+- es: ¿Qué cuesta cada semana de espera?
+  en: What does each week of waiting cost?
+explicacion:
+  es: Si luego no va bien, se sustituye el registro.
+  en: If it does not go well later, the record is superseded.

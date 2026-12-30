@@ -1,0 +1,79 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- puntuar-un-riesgo
+- quantum-de-arquitectura
+- compromiso
+enunciado:
+  es: 'Un hospital tiene dos programas: Quirófanos, que reserva salas, y Vestuario, que pide uniformes.
+    Los dos guardan sus datos en la única base de datos que hay. Para confirmar una operación, Quirófanos
+    llama al laboratorio, que es de otra empresa, y espera su respuesta. Elige los **dos** riesgos más
+    importantes, puntúalos y propón cómo reducirlos.'
+  en: 'A hospital has two programs: Theatres, which books rooms, and Clothing, which orders uniforms.
+    Both store their data in the only database there is. To confirm an operation, Theatres calls the laboratory,
+    which belongs to another company, and waits for its answer. Choose the **two** most important risks,
+    score them and propose how to reduce them.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 110
+  max: 210
+criterios:
+- es: Ve que los dos programas comparten la única base de datos
+  en: It sees that both programs share the only database
+- es: Ve que Quirófanos espera a otra empresa
+  en: It sees that Theatres waits for another company
+- es: Puntúa cada riesgo con impacto y probabilidad, y lo explica
+  en: It scores each risk with impact and likelihood, and explains it
+- es: Propone una mejora para cada uno
+  en: It proposes an improvement for each
+- es: Dice qué cuesta o qué se pierde con las mejoras
+  en: It says what the improvements cost or lose
+ejemplo:
+  es: 'El primer riesgo es la base de datos. Es una sola y la comparten Quirófanos y Vestuario. Si cae,
+    no se pueden reservar salas; y un informe pesado de uniformes puede frenarlas. Impacto 3, porque afecta
+    a operaciones. Probabilidad 2, porque la usan dos programas muy distintos. Total, 6.
+
+
+    Lo reduciría dando a Vestuario su propia base de datos y poniendo una copia de la de Quirófanos en
+    otro edificio. Se paga con dos bases de datos que cuidar y con una copia que hay que probar.
+
+
+    El segundo es el laboratorio. Es otra empresa y Quirófanos espera su respuesta. Impacto 3: sin análisis
+    no se confirma una operación. Probabilidad 2, porque no controlamos cuándo falla. Total, 6.
+
+
+    Aquí dejaría de esperar: Quirófanos enviaría la petición como mensaje, reservaría la sala como "pendiente
+    de análisis" y la confirmaría al llegar la respuesta. Se pierde sencillez, y el personal tiene que
+    entender ese estado nuevo.
+
+
+    Empezaría por la base de datos, porque depende solo de nosotros.'
+  en: 'The first risk is the database. There is only one, shared by Theatres and Clothing. If it goes
+    down, rooms cannot be booked; and a heavy uniforms report may slow them. Impact 3, because it affects
+    operations. Likelihood 2, because two very different programs use it. Total, 6.
+
+
+    I would reduce it by giving Clothing its own database and putting a copy of the Theatres one in another
+    building. The price is two databases to look after and a copy that has to be tested.
+
+
+    The second is the laboratory. It is another company and Theatres waits for its answer. Impact 3: without
+    tests an operation is not confirmed. Likelihood 2, because we do not control when it fails. Total,
+    6.
+
+
+    Here I would stop waiting: Theatres would send the request as a message, book the room as "awaiting
+    tests" and confirm it when the answer arrives. Simplicity is lost, and staff have to understand that
+    new state.
+
+
+    I would start with the database, because it depends only on us.'
+pistas:
+- es: ¿Qué comparten y a quién esperan?
+  en: What do they share and whom do they wait for?
+explicacion:
+  es: Los números pueden cambiar si los explicas. Lo que tiene que verse es el dato compartido y la espera
+    a otra empresa.
+  en: The numbers may vary if you explain them. What must be seen is the shared data and the wait for
+    another company.

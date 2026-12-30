@@ -1,0 +1,43 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- el-porque
+- discutir-lo-mismo
+enunciado:
+  es: 'Una compañera dice: "Escribir registros es perder el tiempo: todo está en el código". Contéstale
+    con un ejemplo.'
+  en: 'A colleague says: "Writing records is a waste of time: it is all in the code". Answer them with
+    an example.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 40
+  max: 90
+criterios:
+- es: Dice que en el código no está el porqué
+  en: It says that the why is not in the code
+- es: Pone un ejemplo concreto
+  en: It gives a specific example
+- es: Explica qué tiempo se ahorra
+  en: It explains what time is saved
+ejemplo:
+  es: 'El código cuenta cómo funciona, pero no por qué se hizo así. Imagina que vemos una cola entre Ventas
+    y Correo. Parece una complicación y alguien la quita. A la semana, el servicio de correo se cae y
+    dejamos de vender.
+
+
+    La cola estaba justo por eso. Si hubiera un registro de media página, lo sabríamos en un minuto. Escribirlo
+    cuesta media hora; volver a discutirlo, una tarde cada vez.'
+  en: 'The code tells how it works, but not why it was done that way. Imagine we see a queue between Sales
+    and Email. It looks like a complication and someone removes it. A week later, the email service goes
+    down and we stop selling.
+
+
+    The queue was there precisely for that. If there were a half-page record, we would know in a minute.
+    Writing it takes half an hour; arguing about it again, an afternoon each time.'
+pistas:
+- es: ¿Qué se rompería si alguien quitara algo sin saber para qué estaba?
+  en: What would break if someone removed something without knowing what it was for?
+explicacion:
+  es: Vale cualquier ejemplo en que el código se vea y el motivo no.
+  en: Any example works in which the code can be seen and the reason cannot.

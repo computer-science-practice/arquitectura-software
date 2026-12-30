@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- buscar-riesgos-en-equipo
+enunciado:
+  es: ¿Por qué al buscar riesgos cada persona empieza **sola**?
+  en: Why does each person start **alone** when looking for risks?
+opciones:
+- texto:
+    es: Para que cada una arregle sus propios riesgos
+    en: So that each one fixes their own risks
+  porque:
+    es: Se reducen entre todas.
+    en: They are reduced together.
+- texto:
+    es: Para que nadie copie a quien habla primero
+    en: So that nobody copies whoever speaks first
+  correcta: true
+  porque:
+    es: Así salen las diferencias.
+    en: That way the differences come out.
+- texto:
+    es: Para no contarle los riesgos a la dirección
+    en: To avoid telling management about the risks
+  porque:
+    es: Hay que contárselos.
+    en: Management must be told.
+- texto:
+    es: Para acabar antes y no perder una tarde
+    en: To finish sooner and not lose an afternoon
+  porque:
+    es: Luego hay que hablarlo igual.
+    en: It still has to be discussed later.
+pistas:
+- es: ¿Qué pasa si la jefa habla la primera?
+  en: What happens if the boss speaks first?
+explicacion:
+  es: Lo interesante es cuando dos personas no coinciden.
+  en: The interesting part is when two people do not agree.

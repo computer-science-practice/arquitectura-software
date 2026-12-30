@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- partes-del-registro
+- estado-de-una-decision
+enunciado:
+  es: 'Registro 5, aceptado: "Usaremos un solo programa porque somos dos. Lo revisaremos si pasamos de
+    diez personas". Hoy son doce. ¿Qué toca hacer?'
+  en: 'Record 5, accepted: "We will use a single program because there are two of us. We will review it
+    if we exceed ten people". Today there are twelve. What should be done?'
+opciones:
+- texto:
+    es: Cambiar el "diez" por un "veinte" en el registro
+    en: Change "ten" to "twenty" in the record
+  porque:
+    es: Reescribiría la historia.
+    en: That would rewrite history.
+- texto:
+    es: Separar el programa, porque el registro lo ordena
+    en: Separate the program, because the record orders it
+  porque:
+    es: Pide revisar, no cambiar.
+    en: It asks for a review, not a change.
+- texto:
+    es: 'Seguir igual: un registro aceptado no se puede tocar'
+    en: 'Carry on: an accepted record cannot be touched'
+  porque:
+    es: No se reescribe, pero se puede sustituir.
+    en: It is not rewritten, but it can be superseded.
+- texto:
+    es: Revisarla, y escribir otro registro si cambia
+    en: Review the decision and write a new record if it changes
+  correcta: true
+  porque:
+    es: El propio registro dice cuándo mirarlo.
+    en: The record itself says when to look.
+pistas:
+- es: ¿Qué dice exactamente la última frase?
+  en: What exactly does the last sentence say?
+explicacion:
+  es: 'Puede que se siga igual: entonces se apunta por qué.'
+  en: 'It may stay the same: then you write down why.'

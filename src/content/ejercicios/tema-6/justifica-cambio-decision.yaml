@@ -1,0 +1,86 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- estado-de-una-decision
+- el-porque
+- caracteristicas-por-quantum
+enunciado:
+  es: 'El registro 3 de una web de noticias, de hace dos años, dice: "Todo en un solo programa, porque
+    somos tres personas y tenemos dos mil visitas al día". Hoy son quince personas, hay un millón de visitas
+    y, cuando una noticia se hace famosa, los periodistas no pueden publicar. Escribe un registro nuevo
+    que sustituya al 3.'
+  en: 'Record 3 of a news website, from two years ago, says: "Everything in a single program, because
+    there are three of us and we have two thousand visits a day". Today there are fifteen people, a million
+    visits and, when a story goes viral, journalists cannot publish. Write a new record that supersedes
+    3.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 120
+  max: 220
+criterios:
+- es: Dice que sustituye al 3 y por qué entonces era correcto
+  en: It says it supersedes 3 and why it was right then
+- es: Usa los datos que han cambiado
+  en: It uses the facts that have changed
+- es: Separa leer y publicar, y dice cómo se comunican
+  en: It separates reading and publishing, and says how they communicate
+- es: Da una razón del negocio
+  en: It gives a business reason
+- es: Reconoce lo que se pierde
+  en: It admits what is lost
+- es: Dice cómo se vigila
+  en: It says how it is checked
+ejemplo:
+  es: '**Título:** 11. Leer y publicar van en servicios distintos
+
+
+    **Estado:** aceptada. Sustituye a la 3.
+
+
+    **Contexto:** la decisión 3 puso todo en un programa. Era lo correcto: éramos tres y había dos mil
+    visitas al día. Hoy somos quince y hay un millón. Cuando una noticia se hace famosa, las lecturas
+    ocupan todo y los periodistas no pueden publicar. Las dos partes necesitan cosas distintas.
+
+
+    **Decisión:** habrá dos servicios, cada uno con su base de datos. Al publicar una noticia, Redacción
+    dejará un mensaje y Lectura guardará su copia. Un periódico que no puede publicar justo cuando más
+    gente lo mira pierde lectores y anuncios.
+
+
+    **Consecuencias:** se podrá publicar aunque haya un millón de lectores, y ampliar solo Lectura. A
+    cambio, una corrección tardará unos segundos en verse, hay una cola que cuidar y los datos están dos
+    veces. El equipo tendrá que aprender a vigilar dos servicios.
+
+
+    **Cómo se vigila:** cada noche se simula una noticia famosa y se comprueba que se puede publicar en
+    menos de tres segundos. Se revisará si volvemos a ser un equipo pequeño.'
+  en: '**Title:** 11. Reading and publishing go in different services
+
+
+    **Status:** accepted. Supersedes 3.
+
+
+    **Context:** decision 3 put everything in one program. It was right: there were three of us and two
+    thousand visits a day. Today there are fifteen of us and a million visits. When a story goes viral,
+    reading takes up everything and journalists cannot publish. The two parts need different things.
+
+
+    **Decision:** there will be two services, each with its own database. When a story is published, Newsroom
+    will leave a message and Reading will store its copy. A newspaper that cannot publish just when most
+    people are looking loses readers and advertising.
+
+
+    **Consequences:** it will be possible to publish even with a million readers, and to enlarge only
+    Reading. In exchange, a correction will take a few seconds to show, there is a queue to look after
+    and the data is stored twice. The team will have to learn to look after two services.
+
+
+    **How it is checked:** every night a viral story is simulated and publishing is checked to take under
+    three seconds. It will be reviewed if we become a small team again.'
+pistas:
+- es: 'El registro 3 no estaba mal: ¿qué ha cambiado desde entonces?'
+  en: 'Record 3 was not wrong: what has changed since then?'
+explicacion:
+  es: Decir que la decisión antigua era buena con los datos de entonces ayuda a confiar en la nueva.
+  en: Saying that the old decision was good with the facts of its time helps people trust the new one.

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- discutir-lo-mismo
+- motivos-del-negocio
+enunciado:
+  es: '"Separamos los informes en otro servicio para tener menos acoplamiento." La directora financiera
+    no entiende para qué se paga. ¿Qué añades?'
+  en: '"We are separating reports into another service to have less coupling." The finance director does
+    not see what they are paying for. What do you add?'
+opciones:
+- texto:
+    es: '"Es la opción que recomiendan los libros"'
+    en: '"It is the option books recommend"'
+  porque:
+    es: No habla de esta empresa.
+    en: It does not talk about this company.
+- texto:
+    es: '"Lo ha decidido el equipo de arquitectura"'
+    en: '"The architecture team decided it"'
+  porque:
+    es: Dice quién, no por qué.
+    en: It says who, not why.
+- texto:
+    es: '"El acoplamiento entrante del módulo es de 0,8"'
+    en: '"The module''s incoming coupling is 0,8"'
+  porque:
+    es: Es otra razón técnica.
+    en: That is another technical reason.
+- texto:
+    es: '"Hoy, sacar informes frena las ventas dos horas al mes"'
+    en: '"Today, producing reports slows sales for two hours a month"'
+  correcta: true
+  porque:
+    es: Es la razón del negocio.
+    en: That is the business reason.
+pistas:
+- es: ¿Qué le duele a la empresa?
+  en: What hurts the company?
+explicacion:
+  es: Con las dos razones no hay que repetir la discusión.
+  en: With both reasons there is no need to repeat the argument.

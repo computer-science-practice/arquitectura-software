@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- puntuar-un-riesgo
+enunciado:
+  es: 'Dos riesgos valen 3. A: "se pierden todos los historiales médicos" (I 3, P 1). B: "la lista de
+    turnos sale mal ordenada" (I 1, P 3). Solo se puede tratar uno este mes. ¿Cuál y por qué?'
+  en: 'Two risks score 3. A: "all medical records are lost" (I 3, L 1). B: "the shift list comes out badly
+    sorted" (I 1, L 3). Only one can be handled this month. Which and why?'
+opciones:
+- texto:
+    es: 'B: pasa más a menudo, así que suma más'
+    en: 'B: it happens more often, so it adds up'
+  porque:
+    es: Molesta, pero se ordena a mano.
+    en: It is a nuisance, but it can be sorted by hand.
+- texto:
+    es: 'A: si pasa una sola vez, no tiene arreglo'
+    en: 'A: if it happens just once, it cannot be fixed'
+  correcta: true
+  porque:
+    es: El número no distingue lo irreparable.
+    en: The number does not tell what is irreparable.
+- texto:
+    es: 'Ninguno: los dos son medios y pueden esperar'
+    en: 'Neither: both are medium and can wait'
+  porque:
+    es: Hay sitio para tratar uno.
+    en: There is room to handle one.
+- texto:
+    es: 'Cualquiera: con el mismo número son iguales'
+    en: 'Either: with the same number they are the same'
+  porque:
+    es: El número ordena; no lo dice todo.
+    en: The number sorts; it does not say everything.
+pistas:
+- es: ¿Cuál se puede deshacer?
+  en: Which one can be undone?
+explicacion:
+  es: Empatar no es ser igual.
+  en: A tie does not mean being the same.

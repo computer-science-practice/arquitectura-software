@@ -1,0 +1,100 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- puntuar-un-riesgo
+- quantum-de-arquitectura
+- disponibilidad-de-varias-piezas
+enunciado:
+  es: En este sistema, ¿qué impacto tendría que falle cada pieza **durante una hora**, si sin compras
+    se pierde mucho dinero?
+  en: In this system, what impact would each piece failing **for an hour** have, if a lot of money is
+    lost without purchases?
+figura:
+  diagrama:
+    tipo: arquitectura
+    piezas:
+      web:
+        tipo: pantalla
+        nombre: Web|Website
+        en:
+        - 0.0
+        - 0.0
+      com:
+        nombre: Compras|Purchases
+        en:
+        - 1.4
+        - 0.0
+      bd:
+        tipo: base
+        nombre: Datos|Data
+        en:
+        - 1.4
+        - 1.3
+      cola:
+        tipo: cola
+        nombre: Compra hecha|Purchase made
+        en:
+        - 2.9
+        - 0.0
+      pun:
+        nombre: Puntos|Points
+        en:
+        - 2.9
+        - 1.3
+    llamadas:
+    - de: web
+      a: com
+      texto: espera|waits
+    - de: com
+      a: bd
+      texto: espera|waits
+    - de: com
+      a: cola
+      tipo: mensaje
+    - de: cola
+      a: pun
+      tipo: mensaje
+grupos:
+- id: alt
+  nombre:
+    es: '3: no se compra'
+    en: '3: no purchases'
+- id: baj
+  nombre:
+    es: '1: solo se retrasa'
+    en: '1: just a delay'
+elementos:
+- texto:
+    es: Puntos
+    en: Points
+  grupo: baj
+  porque:
+    es: Los mensajes esperan en la cola.
+    en: The messages wait in the queue.
+- texto:
+    es: Compras
+    en: Purchases
+  grupo: alt
+  porque:
+    es: Es la que vende.
+    en: It is the one that sells.
+- texto:
+    es: Datos
+    en: Data
+  grupo: alt
+  porque:
+    es: Compras no puede seguir.
+    en: Purchases cannot carry on.
+- texto:
+    es: Web
+    en: Website
+  grupo: alt
+  porque:
+    es: Nadie puede entrar.
+    en: Nobody can get in.
+pistas:
+- es: ¿Quién espera a quién?
+  en: Who waits for whom?
+explicacion:
+  es: Lo que está detrás de la cola puede parar sin parar la venta.
+  en: What is behind the queue can stop without stopping sales.
