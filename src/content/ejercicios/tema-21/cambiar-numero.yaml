@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- permiso-en-el-servicio
+enunciado:
+  es: En `/recetas/501` ves tu receta médica. Pones `/recetas/502` y ves la de otra persona. Habías iniciado
+    sesión bien. ¿Qué falta?
+  en: At `/prescriptions/501` you see your prescription. You type `/prescriptions/502` and see someone
+    else's. You had logged in properly. What is missing?
+opciones:
+- texto:
+    es: Que el servicio compruebe de quién es
+    en: The service checking whose it is
+  correcta: true
+  porque:
+    es: El token dice quién eres, y nadie lo comparó.
+    en: The token says who you are, and nobody compared it.
+- texto:
+    es: Números más difíciles de adivinar, y nada más
+    en: Harder-to-guess numbers, and nothing else
+  porque:
+    es: Ayudan, pero un enlace compartido lo abriría igual.
+    en: They help, but a shared link would still open it.
+- texto:
+    es: Un token que dure menos
+    en: A shorter-lived token
+  porque:
+    es: Es un token bueno.
+    en: It is a good token.
+- texto:
+    es: Una contraseña más larga
+    en: A longer password
+  porque:
+    es: Entraste con la tuya.
+    en: You used your own.
+pistas:
+- es: Eres tú, pero ¿es tuyo?
+  en: It is you, but is it yours?
+explicacion:
+  es: Es de los fallos más comunes, y se prueba con dos cuentas.
+  en: It is one of the most common flaws, and is tested with two accounts.

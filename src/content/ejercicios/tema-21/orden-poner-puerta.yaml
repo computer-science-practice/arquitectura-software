@@ -1,0 +1,26 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- puerta-de-entrada
+enunciado:
+  es: Hay aplicaciones instaladas que llaman a cada servicio. Ordena cómo se pasa a una puerta, sin romper
+    nada.
+  en: There are installed apps calling each service. Put in order how to move to a gateway without breaking
+    anything.
+pasos:
+- es: Poner la puerta delante, con las mismas direcciones de siempre
+  en: Put the gateway in front, with the usual addresses
+- es: Publicar una aplicación que use solo la puerta
+  en: Release an app that only uses the gateway
+- es: Medir cuántas llamadas llegan aún directas
+  en: Measure how many calls still arrive directly
+- es: Avisar a quienes siguen con la vieja
+  en: Tell those still using the old one
+- es: Cerrar el acceso directo a los servicios
+  en: Close direct access to the services
+pistas:
+- es: Cerrar es lo último.
+  en: Closing comes last.
+explicacion:
+  es: Mientras los servicios estén abiertos, la puerta se puede rodear.
+  en: While the services are open, the gateway can be bypassed.

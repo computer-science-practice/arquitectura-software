@@ -1,0 +1,46 @@
+tipo: test
+dificultad: media
+conceptos:
+- permiso-en-el-servicio
+- autenticar-y-autorizar
+enunciado:
+  es: ¿Quién puede borrar la nota?
+  en: Who can delete the note?
+figura:
+  java:
+    es: "class BorrarNota {\n    boolean puede(Nota nota, Usuario quien) {\n        return nota.autor().equals(quien.id())\n\
+      \            && quien.papel().equals(\"profesor\");\n    }\n}"
+    en: "class DeleteNote {\n    boolean allowed(Note note, User who) {\n        return note.author().equals(who.id())\n\
+      \            && who.role().equals(\"teacher\");\n    }\n}"
+opciones:
+- texto:
+    es: Nadie
+    en: Nobody
+  porque:
+    es: Un profesor con su propia nota.
+    en: A teacher with their own note.
+- texto:
+    es: Quien la escribió, sea quien sea
+    en: Whoever wrote it, whoever they are
+  porque:
+    es: También hay que ser profesor.
+    en: They must be a teacher too.
+- texto:
+    es: Un profesor, y solo si la escribió él
+    en: A teacher, and only if they wrote it
+  correcta: true
+  porque:
+    es: Se piden las dos cosas.
+    en: Both are required.
+- texto:
+    es: Cualquier profesor
+    en: Any teacher
+  porque:
+    es: También hay que ser el autor.
+    en: They must be the author too.
+pistas:
+- es: Fíjate en el `&&`.
+  en: Look at the `&&`.
+explicacion:
+  es: Si se quería "el autor o un profesor", el error está ahí, y solo una prueba lo enseña.
+  en: If "the author or a teacher" was intended, the mistake is there, and only a test reveals it.

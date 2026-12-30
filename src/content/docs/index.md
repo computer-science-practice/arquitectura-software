@@ -57,7 +57,7 @@ Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
 18. [Transacciones repartidas: sagas](temario/tema-18/) · [resumen](resumen/tema-18/) · [ejercicios](ejercicios/tema-18/) · [examen](ejercicios/tema-18/examen/)
 19. [Guardar los eventos](temario/tema-19/) · [resumen](resumen/tema-19/) · [ejercicios](ejercicios/tema-19/) · [examen](ejercicios/tema-19/examen/)
 20. [Consultas entre servicios y CQRS](temario/tema-20/) · [resumen](resumen/tema-20/) · [ejercicios](ejercicios/tema-20/) · [examen](ejercicios/tema-20/examen/)
-21. La puerta de entrada y la seguridad
+21. [La puerta de entrada y la seguridad](temario/tema-21/) · [resumen](resumen/tema-21/) · [ejercicios](ejercicios/tema-21/) · [examen](ejercicios/tema-21/examen/)
 
 ### Probar
 

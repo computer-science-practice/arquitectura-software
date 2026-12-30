@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- autenticar-y-autorizar
+enunciado:
+  es: Escribes tu usuario y tu contraseña. ¿Qué está haciendo el sistema?
+  en: You type your username and password. What is the system doing?
+opciones:
+- texto:
+    es: 'Autenticar: saber quién eres'
+    en: 'Authenticating: knowing who you are'
+  correcta: true
+  porque:
+    es: Todavía no dice qué puedes hacer.
+    en: It does not yet say what you may do.
+- texto:
+    es: 'Autorizar: decidir qué puedes hacer'
+    en: 'Authorising: deciding what you may do'
+  porque:
+    es: Eso va después.
+    en: That comes later.
+- texto:
+    es: Limitar tus peticiones
+    en: Limiting your requests
+  porque:
+    es: No cuenta nada.
+    en: It is not counting anything.
+- texto:
+    es: Cifrar tu disco
+    en: Encrypting your disk
+  porque:
+    es: No tiene que ver.
+    en: That is unrelated.
+pistas:
+- es: ¿Quién eres o qué puedes?
+  en: Who you are or what you may do?
+explicacion:
+  es: Enseñar el carné es autenticar; que te dejen pasar, autorizar.
+  en: Showing your card is authenticating; being let in, authorising.

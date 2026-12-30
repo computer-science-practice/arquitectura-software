@@ -1,0 +1,51 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- autenticar-y-autorizar
+enunciado:
+  es: ¿Autenticar o autorizar?
+  en: Authenticate or authorise?
+grupos:
+- id: ide
+  nombre:
+    es: Autenticar
+    en: Authenticate
+- id: per
+  nombre:
+    es: Autorizar
+    en: Authorise
+elementos:
+- texto:
+    es: Mandar un código al móvil
+    en: Sending a code to the phone
+  grupo: ide
+  porque:
+    es: ¿Es quien dice?
+    en: Are they who they say?
+- texto:
+    es: '"Solo los médicos ven el historial"'
+    en: '"Only doctors see the records"'
+  grupo: per
+  porque:
+    es: ¿Puede?
+    en: May they?
+- texto:
+    es: Leer la huella del dedo
+    en: Reading a fingerprint
+  grupo: ide
+  porque:
+    es: ¿Quién es?
+    en: Who is it?
+- texto:
+    es: '"Este mes no puedes sacar más libros"'
+    en: '"You cannot borrow more books this month"'
+  grupo: per
+  porque:
+    es: ¿Puede?
+    en: May they?
+pistas:
+- es: Quién o qué.
+  en: Who or what.
+explicacion:
+  es: Primero se sabe quién es; después, qué puede.
+  en: First you know who it is; then, what they may do.

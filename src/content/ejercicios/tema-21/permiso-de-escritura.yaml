@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- minimo-permiso
+enunciado:
+  es: El servicio de Estadísticas usa la misma cuenta de base de datos que Pedidos, "que ya funcionaba".
+    Un error de Estadísticas borra 3000 pedidos. ¿Qué se cambia?
+  en: The Statistics service uses the same database account as Orders, "since it already worked". A bug
+    in Statistics deletes 3000 orders. What is changed?
+opciones:
+- texto:
+    es: Una cuenta propia, que solo pueda leer
+    en: An account of its own, read only
+  correcta: true
+  porque:
+    es: El mismo error no borraría nada.
+    en: The same bug would delete nothing.
+- texto:
+    es: Una contraseña más larga para esa cuenta
+    en: A longer password for that account
+  porque:
+    es: Entró con la buena.
+    en: It used the right one.
+- texto:
+    es: Una copia de seguridad más a menudo
+    en: More frequent backups
+  porque:
+    es: Ayuda a recuperarse, pero no lo evita.
+    en: It helps to recover, but does not prevent it.
+- texto:
+    es: Más cuidado al programar Estadísticas
+    en: More care when programming Statistics
+  porque:
+    es: Siempre habrá errores.
+    en: There will always be bugs.
+pistas:
+- es: ¿Necesitaba borrar?
+  en: Did it need to delete?
+explicacion:
+  es: El mínimo permiso protege también de los errores propios.
+  en: Least privilege also protects from your own mistakes.

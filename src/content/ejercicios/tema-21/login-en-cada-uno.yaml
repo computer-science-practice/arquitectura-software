@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- servicio-de-identidad
+enunciado:
+  es: Una empresa tiene doce programas, cada uno con su lista de usuarios y contraseñas. ¿Qué gana con
+    un servicio de identidad?
+  en: A company has twelve programs, each with its own list of users and passwords. What does it gain
+    with an identity service?
+opciones:
+- texto:
+    es: Que ya no hacen falta permisos
+    en: Permissions are no longer needed
+  porque:
+    es: Cada programa sigue decidiendo lo suyo.
+    en: Each program still decides its own.
+- texto:
+    es: Que nadie puede robar una contraseña
+    en: Nobody can steal a password
+  porque:
+    es: Hay menos sitios, pero puede pasar.
+    en: There are fewer places, but it can happen.
+- texto:
+    es: Un solo sitio que proteger y donde dar de baja
+    en: A single place to protect and to remove people from
+  correcta: true
+  porque:
+    es: Ahora hay que acordarse de doce.
+    en: Now there are twelve to remember.
+- texto:
+    es: Que los programas van el doble de rápido
+    en: The programs run twice as fast
+  porque:
+    es: No cambia eso.
+    en: That does not change.
+pistas:
+- es: Piensa en el día que alguien se va de la empresa.
+  en: Think of the day someone leaves the company.
+explicacion:
+  es: Y la persona inicia sesión una vez, no doce.
+  en: And people log in once, not twelve times.

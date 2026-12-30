@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- token-que-caduca
+enunciado:
+  es: 'Un banco no puede esperar a que caduque un token robado: tiene que dejar de valer **en segundos**.
+    ¿Qué se paga por ello?'
+  en: 'A bank cannot wait for a stolen token to expire: it must stop working **within seconds**. What
+    is paid for that?'
+opciones:
+- texto:
+    es: Cifrar el token
+    en: Encrypting the token
+  porque:
+    es: El ladrón lo usa sin leerlo.
+    en: The thief uses it without reading it.
+- texto:
+    es: Una consulta en cada petición, para ver si está anulado
+    en: A lookup on each request, to see whether it is cancelled
+  correcta: true
+  porque:
+    es: Se pierde lo de "sin preguntar a nadie".
+    en: It loses the "without asking anyone".
+- texto:
+    es: Pedir la contraseña a todos los clientes cada mañana
+    en: Asking every customer for their password each morning
+  porque:
+    es: El robado valdría hasta entonces.
+    en: The stolen one would work until then.
+- texto:
+    es: 'Nada: basta con que la firma sea más larga'
+    en: 'Nothing: a longer signature is enough'
+  porque:
+    es: La firma seguiría siendo buena.
+    en: The signature would still be good.
+pistas:
+- es: ¿Cómo se entera un servicio de que ya no vale?
+  en: How does a service find out that it is no longer valid?
+explicacion:
+  es: 'Otra manera es que dure muy poco: segundos en vez de minutos.'
+  en: 'Another way is a very short life: seconds instead of minutes.'

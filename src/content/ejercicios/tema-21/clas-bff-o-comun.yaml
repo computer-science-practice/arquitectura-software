@@ -1,0 +1,52 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- puerta-por-cliente
+- puerta-de-entrada
+enunciado:
+  es: ¿Es motivo para dar al móvil su propia puerta?
+  en: Is it a reason to give the mobile its own gateway?
+grupos:
+- id: si
+  nombre:
+    es: Sí
+    en: 'Yes'
+- id: 'no'
+  nombre:
+    es: 'No'
+    en: 'No'
+elementos:
+- texto:
+    es: El móvil tiene otras reglas de precios
+    en: The mobile has different price rules
+  grupo: 'no'
+  porque:
+    es: Las reglas van en el servicio.
+    en: Rules go in the service.
+- texto:
+    es: Necesita en una llamada lo que la web pide en seis
+    en: It needs in one call what the web requests in six
+  grupo: si
+  porque:
+    es: Se junta a su medida.
+    en: It is joined to measure.
+- texto:
+    es: Cada cambio para el móvil rompe algo en la web
+    en: Every change for the mobile breaks something on the web
+  grupo: si
+  porque:
+    es: Dejan de estorbarse.
+    en: They stop getting in each other's way.
+- texto:
+    es: El móvil es de otro color
+    en: The mobile is a different colour
+  grupo: 'no'
+  porque:
+    es: Eso se decide en la pantalla.
+    en: That is decided on the screen.
+pistas:
+- es: ¿Es por los datos que pide, o por otra cosa?
+  en: Is it about the data it requests, or something else?
+explicacion:
+  es: Se separa por necesidades distintas, no por gusto.
+  en: You separate for different needs, not for the sake of it.

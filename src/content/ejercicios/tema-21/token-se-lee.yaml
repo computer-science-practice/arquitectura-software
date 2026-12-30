@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- token-firmado
+enunciado:
+  es: Un token está **firmado, pero no cifrado**. ¿Qué se puede hacer con él sin la clave de firmar?
+  en: A token is **signed, but not encrypted**. What can be done with it without the signing key?
+opciones:
+- texto:
+    es: Cambiarlo, pero no leerlo
+    en: Change it, but not read it
+  porque:
+    es: Justo al revés.
+    en: Just the opposite.
+- texto:
+    es: Leerlo, pero no cambiarlo sin que se note
+    en: Read it, but not change it unnoticed
+  correcta: true
+  porque:
+    es: La firma dejaría de cuadrar.
+    en: The signature would no longer match.
+- texto:
+    es: Ni leerlo ni cambiarlo
+    en: Neither read nor change it
+  porque:
+    es: No está cifrado.
+    en: It is not encrypted.
+- texto:
+    es: Leerlo y cambiarlo sin que nadie se dé cuenta
+    en: Read it and change it without anyone noticing
+  porque:
+    es: La firma lo descubre.
+    en: The signature gives it away.
+pistas:
+- es: Como una postal con sello oficial.
+  en: Like a postcard with an official stamp.
+explicacion:
+  es: Por eso no lleva datos delicados.
+  en: That is why it carries no sensitive data.

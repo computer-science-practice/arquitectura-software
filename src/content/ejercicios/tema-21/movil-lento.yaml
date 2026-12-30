@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- puerta-por-cliente
+- juntar-respuestas
+enunciado:
+  es: La misma puerta sirve a la web y a un reloj inteligente. El reloj recibe 200 campos y usa 3. ¿Qué
+    lo arregla sin tocar la web?
+  en: The same gateway serves the web and a smartwatch. The watch receives 200 fields and uses 3. What
+    fixes it without touching the web?
+opciones:
+- texto:
+    es: Un reloj con más memoria
+    en: A watch with more memory
+  porque:
+    es: Seguiría tardando en recibirlos.
+    en: It would still be slow to receive them.
+- texto:
+    es: Limitar las peticiones del reloj
+    en: Limiting the watch's requests
+  porque:
+    es: No hace más pequeña cada una.
+    en: It does not make each one smaller.
+- texto:
+    es: Una puerta para el reloj, con lo que necesita
+    en: A gateway for the watch, with what it needs
+  correcta: true
+  porque:
+    es: Cada cliente, la suya.
+    en: Each client gets its own.
+- texto:
+    es: Quitar 197 campos de la respuesta común
+    en: Removing 197 fields from the shared answer
+  porque:
+    es: La web los usa.
+    en: The web uses them.
+pistas:
+- es: Dos clientes, dos necesidades.
+  en: Two clients, two needs.
+explicacion:
+  es: La hace el mismo equipo del reloj, que sabe lo que usa.
+  en: The watch team makes it, since they know what they use.

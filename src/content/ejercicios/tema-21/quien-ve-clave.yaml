@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- servicio-de-identidad
+enunciado:
+  es: Con un servicio de identidad, ¿quién ve la contraseña de una persona?
+  en: With an identity service, who sees a person's password?
+opciones:
+- texto:
+    es: Todos los servicios
+    en: Every service
+  porque:
+    es: Habría muchos sitios que robar.
+    en: There would be many places to steal from.
+- texto:
+    es: El equipo de soporte
+    en: The support team
+  porque:
+    es: Nadie del equipo debería verla.
+    en: Nobody on the team should see it.
+- texto:
+    es: La puerta y todas sus copias
+    en: The gateway and all its copies
+  porque:
+    es: No la necesitan.
+    en: They do not need it.
+- texto:
+    es: Solo él
+    en: Only it
+  correcta: true
+  porque:
+    es: Los demás ven un token.
+    en: The rest see a token.
+pistas:
+- es: Cuantos menos, mejor.
+  en: The fewer the better.
+explicacion:
+  es: Los demás se fían del token firmado.
+  en: The rest trust the signed token.

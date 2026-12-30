@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- limitar-peticiones
+enunciado:
+  es: Un programa recibe un **429**. ¿Qué tiene que hacer?
+  en: A program receives a **429**. What must it do?
+opciones:
+- texto:
+    es: Cambiar de dirección
+    en: Change the address
+  porque:
+    es: La dirección está bien.
+    en: The address is fine.
+- texto:
+    es: Esperar un poco
+    en: Wait a little
+  correcta: true
+  porque:
+    es: Ha pasado el máximo.
+    en: It has gone over the maximum.
+- texto:
+    es: Iniciar sesión otra vez
+    en: Log in again
+  porque:
+    es: Eso sería un 401.
+    en: That would be a 401.
+- texto:
+    es: Pedir más deprisa
+    en: Request faster
+  porque:
+    es: Lo empeora.
+    en: That makes it worse.
+pistas:
+- es: '"Demasiadas peticiones".'
+  en: '"Too many requests".'
+explicacion:
+  es: El límite protege a todos los demás.
+  en: The limit protects everybody else.

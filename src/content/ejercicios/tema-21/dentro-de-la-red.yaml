@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- no-fiarse-de-la-red
+- minimo-permiso
+enunciado:
+  es: Alguien entra en el servicio que genera los avatares. Desde ahí llama a Nóminas y lee todos los
+    sueldos. ¿Qué faltaba?
+  en: Someone breaks into the service that generates avatars. From there they call Payroll and read every
+    salary. What was missing?
+opciones:
+- texto:
+    es: Que los avatares fueran más pequeños
+    en: Smaller avatars
+  porque:
+    es: No tiene que ver.
+    en: That is unrelated.
+- texto:
+    es: Un límite de avatares por minuto
+    en: A limit of avatars per minute
+  porque:
+    es: No protege las nóminas.
+    en: It does not protect payroll.
+- texto:
+    es: Que Nóminas comprobara quién la llama
+    en: Payroll checking who calls it
+  correcta: true
+  porque:
+    es: Se fio de que venía de dentro.
+    en: It trusted that it came from inside.
+- texto:
+    es: Una puerta con más copias
+    en: A gateway with more copies
+  porque:
+    es: No pasó por la puerta.
+    en: It did not go through the gateway.
+pistas:
+- es: ¿Por qué contestó Nóminas?
+  en: Why did Payroll answer?
+explicacion:
+  es: Con un certificado para cada servicio y mínimo permiso, avatares no llega a ninguna parte.
+  en: With a certificate per service and least privilege, avatars gets nowhere.

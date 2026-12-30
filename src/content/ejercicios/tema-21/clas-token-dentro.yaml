@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- token-firmado
+enunciado:
+  es: ¿Se mete en un token firmado?
+  en: Does it go in a signed token?
+grupos:
+- id: si
+  nombre:
+    es: Sí
+    en: 'Yes'
+- id: 'no'
+  nombre:
+    es: 'No'
+    en: 'No'
+elementos:
+- texto:
+    es: Su contraseña
+    en: Their password
+  grupo: 'no'
+  porque:
+    es: Cualquiera podría leerla.
+    en: Anyone could read it.
+- texto:
+    es: Que es "empleado"
+    en: That they are "staff"
+  grupo: si
+  porque:
+    es: Un permiso general.
+    en: A general permission.
+- texto:
+    es: El identificador de la persona
+    en: The person's identifier
+  grupo: si
+  porque:
+    es: Dice quién es.
+    en: It says who it is.
+- texto:
+    es: Cuándo caduca
+    en: When it expires
+  grupo: si
+  porque:
+    es: Tiene que saberse.
+    en: It must be known.
+- texto:
+    es: Sus enfermedades
+    en: Their illnesses
+  grupo: 'no'
+  porque:
+    es: No está cifrado.
+    en: It is not encrypted.
+pistas:
+- es: Imagina que lo lee cualquiera.
+  en: Imagine anyone reading it.
+explicacion:
+  es: Quién, qué permisos y hasta cuándo.
+  en: Who, which permissions and until when.

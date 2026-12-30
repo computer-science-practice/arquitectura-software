@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- minimo-permiso
+enunciado:
+  es: Un servicio solo **lee** el catálogo. ¿Qué permiso se le da en esa base de datos?
+  en: A service only **reads** the catalogue. Which permission is it given on that database?
+opciones:
+- texto:
+    es: Leer, escribir y borrar, por si acaso
+    en: Read, write and delete, just in case
+  porque:
+    es: Si lo atacan, podrían borrar todo.
+    en: If attacked, everything could be deleted.
+- texto:
+    es: Ninguno
+    en: None
+  porque:
+    es: No podría trabajar.
+    en: It could not work.
+- texto:
+    es: El de administrador
+    en: Administrator
+  porque:
+    es: Mucho más de lo que necesita.
+    en: Far more than it needs.
+- texto:
+    es: Solo leer
+    en: Read only
+  correcta: true
+  porque:
+    es: Lo que necesita y nada más.
+    en: What it needs and nothing else.
+pistas:
+- es: Ni más ni menos.
+  en: No more, no less.
+explicacion:
+  es: Lo que no puede hacer, tampoco lo puede hacer quien lo ataque.
+  en: What it cannot do, an attacker cannot do through it either.

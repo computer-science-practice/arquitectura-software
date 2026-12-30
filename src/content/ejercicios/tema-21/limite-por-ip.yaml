@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- limitar-peticiones
+enunciado:
+  es: Se limita a 50 peticiones por minuto **por dirección de red**. Un instituto entero sale con la misma.
+    ¿Qué pasa y qué es mejor?
+  en: Requests are limited to 50 a minute **per network address**. A whole school goes out through the
+    same one. What happens and what is better?
+opciones:
+- texto:
+    es: 'Nada: 50 son muchas para un instituto'
+    en: 'Nothing: 50 is plenty for a school'
+  porque:
+    es: Entre 400 alumnos se van en segundos.
+    en: Among 400 students they go in seconds.
+- texto:
+    es: Se cae la puerta; mejor sin límite
+    en: The gateway goes down; better without a limit
+  porque:
+    es: El límite la protege.
+    en: The limit protects it.
+- texto:
+    es: Se bloquean entre ellos; mejor por persona
+    en: They block each other; better per person
+  correcta: true
+  porque:
+    es: Comparten dirección, no cuenta.
+    en: They share an address, not an account.
+- texto:
+    es: Entran sin contraseña; mejor un token más largo
+    en: They get in without a password; better a longer token
+  porque:
+    es: No tiene que ver.
+    en: That is unrelated.
+pistas:
+- es: ¿A quién se cuenta?
+  en: Who is being counted?
+explicacion:
+  es: Para quien aún no ha iniciado sesión no hay más remedio que usar la dirección, con un límite mayor.
+  en: For those not logged in there is no choice but the address, with a higher limit.

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- permiso-en-el-servicio
+- token-firmado
+enunciado:
+  es: 'Para cambiar el correo se envía `{"cliente": 14, "correo": "…"}`. El servicio cambia el del cliente
+    que pone **en el mensaje**. ¿Cuál es el agujero?'
+  en: 'To change an email you send `{"customer": 14, "email": "…"}`. The service changes that of the customer
+    stated **in the message**. What is the hole?'
+opciones:
+- texto:
+    es: Falta un 429
+    en: A 429 is missing
+  porque:
+    es: Basta con una sola petición.
+    en: One request is enough.
+- texto:
+    es: El correo viaja en un JSON
+    en: The email travels in a JSON
+  porque:
+    es: El formato da igual.
+    en: The format does not matter.
+- texto:
+    es: Se puede poner el número de otro
+    en: You can put someone else's number
+  correcta: true
+  porque:
+    es: Quién eres sale del token, no de lo que escribes.
+    en: Who you are comes from the token, not from what you write.
+- texto:
+    es: El 14 es un número demasiado corto
+    en: 14 is too short a number
+  porque:
+    es: Uno largo también se copia.
+    en: A long one can be copied too.
+pistas:
+- es: ¿Quién escribe ese 14?
+  en: Who writes that 14?
+explicacion:
+  es: De lo que llega de fuera no se cree nada sin comprobarlo.
+  en: Nothing from outside is believed without checking.

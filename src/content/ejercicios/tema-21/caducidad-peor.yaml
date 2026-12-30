@@ -1,0 +1,20 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- token-que-caduca
+enunciado:
+  es: Los tokens duran 15 minutos. Se renuevan justo al caducar, y al cerrar una cuenta se anula el de
+    refresco. ¿Cuántos minutos, como mucho, puede seguir entrando alguien después de cerrarle la cuenta?
+  en: Tokens last 15 minutes. They are renewed right on expiry, and closing an account cancels the refresh
+    token. For how many minutes, at most, can someone still get in after their account is closed?
+respuestas:
+  es:
+  - '15'
+  en:
+  - '15'
+pistas:
+- es: 'El peor caso: acaba de renovar.'
+  en: 'The worst case: they have just renewed.'
+explicacion:
+  es: Si renovó un segundo antes de cerrarla, le quedan casi 15.
+  en: If they renewed one second before it was closed, almost 15 remain.

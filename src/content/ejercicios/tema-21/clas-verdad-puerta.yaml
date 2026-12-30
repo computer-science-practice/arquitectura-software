@@ -1,0 +1,54 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- puerta-de-entrada
+- no-fiarse-de-la-red
+- secretos-fuera
+- puerta-por-cliente
+enunciado:
+  es: ¿Es cierto?
+  en: Is it true?
+grupos:
+- id: cie
+  nombre:
+    es: Cierto
+    en: 'True'
+- id: fal
+  nombre:
+    es: Falso
+    en: 'False'
+elementos:
+- texto:
+    es: Dentro de la red ya no hace falta comprobar quién llama
+    en: Inside the network there is no need to check who is calling
+  grupo: fal
+  porque:
+    es: Estar dentro no da permiso.
+    en: Being inside gives no permission.
+- texto:
+    es: Puede haber una puerta para el móvil y otra para la web
+    en: There can be one gateway for the mobile and another for the web
+  grupo: cie
+  porque:
+    es: Una por cliente.
+    en: One per client.
+- texto:
+    es: Borrar una clave del repositorio la deja a salvo
+    en: Deleting a key from the repository makes it safe
+  grupo: fal
+  porque:
+    es: 'Sigue en la historia: hay que cambiarla.'
+    en: 'It is still in the history: it must be changed.'
+- texto:
+    es: Si solo hay una copia de la puerta y se cae, se cae todo
+    en: If there is only one copy of the gateway and it goes down, everything does
+  grupo: cie
+  porque:
+    es: Por eso se ponen varias.
+    en: That is why several are used.
+pistas:
+- es: Una puerta cerrada no basta.
+  en: One locked door is not enough.
+explicacion:
+  es: La seguridad se pone en varias capas.
+  en: Security is applied in several layers.

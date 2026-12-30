@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- puerta-de-entrada
+enunciado:
+  es: ¿Qué es la **puerta de entrada** de un sistema con muchos servicios?
+  en: What is the **API gateway** of a system with many services?
+opciones:
+- texto:
+    es: El primer servicio que se programó, por el que se empezó
+    en: The first service programmed, the one it all started with
+  porque:
+    es: No tiene que ver con el orden.
+    en: Order has nothing to do with it.
+- texto:
+    es: La pantalla de inicio de la aplicación
+    en: The app's home screen
+  porque:
+    es: La pantalla la llama.
+    en: The screen calls it.
+- texto:
+    es: La base de datos principal
+    en: The main database
+  porque:
+    es: No guarda los datos del negocio.
+    en: It does not store business data.
+- texto:
+    es: La única dirección que conocen los clientes de fuera
+    en: The only address outside clients know
+  correcta: true
+  porque:
+    es: Ella manda cada petición a su sitio.
+    en: It sends each request to its place.
+pistas:
+- es: Un edificio con muchas oficinas y un portal.
+  en: A building with many offices and one entrance.
+explicacion:
+  es: Por dentro se pueden mover los servicios sin que se note fuera.
+  en: Inside, services can be moved without anyone outside noticing.

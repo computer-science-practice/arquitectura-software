@@ -1,0 +1,20 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- limitar-peticiones
+enunciado:
+  es: El límite es de 60 peticiones por minuto y por cliente. Un programa manda 85 seguidas en un minuto.
+    ¿Cuántas reciben un 429?
+  en: The limit is 60 requests per minute per client. A program sends 85 in a row within a minute. How
+    many get a 429?
+respuestas:
+  es:
+  - '25'
+  en:
+  - '25'
+pistas:
+- es: Las que pasan del máximo.
+  en: Those over the maximum.
+explicacion:
+  es: 85 - 60 = 25.
+  en: 85 - 60 = 25.

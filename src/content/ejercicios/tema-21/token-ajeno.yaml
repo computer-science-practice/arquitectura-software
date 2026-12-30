@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- token-firmado
+enunciado:
+  es: 'Alguien cambia en su token `"rol": "alumno"` por `"rol": "director"` y lo envía. ¿Qué pasa?'
+  en: 'Someone changes `"role": "student"` to `"role": "head"` in their token and sends it. What happens?'
+opciones:
+- texto:
+    es: El token se corrige solo
+    en: The token corrects itself
+  porque:
+    es: No sabe hacerlo.
+    en: It cannot do that.
+- texto:
+    es: La firma no cuadra y se rechaza
+    en: The signature does not match and it is rejected
+  correcta: true
+  porque:
+    es: No tiene la clave para firmar de nuevo.
+    en: They do not have the key to sign it again.
+- texto:
+    es: No puede ni abrirlo para verlo
+    en: They cannot even open it to look
+  porque:
+    es: 'Sí puede: no está cifrado.'
+    en: 'They can: it is not encrypted.'
+- texto:
+    es: Entra como director
+    en: They get in as head
+  porque:
+    es: Solo si nadie comprobara la firma.
+    en: Only if nobody checked the signature.
+pistas:
+- es: ¿Para qué está la firma?
+  en: What is the signature for?
+explicacion:
+  es: Un servicio que no comprueba la firma se lo cree todo.
+  en: A service that does not check the signature believes anything.

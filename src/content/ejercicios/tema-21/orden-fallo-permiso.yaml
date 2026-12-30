@@ -1,0 +1,24 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- permiso-en-el-servicio
+enunciado:
+  es: Descubres que en una dirección falta comprobar el dueño. Ordena lo que haces.
+  en: You discover that one address lacks the owner check. Put in order what you do.
+pasos:
+- es: Escribir una prueba que lo demuestre, con dos cuentas
+  en: Write a test that proves it, with two accounts
+- es: Añadir la comprobación y publicarla
+  en: Add the check and release it
+- es: Mirar en los apuntes de acceso si alguien lo ha usado
+  en: Look at the access records to see whether anyone used it
+- es: Avisar a las personas afectadas, si las hay
+  en: Tell the people affected, if any
+- es: Extender la prueba a todas las direcciones
+  en: Extend the test to every address
+pistas:
+- es: Primero se cierra el agujero.
+  en: First close the hole.
+explicacion:
+  es: Si hay datos personales por medio, la ley marca además unos plazos para avisar.
+  en: If personal data is involved, the law also sets deadlines for giving notice.

@@ -1,0 +1,70 @@
+tipo: test
+dificultad: media
+conceptos:
+- servicio-de-identidad
+- token-firmado
+enunciado:
+  es: En la figura, ¿a qué piezas llega la **contraseña**?
+  en: In the figure, which pieces does the **password** reach?
+figura:
+  diagrama:
+    tipo: secuencia
+    participantes:
+      a: App|App
+      i: Identidad|Identity
+      p: Puerta|Gateway
+      s: Notas|Notes
+    mensajes:
+    - de: a
+      a: i
+      texto: usuario y contraseña|user and password
+    - de: i
+      a: a
+      texto: token|token
+      tipo: respuesta
+    - de: a
+      a: p
+      texto: pide notas + token|asks notes + token
+    - de: p
+      a: s
+      texto: pide notas + token|asks notes + token
+    - de: s
+      a: p
+      texto: las suyas|theirs
+      tipo: respuesta
+    - de: p
+      a: a
+      texto: las suyas|theirs
+      tipo: respuesta
+opciones:
+- texto:
+    es: A Identidad y a la Puerta
+    en: Identity and the Gateway
+  porque:
+    es: A la Puerta llega el token.
+    en: The Gateway gets the token.
+- texto:
+    es: A las tres
+    en: All three
+  porque:
+    es: Las otras dos no la ven.
+    en: The other two do not see it.
+- texto:
+    es: Solo a Identidad
+    en: Only Identity
+  correcta: true
+  porque:
+    es: Las demás reciben el token.
+    en: The rest receive the token.
+- texto:
+    es: A Notas, dentro del token
+    en: Notes, inside the token
+  porque:
+    es: El token no la lleva.
+    en: The token does not carry it.
+pistas:
+- es: Sigue la primera flecha.
+  en: Follow the first arrow.
+explicacion:
+  es: Un robo en Notas no descubre ninguna contraseña.
+  en: A theft at Notes reveals no passwords.

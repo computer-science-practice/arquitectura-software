@@ -1,0 +1,59 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- minimo-permiso
+- autenticar-y-autorizar
+enunciado:
+  es: Una clínica. ¿Basta con el papel que lleva el token o hay que mirar los datos?
+  en: A clinic. Is the role in the token enough, or must you look at the data?
+grupos:
+- id: tok
+  nombre:
+    es: Basta el papel
+    en: The role is enough
+- id: dat
+  nombre:
+    es: Hay que mirar los datos
+    en: You must look at the data
+elementos:
+- texto:
+    es: '"Cada médico ve a sus pacientes"'
+    en: '"Each doctor sees their own patients"'
+  grupo: dat
+  porque:
+    es: Hay que saber cuáles son.
+    en: You must know which they are.
+- texto:
+    es: '"Se ve el historial si el paciente ha dado permiso"'
+    en: '"The records are visible if the patient has consented"'
+  grupo: dat
+  porque:
+    es: Está apuntado en los datos.
+    en: It is recorded in the data.
+- texto:
+    es: '"Solo dirección ve el informe anual"'
+    en: '"Only management sees the annual report"'
+  grupo: tok
+  porque:
+    es: Depende de quién eres.
+    en: It depends on who you are.
+- texto:
+    es: '"Recepción puede crear citas"'
+    en: '"Reception may create appointments"'
+  grupo: tok
+  porque:
+    es: Depende del papel.
+    en: It depends on the role.
+- texto:
+    es: '"Una receta se puede cambiar hasta que se entrega"'
+    en: '"A prescription can be changed until it is dispensed"'
+  grupo: dat
+  porque:
+    es: Depende de cómo está.
+    en: It depends on its state.
+pistas:
+- es: ¿Cambia la respuesta de un paciente a otro?
+  en: Does the answer change from one patient to another?
+explicacion:
+  es: Meter la lista de pacientes en el token lo haría enorme, y estaría siempre atrasada.
+  en: Putting the patient list in the token would make it huge and always out of date.

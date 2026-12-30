@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- permiso-en-el-servicio
+- no-fiarse-de-la-red
+enunciado:
+  es: Un compañero propone quitar los permisos de los servicios, "porque la puerta ya comprueba el token".
+    ¿Qué se pierde?
+  en: A colleague proposes removing permissions from the services, "because the gateway already checks
+    the token". What is lost?
+opciones:
+- texto:
+    es: Saber si el dato es de esa persona, y frenar a quien entre por otro lado
+    en: Knowing whether the data is theirs, and stopping whoever gets in another way
+  correcta: true
+  porque:
+    es: La puerta sabe quién es, no qué es suyo.
+    en: The gateway knows who it is, not what is theirs.
+- texto:
+    es: Solo un poco de velocidad, que se recupera con más copias
+    en: Just a little speed, regained with more copies
+  porque:
+    es: Se pierde seguridad.
+    en: Security is lost.
+- texto:
+    es: 'Nada: comprobarlo dos veces es tiempo perdido'
+    en: 'Nothing: checking twice is wasted time'
+  porque:
+    es: No comprueban lo mismo.
+    en: They do not check the same thing.
+- texto:
+    es: La posibilidad de poner más de una puerta delante
+    en: The chance of having more than one gateway in front
+  porque:
+    es: No depende de eso.
+    en: It does not depend on that.
+pistas:
+- es: ¿Qué pregunta contesta cada uno?
+  en: Which question does each answer?
+explicacion:
+  es: La puerta es la primera cerradura, no la única.
+  en: The gateway is the first lock, not the only one.

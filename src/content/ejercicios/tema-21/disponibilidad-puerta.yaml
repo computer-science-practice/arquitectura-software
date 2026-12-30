@@ -1,0 +1,21 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- puerta-de-entrada
+- disponibilidad-de-varias-piezas
+enunciado:
+  es: La puerta tiene dos copias independientes, y basta con una. Cada una está disponible el 90 % del
+    tiempo. ¿Qué porcentaje está disponible la puerta?
+  en: The gateway has two independent copies, and one is enough. Each is available 90% of the time. What
+    percentage is the gateway available?
+respuestas:
+  es:
+  - '99'
+  en:
+  - '99'
+pistas:
+- es: ¿Cuándo fallan las dos a la vez?
+  en: When do both fail at once?
+explicacion:
+  es: '0,1 · 0,1 = 0,01: falla el 1 % del tiempo.'
+  en: '0,1 · 0,1 = 0,01: it is down 1% of the time.'

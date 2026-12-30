@@ -1,0 +1,60 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- tareas-de-la-puerta
+- permiso-en-el-servicio
+- puerta-gorda
+enunciado:
+  es: ¿Va en la puerta o en el servicio?
+  en: Does it go in the gateway or in the service?
+grupos:
+- id: pue
+  nombre:
+    es: En la puerta
+    en: In the gateway
+- id: ser
+  nombre:
+    es: En el servicio
+    en: In the service
+elementos:
+- texto:
+    es: Cifrar la conexión con el móvil
+    en: Encrypting the connection with the mobile
+  grupo: pue
+  porque:
+    es: Igual para todos.
+    en: The same for everyone.
+- texto:
+    es: Comprobar que la reserva es de quien la pide
+    en: Checking the booking belongs to the caller
+  grupo: ser
+  porque:
+    es: Solo él lo sabe.
+    en: Only it knows.
+- texto:
+    es: Limitar a 100 peticiones por minuto
+    en: Limiting to 100 requests a minute
+  grupo: pue
+  porque:
+    es: Igual para todos.
+    en: The same for everyone.
+- texto:
+    es: Decidir si se puede alargar un préstamo
+    en: Deciding whether a loan can be extended
+  grupo: ser
+  porque:
+    es: Una regla del negocio.
+    en: A business rule.
+- texto:
+    es: Mandar `/libros` a Catálogo
+    en: Sending `/books` to Catalogue
+  grupo: pue
+  porque:
+    es: Encaminar.
+    en: Routing.
+pistas:
+- es: ¿Es igual para todos los servicios?
+  en: Is it the same for every service?
+explicacion:
+  es: Lo común, en la puerta; el negocio, dentro.
+  en: What is shared, at the gateway; the business, inside.

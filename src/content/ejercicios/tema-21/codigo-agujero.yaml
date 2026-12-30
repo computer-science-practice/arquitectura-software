@@ -1,0 +1,47 @@
+tipo: test
+dificultad: alta
+conceptos:
+- permiso-en-el-servicio
+enunciado:
+  es: ¿Qué fallo de seguridad tiene este método?
+  en: Which security flaw does this method have?
+figura:
+  java:
+    es: "record AnularCita(Citas citas) {\n    void anula(int cita, Persona quien) {\n        citas.anula(cita);\n\
+      \        if (!citas.duenoDe(cita).equals(quien.id())) {\n            throw new SecurityException(\"\
+      no es suya\");\n        }\n    }\n}"
+    en: "record CancelAppointment(Appointments appointments) {\n    void cancel(int appointment, Person\
+      \ who) {\n        appointments.cancel(appointment);\n        if (!appointments.ownerOf(appointment).equals(who.id()))\
+      \ {\n            throw new SecurityException(\"not theirs\");\n        }\n    }\n}"
+opciones:
+- texto:
+    es: Comprueba después de anular
+    en: It checks after cancelling
+  correcta: true
+  porque:
+    es: Da error, pero la cita ya está anulada.
+    en: It gives an error, but the appointment is already cancelled.
+- texto:
+    es: No comprueba nada
+    en: It checks nothing
+  porque:
+    es: Sí comprueba, tarde.
+    en: It does check, late.
+- texto:
+    es: Compara mal los identificadores
+    en: It compares the identifiers wrongly
+  porque:
+    es: '`equals` es correcto.'
+    en: '`equals` is right.'
+- texto:
+    es: Deja anular solo al dueño, y está bien
+    en: It lets only the owner cancel, and is fine
+  porque:
+    es: La anula cualquiera.
+    en: Anyone cancels it.
+pistas:
+- es: Lee las líneas en orden.
+  en: Read the lines in order.
+explicacion:
+  es: Primero permiso; después acción.
+  en: First permission; then action.

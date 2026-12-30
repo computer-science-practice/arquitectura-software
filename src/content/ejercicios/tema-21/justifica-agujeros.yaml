@@ -1,0 +1,85 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- permiso-en-el-servicio
+- token-que-caduca
+- no-fiarse-de-la-red
+- secretos-fuera
+enunciado:
+  es: 'Te piden revisar una web de notas de un colegio. Encuentras esto: los tokens duran un año; `/notas/1234`
+    enseña esas notas a cualquiera con sesión; los servicios se llaman entre ellos sin comprobar nada;
+    y la clave de la base de datos está en el repositorio. Di en qué orden lo arreglarías, qué puede pasar
+    con cada fallo y qué harías con cada uno.'
+  en: 'You are asked to review a school''s marks website. You find this: tokens last a year; `/marks/1234`
+    shows those marks to anyone logged in; services call each other without checking anything; and the
+    database key is in the repository. Say in what order you would fix it, what can happen with each flaw
+    and what you would do about each.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 120
+  max: 220
+criterios:
+- es: Propone un orden y lo justifica
+  en: It proposes an order and justifies it
+- es: Comprueba el dueño de las notas en el servicio
+  en: It checks the owner of the marks in the service
+- es: Cambia la clave, no solo la borra
+  en: It changes the key, not just deletes it
+- es: Acorta los tokens y habla de renovarlos o anularlos
+  en: It shortens tokens and mentions renewing or cancelling them
+- es: Comprueba quién llama entre servicios
+  en: It checks who calls between services
+ejemplo:
+  es: 'Empezaría por lo que cualquiera puede usar hoy mismo.
+
+
+    Primero, las notas. Un alumno cambia el número en la dirección y ve las de otro. El servicio de Notas
+    tiene que comprobar que quien pide es ese alumno, su familia o su profesor. Lo probaría con dos cuentas
+    en todas las direcciones, no solo en esa.
+
+
+    El mismo día, la clave. Quien tenga el repositorio puede leer y cambiar la base entera. Borrarla no
+    sirve, porque sigue en la historia: hay que cambiarla y guardar la nueva en un almacén de secretos.
+
+
+    Después, los tokens. Con un año, un móvil perdido entra durante meses. Los dejaría en diez minutos,
+    con uno de refresco que se pueda anular.
+
+
+    Por último, las llamadas entre servicios. Hace falta haber entrado antes en alguno, y por eso va al
+    final, pero no se olvida. Cada servicio tendría su certificado y solo los permisos que necesita.
+
+
+    También miraría los apuntes de acceso, por si alguien ya lo ha usado. Son datos de menores, y quizá
+    haya que avisar a las familias.'
+  en: 'I would start with what anyone can use right now.
+
+
+    First, the marks. A student changes the number in the address and sees someone else''s. The Marks
+    service must check that the caller is that student, their family or their teacher. I would test it
+    with two accounts at every address, not just that one.
+
+
+    The same day, the key. Whoever has the repository can read and change the whole database. Deleting
+    it is no use, because it is still in the history: it must be changed, and the new one kept in a secrets
+    store.
+
+
+    Next, the tokens. With a year, a lost phone gets in for months. I would make them last ten minutes,
+    with a refresh token that can be cancelled.
+
+
+    Last, the calls between services. Someone has to have broken into one first, which is why it goes
+    last, but it is not forgotten. Each service would have its certificate and only the permissions it
+    needs.
+
+
+    I would also look at the access records, in case someone has already used it. This is data about minors,
+    and families may have to be told.'
+pistas:
+- es: ¿Cuál puede usar hoy cualquier alumno?
+  en: Which can any student use today?
+explicacion:
+  es: Se ordena por lo fácil que es usarlo y por el daño que hace.
+  en: Order by how easy it is to use and how much harm it does.

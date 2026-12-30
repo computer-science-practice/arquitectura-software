@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- permiso-en-el-servicio
+enunciado:
+  es: ¿Qué prueba automática descubre mejor que falta comprobar el dueño en **alguna** dirección?
+  en: Which automatic test best finds that the owner check is missing at **some** address?
+opciones:
+- texto:
+    es: Recorrerlas todas con una cuenta que no es la dueña y esperar un 403
+    en: Go through them all with an account that is not the owner and expect a 403
+  correcta: true
+  porque:
+    es: Falla justo en la que se olvidó.
+    en: It fails exactly where it was forgotten.
+- texto:
+    es: Mandar mil peticiones por segundo y esperar un 429
+    en: Send a thousand requests a second and expect a 429
+  porque:
+    es: Prueba el límite.
+    en: It tests the limit.
+- texto:
+    es: Recorrerlas todas con la cuenta del dueño y esperar un 200 en cada una
+    en: Go through them all with the owner's account and expect a 200 at each
+  porque:
+    es: Pasa aunque falte la comprobación.
+    en: It passes even if the check is missing.
+- texto:
+    es: Recorrerlas todas sin token y esperar un 401 en cada una de ellas
+    en: Go through them all without a token and expect a 401 at every one
+  porque:
+    es: Prueba que hay que entrar, nada más.
+    en: It tests that you must log in, nothing more.
+pistas:
+- es: ¿Con cuál se nota la diferencia?
+  en: Which one shows the difference?
+explicacion:
+  es: Se prueba lo que **no** se debe poder hacer.
+  en: You test what must **not** be possible.

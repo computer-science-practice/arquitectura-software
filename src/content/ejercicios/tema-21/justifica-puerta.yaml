@@ -1,0 +1,65 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- tareas-de-la-puerta
+- puerta-gorda
+- puerta-de-entrada
+enunciado:
+  es: 'Un equipo quiere poner en la puerta de entrada estas cuatro cosas: comprobar el token, limitar
+    peticiones, calcular el precio con descuento y decidir si un pedido se puede anular. Di cuáles dejarías
+    y cuáles no, por qué, y qué cuidado hay que tener con la puerta.'
+  en: 'A team wants to put these four things in the gateway: checking the token, limiting requests, working
+    out the discounted price and deciding whether an order can be cancelled. Say which you would keep
+    and which not, why, and what care the gateway needs.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 70
+  max: 140
+criterios:
+- es: Deja el token y el límite
+  en: It keeps the token and the limit
+- es: Saca el precio y la anulación
+  en: It moves out the price and the cancelling
+- es: 'Da una razón: lo común frente a las reglas del negocio'
+  en: 'It gives a reason: what is shared versus business rules'
+- es: Habla de la puerta como pieza que puede tirar todo
+  en: It mentions the gateway as a piece that can bring everything down
+ejemplo:
+  es: 'Dejaría en la puerta comprobar el token y limitar las peticiones. Son iguales para todos los servicios,
+    y así no se repiten en cada uno.
+
+
+    Sacaría el precio y la anulación. Son reglas del negocio. El precio es cosa de Descuentos. Si un pedido
+    se puede anular solo lo sabe Pedidos, que tiene los datos. Si están en la puerta, cada vez que cambie
+    una regla habrá que tocarla, y todos los equipos harán cola.
+
+
+    Que la puerta compruebe el token no basta: cada servicio tiene que mirar además si el pedido es de
+    esa persona.
+
+
+    La puerta hay que cuidarla, porque todo pasa por ella. Pondría varias copias y mediría cuánto tarda.
+    Y cerraría el acceso directo a los servicios, para que nadie la rodee.'
+  en: 'I would keep checking the token and limiting requests in the gateway. They are the same for every
+    service, so they are not repeated in each one.
+
+
+    I would move out the price and the cancelling. They are business rules. The price is a matter for
+    Discounts. Whether an order can be cancelled is known only by Orders, which has the data. If they
+    are in the gateway, it will have to be touched each time a rule changes, and every team will queue
+    up.
+
+
+    The gateway checking the token is not enough: each service must also look at whether the order belongs
+    to that person.
+
+
+    The gateway needs care, because everything goes through it. I would have several copies and measure
+    how long it takes. And I would close direct access to the services, so nobody goes round it.'
+pistas:
+- es: ¿Cuáles son iguales para todos los servicios?
+  en: Which are the same for every service?
+explicacion:
+  es: Una puerta tonta es una buena puerta.
+  en: A dumb gateway is a good gateway.

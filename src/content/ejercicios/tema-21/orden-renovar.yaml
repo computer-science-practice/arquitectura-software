@@ -1,0 +1,24 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- token-que-caduca
+enunciado:
+  es: Ordena lo que pasa cuando el token caduca con la aplicación abierta.
+  en: Put in order what happens when the token expires with the app open.
+pasos:
+- es: La aplicación pide datos con el token viejo
+  en: The app requests data with the old token
+- es: Recibe un 401
+  en: It gets a 401
+- es: Manda el de refresco al servicio de identidad
+  en: It sends the refresh token to the identity service
+- es: Recibe un token nuevo
+  en: It receives a new token
+- es: Repite la petición de antes
+  en: It repeats the earlier request
+pistas:
+- es: La persona no se entera de nada.
+  en: The person notices nothing.
+explicacion:
+  es: Si el de refresco está anulado, toca iniciar sesión.
+  en: If the refresh token is cancelled, you have to log in.

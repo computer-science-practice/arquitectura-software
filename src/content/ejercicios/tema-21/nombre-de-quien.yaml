@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- no-fiarse-de-la-red
+- permiso-en-el-servicio
+enunciado:
+  es: Pedidos llama a Facturas con **su propio** permiso, que alcanza a todas. Un cliente pide a Pedidos
+    la factura de otro, y se la da. ¿Qué faltaba en la llamada interna?
+  en: Orders calls Invoices with **its own** permission, which covers them all. A customer asks Orders
+    for someone else's invoice, and gets it. What was missing in the internal call?
+opciones:
+- texto:
+    es: En nombre de qué persona se pide
+    en: On which person's behalf it is made
+  correcta: true
+  porque:
+    es: Facturas vio a Pedidos, y no al cliente.
+    en: Invoices saw Orders, not the customer.
+- texto:
+    es: Un tiempo límite
+    en: A timeout
+  porque:
+    es: No es cuestión de esperar.
+    en: It is not a matter of waiting.
+- texto:
+    es: Un certificado de Pedidos
+    en: A certificate for Orders
+  porque:
+    es: Ya sabía que era Pedidos.
+    en: It already knew it was Orders.
+- texto:
+    es: Más permisos para Pedidos
+    en: More permissions for Orders
+  porque:
+    es: Ya tenía de sobra.
+    en: It had more than enough.
+pistas:
+- es: ¿Quién quería la factura de verdad?
+  en: Who really wanted the invoice?
+explicacion:
+  es: 'Van las dos cosas: quién llama y para quién.'
+  en: 'Both go along: who is calling and for whom.'

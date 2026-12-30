@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- puerta-gorda
+enunciado:
+  es: La puerta calcula ya el descuento de socio, el IVA y si hay envío gratis. Cada semana tres equipos
+    esperan para tocarla. ¿Qué se hace?
+  en: The gateway now works out the member discount, VAT and free delivery. Each week three teams queue
+    to touch it. What is done?
+opciones:
+- texto:
+    es: Dar un turno a cada equipo
+    en: Give each team a turn
+  porque:
+    es: Seguirían esperando.
+    en: They would still wait.
+- texto:
+    es: Pasar a la puerta también el cobro
+    en: Move charging to the gateway too
+  porque:
+    es: Sería peor.
+    en: That would be worse.
+- texto:
+    es: Poner más copias de la puerta
+    en: Add more copies of the gateway
+  porque:
+    es: No es falta de fuerza.
+    en: It is not a lack of power.
+- texto:
+    es: Devolver cada regla a su servicio
+    en: Give each rule back to its service
+  correcta: true
+  porque:
+    es: La puerta solo lleva lo común.
+    en: The gateway only handles what is shared.
+pistas:
+- es: ¿Qué hace la puerta que no es suyo?
+  en: What is the gateway doing that is not its job?
+explicacion:
+  es: Es el bus de SOA con otro nombre.
+  en: It is SOA's bus under another name.

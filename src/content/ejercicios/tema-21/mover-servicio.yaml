@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- puerta-de-entrada
+enunciado:
+  es: Un servicio se parte en dos, y hay una puerta de entrada. ¿Qué hay que cambiar en las aplicaciones
+    ya instaladas?
+  en: A service is split in two, and there is a gateway. What has to change in the apps already installed?
+opciones:
+- texto:
+    es: Todas las direcciones
+    en: Every address
+  porque:
+    es: Solo conocen la de la puerta.
+    en: They only know the gateway's.
+- texto:
+    es: La contraseña de cada persona
+    en: Each person's password
+  porque:
+    es: Tampoco.
+    en: Nor that.
+- texto:
+    es: Nada
+    en: Nothing
+  correcta: true
+  porque:
+    es: Solo cambia a dónde manda la puerta.
+    en: Only where the gateway sends changes.
+- texto:
+    es: El icono
+    en: The icon
+  porque:
+    es: No tiene que ver.
+    en: That is unrelated.
+pistas:
+- es: ¿Qué dirección conocen?
+  en: Which address do they know?
+explicacion:
+  es: Esa es la gran ventaja de la puerta.
+  en: That is the gateway's great advantage.

@@ -1,0 +1,81 @@
+tipo: test
+dificultad: baja
+conceptos:
+- puerta-de-entrada
+enunciado:
+  es: ¿Qué pieza es la que tiene "?"?
+  en: Which piece is the one marked "?"?
+figura:
+  diagrama:
+    tipo: arquitectura
+    piezas:
+      a:
+        tipo: pantalla
+        nombre: Móvil|Mobile
+        en:
+        - 0.0
+        - 0.0
+      w:
+        tipo: pantalla
+        nombre: Web|Web
+        en:
+        - 0.0
+        - 1.2
+      g:
+        tipo: puerta
+        nombre: ?|?
+        en:
+        - 1.6
+        - 0.6
+        resalta: true
+      u:
+        nombre: Usuarios|Users
+        en:
+        - 3.2
+        - 0.0
+      c:
+        nombre: Cursos|Courses
+        en:
+        - 3.2
+        - 1.2
+    llamadas:
+    - de: a
+      a: g
+    - de: w
+      a: g
+    - de: g
+      a: u
+    - de: g
+      a: c
+opciones:
+- texto:
+    es: La puerta de entrada
+    en: The API gateway
+  correcta: true
+  porque:
+    es: Todo lo de fuera pasa por ella.
+    en: Everything from outside goes through it.
+- texto:
+    es: El servicio de identidad
+    en: The identity service
+  porque:
+    es: Da los tokens; no reparte las peticiones.
+    en: It gives tokens; it does not route requests.
+- texto:
+    es: Un cortacircuitos
+    en: A circuit breaker
+  porque:
+    es: No es una pieza por la que entra todo.
+    en: It is not a piece everything enters through.
+- texto:
+    es: Una cola de mensajes
+    en: A message queue
+  porque:
+    es: Son llamadas directas.
+    en: These are direct calls.
+pistas:
+- es: ¿Qué hay entre los de fuera y los de dentro?
+  en: What stands between those outside and those inside?
+explicacion:
+  es: 'Tiene que tener varias copias: si cae, cae todo.'
+  en: 'It needs several copies: if it goes down, everything does.'

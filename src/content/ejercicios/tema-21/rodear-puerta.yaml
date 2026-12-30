@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- puerta-de-entrada
+- no-fiarse-de-la-red
+enunciado:
+  es: La puerta limita y comprueba el token. Pero los servicios **también** tienen una dirección abierta
+    a internet. ¿Qué puede pasar?
+  en: The gateway limits and checks the token. But the services **also** have an address open to the internet.
+    What can happen?
+opciones:
+- texto:
+    es: Que los tokens caduquen antes
+    en: Tokens expire sooner
+  porque:
+    es: No cambia su duración.
+    en: Their life does not change.
+- texto:
+    es: Que la puerta vaya más lenta
+    en: The gateway gets slower
+  porque:
+    es: Recibiría menos.
+    en: It would receive less.
+- texto:
+    es: Que alguien los llame sin pasar por ella
+    en: Someone calls them without going through it
+  correcta: true
+  porque:
+    es: Sin límite y sin su comprobación.
+    en: With no limit and without its check.
+- texto:
+    es: 'Nada: nadie sabrá esas direcciones'
+    en: 'Nothing: nobody will know those addresses'
+  porque:
+    es: Se encuentran enseguida.
+    en: They are soon found.
+pistas:
+- es: ¿Sirve cerrar la puerta y dejar la ventana abierta?
+  en: Is it any use to lock the door and leave the window open?
+explicacion:
+  es: Los servicios solo aceptan llamadas de la puerta y de los servicios que deben.
+  en: Services only accept calls from the gateway and from the services that should call them.

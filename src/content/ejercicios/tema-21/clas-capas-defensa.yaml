@@ -1,0 +1,62 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- tareas-de-la-puerta
+- permiso-en-el-servicio
+- no-fiarse-de-la-red
+- secretos-fuera
+enunciado:
+  es: ¿Qué lo habría frenado?
+  en: What would have stopped it?
+grupos:
+- id: lim
+  nombre:
+    es: Limitar peticiones
+    en: Rate limiting
+- id: per
+  nombre:
+    es: El permiso en el servicio
+    en: Permission in the service
+- id: red
+  nombre:
+    es: Comprobar a los servicios de dentro
+    en: Checking the services inside
+- id: sec
+  nombre:
+    es: Cambiar la clave
+    en: Changing the key
+elementos:
+- texto:
+    es: Un cliente descarga las 9000 facturas cambiando el número, poco a poco, durante un mes
+    en: A customer downloads all 9000 invoices by changing the number, slowly, over a month
+  grupo: per
+  porque:
+    es: 'Va despacio: el límite no lo ve.'
+    en: 'It goes slowly: the limit does not notice.'
+- texto:
+    es: Desde el servicio de encuestas, atacado, se borran clientes
+    en: From the surveys service, under attack, customers are deleted
+  grupo: red
+  porque:
+    es: No debería poder ni llamar.
+    en: It should not even be able to call.
+- texto:
+    es: Un programa prueba un millón de contraseñas en una hora
+    en: A program tries a million passwords in an hour
+  grupo: lim
+  porque:
+    es: No le dejaría.
+    en: It would not be allowed to.
+- texto:
+    es: Entran con una clave que estuvo publicada hace un año
+    en: They get in with a key that was published a year ago
+  grupo: sec
+  porque:
+    es: Nadie la cambió.
+    en: Nobody changed it.
+pistas:
+- es: ¿Por dónde entró y qué lo habría notado?
+  en: Where did it get in, and what would have noticed?
+explicacion:
+  es: Ninguna capa sola lo para todo.
+  en: No single layer stops everything.

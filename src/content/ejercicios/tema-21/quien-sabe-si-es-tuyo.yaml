@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- permiso-en-el-servicio
+enunciado:
+  es: ¿Quién puede saber si la factura 77 es tuya?
+  en: Who can know whether invoice 77 is yours?
+opciones:
+- texto:
+    es: El servicio de Facturas
+    en: The Invoices service
+  correcta: true
+  porque:
+    es: Tiene el dato.
+    en: It has the data.
+- texto:
+    es: La puerta de entrada
+    en: The API gateway
+  porque:
+    es: No conoce las facturas.
+    en: It does not know the invoices.
+- texto:
+    es: El navegador
+    en: The browser
+  porque:
+    es: De él no hay que fiarse.
+    en: It must not be trusted.
+- texto:
+    es: El token
+    en: The token
+  porque:
+    es: Dice quién eres, no cuáles son tuyas.
+    en: It says who you are, not which are yours.
+pistas:
+- es: ¿Dónde está apuntado el dueño?
+  en: Where is the owner recorded?
+explicacion:
+  es: Por eso cada servicio comprueba sus permisos.
+  en: That is why each service checks its own permissions.

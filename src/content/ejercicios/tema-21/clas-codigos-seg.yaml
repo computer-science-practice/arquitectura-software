@@ -1,0 +1,56 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- autenticar-y-autorizar
+- limitar-peticiones
+enunciado:
+  es: ¿Qué código toca?
+  en: Which code fits?
+grupos:
+- id: c401
+  nombre:
+    es: '401'
+    en: '401'
+- id: c403
+  nombre:
+    es: '403'
+    en: '403'
+- id: c429
+  nombre:
+    es: '429'
+    en: '429'
+elementos:
+- texto:
+    es: Un alumno intenta poner notas
+    en: A student tries to enter marks
+  grupo: c403
+  porque:
+    es: Se sabe quién es, y no puede.
+    en: They know who it is, and it is not allowed.
+- texto:
+    es: El token ha caducado
+    en: The token has expired
+  grupo: c401
+  porque:
+    es: Ya no se sabe quién eres.
+    en: They no longer know who you are.
+- texto:
+    es: 300 peticiones en un minuto
+    en: 300 requests in a minute
+  grupo: c429
+  porque:
+    es: Demasiadas.
+    en: Too many.
+- texto:
+    es: La petición llega sin token
+    en: The request arrives without a token
+  grupo: c401
+  porque:
+    es: No dice quién es.
+    en: It does not say who it is.
+pistas:
+- es: ¿Quién eres, qué puedes o cuánto pides?
+  en: Who you are, what you may do or how much you request?
+explicacion:
+  es: Con un 401 se inicia sesión; con un 403 no sirve de nada.
+  en: With a 401 you log in; with a 403 that is no use.

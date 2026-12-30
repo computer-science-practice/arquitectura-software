@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- token-que-caduca
+enunciado:
+  es: Se despide a un empleado y se cierra su cuenta a las 12:00. Su token caduca a las 12:08. ¿Hasta
+    cuándo podría usarlo, si nadie hace nada más?
+  en: An employee is dismissed and their account closed at 12:00. Their token expires at 12:08. Until
+    when could it be used, if nobody does anything else?
+opciones:
+- texto:
+    es: Para siempre
+    en: Forever
+  porque:
+    es: Caduca, y el de refresco se anula.
+    en: It expires, and the refresh one is cancelled.
+- texto:
+    es: Hasta las 12:00
+    en: Until 12:00
+  porque:
+    es: El token no se entera.
+    en: The token does not find out.
+- texto:
+    es: Hasta que cambie de móvil
+    en: Until they change phones
+  porque:
+    es: No depende del móvil.
+    en: It does not depend on the phone.
+- texto:
+    es: Hasta las 12:08
+    en: Until 12:08
+  correcta: true
+  porque:
+    es: Nadie pregunta si la cuenta sigue abierta.
+    en: Nobody asks whether the account is still open.
+pistas:
+- es: ¿Quién comprueba la firma, y qué mira?
+  en: Who checks the signature, and what does it look at?
+explicacion:
+  es: Con tokens de 24 horas, habría sido un día entero.
+  en: With 24-hour tokens, it would have been a whole day.

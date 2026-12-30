@@ -1,0 +1,24 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- puerta-por-cliente
+- juntar-respuestas
+enunciado:
+  es: La pantalla de inicio hacía 9 llamadas desde el móvil. Cada viaje entre el móvil y el servidor cuesta
+    150 ms, y el móvil las hacía **de tres en tres**. Con una puerta que las junta hace 1. ¿Cuántos ms
+    de viaje se ahorra el móvil?
+  en: The home screen made 9 calls from the mobile. Each trip between mobile and server costs 150 ms,
+    and the mobile made them **three at a time**. With a gateway that joins them, it makes 1. How many
+    ms of travel does the mobile save?
+respuestas:
+  es:
+  - '300'
+  en:
+  - '300'
+pistas:
+- es: Tres tandas frente a una.
+  en: Three rounds versus one.
+explicacion:
+  es: 3 · 150 = 450 antes y 150 ahora. Las 9 llamadas se hacen ahora dentro, donde cada viaje dura muy
+    poco.
+  en: 3 · 150 = 450 before and 150 now. The 9 calls are now made inside, where each trip takes very little.

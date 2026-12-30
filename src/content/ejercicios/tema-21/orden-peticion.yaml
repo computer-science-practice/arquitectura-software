@@ -1,0 +1,26 @@
+tipo: ordenar
+dificultad: baja
+conceptos:
+- puerta-de-entrada
+- autenticar-y-autorizar
+- permiso-en-el-servicio
+enunciado:
+  es: Ordena el camino de "borrar la foto 31".
+  en: Put the path of "delete photo 31" in order.
+pasos:
+- es: La petición llega a la puerta
+  en: The request reaches the gateway
+- es: La puerta comprueba que el token vale
+  en: The gateway checks the token is valid
+- es: La manda al servicio de Fotos
+  en: It sends it to the Photos service
+- es: Fotos mira de quién es la 31
+  en: Photos looks up who owns 31
+- es: La borra
+  en: It deletes it
+pistas:
+- es: Primero quién; después qué.
+  en: First who; then what.
+explicacion:
+  es: Si no fuera suya, Fotos contestaría 403.
+  en: If it were not theirs, Photos would answer 403.

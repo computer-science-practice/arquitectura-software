@@ -1,0 +1,27 @@
+tipo: ordenar
+dificultad: baja
+conceptos:
+- servicio-de-identidad
+- token-firmado
+enunciado:
+  es: Ordena lo que pasa al entrar en una aplicación.
+  en: Put in order what happens on entering an app.
+pasos:
+- es: La persona escribe su contraseña en el servicio de identidad
+  en: The person types their password into the identity service
+- es: El servicio de identidad la comprueba
+  en: The identity service checks it
+- es: Le da un token firmado
+  en: It gives them a signed token
+- es: La aplicación pide "mis pedidos" con el token
+  en: The app requests "my orders" with the token
+- es: La puerta comprueba que el token vale
+  en: The gateway checks the token is valid
+- es: Pedidos devuelve solo los suyos
+  en: Orders returns only theirs
+pistas:
+- es: El token se consigue una vez y se enseña muchas.
+  en: The token is obtained once and shown many times.
+explicacion:
+  es: La contraseña no pasa por ningún otro servicio.
+  en: The password goes through no other service.

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- token-que-caduca
+enunciado:
+  es: ¿Por qué un token dura solo unos minutos?
+  en: Why does a token last only a few minutes?
+opciones:
+- texto:
+    es: Para molestar a la gente
+    en: To annoy people
+  porque:
+    es: Se renueva solo.
+    en: It renews itself.
+- texto:
+    es: Por si lo roban
+    en: In case it is stolen
+  correcta: true
+  porque:
+    es: 'Vale hasta que caduca: cuanto antes, mejor.'
+    en: 'It is valid until it expires: the sooner the better.'
+- texto:
+    es: Porque la firma se gasta
+    en: Because the signature wears out
+  porque:
+    es: Las firmas no se gastan.
+    en: Signatures do not wear out.
+- texto:
+    es: Porque ocupa mucho
+    en: Because it takes up a lot
+  porque:
+    es: Es pequeño.
+    en: It is small.
+pistas:
+- es: Piensa en un robo.
+  en: Think of a theft.
+explicacion:
+  es: Se renueva con el de refresco, que sí se puede anular.
+  en: It is renewed with the refresh token, which can be cancelled.

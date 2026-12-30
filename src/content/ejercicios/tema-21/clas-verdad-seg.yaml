@@ -1,0 +1,61 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- token-firmado
+- no-fiarse-de-la-red
+- limitar-peticiones
+- servicio-de-identidad
+enunciado:
+  es: ¿Es cierto?
+  en: Is it true?
+grupos:
+- id: cie
+  nombre:
+    es: Cierto
+    en: 'True'
+- id: fal
+  nombre:
+    es: Falso
+    en: 'False'
+elementos:
+- texto:
+    es: El 403 se arregla volviendo a iniciar sesión
+    en: A 403 is fixed by logging in again
+  grupo: fal
+  porque:
+    es: Ya saben quién eres.
+    en: They already know who you are.
+- texto:
+    es: Un límite de peticiones también protege de un cliente propio con un error
+    en: A rate limit also protects from your own faulty client
+  grupo: cie
+  porque:
+    es: Un bucle sin fin, por ejemplo.
+    en: An endless loop, for example.
+- texto:
+    es: Un token firmado robado no sirve, porque está firmado
+    en: A stolen signed token is useless, because it is signed
+  grupo: fal
+  porque:
+    es: Sirve tal cual hasta que caduca.
+    en: It works as it is until it expires.
+- texto:
+    es: Si el sistema solo lo usan empleados, no hacen falta permisos
+    en: If only staff use the system, permissions are not needed
+  grupo: fal
+  porque:
+    es: No todos necesitan verlo todo.
+    en: Not everyone needs to see everything.
+- texto:
+    es: Dos servicios pueden comprobar el mismo token sin hablarse
+    en: Two services can check the same token without talking to each other
+  grupo: cie
+  porque:
+    es: Los dos conocen la clave pública.
+    en: Both know the public key.
+pistas:
+- es: Busca lo que cada pieza promete.
+  en: Look for what each piece promises.
+explicacion:
+  es: La firma dice que es auténtico, no que lo traiga su dueño.
+  en: The signature says it is genuine, not that its owner is carrying it.

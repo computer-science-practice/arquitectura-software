@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- autenticar-y-autorizar
+enunciado:
+  es: Has iniciado sesión, intentas borrar la cuenta de otra persona y no te dejan. ¿Qué código toca?
+  en: You are logged in, try to delete someone else's account and are not allowed. Which code fits?
+opciones:
+- texto:
+    es: '401'
+    en: '401'
+  porque:
+    es: Es para cuando no se sabe quién eres.
+    en: That is for when they do not know who you are.
+- texto:
+    es: '503'
+    en: '503'
+  porque:
+    es: El servicio funciona.
+    en: The service works.
+- texto:
+    es: '403'
+    en: '403'
+  correcta: true
+  porque:
+    es: Se sabe quién eres, y no puedes.
+    en: They know who you are, and you may not.
+- texto:
+    es: '200'
+    en: '200'
+  porque:
+    es: No ha salido bien.
+    en: It did not go well.
+pistas:
+- es: ¿Saben quién eres?
+  en: Do they know who you are?
+explicacion:
+  es: Iniciar sesión otra vez no cambiaría nada.
+  en: Logging in again would change nothing.

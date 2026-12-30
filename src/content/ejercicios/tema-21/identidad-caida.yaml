@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- servicio-de-identidad
+- token-firmado
+enunciado:
+  es: El servicio de identidad se cae 5 minutos. Los tokens duran 10 y son firmados. ¿A quién afecta sobre
+    todo?
+  en: The identity service goes down for 5 minutes. Tokens last 10 and are signed. Who is mostly affected?
+opciones:
+- texto:
+    es: Solo a los administradores del sistema
+    en: Only the system's administrators
+  porque:
+    es: No distingue.
+    en: It makes no difference.
+- texto:
+    es: A todos, desde el primer segundo
+    en: Everyone, from the first second
+  porque:
+    es: La firma se comprueba sin llamarlo.
+    en: The signature is checked without calling it.
+- texto:
+    es: A quien entra o renueva entonces
+    en: Those logging in or renewing then
+  correcta: true
+  porque:
+    es: Los demás tienen un token que se comprueba sin él.
+    en: The rest have a token that is checked without it.
+- texto:
+    es: A nadie
+    en: Nobody
+  porque:
+    es: No se puede entrar.
+    en: Nobody can log in.
+pistas:
+- es: ¿Cuándo hace falta llamarlo?
+  en: When does it need to be called?
+explicacion:
+  es: Tokens más cortos son más seguros y dependen más de él.
+  en: Shorter tokens are safer and depend on it more.

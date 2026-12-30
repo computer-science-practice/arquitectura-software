@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- puerta-gorda
+- puerta-por-cliente
+enunciado:
+  es: La puerta del móvil junta respuestas, quita campos **y decide si un socio puede entrar a una clase**.
+    ¿Cuál de las tres cosas sobra?
+  en: The mobile's gateway joins answers, removes fields **and decides whether a member may enter a class**.
+    Which of the three does not belong?
+opciones:
+- texto:
+    es: Decidir si puede entrar
+    en: Deciding whether they may enter
+  correcta: true
+  porque:
+    es: La web tendría que repetir la regla.
+    en: The web would have to repeat the rule.
+- texto:
+    es: Ninguna de las tres
+    en: None of the three
+  porque:
+    es: Una es del negocio.
+    en: One is a business matter.
+- texto:
+    es: Quitar campos
+    en: Removing fields
+  porque:
+    es: El móvil no los usa.
+    en: The mobile does not use them.
+- texto:
+    es: Juntar respuestas
+    en: Joining answers
+  porque:
+    es: Es para lo que está.
+    en: That is what it is for.
+pistas:
+- es: ¿Cuál habría que copiar en la puerta de la web?
+  en: Which would have to be copied into the web's gateway?
+explicacion:
+  es: Si una regla está en dos puertas, un día serán distintas.
+  en: If a rule is in two gateways, one day they will differ.

@@ -1,0 +1,21 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- token-que-caduca
+- servicio-de-identidad
+enunciado:
+  es: Hay 6000 personas conectadas todo el rato. Con tokens de 10 minutos, ¿cuántas renovaciones **por
+    segundo** recibe el servicio de identidad, de media?
+  en: There are 6000 people connected all the time. With 10-minute tokens, how many renewals **per second**
+    does the identity service receive on average?
+respuestas:
+  es:
+  - '10'
+  en:
+  - '10'
+pistas:
+- es: Cada persona, una cada 600 segundos.
+  en: Each person, one every 600 seconds.
+explicacion:
+  es: '6000 / 600 = 10. Con tokens de 1 minuto serían 100: la seguridad también se paga.'
+  en: '6000 / 600 = 10. With 1-minute tokens it would be 100: security has a price too.'

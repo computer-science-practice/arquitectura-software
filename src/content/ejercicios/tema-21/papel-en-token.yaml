@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- token-que-caduca
+- autenticar-y-autorizar
+enunciado:
+  es: 'El token lleva `"papel": "jefe"` y dura 8 horas. A las 9:00 dejas de serlo. ¿Qué pasa a las 11:00?'
+  en: 'The token carries `"role": "boss"` and lasts 8 hours. At 9:00 you stop being one. What happens
+    at 11:00?'
+opciones:
+- texto:
+    es: 'Ya no: el token se cambia solo'
+    en: 'Not any more: the token changes by itself'
+  porque:
+    es: Está firmado, y nadie lo toca.
+    en: It is signed, and nobody touches it.
+- texto:
+    es: Te piden la contraseña
+    en: They ask for your password
+  porque:
+    es: El token aún vale.
+    en: The token is still valid.
+- texto:
+    es: Los servicios te siguen tratando como jefe
+    en: Services still treat you as boss
+  correcta: true
+  porque:
+    es: Creen lo que dice el token.
+    en: They believe what the token says.
+- texto:
+    es: Los servicios se caen al ver que no cuadra
+    en: The services go down when they see it does not match
+  porque:
+    es: No lo comparan con nada.
+    en: They do not compare it with anything.
+pistas:
+- es: ¿Cuándo se escribió ese papel?
+  en: When was that role written?
+explicacion:
+  es: Lo que va en el token es una copia, y va por detrás hasta que se renueva.
+  en: What the token carries is a copy, and it lags until renewed.

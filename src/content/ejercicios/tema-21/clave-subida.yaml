@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- secretos-fuera
+enunciado:
+  es: Alguien sube por error la clave de pagos al repositorio y la borra en el siguiente cambio, cinco
+    minutos después. ¿Qué se hace?
+  en: Someone pushes the payments key to the repository by mistake and deletes it in the next change,
+    five minutes later. What is done?
+opciones:
+- texto:
+    es: Esperar a ver si alguien la usa
+    en: Wait and see if anyone uses it
+  porque:
+    es: Sería tarde.
+    en: That would be too late.
+- texto:
+    es: Cambiar la clave ya
+    en: Change the key now
+  correcta: true
+  porque:
+    es: Sigue en la historia, y alguien pudo copiarla.
+    en: It is still in the history, and someone may have copied it.
+- texto:
+    es: 'Nada: ya está borrada'
+    en: 'Nothing: it is deleted'
+  porque:
+    es: No de la historia.
+    en: Not from the history.
+- texto:
+    es: Cambiarle el nombre a la variable
+    en: Rename the variable
+  porque:
+    es: El valor es el mismo.
+    en: The value is the same.
+pistas:
+- es: ¿Dónde sigue escrita?
+  en: Where is it still written?
+explicacion:
+  es: Hay programas que buscan claves en repositorios públicos sin descanso.
+  en: There are programs tirelessly searching public repositories for keys.

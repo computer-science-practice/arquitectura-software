@@ -1,0 +1,25 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- token-que-caduca
+- servicio-de-identidad
+enunciado:
+  es: Roban un móvil con la sesión abierta. Ordena lo que ocurre, bien hecho.
+  en: A phone with an open session is stolen. Put what happens in order, done properly.
+pasos:
+- es: La persona avisa desde otro dispositivo
+  en: The person reports it from another device
+- es: Se anula el token de refresco de ese móvil
+  en: That phone's refresh token is cancelled
+- es: El token corto sigue valiendo unos minutos
+  en: The short token still works for a few minutes
+- es: El token corto caduca
+  en: The short token expires
+- es: El ladrón intenta renovarlo y no puede
+  en: The thief tries to renew it and cannot
+pistas:
+- es: Lo anulado y lo que caduca son cosas distintas.
+  en: What is cancelled and what expires are different things.
+explicacion:
+  es: Las operaciones delicadas pueden pedir la contraseña otra vez, para cubrir esos minutos.
+  en: Sensitive operations can ask for the password again, to cover those minutes.

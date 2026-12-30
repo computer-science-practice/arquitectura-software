@@ -1,0 +1,64 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- puerta-gorda
+- permiso-en-el-servicio
+- tareas-de-la-puerta
+enunciado:
+  es: Una web de cursos con puerta, servicio de Cursos y servicio de Cobros. ¿Dónde va?
+  en: A course website with a gateway, a Courses service and a Charges service. Where does it go?
+grupos:
+- id: pue
+  nombre:
+    es: En la puerta
+    en: In the gateway
+- id: cur
+  nombre:
+    es: En Cursos
+    en: In Courses
+- id: cob
+  nombre:
+    es: En Cobros
+    en: In Charges
+elementos:
+- texto:
+    es: Un máximo de 30 intentos de entrar por minuto
+    en: A maximum of 30 login attempts a minute
+  grupo: pue
+  porque:
+    es: Lo ve todo pasar.
+    en: It sees everything go by.
+- texto:
+    es: Rechazar las peticiones con el token caducado
+    en: Rejecting requests with an expired token
+  grupo: pue
+  porque:
+    es: Igual para todos.
+    en: The same for everyone.
+- texto:
+    es: '"Un profesor cambia solo sus cursos"'
+    en: '"A teacher changes only their own courses"'
+  grupo: cur
+  porque:
+    es: Sabe de quién es cada uno.
+    en: It knows whose each one is.
+- texto:
+    es: '"Solo ve el vídeo quien está matriculado"'
+    en: '"Only those enrolled see the video"'
+  grupo: cur
+  porque:
+    es: Sabe quién lo está.
+    en: It knows who is.
+- texto:
+    es: '"Devolver el dinero solo en 14 días"'
+    en: '"Refund only within 14 days"'
+  grupo: cob
+  porque:
+    es: Una regla del dinero.
+    en: A money rule.
+pistas:
+- es: Lo común, delante; lo que necesita datos, con sus datos.
+  en: What is shared, in front; what needs data, with its data.
+explicacion:
+  es: Si la puerta tuviera que preguntar a Cursos para decidir, es que no le toca.
+  en: If the gateway had to ask Courses to decide, it is not its job.

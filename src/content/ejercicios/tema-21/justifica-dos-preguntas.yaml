@@ -1,0 +1,49 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- autenticar-y-autorizar
+enunciado:
+  es: Explica la diferencia entre autenticar y autorizar con un ejemplo que no sea de ordenadores, y di
+    qué código HTTP va con cada fallo.
+  en: Explain the difference between authenticating and authorising with an example that is not about
+    computers, and say which HTTP code goes with each failure.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 40
+  max: 100
+criterios:
+- es: Explica qué es autenticar
+  en: It explains what authenticating is
+- es: Explica qué es autorizar
+  en: It explains what authorising is
+- es: Pone un ejemplo que distingue los dos
+  en: It gives an example that tells them apart
+- es: Une 401 y 403 con su fallo
+  en: It matches 401 and 403 with their failures
+ejemplo:
+  es: 'Autenticar es saber quién eres. Autorizar es decidir qué puedes hacer.
+
+
+    En un hospital, enseñas tu tarjeta en la entrada y comprueban que eres tú. Eso es autenticar. Después
+    intentas entrar en el quirófano, y no te dejan, porque eres visita. Eso es autorizar.
+
+
+    En la web, si no se sabe quién eres, sale un 401 y hay que iniciar sesión. Si se sabe y no puedes,
+    sale un 403. Iniciar sesión otra vez no lo arregla.'
+  en: 'Authenticating is knowing who you are. Authorising is deciding what you may do.
+
+
+    In a hospital, you show your card at the entrance and they check that it is you. That is authenticating.
+    Then you try to enter the operating theatre, and they stop you, because you are a visitor. That is
+    authorising.
+
+
+    On the web, if they do not know who you are, you get a 401 and have to log in. If they know and you
+    may not, you get a 403. Logging in again does not fix it.'
+pistas:
+- es: Quién y qué.
+  en: Who and what.
+explicacion:
+  es: Son dos preguntas, y a menudo las contesta alguien distinto.
+  en: They are two questions, often answered by different parties.

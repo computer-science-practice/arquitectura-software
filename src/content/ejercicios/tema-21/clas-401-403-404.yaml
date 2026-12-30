@@ -1,0 +1,55 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- autenticar-y-autorizar
+enunciado:
+  es: ¿Qué contesta un servicio de **expedientes secretos**, que no quiere dar pistas?
+  en: What does a **secret files** service answer, if it does not want to give hints?
+grupos:
+- id: c401
+  nombre:
+    es: '401'
+    en: '401'
+- id: c403
+  nombre:
+    es: '403'
+    en: '403'
+- id: c404
+  nombre:
+    es: '404'
+    en: '404'
+elementos:
+- texto:
+    es: Pides "borrar todos", algo que todos saben que hace el jefe
+    en: You request "delete all", which everyone knows is for the boss
+  grupo: c403
+  porque:
+    es: No hay secreto que guardar.
+    en: There is no secret to keep.
+- texto:
+    es: Pides uno sin haber iniciado sesión
+    en: You request one without logging in
+  grupo: c401
+  porque:
+    es: No sabe quién eres.
+    en: It does not know who you are.
+- texto:
+    es: 'Pides uno que existe y no es tuyo: no quiere que lo sepas'
+    en: 'You request one that exists and is not yours: it does not want you to know'
+  grupo: c404
+  porque:
+    es: Decir 403 ya confirma que existe.
+    en: Saying 403 already confirms it exists.
+- texto:
+    es: Pides uno que no existe
+    en: You request one that does not exist
+  grupo: c404
+  porque:
+    es: La misma respuesta, a propósito.
+    en: The same answer, on purpose.
+pistas:
+- es: ¿Qué aprende de la respuesta quien pregunta?
+  en: What does the asker learn from the answer?
+explicacion:
+  es: A veces el código también es información.
+  en: Sometimes the code is information too.

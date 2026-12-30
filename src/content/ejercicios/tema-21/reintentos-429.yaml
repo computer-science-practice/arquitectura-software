@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- limitar-peticiones
+- reintentar-bien
+enunciado:
+  es: Un programa recibe un 429 y reintenta **al momento, sin parar**. El límite cuenta también las rechazadas.
+    ¿Qué le pasa?
+  en: A program gets a 429 and retries **at once, non-stop**. The limit also counts the rejected ones.
+    What happens to it?
+opciones:
+- texto:
+    es: Entra antes que los demás
+    en: It gets in before the rest
+  porque:
+    es: Se rechaza siempre.
+    en: It is always rejected.
+- texto:
+    es: No sale nunca del límite
+    en: It never gets out of the limit
+  correcta: true
+  porque:
+    es: Cada reintento cuenta.
+    en: Each retry counts.
+- texto:
+    es: El límite se rompe
+    en: The limit breaks
+  porque:
+    es: Está para eso.
+    en: That is what it is for.
+- texto:
+    es: Recibe un 403
+    en: It gets a 403
+  porque:
+    es: El permiso no ha cambiado.
+    en: The permission has not changed.
+pistas:
+- es: ¿Cuántas peticiones lleva este minuto?
+  en: How many requests has it made this minute?
+explicacion:
+  es: Hay que esperar lo que diga la respuesta, que suele traer `Retry-After`.
+  en: You must wait as long as the answer says, which often carries `Retry-After`.

@@ -1,0 +1,64 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- servicio-de-identidad
+- tareas-de-la-puerta
+- permiso-en-el-servicio
+enunciado:
+  es: ¿Quién lo comprueba?
+  en: Who checks it?
+grupos:
+- id: ide
+  nombre:
+    es: El servicio de identidad
+    en: The identity service
+- id: pue
+  nombre:
+    es: La puerta
+    en: The gateway
+- id: ser
+  nombre:
+    es: Cada servicio
+    en: Each service
+elementos:
+- texto:
+    es: Que el expediente es de este abogado
+    en: That the case belongs to this lawyer
+  grupo: ser
+  porque:
+    es: Tiene el dato.
+    en: It has the data.
+- texto:
+    es: Que la cita aún se puede anular
+    en: That the appointment can still be cancelled
+  grupo: ser
+  porque:
+    es: Una regla suya.
+    en: One of its rules.
+- texto:
+    es: Que no se pasa de 100 por minuto
+    en: That it does not go over 100 a minute
+  grupo: pue
+  porque:
+    es: Ve todas las peticiones.
+    en: It sees every request.
+- texto:
+    es: Que la contraseña es correcta
+    en: That the password is right
+  grupo: ide
+  porque:
+    es: Es el único que la ve.
+    en: It is the only one that sees it.
+- texto:
+    es: Que el código del móvil es bueno
+    en: That the code from the phone is good
+  grupo: ide
+  porque:
+    es: Es parte de saber quién eres.
+    en: It is part of knowing who you are.
+pistas:
+- es: ¿Quién tiene el dato para saberlo?
+  en: Who has the data to know?
+explicacion:
+  es: Comprueba quien sabe.
+  en: Whoever knows, checks.

@@ -1,0 +1,62 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- permiso-en-el-servicio
+- token-que-caduca
+- secretos-fuera
+- minimo-permiso
+enunciado:
+  es: ¿Qué norma se ha saltado?
+  en: Which rule was broken?
+grupos:
+- id: per
+  nombre:
+    es: Comprobar el permiso
+    en: Check the permission
+- id: cad
+  nombre:
+    es: Que el token dure poco
+    en: Short-lived tokens
+- id: sec
+  nombre:
+    es: Secretos fuera del código
+    en: Secrets outside the code
+- id: min
+  nombre:
+    es: Mínimo permiso
+    en: Least privilege
+elementos:
+- texto:
+    es: Un móvil robado en mayo sigue entrando en julio
+    en: A phone stolen in May still gets in in July
+  grupo: cad
+  porque:
+    es: El token no caduca.
+    en: The token does not expire.
+- texto:
+    es: La contraseña está en un archivo del repositorio
+    en: The password is in a file in the repository
+  grupo: sec
+  porque:
+    es: La ve todo el que lo lea.
+    en: Anyone reading it sees it.
+- texto:
+    es: Con tu cuenta ves los mensajes de otro cambiando un número
+    en: With your account you see another's messages by changing a number
+  grupo: per
+  porque:
+    es: Nadie miró de quién son.
+    en: Nobody checked whose they are.
+- texto:
+    es: El programa del tiempo puede borrar clientes
+    en: The weather program can delete customers
+  grupo: min
+  porque:
+    es: No lo necesita.
+    en: It does not need to.
+pistas:
+- es: ¿De quién, cuánto dura, dónde está o para qué?
+  en: Whose, how long, where or what for?
+explicacion:
+  es: Ninguna de las cuatro se arregla con una contraseña más larga.
+  en: None of the four is fixed with a longer password.

@@ -1,0 +1,57 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- puerta-de-entrada
+- puerta-por-cliente
+- puerta-gorda
+enunciado:
+  es: ¿Qué conviene?
+  en: What is best?
+grupos:
+- id: una
+  nombre:
+    es: Una sola puerta
+    en: A single gateway
+- id: var
+  nombre:
+    es: Una por cliente
+    en: One per client
+- id: nin
+  nombre:
+    es: Ninguna, de momento
+    en: None, for now
+elementos:
+- texto:
+    es: Un televisor, un reloj y una web, con equipos y datos muy distintos
+    en: A television, a watch and a web, with very different teams and data
+  grupo: var
+  porque:
+    es: Cada uno, la suya.
+    en: Each has its own.
+- texto:
+    es: Un monolito con una web
+    en: A monolith with one website
+  grupo: nin
+  porque:
+    es: Solo hay una dirección.
+    en: There is only one address.
+- texto:
+    es: El móvil publica cada mes, la web cada día, y se estorban en la puerta
+    en: The mobile releases monthly, the web daily, and they get in each other's way at the gateway
+  grupo: var
+  porque:
+    es: Cada equipo, a su ritmo.
+    en: Each team at its own pace.
+- texto:
+    es: Una web y un móvil que piden casi lo mismo, hechos por el mismo equipo
+    en: A web and a mobile that request almost the same, made by one team
+  grupo: una
+  porque:
+    es: Dos puertas iguales sobran.
+    en: Two identical gateways are unnecessary.
+pistas:
+- es: ¿Cuántos clientes distintos, y cuántos equipos?
+  en: How many different clients, and how many teams?
+explicacion:
+  es: Más puertas son más piezas que vigilar.
+  en: More gateways are more pieces to watch.
