@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- cola-o-registro
+enunciado:
+  es: ¿Cola o registro de mensajes?
+  en: Queue or message log?
+grupos:
+- id: col
+  nombre:
+    es: Cola
+    en: Queue
+- id: reg
+  nombre:
+    es: Registro
+    en: Log
+elementos:
+- texto:
+    es: Basta para repartir tareas entre tres copias
+    en: It is enough to share tasks among three copies
+  grupo: col
+  porque:
+    es: Es lo más sencillo.
+    en: It is the simplest.
+- texto:
+    es: Al confirmarse, el mensaje se borra
+    en: On confirmation, the message is deleted
+  grupo: col
+  porque:
+    es: Ya no hace falta.
+    en: It is no longer needed.
+- texto:
+    es: Kafka
+    en: Kafka
+  grupo: reg
+  porque:
+    es: Guarda los mensajes un tiempo.
+    en: It keeps messages for a while.
+- texto:
+    es: Cada receptor apunta por dónde va
+    en: Each receiver notes how far it has got
+  grupo: reg
+  porque:
+    es: El mensaje sigue ahí.
+    en: The message is still there.
+- texto:
+    es: Un receptor nuevo lee lo del mes pasado
+    en: A new receiver reads last month's
+  grupo: reg
+  porque:
+    es: Se guarda un tiempo.
+    en: It is kept for a while.
+pistas:
+- es: ¿Se queda o se borra?
+  en: Does it stay or get deleted?
+explicacion:
+  es: Si nadie va a releer, la cola es más sencilla.
+  en: If nobody will reread, the queue is simpler.

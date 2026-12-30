@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- guardar-y-publicar
+enunciado:
+  es: Para no perder eventos, alguien propone **publicar primero** y guardar después. ¿Qué puede pasar?
+  en: To avoid losing events, somebody proposes **publishing first** and storing afterwards. What may
+    happen?
+opciones:
+- texto:
+    es: Que se anuncie algo que no se guardó
+    en: Something not stored gets announced
+  correcta: true
+  porque:
+    es: Falla el guardar, y el evento ya ha salido.
+    en: Storing fails, and the event has already gone.
+- texto:
+    es: Que el receptor conteste antes de tiempo
+    en: The receiver answers too early
+  porque:
+    es: No contesta a nadie.
+    en: It answers nobody.
+- texto:
+    es: Que la cola guarde el dato en la base
+    en: The queue stores the data in the database
+  porque:
+    es: No sabe hacerlo.
+    en: It does not know how.
+- texto:
+    es: 'Nada: así queda resuelto'
+    en: 'Nothing: that solves it'
+  porque:
+    es: El hueco cambia de sitio.
+    en: The gap moves elsewhere.
+pistas:
+- es: ¿Y si se apaga justo en medio?
+  en: What if it goes off right in the middle?
+explicacion:
+  es: 'Con dos sistemas, el orden no basta: hace falta la bandeja de salida.'
+  en: 'With two systems, order is not enough: you need the outbox.'

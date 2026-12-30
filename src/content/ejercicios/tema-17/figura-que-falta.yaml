@@ -1,0 +1,88 @@
+tipo: test
+dificultad: baja
+conceptos:
+- bandeja-de-salida
+enunciado:
+  es: En la figura, ¿qué pieza es la que tiene "?"?
+  en: In the figure, which piece is the one marked "?"?
+figura:
+  diagrama:
+    tipo: arquitectura
+    piezas:
+      b:
+        nombre: Pedidos|Orders
+        en:
+        - 0.0
+        - 0.5
+      v:
+        tipo: base
+        nombre: Pedidos|Orders
+        en:
+        - 1.6
+        - 0.0
+      o:
+        tipo: base
+        nombre: ?|?
+        en:
+        - 1.6
+        - 1.0
+        resalta: true
+      p:
+        nombre: Publicador|Publisher
+        en:
+        - 3.2
+        - 1.0
+      c:
+        tipo: cola
+        nombre: Pedido hecho|Order placed
+        en:
+        - 3.2
+        - 0.0
+    areas:
+    - nombre: Una transacción|One transaction
+      piezas:
+      - v
+      - o
+    llamadas:
+    - de: b
+      a: v
+    - de: b
+      a: o
+    - de: p
+      a: o
+      texto: lee|reads
+    - de: p
+      a: c
+      tipo: mensaje
+opciones:
+- texto:
+    es: La bandeja de salida
+    en: The outbox
+  correcta: true
+  porque:
+    es: Se escribe con el pedido, y el publicador la lee.
+    en: It is written with the order, and the publisher reads it.
+- texto:
+    es: La cola de apartados
+    en: The dead letter queue
+  porque:
+    es: Esa guarda los que fallan al tratarse.
+    en: That keeps those failing on handling.
+- texto:
+    es: El intermediario
+    en: The broker
+  porque:
+    es: Es donde se publica.
+    en: That is where it is published.
+- texto:
+    es: Una copia de seguridad
+    en: A backup
+  porque:
+    es: Nadie publica desde ella.
+    en: Nobody publishes from it.
+pistas:
+- es: Va en la misma transacción que el pedido.
+  en: It is in the same transaction as the order.
+explicacion:
+  es: O quedan el pedido y su evento, o ninguno.
+  en: Either the order and its event stay, or neither.

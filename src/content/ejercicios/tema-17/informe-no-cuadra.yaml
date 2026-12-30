@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- guardar-y-publicar
+- coherencia-final
+enunciado:
+  es: Ventas dice 1000 e Informes, 994. A los cinco minutos, Ventas dice 1010 e Informes, 1004. Al día
+    siguiente, sin ventas nuevas, 1500 y 1494. ¿Qué es más probable?
+  en: Sales says 1000 and Reports, 994. Five minutes later, Sales says 1010 and Reports, 1004. The next
+    day, with no new sales, 1500 and 1494. What is most likely?
+opciones:
+- texto:
+    es: Es la coherencia final, y ya se igualarán
+    en: It is eventual consistency, and they will match
+  porque:
+    es: Con calma ya deberían coincidir.
+    en: When quiet, they should already match.
+- texto:
+    es: Se perdieron seis eventos
+    en: Six events were lost
+  correcta: true
+  porque:
+    es: La diferencia no se cierra nunca.
+    en: The difference never closes.
+- texto:
+    es: Informes va un poco lento
+    en: Reports is a bit slow
+  porque:
+    es: Tras un día sin ventas, habría acabado.
+    en: After a day without sales it would have finished.
+- texto:
+    es: Llegaron seis repetidos
+    en: Six repeats arrived
+  porque:
+    es: Entonces sobrarían.
+    en: Then there would be extra ones.
+pistas:
+- es: ¿Qué pasa cuando no entra nada nuevo?
+  en: What happens when nothing new comes in?
+explicacion:
+  es: Un retraso se cura solo; una pérdida, no.
+  en: A delay heals by itself; a loss does not.

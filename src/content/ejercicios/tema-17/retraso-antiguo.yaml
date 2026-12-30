@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- cola-que-crece
+- mensaje-envenenado
+enunciado:
+  es: Una cola con varios receptores tiene siempre unos 12 mensajes, y entran y salen sin problema. Pero
+    **el más antiguo lleva dos días**. ¿Qué indica?
+  en: A queue with several receivers always has about 12 messages, going in and out without trouble. But
+    **the oldest has been there two days**. What does it suggest?
+opciones:
+- texto:
+    es: Hay alguno que falla y vuelve una y otra vez
+    en: One keeps failing and coming back
+  correcta: true
+  porque:
+    es: Los demás pasan; ese, no.
+    en: The rest get through; that one does not.
+- texto:
+    es: 'Todo va bien: 12 son pocos'
+    en: 'All is well: 12 is few'
+  porque:
+    es: Quien espera dos días no opina lo mismo.
+    en: Whoever has waited two days disagrees.
+- texto:
+    es: La cola se ha convertido en un registro
+    en: The queue has become a log
+  porque:
+    es: Los demás sí se borran.
+    en: The rest do get deleted.
+- texto:
+    es: Hacen falta más copias
+    en: More copies are needed
+  porque:
+    es: La cola no crece.
+    en: The queue is not growing.
+pistas:
+- es: 'Dos medidas: cuántos y desde cuándo.'
+  en: 'Two measures: how many and since when.'
+explicacion:
+  es: Por eso se vigila también la edad del más antiguo.
+  en: That is why the oldest one's age is watched too.

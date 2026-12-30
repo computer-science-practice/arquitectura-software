@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- cola-o-registro
+enunciado:
+  es: Una tienda quiere que un servicio nuevo de recomendaciones aprenda de las ventas publicadas **los
+    últimos seis meses**. ¿Qué tendría que haber usado?
+  en: A shop wants a new recommendations service to learn from the sales published **in the last six months**.
+    What should it have used?
+opciones:
+- texto:
+    es: Mensajes más cortos
+    en: Shorter messages
+  porque:
+    es: No los haría durar.
+    en: That would not make them last.
+- texto:
+    es: Un registro que guarde los mensajes seis meses
+    en: A log keeping messages for six months
+  correcta: true
+  porque:
+    es: El nuevo lee desde el principio.
+    en: The new one reads from the beginning.
+- texto:
+    es: Una cola de apartados
+    en: A dead letter queue
+  porque:
+    es: Solo tiene los que fallaron.
+    en: It only has those that failed.
+- texto:
+    es: Una cola con más copias del receptor de ventas
+    en: A queue with more copies of the sales receiver
+  porque:
+    es: Lo confirmado ya no está.
+    en: What was confirmed is gone.
+pistas:
+- es: ¿Dónde siguen los mensajes ya tratados?
+  en: Where are handled messages still kept?
+explicacion:
+  es: Si no se previó, también puede copiar las ventas de la base, una vez.
+  en: If this was not planned, it can also copy the sales from the database once.

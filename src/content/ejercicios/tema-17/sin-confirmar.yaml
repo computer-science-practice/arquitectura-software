@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- confirmar-el-mensaje
+- al-menos-una-vez
+enunciado:
+  es: Un receptor se apaga **antes** de confirmar un mensaje. ¿Qué hace la cola?
+  en: A receiver goes off **before** confirming a message. What does the queue do?
+opciones:
+- texto:
+    es: Lo da por hecho
+    en: It takes it as done
+  porque:
+    es: Nadie lo ha confirmado.
+    en: Nobody has confirmed it.
+- texto:
+    es: Para todos los demás mensajes para siempre
+    en: It stops all other messages forever
+  porque:
+    es: Los demás siguen.
+    en: The rest carry on.
+- texto:
+    es: Lo entrega otra vez
+    en: It delivers it again
+  correcta: true
+  porque:
+    es: No sabe si se hizo.
+    en: It does not know whether it was done.
+- texto:
+    es: Lo borra
+    en: It deletes it
+  porque:
+    es: Solo lo borra al confirmarse.
+    en: It only deletes it on confirmation.
+pistas:
+- es: La cola no ha oído nada.
+  en: The queue has heard nothing.
+explicacion:
+  es: Por eso un mensaje puede llegar dos veces.
+  en: That is why a message can arrive twice.

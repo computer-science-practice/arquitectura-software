@@ -1,0 +1,61 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- intermediario-de-mensajes
+- al-menos-una-vez
+- cola-o-registro
+- cola-de-apartados
+enunciado:
+  es: ¿Es cierto?
+  en: Is it true?
+grupos:
+- id: cie
+  nombre:
+    es: Cierto
+    en: 'True'
+- id: fal
+  nombre:
+    es: Falso
+    en: 'False'
+elementos:
+- texto:
+    es: Con una cola ya no puede perderse nada
+    en: With a queue nothing can be lost any more
+  grupo: fal
+  porque:
+    es: Si se confirma antes de trabajar, sí.
+    en: If confirmed before working, it can.
+- texto:
+    es: Un registro guarda siempre todo para siempre
+    en: A log always keeps everything forever
+  grupo: fal
+  porque:
+    es: El tiempo que se le diga.
+    en: As long as it is told to.
+- texto:
+    es: Una cola de apartados llena es una lista de averías
+    en: A full dead letter queue is a list of breakdowns
+  grupo: cie
+  porque:
+    es: Cada uno falló por algo.
+    en: Each failed for a reason.
+- texto:
+    es: Un mensaje que no llega en un segundo se ha perdido
+    en: A message not arriving within a second is lost
+  grupo: fal
+  porque:
+    es: Puede estar esperando.
+    en: It may be waiting.
+- texto:
+    es: El intermediario también puede caerse, y hay que tener copias
+    en: The broker can go down too, so copies are needed
+  grupo: cie
+  porque:
+    es: Es una pieza más.
+    en: It is one more piece.
+pistas:
+- es: Desconfía de "nada", "siempre" y "todo".
+  en: Be wary of "nothing", "always" and "everything".
+explicacion:
+  es: Una cola cambia unos problemas por otros más fáciles de tratar.
+  en: A queue swaps some problems for others that are easier to handle.

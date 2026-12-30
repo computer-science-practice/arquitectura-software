@@ -1,0 +1,47 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- cola-o-tema
+- repartir-el-trabajo
+enunciado:
+  es: Un gimnasio publica "clase cancelada". Lo necesitan la aplicación de los socios y el servicio de
+    pagos. ¿Cola o tema? Explica la diferencia y qué pasaría si eligieras mal.
+  en: A gym publishes "class cancelled". The members' app and the payments service need it. Queue or topic?
+    Explain the difference and what would happen if you chose wrongly.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 40
+  max: 90
+criterios:
+- es: Elige un tema
+  en: It chooses a topic
+- es: Explica la diferencia entre los dos
+  en: It explains the difference between them
+- es: Dice qué pasaría con una sola cola
+  en: It says what would happen with a single queue
+ejemplo:
+  es: 'Un tema. En una cola, cada mensaje lo trata un solo receptor. En un tema, cada apuntado recibe
+    su copia, y aquí hay dos que la necesitan.
+
+
+    Con una sola cola compartida, cada aviso lo cogería uno de los dos. Unas veces la aplicación avisaría
+    a los socios y nadie devolvería el dinero. Otras, al revés.
+
+
+    Además, si mañana se apunta otro, no hay que tocar nada en quien publica.'
+  en: 'A topic. In a queue, each message is handled by a single receiver. In a topic, each subscriber
+    gets its own copy, and here there are two that need it.
+
+
+    With a single shared queue, each notice would be taken by one of the two. Sometimes the app would
+    tell the members and nobody would refund the money. Other times, the other way round.
+
+
+    Also, if another one subscribes tomorrow, nothing has to change in the publisher.'
+pistas:
+- es: ¿Cuántos tienen que enterarse?
+  en: How many have to find out?
+explicacion:
+  es: Repartir trabajo o contar una noticia.
+  en: Sharing work or spreading news.

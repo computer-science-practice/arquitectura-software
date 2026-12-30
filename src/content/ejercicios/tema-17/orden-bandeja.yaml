@@ -1,0 +1,26 @@
+tipo: ordenar
+dificultad: baja
+conceptos:
+- bandeja-de-salida
+enunciado:
+  es: Ordena los pasos con una bandeja de salida.
+  en: Put the steps with an outbox in order.
+pasos:
+- es: Empieza la transacción
+  en: The transaction starts
+- es: Se guardan la venta y el evento
+  en: The sale and the event are stored
+- es: Se confirma la transacción
+  en: The transaction is committed
+- es: El publicador lee el evento pendiente
+  en: The publisher reads the pending event
+- es: Lo publica en la cola
+  en: It publishes it to the queue
+- es: Lo marca como publicado
+  en: It marks it as published
+pistas:
+- es: Marcar va lo último.
+  en: Marking comes last.
+explicacion:
+  es: Si marcara antes de publicar, podría perderse.
+  en: If it marked before publishing, it might be lost.

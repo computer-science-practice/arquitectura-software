@@ -1,0 +1,62 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- confirmar-el-mensaje
+- cola-de-apartados
+- orden-por-clave
+- guardar-y-publicar
+enunciado:
+  es: ¿Qué se hizo mal?
+  en: What was done wrong?
+grupos:
+- id: con
+  nombre:
+    es: Confirmar demasiado pronto
+    en: Confirming too early
+- id: apa
+  nombre:
+    es: No apartar los que fallan
+    en: Not setting failures aside
+- id: cla
+  nombre:
+    es: Clave mal elegida
+    en: Badly chosen key
+- id: hue
+  nombre:
+    es: Publicar sin bandeja de salida
+    en: Publishing without an outbox
+elementos:
+- texto:
+    es: Hay una cita en la base y su aviso nunca salió
+    en: There is an appointment in the database and its notice never went out
+  grupo: hue
+  porque:
+    es: Falló entre las dos cosas.
+    en: It failed between the two.
+- texto:
+    es: '"Alta" y "baja" del mismo socio van a receptores distintos'
+    en: '"Joined" and "left" of the same member go to different receivers'
+  grupo: cla
+  porque:
+    es: La clave debería ser el socio.
+    en: The key should be the member.
+- texto:
+    es: Se apagó a mitad de un vídeo y nadie lo volvió a convertir
+    en: It went off halfway through a video and nobody converted it again
+  grupo: con
+  porque:
+    es: La cola ya lo había borrado.
+    en: The queue had already deleted it.
+- texto:
+    es: El mismo mensaje se ha intentado 80 000 veces
+    en: The same message has been tried 80 000 times
+  grupo: apa
+  porque:
+    es: Falta un límite.
+    en: A limit is missing.
+pistas:
+- es: Perdido, desordenado, atascado o callado.
+  en: Lost, shuffled, stuck or silent.
+explicacion:
+  es: El síntoma suele señalar la causa.
+  en: The symptom usually points to the cause.

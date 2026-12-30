@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- orden-por-clave
+enunciado:
+  es: Una mudanza publica "recogida", "en camino" y "entregada" para cada envío. Los tres deben tratarse
+    en orden, y hay miles de envíos a la vez. ¿Qué clave se pone?
+  en: A removals firm publishes "collected", "on the way" and "delivered" for each shipment. The three
+    must be handled in order, and there are thousands of shipments at once. What key is used?
+opciones:
+- texto:
+    es: La hora exacta del mensaje
+    en: The exact time of the message
+  porque:
+    es: Cada uno iría a un sitio distinto.
+    en: Each would go somewhere different.
+- texto:
+    es: El número del envío
+    en: The shipment number
+  correcta: true
+  porque:
+    es: Ordena los suyos, y los demás van a la vez.
+    en: It orders its own, and the rest go at once.
+- texto:
+    es: La misma para todos los mensajes
+    en: The same for every message
+  porque:
+    es: Los pondría a todos en una sola fila.
+    en: It would put them all in a single line.
+- texto:
+    es: El nombre del suceso
+    en: The name of the event
+  porque:
+    es: Separaría "recogida" y "entregada" del mismo envío.
+    en: It would separate "collected" and "delivered" of the same shipment.
+pistas:
+- es: ¿Qué tienen en común los que van en orden?
+  en: What do the ones that go in order share?
+explicacion:
+  es: La clave es lo que une a los mensajes que no se pueden desordenar.
+  en: The key is what joins the messages that cannot be shuffled.

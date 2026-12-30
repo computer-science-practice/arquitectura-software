@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- intermediario-de-mensajes
+- llamada-que-espera
+enunciado:
+  es: ¿Con cuál **no** conviene usar una cola?
+  en: For which is a queue **not** a good idea?
+opciones:
+- texto:
+    es: Avisar a alguien de que su paquete ya está en la tienda
+    en: Telling someone their parcel is now at the shop
+  porque:
+    es: Un minuto más no importa.
+    en: Another minute does not matter.
+- texto:
+    es: Saber si el usuario y la contraseña son correctos
+    en: Knowing whether the user and password are right
+  correcta: true
+  porque:
+    es: Hace falta la respuesta para seguir.
+    en: The answer is needed to go on.
+- texto:
+    es: Preparar el informe mensual
+    en: Preparing the monthly report
+  porque:
+    es: Puede esperar.
+    en: It can wait.
+- texto:
+    es: Encoger las fotos subidas
+    en: Shrinking uploaded photos
+  porque:
+    es: Se hace después.
+    en: It is done later.
+pistas:
+- es: ¿En cuál hay alguien delante esperando el resultado?
+  en: In which is someone waiting for the result?
+explicacion:
+  es: La cola quita la espera, pero también la respuesta inmediata.
+  en: The queue removes the wait, but also the immediate answer.

@@ -1,0 +1,21 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- cola-que-crece
+- llamada-que-espera
+enunciado:
+  es: Una copia trata un mensaje en 250 ms, de uno en uno. Hay 2 copias y 400 mensajes delante del tuyo.
+    ¿Cuántos segundos tardarán en empezar con el tuyo?
+  en: One copy handles a message in 250 ms, one at a time. There are 2 copies and 400 messages ahead of
+    yours. How many seconds before they start on yours?
+respuestas:
+  es:
+  - '50'
+  en:
+  - '50'
+pistas:
+- es: ¿Cuántos por segundo salen entre las dos?
+  en: How many a second go out between the two?
+explicacion:
+  es: Cada una trata 4 por segundo; entre las dos, 8. 400 / 8 = 50.
+  en: Each handles 4 a second; between them, 8. 400 / 8 = 50.

@@ -1,0 +1,62 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- orden-por-clave
+enunciado:
+  es: ¿Qué orden hace falta?
+  en: Which order is needed?
+grupos:
+- id: nin
+  nombre:
+    es: Ninguno
+    en: None
+- id: cla
+  nombre:
+    es: Por clave
+    en: By key
+- id: tot
+  nombre:
+    es: De todo
+    en: Of everything
+elementos:
+- texto:
+    es: Reproducir una subasta única, puja a puja, tal como fue
+    en: Replaying a single auction, bid by bid, as it was
+  grupo: tot
+  porque:
+    es: Todas las pujas se comparan entre sí.
+    en: All bids are compared with each other.
+- texto:
+    es: Los pasos de cada solicitud de beca
+    en: The steps of each grant application
+  grupo: cla
+  porque:
+    es: Los de una no afectan a otra.
+    en: One's steps do not affect another's.
+- texto:
+    es: Encoger fotos
+    en: Shrinking photos
+  grupo: nin
+  porque:
+    es: Cada una va por su cuenta.
+    en: Each is on its own.
+- texto:
+    es: Los cambios de precio de cada producto
+    en: Each product's price changes
+  grupo: cla
+  porque:
+    es: Debe quedar el último de cada uno.
+    en: Each one's latest must remain.
+- texto:
+    es: Mandar felicitaciones de cumpleaños
+    en: Sending birthday greetings
+  grupo: nin
+  porque:
+    es: Da igual cuál sale antes.
+    en: It does not matter which goes first.
+pistas:
+- es: ¿Qué se rompería si se cruzaran dos?
+  en: What would break if two crossed?
+explicacion:
+  es: Pedir más orden del necesario se paga en velocidad.
+  en: Asking for more order than needed is paid for in speed.

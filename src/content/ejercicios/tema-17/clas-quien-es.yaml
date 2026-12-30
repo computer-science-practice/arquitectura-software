@@ -1,0 +1,64 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- intermediario-de-mensajes
+- repartir-el-trabajo
+- emisor-y-receptor
+enunciado:
+  es: ¿Quién lo hace?
+  en: Who does it?
+grupos:
+- id: emi
+  nombre:
+    es: El emisor
+    en: The sender
+- id: int
+  nombre:
+    es: El intermediario
+    en: The broker
+- id: rec
+  nombre:
+    es: El receptor
+    en: The receiver
+elementos:
+- texto:
+    es: Hace el trabajo y lo confirma
+    en: It does the work and confirms it
+  grupo: rec
+  porque:
+    es: Solo él sabe si ha terminado.
+    en: Only it knows whether it is finished.
+- texto:
+    es: Guarda el mensaje mientras nadie lo trata
+    en: It keeps the message while nobody handles it
+  grupo: int
+  porque:
+    es: Está en medio.
+    en: It is in between.
+- texto:
+    es: Publica "libro prestado" y sigue con lo suyo
+    en: It publishes "book lent" and carries on
+  grupo: emi
+  porque:
+    es: No espera.
+    en: It does not wait.
+- texto:
+    es: Pone más copias para ir más rápido
+    en: It adds copies to go faster
+  grupo: rec
+  porque:
+    es: Se reparten la cola.
+    en: They share the queue.
+- texto:
+    es: Lo entrega otra vez si no llega la confirmación
+    en: It delivers it again if no confirmation arrives
+  grupo: int
+  porque:
+    es: No lo ha borrado.
+    en: It has not deleted it.
+pistas:
+- es: Envía, guarda o trabaja.
+  en: Sends, keeps or works.
+explicacion:
+  es: Cada uno puede caerse sin tirar a los demás.
+  en: Each can go down without bringing down the rest.

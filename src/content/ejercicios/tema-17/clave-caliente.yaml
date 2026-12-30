@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- orden-por-clave
+- repartir-el-trabajo
+enunciado:
+  es: Una liga publica los goles con el **partido** como clave y tiene 10 receptores. La noche de la final,
+    la cola crece aunque 9 receptores están parados. ¿Por qué?
+  en: A league publishes goals with the **match** as key and has 10 receivers. On the night of the final,
+    the queue grows although 9 receivers are idle. Why?
+opciones:
+- texto:
+    es: Los mensajes no se confirman
+    en: The messages are not confirmed
+  porque:
+    es: Entonces se repetirían.
+    en: Then they would repeat.
+- texto:
+    es: Casi todo lleva la misma clave
+    en: Almost everything has the same key
+  correcta: true
+  porque:
+    es: Va todo al mismo receptor.
+    en: It all goes to the same receiver.
+- texto:
+    es: Los receptores están mal programados
+    en: The receivers are badly programmed
+  porque:
+    es: Los otros días funcionan.
+    en: They work on other days.
+- texto:
+    es: Hacen falta 20 receptores
+    en: 20 receivers are needed
+  porque:
+    es: Habría 19 parados.
+    en: 19 would be idle.
+pistas:
+- es: ¿Cuántos partidos hay esa noche?
+  en: How many matches are there that night?
+explicacion:
+  es: La clave da orden y quita reparto. Hay que buscar una que reparta.
+  en: The key gives order and takes away sharing. Look for one that spreads.

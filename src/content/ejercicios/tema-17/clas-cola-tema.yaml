@@ -1,0 +1,51 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- cola-o-tema
+enunciado:
+  es: ¿Cola o tema?
+  en: Queue or topic?
+grupos:
+- id: col
+  nombre:
+    es: Cola
+    en: Queue
+- id: tem
+  nombre:
+    es: Tema
+    en: Topic
+elementos:
+- texto:
+    es: Hoy lo escuchan dos servicios; mañana serán cinco
+    en: Two services listen today; tomorrow there will be five
+  grupo: tem
+  porque:
+    es: Cada nuevo se apunta.
+    en: Each new one subscribes.
+- texto:
+    es: Un vídeo que convertir, y basta con que lo haga uno
+    en: A video to convert, and one doing it is enough
+  grupo: col
+  porque:
+    es: Un solo receptor.
+    en: Only one receiver.
+- texto:
+    es: Cada foto la encoge una de las cuatro copias
+    en: Each photo is shrunk by one of the four copies
+  grupo: col
+  porque:
+    es: Se reparten el trabajo.
+    en: They share the work.
+- texto:
+    es: '"Tienda abierta" interesa a Mapas, a Personal y a Prensa'
+    en: '"Shop opened" interests Maps, Staff and Press'
+  grupo: tem
+  porque:
+    es: Cada uno quiere su copia.
+    en: Each wants its own copy.
+pistas:
+- es: ¿Lo hace uno o se enteran todos?
+  en: Does one do it, or do all find out?
+explicacion:
+  es: Repartir trabajo o contar una noticia.
+  en: Sharing work or spreading news.

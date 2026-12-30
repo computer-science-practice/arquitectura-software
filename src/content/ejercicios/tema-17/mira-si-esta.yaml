@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- receptor-que-reconoce
+enunciado:
+  es: Un receptor apunta el identificador de cada mensaje tratado. Le llega uno que **ya tiene apuntado**.
+    ¿Qué hace?
+  en: A receiver notes the identifier of each handled message. One arrives that it **has already noted**.
+    What does it do?
+opciones:
+- texto:
+    es: Se apaga
+    en: It switches off
+  porque:
+    es: No hay ningún fallo.
+    en: There is no failure.
+- texto:
+    es: No lo confirma
+    en: It does not confirm it
+  porque:
+    es: La cola se lo daría sin parar.
+    en: The queue would keep handing it over.
+- texto:
+    es: Lo trata otra vez
+    en: It handles it again
+  porque:
+    es: Lo haría dos veces.
+    en: It would do it twice.
+- texto:
+    es: Solo lo confirma
+    en: It only confirms it
+  correcta: true
+  porque:
+    es: El trabajo ya está hecho.
+    en: The work is already done.
+pistas:
+- es: La cola quiere saber que ya puede borrarlo.
+  en: The queue wants to know it can delete it.
+explicacion:
+  es: 'Reconocer no es ignorar: también hay que confirmar.'
+  en: 'Recognising is not ignoring: you must also confirm.'

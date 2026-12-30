@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- bandeja-de-salida
+- al-menos-una-vez
+enunciado:
+  es: El publicador de la bandeja lee una fila, la publica y se apaga antes de marcarla. ¿Qué hace falta
+    para que no sea un problema?
+  en: The outbox publisher reads a row, publishes it and goes off before marking it. What is needed for
+    this not to be a problem?
+opciones:
+- texto:
+    es: Que los receptores reconozcan los repetidos
+    en: Receivers that recognise repeats
+  correcta: true
+  porque:
+    es: Lo publicará otra vez al volver.
+    en: It will publish it again on returning.
+- texto:
+    es: Marcar la fila antes de publicarla
+    en: Marking the row before publishing it
+  porque:
+    es: Entonces podría perderse.
+    en: Then it might be lost.
+- texto:
+    es: Guardar la fila en otra base de datos
+    en: Storing the row in another database
+  porque:
+    es: Se rompería la transacción única.
+    en: The single transaction would break.
+- texto:
+    es: Quitar la bandeja y publicar directamente
+    en: Removing the outbox and publishing directly
+  porque:
+    es: Vuelve el hueco.
+    en: The gap returns.
+pistas:
+- es: ¿Se pierde o se repite?
+  en: Is it lost or repeated?
+explicacion:
+  es: La bandeja asegura "al menos una vez"; el resto lo pone el receptor.
+  en: The outbox ensures "at least once"; the receiver does the rest.

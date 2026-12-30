@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- receptor-que-reconoce
+- operacion-repetible
+enunciado:
+  es: ¿Qué receptor **no** necesita apuntar los mensajes tratados?
+  en: Which receiver does **not** need to note handled messages?
+opciones:
+- texto:
+    es: El que suma una unidad al almacén
+    en: The one adding a unit to the warehouse
+  porque:
+    es: Sumaría dos.
+    en: It would add two.
+- texto:
+    es: El que deja el estado del pedido en "enviado"
+    en: The one setting an order's status to "shipped"
+  correcta: true
+  porque:
+    es: Hacerlo dos veces lo deja igual.
+    en: Doing it twice leaves it the same.
+- texto:
+    es: El que imprime una etiqueta para cada paquete
+    en: The one printing a label for each parcel
+  porque:
+    es: Saldrían dos.
+    en: Two would come out.
+- texto:
+    es: El que cobra una cuota
+    en: The one charging a fee
+  porque:
+    es: Cobraría dos veces.
+    en: It would charge twice.
+pistas:
+- es: ¿Cuál se puede repetir sin que se note?
+  en: Which can be repeated without anyone noticing?
+explicacion:
+  es: '"Dejar en" se repite sin miedo; "sumar" o "enviar", no.'
+  en: '"Set to" is repeated without fear; "add" or "send" is not.'

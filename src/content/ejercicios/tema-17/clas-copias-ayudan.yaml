@@ -1,0 +1,60 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- repartir-el-trabajo
+- cola-que-crece
+- mensaje-envenenado
+enunciado:
+  es: La cola crece. ¿Ayuda añadir copias del receptor?
+  en: The queue is growing. Does adding copies of the receiver help?
+grupos:
+- id: si
+  nombre:
+    es: Sí
+    en: 'Yes'
+- id: 'no'
+  nombre:
+    es: 'No'
+    en: 'No'
+elementos:
+- texto:
+    es: Todas esperan a la misma base de datos, que ya no puede más
+    en: They all wait for the same database, which can take no more
+  grupo: 'no'
+  porque:
+    es: El atasco está en otro sitio.
+    en: The jam is elsewhere.
+- texto:
+    es: Es un día de rebajas, y entran cuatro veces más pedidos
+    en: It is a sales day, with four times as many orders
+  grupo: si
+  porque:
+    es: Más manos para el pico.
+    en: More hands for the peak.
+- texto:
+    es: Todos los mensajes llevan la misma clave
+    en: Every message has the same key
+  grupo: 'no'
+  porque:
+    es: Van en una sola fila.
+    en: They go in a single line.
+- texto:
+    es: Cada mensaje falla y vuelve a la cola
+    en: Every message fails and returns to the queue
+  grupo: 'no'
+  porque:
+    es: Fallarán también en las nuevas.
+    en: They will fail in the new ones too.
+- texto:
+    es: Cada foto tarda 3 segundos y cada copia usa su propio procesador
+    en: Each photo takes 3 seconds and each copy uses its own processor
+  grupo: si
+  porque:
+    es: Se reparten el trabajo.
+    en: They share the work.
+pistas:
+- es: ¿Falta gente o falta otra cosa?
+  en: Are hands missing, or something else?
+explicacion:
+  es: Antes de añadir copias, hay que saber qué las frena.
+  en: Before adding copies, find out what slows them down.

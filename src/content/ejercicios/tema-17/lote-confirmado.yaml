@@ -1,0 +1,21 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- confirmar-el-mensaje
+- al-menos-una-vez
+enunciado:
+  es: Un receptor trata los mensajes de 10 en 10 y los confirma juntos al acabar los 10. Se apaga cuando
+    ha tratado 37. ¿Cuántos se tratarán dos veces, si no reconoce los repetidos?
+  en: A receiver handles messages in tens and confirms them together after each 10. It goes off after
+    handling 37. How many will be handled twice, if it does not recognise repeats?
+respuestas:
+  es:
+  - '7'
+  en:
+  - '7'
+pistas:
+- es: ¿Cuántos estaban confirmados?
+  en: How many were confirmed?
+explicacion:
+  es: Tres lotes confirmados, 30. Los 7 siguientes se habían hecho, pero la cola no lo sabe.
+  en: Three batches confirmed, 30. The next 7 were done, but the queue does not know.

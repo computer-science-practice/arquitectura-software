@@ -1,0 +1,57 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- cola-que-crece
+- mensaje-envenenado
+- repartir-el-trabajo
+enunciado:
+  es: ¿Qué harías primero?
+  en: What would you do first?
+grupos:
+- id: cop
+  nombre:
+    es: Añadir copias
+    en: Add copies
+- id: mir
+  nombre:
+    es: Buscar un mensaje que falla
+    en: Look for a failing message
+- id: nad
+  nombre:
+    es: 'Nada: es normal'
+    en: 'Nothing: it is normal'
+elementos:
+- texto:
+    es: Los receptores trabajan sin parar, y no se confirma casi nada
+    en: The receivers work non-stop, and hardly anything is confirmed
+  grupo: mir
+  porque:
+    es: Repiten lo que falla.
+    en: They repeat what fails.
+- texto:
+    es: La cola crece desde hace horas, y cada copia trabaja sin parar y sin errores
+    en: The queue has grown for hours, and each copy works non-stop without errors
+  grupo: cop
+  porque:
+    es: Faltan manos.
+    en: Hands are missing.
+- texto:
+    es: Crece a las nueve cada mañana y a las diez está vacía
+    en: It grows at nine every morning and is empty by ten
+  grupo: nad
+  porque:
+    es: Es un pico, y para eso está.
+    en: It is a peak, which is what it is for.
+- texto:
+    es: La cola casi está vacía, y el más antiguo lleva ocho horas
+    en: The queue is nearly empty, and the oldest has been there eight hours
+  grupo: mir
+  porque:
+    es: Ese no pasa.
+    en: That one does not get through.
+pistas:
+- es: ¿Trabajan? ¿Terminan? ¿Baja sola?
+  en: Are they working? Finishing? Does it drop by itself?
+explicacion:
+  es: Dos cifras juntas dicen mucho más que una.
+  en: Two figures together say far more than one.

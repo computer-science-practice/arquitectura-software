@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- receptor-que-reconoce
+- bandeja-de-salida
+enunciado:
+  es: El receptor apunta los identificadores, y aun así hay repetidos. Se ve que el publicador de la bandeja
+    crea un identificador **nuevo cada vez que publica**. ¿Cómo se arregla?
+  en: The receiver notes identifiers, and there are still repeats. It turns out that the outbox publisher
+    creates a **new identifier each time it publishes**. How is it fixed?
+opciones:
+- texto:
+    es: Crear el identificador al guardar el evento en la bandeja
+    en: Creating the identifier when storing the event in the outbox
+  correcta: true
+  porque:
+    es: Publicarlo dos veces dará el mismo.
+    en: Publishing it twice will give the same one.
+- texto:
+    es: Publicar una sola vez, sin marcar la fila
+    en: Publishing just once, without marking the row
+  porque:
+    es: Sin marcar, se publicaría siempre.
+    en: Unmarked, it would be published forever.
+- texto:
+    es: Apuntar también la hora a la que llegó cada mensaje
+    en: Also noting the time at which each message arrived
+  porque:
+    es: Los repetidos llegan a horas distintas.
+    en: Repeats arrive at different times.
+- texto:
+    es: Que el receptor compare solo el tipo de evento
+    en: Having the receiver compare only the event type
+  porque:
+    es: Rechazaría todas las ventas menos la primera.
+    en: It would reject every sale but the first.
+pistas:
+- es: ¿Qué tienen que compartir los dos envíos?
+  en: What must both sends share?
+explicacion:
+  es: El identificador es del hecho, no del envío.
+  en: The identifier belongs to the fact, not to the sending.

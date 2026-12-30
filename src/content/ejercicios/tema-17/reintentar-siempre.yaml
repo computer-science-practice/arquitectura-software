@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- mensaje-envenenado
+- cola-de-apartados
+enunciado:
+  es: Un receptor trata facturas **de una en una y en orden**. Una llega sin fecha y falla siempre; está
+    puesto que reintente sin límite. ¿Qué se verá?
+  en: A receiver handles invoices **one by one and in order**. One arrives without a date and always fails;
+    it is set to retry without limit. What will be seen?
+opciones:
+- texto:
+    es: Se pone una fecha sola
+    en: It gets a date by itself
+  porque:
+    es: Nadie la escribe.
+    en: Nobody writes it.
+- texto:
+    es: La cola se vacía más deprisa que antes
+    en: The queue empties faster than before
+  porque:
+    es: Se para.
+    en: It stops.
+- texto:
+    es: Solo falta esa
+    en: Only that one is missing
+  porque:
+    es: Sería así si se apartara.
+    en: That would be so if it were set aside.
+- texto:
+    es: Las que van detrás no se tratan
+    en: Those behind are not handled
+  correcta: true
+  porque:
+    es: La mala ocupa el sitio.
+    en: The bad one takes the place.
+pistas:
+- es: Va en fila.
+  en: They go in line.
+explicacion:
+  es: Pocos intentos y a la cola de apartados.
+  en: A few attempts and off to the dead letter queue.

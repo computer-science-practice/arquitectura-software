@@ -1,0 +1,27 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- mensaje-envenenado
+- cola-de-apartados
+enunciado:
+  es: Ordena lo que se hace con un mensaje que falla siempre.
+  en: Put in order what is done with a message that always fails.
+pasos:
+- es: Falla el primer intento
+  en: The first attempt fails
+- es: Se reintenta un par de veces, con espera
+  en: It is retried a couple of times, with a wait
+- es: Pasa a la cola de apartados
+  en: It goes to the dead letter queue
+- es: Salta un aviso y alguien lo mira
+  en: An alert goes off and somebody looks at it
+- es: Se arregla la causa
+  en: The cause is fixed
+- es: Se vuelve a enviar
+  en: It is sent again
+pistas:
+- es: No se vuelve a enviar sin arreglar.
+  en: It is not sent again without a fix.
+explicacion:
+  es: Los demás mensajes no han esperado a nada de esto.
+  en: The other messages have waited for none of this.

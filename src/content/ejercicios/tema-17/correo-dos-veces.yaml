@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- confirmar-el-mensaje
+- al-menos-una-vez
+- receptor-que-reconoce
+enunciado:
+  es: Un receptor manda un correo y después apunta el mensaje y lo confirma. ¿Puede salir el correo dos
+    veces?
+  en: A receiver sends an email and then notes the message and confirms it. Can the email go out twice?
+opciones:
+- texto:
+    es: Sí, si se apaga después de mandarlo y antes de apuntarlo
+    en: Yes, if it goes off after sending and before noting
+  correcta: true
+  porque:
+    es: El correo no cabe en la transacción.
+    en: The email does not fit in the transaction.
+- texto:
+    es: 'No: la cola lee el correo'
+    en: 'No: the queue reads the email'
+  porque:
+    es: No sabe nada de correos.
+    en: It knows nothing about emails.
+- texto:
+    es: Sí, siempre sale dos veces
+    en: Yes, it always goes out twice
+  porque:
+    es: Solo si se apaga justo ahí.
+    en: Only if it goes off right there.
+- texto:
+    es: 'No: apuntar los mensajes lo evita siempre, pase lo que pase'
+    en: 'No: noting messages always prevents it, whatever happens'
+  porque:
+    es: Queda un hueco pequeño.
+    en: A small gap remains.
+pistas:
+- es: Busca el instante malo.
+  en: Find the bad moment.
+explicacion:
+  es: Es muy raro, y para un correo se puede aceptar.
+  en: It is very rare, and acceptable for an email.

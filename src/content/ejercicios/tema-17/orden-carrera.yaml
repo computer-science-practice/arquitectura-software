@@ -1,0 +1,27 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- orden-por-clave
+- repartir-el-trabajo
+enunciado:
+  es: Dos copias tratan mensajes **sin clave**. Ordena cómo un socio dado de baja acaba recibiendo la
+    revista.
+  en: Two copies handle messages **without a key**. Put in order how a member who left ends up receiving
+    the magazine.
+pasos:
+- es: Se publica "alta del socio 7" y, después, "baja del socio 7"
+  en: '"Member 7 joined" is published and then "member 7 left"'
+- es: La copia 1 coge el alta y se queda lenta
+  en: Copy 1 takes the joining and gets slow
+- es: 'La copia 2 coge la baja: no encuentra al 7 y la da por hecha'
+  en: 'Copy 2 takes the leaving: it does not find 7 and takes it as done'
+- es: La copia 1 termina y apunta al 7
+  en: Copy 1 finishes and adds 7
+- es: Sale la revista para el 7
+  en: The magazine goes out to 7
+pistas:
+- es: La baja adelanta al alta.
+  en: The leaving overtakes the joining.
+explicacion:
+  es: Con el socio como clave, irían en fila.
+  en: With the member as key, they would go in line.

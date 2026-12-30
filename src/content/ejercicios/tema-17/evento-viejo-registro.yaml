@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- cola-o-registro
+- receptor-que-reconoce
+enunciado:
+  es: Para corregir un informe, se hace que Estadística lea otra vez todo el registro desde enero. Avisos
+    lee el mismo registro. ¿Vuelve a mandar los correos de enero?
+  en: To correct a report, Statistics is made to read the whole log again from January. Notices reads
+    the same log. Does it send January's emails again?
+opciones:
+- texto:
+    es: No, porque en enero no hubo correos
+    en: No, because there were no emails in January
+  porque:
+    es: No es por eso.
+    en: That is not why.
+- texto:
+    es: Sí, salvo que se apague la cola
+    en: Yes, unless the queue is switched off
+  porque:
+    es: No hace falta apagar nada.
+    en: Nothing needs switching off.
+- texto:
+    es: 'No: cada receptor lleva su propio "por dónde voy"'
+    en: 'No: each receiver keeps its own place'
+  correcta: true
+  porque:
+    es: El de Avisos no se ha movido.
+    en: That of Notices has not moved.
+- texto:
+    es: 'Sí: los mensajes salen otra vez para todos'
+    en: 'Yes: the messages go out again to everyone'
+  porque:
+    es: El registro no reparte de nuevo.
+    en: The log does not deliver afresh.
+pistas:
+- es: ¿Quién apunta hasta dónde se ha leído?
+  en: Who notes how far has been read?
+explicacion:
+  es: 'Si fuera Avisos quien releyera, sí: tendría que reconocerlos.'
+  en: 'If Notices were the one rereading, yes: it would have to recognise them.'

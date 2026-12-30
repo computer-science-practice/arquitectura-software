@@ -1,0 +1,51 @@
+tipo: test
+dificultad: media
+conceptos:
+- guardar-y-publicar
+- bandeja-de-salida
+enunciado:
+  es: La base de datos funciona y la cola no contesta. ¿Qué queda después de `reservar`?
+  en: The database works and the queue does not answer. What is left after `book`?
+figura:
+  java:
+    es: "class ReservarSala {\n    private final Reservas reservas;\n    private final Cola cola;\n\n\
+      \    ReservarSala(Reservas reservas, Cola cola) {\n        this.reservas = reservas;\n        this.cola\
+      \ = cola;\n    }\n\n    void reservar(Reserva reserva) {\n        reservas.guarda(reserva);    \
+      \      // se confirma aquí\n        cola.publica(\"sala reservada\");    // lanza una excepción\n\
+      \    }\n}"
+    en: "class BookRoom {\n    private final Bookings bookings;\n    private final Queue queue;\n\n  \
+      \  BookRoom(Bookings bookings, Queue queue) {\n        this.bookings = bookings;\n        this.queue\
+      \ = queue;\n    }\n\n    void book(Booking booking) {\n        bookings.store(booking);        \
+      \ // committed here\n        queue.publish(\"room booked\");    // throws an exception\n    }\n}"
+opciones:
+- texto:
+    es: Las dos cosas
+    en: Both things
+  porque:
+    es: La cola no contestaba.
+    en: The queue was not answering.
+- texto:
+    es: Un evento que habla de una reserva inexistente
+    en: An event about a booking that does not exist
+  porque:
+    es: La reserva sí se guardó.
+    en: The booking was stored.
+- texto:
+    es: Ni reserva ni evento
+    en: Neither booking nor event
+  porque:
+    es: La reserva ya estaba confirmada.
+    en: The booking was already committed.
+- texto:
+    es: Una reserva de la que nadie se entera
+    en: A booking nobody hears about
+  correcta: true
+  porque:
+    es: Se guardó, y el evento no salió.
+    en: It was stored, and the event did not go out.
+pistas:
+- es: ¿Qué línea acabó bien?
+  en: Which line finished well?
+explicacion:
+  es: Con una bandeja de salida, el evento se habría guardado también.
+  en: With an outbox, the event would have been stored too.

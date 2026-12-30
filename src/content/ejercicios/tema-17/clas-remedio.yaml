@@ -1,0 +1,62 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- receptor-que-reconoce
+- orden-por-clave
+- cola-de-apartados
+- bandeja-de-salida
+enunciado:
+  es: ¿Qué remedio toca?
+  en: Which remedy fits?
+grupos:
+- id: rec
+  nombre:
+    es: Reconocer repetidos
+    en: Recognise repeats
+- id: cla
+  nombre:
+    es: Orden por clave
+    en: Order by key
+- id: apa
+  nombre:
+    es: Cola de apartados
+    en: Dead letter queue
+- id: ban
+  nombre:
+    es: Bandeja de salida
+    en: Outbox
+elementos:
+- texto:
+    es: '"Anulado" llega antes que "hecho"'
+    en: '"Cancelled" arrives before "placed"'
+  grupo: cla
+  porque:
+    es: Misma clave, en fila.
+    en: Same key, in line.
+- texto:
+    es: Falla siempre y para a los demás
+    en: It always fails and holds up the rest
+  grupo: apa
+  porque:
+    es: Se aparta.
+    en: It is set aside.
+- texto:
+    es: Llega dos veces
+    en: It arrives twice
+  grupo: rec
+  porque:
+    es: Se apunta lo ya hecho.
+    en: What is done is noted.
+- texto:
+    es: Se guardó el dato y no se publicó el evento
+    en: The data was stored and the event was not published
+  grupo: ban
+  porque:
+    es: Los dos en la misma transacción.
+    en: Both in the same transaction.
+pistas:
+- es: Repetido, desordenado, imposible o perdido.
+  en: Repeated, out of order, impossible or lost.
+explicacion:
+  es: Cada problema tiene su remedio, y ninguno cura los demás.
+  en: Each problem has its remedy, and none cures the others.

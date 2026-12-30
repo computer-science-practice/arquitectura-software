@@ -1,0 +1,32 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- receptor-que-reconoce
+enunciado:
+  es: Llegan los mensajes `m1`, `m2`, `m1`, `m3` y `m2`, cada uno de 10 puntos. ¿Qué devuelve `puntos()`
+    al final?
+  en: Messages `m1`, `m2`, `m1`, `m3` and `m2` arrive, each worth 10 points. What does `points()` return
+    at the end?
+figura:
+  java:
+    es: "class Puntos {\n    private final Set<String> tratados = new HashSet<>();\n    private int total\
+      \ = 0;\n\n    void recibe(String id, int puntos) {\n        if (tratados.add(id)) {    // add devuelve\
+      \ false si ya estaba\n            total += puntos;\n        }\n    }\n\n    int puntos() {\n   \
+      \     return total;\n    }\n}"
+    en: "class Points {\n    private final Set<String> handled = new HashSet<>();\n    private int total\
+      \ = 0;\n\n    void receive(String id, int points) {\n        if (handled.add(id)) {    // add returns\
+      \ false if it was there\n            total += points;\n        }\n    }\n\n    int points() {\n\
+      \        return total;\n    }\n}"
+respuestas:
+  es:
+  - '30'
+  en:
+  - '30'
+pistas:
+- es: ¿Cuántos distintos hay?
+  en: How many different ones are there?
+explicacion:
+  es: 'Tres distintos, 30 puntos. En un sistema real, los tratados se guardan en la base: en memoria se
+    olvidan al reiniciar.'
+  en: 'Three different ones, 30 points. In a real system, handled ones are kept in the database: in memory
+    they are forgotten on restart.'

@@ -1,0 +1,20 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- cola-que-crece
+enunciado:
+  es: Entran 50 mensajes por minuto y se tratan 40. La cola empieza vacía. ¿Cuántos esperan después de
+    media hora?
+  en: 50 messages come in per minute and 40 are handled. The queue starts empty. How many are waiting
+    after half an hour?
+respuestas:
+  es:
+  - '300'
+  en:
+  - '300'
+pistas:
+- es: Cada minuto se quedan 10.
+  en: Each minute, 10 stay behind.
+explicacion:
+  es: (50 - 40) · 30 = 300. Y no dejará de crecer.
+  en: (50 - 40) · 30 = 300. And it will not stop growing.

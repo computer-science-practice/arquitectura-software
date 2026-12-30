@@ -32,7 +32,7 @@ Versión condensada de cada tema, pensada para repasar.
 14. [Dividir por áreas del negocio](tema-14/)
 15. [Arquitectura hexagonal y lógica de negocio](tema-15/)
 16. [Llamadas directas: REST, gRPC y qué hacer si algo falla](tema-16/)
-17. Mensajes y colas
+17. [Mensajes y colas](tema-17/)
 18. Transacciones repartidas: sagas
 19. Guardar los eventos
 20. Consultas entre servicios y CQRS

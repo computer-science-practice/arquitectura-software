@@ -1,0 +1,25 @@
+tipo: ordenar
+dificultad: alta
+conceptos:
+- bandeja-de-salida
+- receptor-que-reconoce
+enunciado:
+  es: Quieres poner una bandeja de salida en un sistema en marcha, sin que nada se duplique por el camino.
+    Ordena los pasos.
+  en: You want to add an outbox to a running system without duplicating anything on the way. Put the steps
+    in order.
+pasos:
+- es: Hacer que los receptores reconozcan los repetidos
+  en: Make the receivers recognise repeats
+- es: Crear la tabla de la bandeja
+  en: Create the outbox table
+- es: Guardar el evento en ella, en la transacción de la venta, y dejar de publicarlo directamente
+  en: Store the event in it, in the sale's transaction, and stop publishing it directly
+- es: Apagar el programa a propósito y comprobar que no falta nada
+  en: Switch the program off on purpose and check nothing is missing
+pistas:
+- es: Lo que protege de los repetidos va antes.
+  en: What protects from repeats goes first.
+explicacion:
+  es: 'El publicador puede repetir: los receptores tienen que estar listos antes.'
+  en: 'The publisher may repeat: the receivers have to be ready first.'

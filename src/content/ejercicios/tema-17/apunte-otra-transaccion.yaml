@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- receptor-que-reconoce
+enunciado:
+  es: Un receptor apunta el identificador en una transacción y suma los puntos en **otra**, después. Se
+    apaga entre las dos. ¿Qué pasa con el socio?
+  en: A receiver notes the identifier in one transaction and adds the points in **another**, afterwards.
+    It goes off between the two. What happens to the member?
+opciones:
+- texto:
+    es: Se queda sin puntos
+    en: They get no points
+  correcta: true
+  porque:
+    es: El repetido se reconoce y no se suma.
+    en: The repeat is recognised and not added.
+- texto:
+    es: 'Nada: la cola lo repite y se suman'
+    en: 'Nothing: the queue repeats it and they are added'
+  porque:
+    es: Lo repite, pero ya consta como tratado.
+    en: It repeats it, but it is already down as handled.
+- texto:
+    es: La cola suma los puntos
+    en: The queue adds the points
+  porque:
+    es: No sabe de puntos.
+    en: It knows nothing about points.
+- texto:
+    es: Recibe los puntos dos veces
+    en: They get the points twice
+  porque:
+    es: Sería así si se sumara antes de apuntar.
+    en: That would be so if it added before noting.
+pistas:
+- es: Cuando vuelva el mensaje, ¿qué dice el apunte?
+  en: When the message comes back, what does the note say?
+explicacion:
+  es: 'Las dos cosas en la misma transacción: o las dos, o ninguna.'
+  en: 'Both in the same transaction: either both, or neither.'

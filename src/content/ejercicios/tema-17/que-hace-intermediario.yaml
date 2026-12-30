@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- intermediario-de-mensajes
+enunciado:
+  es: ¿Qué hace un intermediario de mensajes si el receptor está apagado?
+  en: What does a message broker do if the receiver is off?
+opciones:
+- texto:
+    es: Guarda los mensajes hasta que vuelva
+    en: It keeps the messages until it is back
+  correcta: true
+  porque:
+    es: Para eso está en medio.
+    en: That is why it sits in between.
+- texto:
+    es: Los devuelve enseguida a quien los envió
+    en: It returns them at once to the sender
+  porque:
+    es: Quien envía ya ha seguido.
+    en: The sender has already moved on.
+- texto:
+    es: Los borra para no llenarse
+    en: It deletes them so as not to fill up
+  porque:
+    es: Se perderían.
+    en: They would be lost.
+- texto:
+    es: Enciende el receptor
+    en: It switches the receiver on
+  porque:
+    es: No es su trabajo.
+    en: That is not its job.
+pistas:
+- es: Como un buzón.
+  en: Like a letterbox.
+explicacion:
+  es: Los dos no tienen que estar encendidos a la vez.
+  en: They do not both have to be on at the same time.

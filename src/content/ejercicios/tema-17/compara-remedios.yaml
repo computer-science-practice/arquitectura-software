@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- guardar-y-publicar
+- bandeja-de-salida
+enunciado:
+  es: 'Billetes guarda y publica sin bandeja. Un compañero propone: "Si falla al publicar, **reintentamos
+    tres veces**". ¿Qué caso sigue sin cubrir?'
+  en: 'Tickets stores and publishes without an outbox. A colleague proposes: "If publishing fails, **we
+    retry three times**". Which case is still not covered?'
+opciones:
+- texto:
+    es: Que la cola falle un segundo y vuelva a funcionar sola
+    en: The queue failing for a second and recovering by itself
+  porque:
+    es: Ese lo cubren los reintentos.
+    en: The retries cover that one.
+- texto:
+    es: Que el receptor esté apagado
+    en: The receiver being off
+  porque:
+    es: La cola espera.
+    en: The queue waits.
+- texto:
+    es: Que el propio Billetes se apague después de guardar
+    en: Tickets itself going off after storing
+  correcta: true
+  porque:
+    es: Nadie recuerda que hay que publicar.
+    en: Nobody remembers there is something to publish.
+- texto:
+    es: Que no se guarde la venta
+    en: The sale not being stored
+  porque:
+    es: Entonces no se publica.
+    en: Then nothing is published.
+pistas:
+- es: ¿Quién tiene que acordarse de reintentar?
+  en: Who has to remember to retry?
+explicacion:
+  es: La bandeja es una memoria que sobrevive al apagón.
+  en: The outbox is a memory that survives the shutdown.

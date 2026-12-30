@@ -53,7 +53,7 @@ Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
 14. [Dividir por áreas del negocio](temario/tema-14/) · [resumen](resumen/tema-14/) · [ejercicios](ejercicios/tema-14/) · [examen](ejercicios/tema-14/examen/)
 15. [Arquitectura hexagonal y lógica de negocio](temario/tema-15/) · [resumen](resumen/tema-15/) · [ejercicios](ejercicios/tema-15/) · [examen](ejercicios/tema-15/examen/)
 16. [Llamadas directas: REST, gRPC y qué hacer si algo falla](temario/tema-16/) · [resumen](resumen/tema-16/) · [ejercicios](ejercicios/tema-16/) · [examen](ejercicios/tema-16/examen/)
-17. Mensajes y colas
+17. [Mensajes y colas](temario/tema-17/) · [resumen](resumen/tema-17/) · [ejercicios](ejercicios/tema-17/) · [examen](ejercicios/tema-17/examen/)
 18. Transacciones repartidas: sagas
 19. Guardar los eventos
 20. Consultas entre servicios y CQRS

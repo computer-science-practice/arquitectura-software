@@ -1,0 +1,27 @@
+tipo: ordenar
+dificultad: baja
+conceptos:
+- intermediario-de-mensajes
+- confirmar-el-mensaje
+enunciado:
+  es: Ordena la vida de un mensaje.
+  en: Put a message's life in order.
+pasos:
+- es: El emisor lo envía
+  en: The sender sends it
+- es: El intermediario lo guarda
+  en: The broker keeps it
+- es: El receptor lo recibe
+  en: The receiver gets it
+- es: El receptor hace el trabajo
+  en: The receiver does the work
+- es: El receptor lo confirma
+  en: The receiver confirms it
+- es: El intermediario lo borra
+  en: The broker deletes it
+pistas:
+- es: Primero se trabaja y después se confirma.
+  en: First the work, then the confirmation.
+explicacion:
+  es: Si se corta entre el trabajo y la confirmación, se repite.
+  en: If it is cut between the work and the confirmation, it repeats.

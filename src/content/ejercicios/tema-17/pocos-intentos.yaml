@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- cola-de-apartados
+- reintentar-bien
+enunciado:
+  es: La cola de apartados tiene 3000 mensajes. Todos fallaron el martes entre las 10:00 y las 10:05,
+    cuando la base de datos estuvo parada. Se apartaban al primer fallo. ¿Qué se cambia?
+  en: The dead letter queue has 3000 messages. All failed on Tuesday between 10:00 and 10:05, while the
+    database was stopped. They were set aside on the first failure. What is changed?
+opciones:
+- texto:
+    es: 'Borrar los 3000: ya son viejos'
+    en: 'Deleting the 3000: they are old'
+  porque:
+    es: Aún hay que tratarlos.
+    en: They still need handling.
+- texto:
+    es: Quitar la cola de apartados, que no hace falta
+    en: Removing the dead letter queue, which is not needed
+  porque:
+    es: Hay fallos que no son pasajeros.
+    en: Some failures are not temporary.
+- texto:
+    es: Confirmar los mensajes antes de tratarlos
+    en: Confirming messages before handling them
+  porque:
+    es: Se habrían perdido.
+    en: They would have been lost.
+- texto:
+    es: Reintentar unas veces, esperando cada vez más
+    en: Retrying a few times, waiting longer each time
+  correcta: true
+  porque:
+    es: Era un fallo pasajero.
+    en: It was a temporary failure.
+pistas:
+- es: ¿Estaban mal los mensajes?
+  en: Were the messages wrong?
+explicacion:
+  es: A apartados va lo que no se arregla esperando. Y los 3000 se vuelven a enviar.
+  en: What waiting does not fix goes to dead letters. And the 3000 are sent again.

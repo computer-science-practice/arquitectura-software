@@ -1,0 +1,80 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- guardar-y-publicar
+- bandeja-de-salida
+- receptor-que-reconoce
+enunciado:
+  es: Una clínica guarda la cita en su base de datos y después publica "cita confirmada", que hace enviar
+    un recordatorio. Algunas personas no lo reciben y faltan a la cita. Un compañero propone "meter la
+    publicación dentro de la transacción de la base de datos". Explica por qué eso no basta, propón una
+    solución, di qué nuevo problema trae y cómo se trata.
+  en: A clinic stores the appointment in its database and then publishes "appointment confirmed", which
+    makes a reminder go out. Some people do not get it and miss the appointment. A colleague proposes
+    "putting the publishing inside the database transaction". Explain why that is not enough, propose
+    a solution, say what new problem it brings and how it is handled.
+idioma: web
+corrige: razonamiento
+extension:
+  min: 120
+  max: 220
+criterios:
+- es: Explica que son dos sistemas y la transacción no abarca la cola
+  en: It explains that they are two systems and the transaction does not cover the queue
+- es: Da un caso concreto que falla con la propuesta
+  en: It gives a concrete case that fails with the proposal
+- es: Propone la bandeja de salida y explica los pasos
+  en: It proposes the outbox and explains the steps
+- es: Reconoce que puede publicar dos veces
+  en: It admits that it may publish twice
+- es: Dice cómo tratan los receptores los repetidos
+  en: It says how receivers deal with repeats
+ejemplo:
+  es: 'La cola y la base de datos son dos sistemas. La transacción solo manda en la base. Si publico dentro
+    de ella y al final la transacción falla, la cita se deshace, pero el mensaje ya ha salido. La persona
+    recibiría el recordatorio de una cita que no existe. Y si la cola no contesta, o deshago la cita por
+    culpa de un recordatorio, o sigo sin avisar.
+
+
+    Pondría una bandeja de salida. En la misma transacción guardo la cita y una fila con el evento. O
+    quedan las dos, o ninguna. Después, otro proceso lee las filas pendientes, las publica y las marca.
+    Si la cola está caída, la fila espera. Si se apaga el programa, también.
+
+
+    Lo que trae de nuevo es que puede repetir. Si el proceso se apaga después de publicar y antes de marcar,
+    publicará otra vez. No lo arreglaría marcando antes, porque entonces volvería a perder avisos.
+
+
+    Lo trataría en quien envía los recordatorios: apunta el identificador de cada evento y, si vuelve,
+    lo confirma sin enviar nada. Aun así, muy de vez en cuando podría salir uno doble. Es mucho mejor
+    que faltar al médico.
+
+
+    También vigilaría cuántas filas llevan pendientes más de cinco minutos.'
+  en: 'The queue and the database are two systems. The transaction only rules the database. If I publish
+    inside it and in the end the transaction fails, the appointment is undone, but the message has already
+    gone. The person would get a reminder for an appointment that does not exist. And if the queue does
+    not answer, either I undo the appointment because of a reminder, or I go on without telling anyone.
+
+
+    I would add an outbox. In the same transaction I store the appointment and a row with the event. Either
+    both stay, or neither. Later, another process reads the pending rows, publishes them and marks them.
+    If the queue is down, the row waits. If the program goes off, so does it.
+
+
+    What is new is that it may repeat. If the process goes off after publishing and before marking, it
+    will publish again. I would not fix that by marking earlier, because then I would lose notices again.
+
+
+    I would handle it in whoever sends the reminders: it notes each event''s identifier and, if it returns,
+    confirms it without sending anything. Even so, once in a long while a double one might go out. That
+    is far better than missing the doctor.
+
+
+    I would also watch how many rows have been pending for over five minutes.'
+pistas:
+- es: ¿Qué pasa si la transacción se deshace después de publicar?
+  en: What if the transaction is undone after publishing?
+explicacion:
+  es: Escribir primero en un solo sitio, y repetir desde ahí.
+  en: Write first in a single place, and repeat from there.

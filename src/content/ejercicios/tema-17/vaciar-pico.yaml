@@ -1,0 +1,20 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- cola-que-crece
+enunciado:
+  es: Tras un pico hay 600 mensajes esperando. Ahora entran 20 por minuto y se tratan 50. ¿En cuántos
+    minutos se vacía?
+  en: After a peak there are 600 messages waiting. Now 20 come in per minute and 50 are handled. In how
+    many minutes is it empty?
+respuestas:
+  es:
+  - '20'
+  en:
+  - '20'
+pistas:
+- es: Cada minuto baja la diferencia.
+  en: Each minute it drops by the difference.
+explicacion:
+  es: 600 / (50 - 20) = 20.
+  en: 600 / (50 - 20) = 20.

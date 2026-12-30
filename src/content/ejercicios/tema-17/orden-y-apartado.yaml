@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- cola-de-apartados
+- orden-por-clave
+enunciado:
+  es: Los movimientos de una cuenta van en orden, con la cuenta como clave. El movimiento 3 de la cuenta
+    A falla siempre y se aparta. Llegan el 4 y el 5 de A. ¿Qué es lo más prudente?
+  en: An account's movements go in order, with the account as key. Movement 3 of account A always fails
+    and is set aside. Movements 4 and 5 of A arrive. What is the most prudent?
+opciones:
+- texto:
+    es: Apartar también los de A y seguir con las demás cuentas
+    en: Setting A's aside too and going on with the other accounts
+  correcta: true
+  porque:
+    es: El 4 puede depender del 3.
+    en: 4 may depend on 3.
+- texto:
+    es: Tratar el 4 y el 5 como si nada hubiera pasado
+    en: Handling 4 and 5 as if nothing had happened
+  porque:
+    es: Se rompe el orden que se pedía.
+    en: That breaks the order that was asked for.
+- texto:
+    es: Parar todas las cuentas hasta que alguien arregle el 3
+    en: Stopping every account until somebody fixes 3
+  porque:
+    es: B y C no tienen culpa.
+    en: B and C are not to blame.
+- texto:
+    es: Borrar el 3 y seguir
+    en: Deleting 3 and going on
+  porque:
+    es: Falta un movimiento de dinero.
+    en: A money movement would be missing.
+pistas:
+- es: ¿A quién afecta el 3?
+  en: Who does 3 affect?
+explicacion:
+  es: 'Apartar y mantener el orden se estorban: hay que decidirlo antes.'
+  en: 'Setting aside and keeping order get in each other''s way: decide beforehand.'

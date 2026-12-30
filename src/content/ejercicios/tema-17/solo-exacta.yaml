@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- al-menos-una-vez
+- receptor-que-reconoce
+enunciado:
+  es: 'Un vendedor dice: "Nuestra cola entrega **exactamente una vez**; ya no tenéis que preparar los
+    receptores". El receptor cobra en un banco externo. ¿Qué le contestas?'
+  en: 'A salesperson says: "Our queue delivers **exactly once**; you no longer need to prepare the receivers".
+    The receiver charges through an external bank. What do you answer?'
+opciones:
+- texto:
+    es: Que entonces basta con quitar la confirmación
+    en: That then we can just drop the confirmation
+  porque:
+    es: Sería peor.
+    en: That would be worse.
+- texto:
+    es: Que es imposible enviar un mensaje una sola vez
+    en: That sending a message only once is impossible
+  porque:
+    es: Lo normal es que llegue una vez.
+    en: Normally it does arrive once.
+- texto:
+    es: Que perfecto, y se quita el número de operación
+    en: Great, and the operation number is removed
+  porque:
+    es: Es lo que evita el cobro doble.
+    en: It is what prevents the double charge.
+- texto:
+    es: Que esa promesa no llega hasta el banco
+    en: That the promise does not reach the bank
+  correcta: true
+  porque:
+    es: Puede apagarse entre cobrar y confirmar.
+    en: It can go off between charging and confirming.
+pistas:
+- es: ¿Qué cosas ocurren fuera de la cola?
+  en: What happens outside the queue?
+explicacion:
+  es: Vale dentro de la cola; el cobro está fuera.
+  en: It holds inside the queue; the charge is outside.

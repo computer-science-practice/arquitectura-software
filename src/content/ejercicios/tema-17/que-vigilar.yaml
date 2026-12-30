@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- cola-que-crece
+enunciado:
+  es: ¿Qué indica que los receptores **no dan abasto**?
+  en: What shows that the receivers **cannot keep up**?
+opciones:
+- texto:
+    es: La cola no deja de crecer
+    en: The queue keeps growing
+  correcta: true
+  porque:
+    es: Entran más de los que salen.
+    en: More come in than go out.
+- texto:
+    es: Todos se confirman
+    en: They are all confirmed
+  porque:
+    es: Es lo normal.
+    en: That is normal.
+- texto:
+    es: La cola está vacía
+    en: The queue is empty
+  porque:
+    es: Van sobrados.
+    en: They have time to spare.
+- texto:
+    es: Los mensajes son bastante cortos
+    en: The messages are rather short
+  porque:
+    es: El tamaño no lo dice.
+    en: Size does not tell.
+pistas:
+- es: Como la fila del supermercado.
+  en: Like the queue at the supermarket.
+explicacion:
+  es: También se mira cuánto lleva esperando el más antiguo.
+  en: You also check how long the oldest has waited.

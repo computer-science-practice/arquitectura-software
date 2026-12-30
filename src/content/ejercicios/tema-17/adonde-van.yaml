@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- cola-de-apartados
+enunciado:
+  es: Un mensaje ha fallado cinco veces. ¿Dónde se pone para que lo mire alguien?
+  en: A message has failed five times. Where is it put for someone to look at?
+opciones:
+- texto:
+    es: En una cola de apartados
+    en: In a dead letter queue
+  correcta: true
+  porque:
+    es: Los demás siguen.
+    en: The rest carry on.
+- texto:
+    es: En la bandeja de salida
+    en: In the outbox
+  porque:
+    es: Ahí van los que aún no se han publicado.
+    en: That holds the ones not yet published.
+- texto:
+    es: En la papelera
+    en: In the bin
+  porque:
+    es: Se perdería lo que decía.
+    en: What it said would be lost.
+- texto:
+    es: Otra vez el primero de la cola
+    en: Back at the front of the queue
+  porque:
+    es: Fallaría sin fin.
+    en: It would fail endlessly.
+pistas:
+- es: Ni molestar ni perderse.
+  en: Neither in the way nor lost.
+explicacion:
+  es: Con un aviso, para que alguien lo vea.
+  en: With an alert, so somebody sees it.

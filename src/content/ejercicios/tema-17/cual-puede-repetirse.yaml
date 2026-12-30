@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- al-menos-una-vez
+enunciado:
+  es: '"Al menos una vez" significa que un mensaje…'
+  en: '"At least once" means that a message…'
+opciones:
+- texto:
+    es: llega siempre exactamente una vez
+    en: always arrives exactly once
+  porque:
+    es: No se promete.
+    en: It is not promised.
+- texto:
+    es: puede llegar repetido, pero no perderse
+    en: may arrive repeated, but not get lost
+  correcta: true
+  porque:
+    es: Una o más.
+    en: One or more.
+- texto:
+    es: puede perderse, pero no repetirse
+    en: may get lost, but not repeated
+  porque:
+    es: Eso es "como mucho una".
+    en: That is "at most once".
+- texto:
+    es: llega siempre dos veces
+    en: always arrives twice
+  porque:
+    es: Solo a veces.
+    en: Only sometimes.
+pistas:
+- es: '"Al menos" es un mínimo.'
+  en: '"At least" is a minimum.'
+explicacion:
+  es: El receptor tiene que estar preparado para los repetidos.
+  en: The receiver has to be ready for repeats.

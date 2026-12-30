@@ -1,0 +1,68 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- al-menos-una-vez
+- confirmar-el-mensaje
+- receptor-que-reconoce
+enunciado:
+  es: 'Un comedor descuenta 6 € del saldo al recibir "comida servida". Tres personas se quejan de que
+    se les ha descontado dos veces. Quien lleva el sistema dice: "Es imposible, el mensaje se envía una
+    sola vez". Explica qué ha pasado y cómo se arregla.'
+  en: 'A canteen deducts €6 from the balance on receiving "meal served". Three people complain that it
+    was deducted twice. The person running the system says: "That is impossible, the message is sent only
+    once". Explain what happened and how to fix it.'
+idioma: web
+corrige: razonamiento
+extension:
+  min: 70
+  max: 140
+criterios:
+- es: Explica que enviar una vez no es entregar una vez
+  en: It explains that sending once is not delivering once
+- es: Señala el instante entre descontar y confirmar
+  en: It points to the moment between deducting and confirming
+- es: Propone apuntar los mensajes tratados
+  en: It proposes noting the handled messages
+- es: Dice que el apunte y el descuento van en la misma transacción
+  en: It says the note and the deduction share a transaction
+ejemplo:
+  es: 'El mensaje se envía una vez, pero la cola lo puede entregar más de una. La cola solo lo borra cuando
+    el receptor lo confirma.
+
+
+    Seguramente el programa descontó los 6 € y se reinició antes de confirmar. La cola no podía saber
+    si se había hecho, y lo entregó otra vez. El programa volvió a descontar.
+
+
+    No confirmaría antes de descontar. Así no habría repetidos, pero alguna comida no se cobraría nunca.
+
+
+    Lo arreglaría en el receptor. Cada mensaje lleva un identificador. Antes de descontar, miro si ya
+    está apuntado; si está, confirmo y no hago nada. El apunte y el descuento van en la misma transacción,
+    para que queden los dos o ninguno.
+
+
+    Y a las tres personas les devolvería el dinero.'
+  en: 'The message is sent once, but the queue may deliver it more than once. The queue only deletes it
+    when the receiver confirms it.
+
+
+    The program probably deducted the €6 and restarted before confirming. The queue could not know whether
+    it had been done, and delivered it again. The program deducted again.
+
+
+    I would not confirm before deducting. There would be no repeats, but some meals would never be charged.
+
+
+    I would fix it in the receiver. Each message carries an identifier. Before deducting, I check whether
+    it is already noted; if so, I confirm and do nothing. The note and the deduction go in the same transaction,
+    so that both stay or neither.
+
+
+    And I would refund the three people.'
+pistas:
+- es: ¿Cuándo borra la cola un mensaje?
+  en: When does the queue delete a message?
+explicacion:
+  es: '"Al menos una vez" es una promesa con letra pequeña.'
+  en: '"At least once" is a promise with small print.'

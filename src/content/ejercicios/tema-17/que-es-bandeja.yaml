@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- bandeja-de-salida
+enunciado:
+  es: ¿Dónde se guarda el evento con una **bandeja de salida**?
+  en: Where is the event stored with an **outbox**?
+opciones:
+- texto:
+    es: En el correo del arquitecto
+    en: In the architect's email
+  porque:
+    es: No es esa bandeja.
+    en: Not that kind of outbox.
+- texto:
+    es: En la base de datos de cada receptor
+    en: In each receiver's database
+  porque:
+    es: Quien envía no la toca.
+    en: The sender does not touch it.
+- texto:
+    es: En la memoria del programa
+    en: In the program's memory
+  porque:
+    es: Se perdería al apagarse.
+    en: It would be lost on shutdown.
+- texto:
+    es: En la misma base de datos, junto al dato
+    en: In the same database, along with the data
+  correcta: true
+  porque:
+    es: Así van en la misma transacción.
+    en: That way they share a transaction.
+pistas:
+- es: ¿Qué se quiere guardar a la vez?
+  en: What do you want to store together?
+explicacion:
+  es: Después, otro proceso lo publica.
+  en: Later, another process publishes it.

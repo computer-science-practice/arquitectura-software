@@ -1,0 +1,21 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- repartir-el-trabajo
+- cola-que-crece
+enunciado:
+  es: Entran 90 mensajes por minuto. Cada copia trata 20. ¿Cuántas copias hacen falta, como mínimo, para
+    que la cola no crezca?
+  en: 90 messages come in per minute. Each copy handles 20. What is the minimum number of copies needed
+    so the queue does not grow?
+respuestas:
+  es:
+  - '5'
+  en:
+  - '5'
+pistas:
+- es: Con 4 se tratan 80.
+  en: With 4, 80 are handled.
+explicacion:
+  es: 90 / 20 = 4,5, así que 5. Conviene poner alguna más para los picos.
+  en: 90 / 20 = 4,5, so 5. It is wise to add one more for peaks.

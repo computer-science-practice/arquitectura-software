@@ -1,0 +1,64 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- confirmar-el-mensaje
+- guardar-y-publicar
+- bandeja-de-salida
+enunciado:
+  es: Todo se apaga justo en ese instante. ¿Qué pasa al volver?
+  en: Everything goes off at that very moment. What happens on return?
+grupos:
+- id: per
+  nombre:
+    es: Se pierde el aviso
+    en: The notice is lost
+- id: rep
+  nombre:
+    es: Se repite
+    en: It is repeated
+- id: nad
+  nombre:
+    es: Sigue como si nada
+    en: It carries on as normal
+elementos:
+- texto:
+    es: 'Receptor: confirmado, trabajo sin hacer'
+    en: 'Receiver: confirmed, work not done'
+  grupo: per
+  porque:
+    es: La cola ya lo ha borrado.
+    en: The queue has already deleted it.
+- texto:
+    es: 'Receptor: trabajo hecho, sin confirmar'
+    en: 'Receiver: work done, not confirmed'
+  grupo: rep
+  porque:
+    es: La cola lo entrega otra vez.
+    en: The queue delivers it again.
+- texto:
+    es: 'Sin bandeja: guardada la venta, sin publicar'
+    en: 'No outbox: sale stored, not published'
+  grupo: per
+  porque:
+    es: Nadie lo recuerda.
+    en: Nobody remembers.
+- texto:
+    es: 'Con bandeja: guardados la venta y el evento, sin publicar'
+    en: 'With outbox: sale and event stored, not published'
+  grupo: nad
+  porque:
+    es: El publicador lo leerá.
+    en: The publisher will read it.
+- texto:
+    es: 'Con bandeja: publicado, sin marcar'
+    en: 'With outbox: published, not marked'
+  grupo: rep
+  porque:
+    es: Lo publicará otra vez.
+    en: It will publish it again.
+pistas:
+- es: ¿Qué queda apuntado en cada caso?
+  en: What is on record in each case?
+explicacion:
+  es: Lo que no está escrito antes del apagón no existe después.
+  en: What was not written before the shutdown does not exist after it.

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- mensaje-envenenado
+enunciado:
+  es: ¿Qué es un **mensaje envenenado**?
+  en: What is a **poison message**?
+opciones:
+- texto:
+    es: Uno que llega tarde
+    en: One that arrives late
+  porque:
+    es: Tarde, pero se puede tratar.
+    en: Late, but it can be handled.
+- texto:
+    es: Uno que lleva un virus
+    en: One that carries a virus
+  porque:
+    es: No tiene que ver con virus.
+    en: It has nothing to do with viruses.
+- texto:
+    es: Uno que ya se ha confirmado
+    en: One that has been confirmed
+  porque:
+    es: Ese ya está hecho.
+    en: That one is done.
+- texto:
+    es: Uno que falla siempre
+    en: One that always fails
+  correcta: true
+  porque:
+    es: Repetir no lo arregla.
+    en: Repeating does not fix it.
+pistas:
+- es: ¿Qué pasa al intentarlo otra vez?
+  en: What happens on trying again?
+explicacion:
+  es: Se aparta para que no moleste a los demás.
+  en: It is set aside so it does not disturb the rest.

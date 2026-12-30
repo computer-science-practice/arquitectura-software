@@ -1,0 +1,25 @@
+tipo: ordenar
+dificultad: media
+conceptos:
+- confirmar-el-mensaje
+- al-menos-una-vez
+enunciado:
+  es: Ordena cómo un almacén descuenta dos veces el mismo pedido.
+  en: Put in order how a warehouse deducts the same order twice.
+pasos:
+- es: La cola entrega "pedido 5"
+  en: The queue delivers "order 5"
+- es: El almacén descuenta las unidades
+  en: The warehouse deducts the units
+- es: El almacén se apaga sin confirmar
+  en: The warehouse goes off without confirming
+- es: La cola entrega "pedido 5" otra vez
+  en: The queue delivers "order 5" again
+- es: El almacén, que no lo reconoce, vuelve a descontar
+  en: The warehouse, not recognising it, deducts again
+pistas:
+- es: El fallo está entre hacer y confirmar.
+  en: The failure is between doing and confirming.
+explicacion:
+  es: Bastaba con apuntar el 5 en la misma transacción.
+  en: Noting 5 in the same transaction would have been enough.

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- cola-o-registro
+enunciado:
+  es: ¿Qué permite un **registro de mensajes** que una cola normal no?
+  en: What does a **message log** allow that an ordinary queue does not?
+opciones:
+- texto:
+    es: Prometer que nada falla
+    en: Promising that nothing fails
+  porque:
+    es: Ninguna lo promete.
+    en: Neither promises that.
+- texto:
+    es: Que el receptor esté apagado
+    en: Letting the receiver be off
+  porque:
+    es: Las dos lo aguantan.
+    en: Both cope with that.
+- texto:
+    es: Volver a leer mensajes ya tratados
+    en: Reading handled messages again
+  correcta: true
+  porque:
+    es: Se quedan guardados un tiempo.
+    en: They stay stored for a while.
+- texto:
+    es: Enviar mensajes
+    en: Sending messages
+  porque:
+    es: Las dos lo hacen.
+    en: Both do that.
+pistas:
+- es: ¿Qué le pasa al mensaje después de tratarse?
+  en: What happens to the message after being handled?
+explicacion:
+  es: En la cola se borra; en el registro se queda.
+  en: In the queue it is deleted; in the log it stays.

@@ -1,0 +1,52 @@
+tipo: clasificar
+dificultad: baja
+conceptos:
+- al-menos-una-vez
+- confirmar-el-mensaje
+enunciado:
+  es: Se apaga el receptor en mal momento. ¿Qué puede pasarle al mensaje?
+  en: The receiver goes off at a bad moment. What may happen to the message?
+grupos:
+- id: per
+  nombre:
+    es: Perderse
+    en: Get lost
+- id: rep
+  nombre:
+    es: Repetirse
+    en: Be repeated
+elementos:
+- texto:
+    es: Se confirma al terminar el trabajo
+    en: It is confirmed when the work is finished
+  grupo: rep
+  porque:
+    es: Puede estar hecho sin confirmar.
+    en: It may be done and unconfirmed.
+- texto:
+    es: Se confirma nada más recibirlo
+    en: It is confirmed as soon as it is received
+  grupo: per
+  porque:
+    es: La cola ya lo ha borrado.
+    en: The queue has already deleted it.
+- texto:
+    es: '"Al menos una vez"'
+    en: '"At least once"'
+  grupo: rep
+  porque:
+    es: Una o más.
+    en: One or more.
+- texto:
+    es: '"Como mucho una vez"'
+    en: '"At most once"'
+  grupo: per
+  porque:
+    es: Cero o una.
+    en: Zero or one.
+pistas:
+- es: ¿Antes o después de hacer el trabajo?
+  en: Before or after doing the work?
+explicacion:
+  es: Hay que elegir qué error se prefiere.
+  en: You have to choose which mistake you prefer.

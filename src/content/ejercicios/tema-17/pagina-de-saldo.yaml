@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- receptor-que-reconoce
+- al-menos-una-vez
+enunciado:
+  es: Un club da 10 puntos por visita al recibir "visita hecha". A veces hay socios con 20 puntos por
+    una sola visita. ¿Qué se cambia?
+  en: A club gives 10 points per visit on receiving "visit made". Sometimes members have 20 points for
+    a single visit. What is changed?
+opciones:
+- texto:
+    es: 'El receptor: que apunte los mensajes ya tratados'
+    en: 'The receiver: note the messages already handled'
+  correcta: true
+  porque:
+    es: El repetido no suma otra vez.
+    en: The repeat does not add again.
+- texto:
+    es: 'Los puntos: que se den 5 en vez de 10'
+    en: 'The points: give 5 instead of 10'
+  porque:
+    es: Los demás saldrían perdiendo.
+    en: The rest would lose out.
+- texto:
+    es: 'El emisor: que espere un minuto entre visitas'
+    en: 'The sender: wait a minute between visits'
+  porque:
+    es: El repetido llegaría igual.
+    en: The repeat would still arrive.
+- texto:
+    es: 'La cola: que confirme antes de entregar'
+    en: 'The queue: confirm before delivering'
+  porque:
+    es: Quien confirma es el receptor.
+    en: The receiver is the one confirming.
+pistas:
+- es: ¿Por qué suma dos veces?
+  en: Why does it add twice?
+explicacion:
+  es: Se apunta y se suma en la misma transacción.
+  en: The note and the addition share a transaction.

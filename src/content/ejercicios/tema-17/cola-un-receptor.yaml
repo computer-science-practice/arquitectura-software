@@ -1,0 +1,18 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- cola-o-tema
+enunciado:
+  es: Tres copias de un programa leen de la misma **cola**. Llega un mensaje. ¿Cuántas lo tratan?
+  en: Three copies of a program read from the same **queue**. A message arrives. How many handle it?
+respuestas:
+  es:
+  - '1'
+  en:
+  - '1'
+pistas:
+- es: En una cola se reparten el trabajo.
+  en: In a queue they share the work.
+explicacion:
+  es: Cada mensaje, una sola copia. El siguiente quizá lo coja otra.
+  en: Each message, only one copy. The next may go to another.

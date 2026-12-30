@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- confirmar-el-mensaje
+enunciado:
+  es: ¿Qué le dice el receptor a la cola al **confirmar** un mensaje?
+  en: What does the receiver tell the queue when it **confirms** a message?
+opciones:
+- texto:
+    es: '"Dile a quien lo envió que me llame"'
+    en: '"Tell the sender to call me"'
+  porque:
+    es: El emisor no se entera.
+    en: The sender does not find out.
+- texto:
+    es: '"No me interesa"'
+    en: '"I am not interested"'
+  porque:
+    es: Eso sería rechazarlo.
+    en: That would be rejecting it.
+- texto:
+    es: '"Ya está hecho, puedes borrarlo"'
+    en: '"It is done, you can delete it"'
+  correcta: true
+  porque:
+    es: Hasta entonces, la cola lo guarda.
+    en: Until then, the queue keeps it.
+- texto:
+    es: '"Lo he recibido, mándame otro igual"'
+    en: '"Received, send me another the same"'
+  porque:
+    es: No pide repetirlo.
+    en: It does not ask for a repeat.
+pistas:
+- es: ¿Cuándo puede olvidarse la cola del mensaje?
+  en: When can the queue forget the message?
+explicacion:
+  es: Si no llega la confirmación, lo entrega otra vez.
+  en: If the confirmation does not arrive, it delivers it again.

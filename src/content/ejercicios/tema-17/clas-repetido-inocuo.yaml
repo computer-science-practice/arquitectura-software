@@ -1,0 +1,58 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- receptor-que-reconoce
+enunciado:
+  es: Llega el mismo mensaje dos veces y **no** se apuntan los tratados. ¿Pasa algo malo?
+  en: The same message arrives twice and handled ones are **not** noted. Does anything bad happen?
+grupos:
+- id: si
+  nombre:
+    es: Sí
+    en: 'Yes'
+- id: 'no'
+  nombre:
+    es: 'No'
+    en: 'No'
+elementos:
+- texto:
+    es: Restar 5 al saldo
+    en: Subtracting 5 from the balance
+  grupo: si
+  porque:
+    es: Resta 10.
+    en: It subtracts 10.
+- texto:
+    es: Añadir una línea a la factura
+    en: Adding a line to the invoice
+  grupo: si
+  porque:
+    es: Salen dos líneas.
+    en: There are two lines.
+- texto:
+    es: Borrar el borrador 31
+    en: Deleting draft 31
+  grupo: 'no'
+  porque:
+    es: Ya estaba borrado.
+    en: It was already deleted.
+- texto:
+    es: Mandar un SMS
+    en: Sending a text message
+  grupo: si
+  porque:
+    es: Llegan dos.
+    en: Two arrive.
+- texto:
+    es: Poner la dirección del socio 4 en "Calle Luna 2"
+    en: Setting member 4's address to "2 Moon Street"
+  grupo: 'no'
+  porque:
+    es: Queda igual.
+    en: It stays the same.
+pistas:
+- es: ¿Queda igual al hacerlo otra vez?
+  en: Is it the same after doing it again?
+explicacion:
+  es: Si se puede escribir como "dejar en", mejor.
+  en: If it can be written as "set to", better.

@@ -1,0 +1,18 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- cola-o-tema
+enunciado:
+  es: A un **tema** se han apuntado Correo, Mapas y Estadística. Llega un mensaje. ¿Cuántos lo reciben?
+  en: Email, Maps and Statistics have subscribed to a **topic**. A message arrives. How many receive it?
+respuestas:
+  es:
+  - '3'
+  en:
+  - '3'
+pistas:
+- es: Una copia para cada apuntado.
+  en: One copy for each subscriber.
+explicacion:
+  es: Si se apunta un cuarto, serán cuatro, y quien envía no cambia.
+  en: If a fourth subscribes there will be four, and the sender does not change.

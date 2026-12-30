@@ -1,0 +1,61 @@
+tipo: clasificar
+dificultad: media
+conceptos:
+- cola-o-tema
+- repartir-el-trabajo
+enunciado:
+  es: Un tema "pedido hecho" da una copia a la cola de Almacén (3 copias del programa) y otra a la de
+    Facturas (1 copia). ¿Es cierto?
+  en: An "order placed" topic gives a copy to the Warehouse queue (3 copies of the program) and another
+    to the Invoices queue (1 copy). Is it true?
+grupos:
+- id: cie
+  nombre:
+    es: Cierto
+    en: 'True'
+- id: fal
+  nombre:
+    es: Falso
+    en: 'False'
+elementos:
+- texto:
+    es: Cada pedido lo trata una sola copia de Almacén
+    en: Each order is handled by just one Warehouse copy
+  grupo: cie
+  porque:
+    es: Comparten cola.
+    en: They share a queue.
+- texto:
+    es: Almacén descuenta tres veces cada pedido
+    en: Warehouse deducts each order three times
+  grupo: fal
+  porque:
+    es: Solo una copia lo coge.
+    en: Only one copy takes it.
+- texto:
+    es: Facturas recibe todos los pedidos
+    en: Invoices receives every order
+  grupo: cie
+  porque:
+    es: El tema le da una copia.
+    en: The topic gives it a copy.
+- texto:
+    es: Si Facturas se apaga, Almacén sigue
+    en: If Invoices goes off, Warehouse carries on
+  grupo: cie
+  porque:
+    es: Cada uno tiene su cola.
+    en: Each has its own queue.
+- texto:
+    es: Para añadir otra copia de Almacén hay que cambiar quien envía
+    en: To add another Warehouse copy, the sender must change
+  grupo: fal
+  porque:
+    es: No se entera.
+    en: It does not notice.
+pistas:
+- es: Entre servicios se copia; dentro, se reparte.
+  en: Between services it copies; inside, it shares.
+explicacion:
+  es: Es la combinación más habitual.
+  en: It is the most usual combination.

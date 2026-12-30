@@ -1,0 +1,76 @@
+tipo: test
+dificultad: media
+conceptos:
+- cola-o-tema
+enunciado:
+  es: Ventas y Mapas necesitan **todos** los avisos de "tienda abierta". Se ha montado así. ¿Qué falla?
+  en: Sales and Maps need **every** "shop opened" notice. It has been set up like this. What is wrong?
+figura:
+  diagrama:
+    tipo: arquitectura
+    piezas:
+      t:
+        nombre: Tiendas|Shops
+        en:
+        - 0.0
+        - 0.5
+      q:
+        tipo: cola
+        nombre: Tienda abierta|Shop opened
+        en:
+        - 1.7
+        - 0.5
+      v:
+        nombre: Ventas|Sales
+        en:
+        - 3.4
+        - 0.0
+      m:
+        nombre: Mapas|Maps
+        en:
+        - 3.4
+        - 1.0
+    llamadas:
+    - de: t
+      a: q
+      tipo: mensaje
+    - de: q
+      a: v
+      tipo: mensaje
+    - de: q
+      a: m
+      tipo: mensaje
+    descripcion: Tiendas envía a una sola cola, de la que leen Ventas y Mapas.|Shops sends to a single
+      queue, read by both Sales and Maps.
+opciones:
+- texto:
+    es: Falta una flecha de vuelta desde Mapas hasta Tiendas
+    en: An arrow back from Maps to Shops is missing
+  porque:
+    es: Tiendas no espera respuesta.
+    en: Shops expects no answer.
+- texto:
+    es: Tiendas debería llamar a los dos, uno detrás de otro
+    en: Shops should call both, one after the other
+  porque:
+    es: Volvería a depender de ellos.
+    en: It would depend on them again.
+- texto:
+    es: 'Comparten una cola: cada aviso llega solo a uno'
+    en: 'They share a queue: each notice reaches only one'
+  correcta: true
+  porque:
+    es: Hace falta un tema, con una cola para cada servicio.
+    en: A topic is needed, with a queue for each service.
+- texto:
+    es: 'Nada: los dos reciben todos los avisos'
+    en: 'Nothing: both get every notice'
+  porque:
+    es: Eso haría un tema.
+    en: That is what a topic would do.
+pistas:
+- es: ¿Cuántos receptores tratan un mensaje de una cola?
+  en: How many receivers handle a message in a queue?
+explicacion:
+  es: Una cola reparte; un tema copia.
+  en: A queue shares out; a topic copies.

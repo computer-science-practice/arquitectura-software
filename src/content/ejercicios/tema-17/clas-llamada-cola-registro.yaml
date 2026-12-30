@@ -1,0 +1,57 @@
+tipo: clasificar
+dificultad: alta
+conceptos:
+- cola-o-registro
+- intermediario-de-mensajes
+- llamada-que-espera
+enunciado:
+  es: ¿Qué usarías?
+  en: What would you use?
+grupos:
+- id: lla
+  nombre:
+    es: Una llamada directa
+    en: A direct call
+- id: col
+  nombre:
+    es: Una cola
+    en: A queue
+- id: reg
+  nombre:
+    es: Un registro
+    en: A log
+elementos:
+- texto:
+    es: La caja pregunta si el cupón vale, con la persona delante
+    en: The till asks whether the coupon is valid, with the person there
+  grupo: lla
+  porque:
+    es: Hace falta la respuesta.
+    en: The answer is needed.
+- texto:
+    es: Millones de lecturas de sensores, que tres equipos leen a su ritmo y a veces releen
+    en: Millions of sensor readings, which three teams read at their own pace and sometimes reread
+  grupo: reg
+  porque:
+    es: Cada uno lleva su punto.
+    en: Each keeps its place.
+- texto:
+    es: Convertir vídeos, cada uno una vez, sin mirar atrás
+    en: Converting videos, each once, without looking back
+  grupo: col
+  porque:
+    es: Reparte y borra.
+    en: Share and delete.
+- texto:
+    es: Mandar los recibos del mes
+    en: Sending the month's receipts
+  grupo: col
+  porque:
+    es: Trabajo que repartir.
+    en: Work to share out.
+pistas:
+- es: ¿Hace falta respuesta? ¿Hace falta releer?
+  en: Is an answer needed? Is rereading needed?
+explicacion:
+  es: Dos preguntas bastan para casi todos los casos.
+  en: Two questions are enough for almost every case.
